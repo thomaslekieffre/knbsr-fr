@@ -1,0 +1,48 @@
+// Dictionnaire FR = source de vérité des clés ; en.ts doit avoir les mêmes clés.
+const fr = {
+  "site.name": "Kuroba Builder",
+  "site.tagline": "Outils communautaires pour Kuroko's Basketball: Street Rivals (EU/global)",
+  "site.disclaimer":
+    "Site de fans non officiel. Aucun visuel, modèle ou texte du jeu n'est repris ; les portraits sont des emplacements génériques.",
+  "nav.home": "Accueil",
+  "nav.players": "Personnages",
+  "nav.team": "Team builder",
+  "nav.tier": "Tier list",
+  "nav.roadmap": "Roadmap",
+  "nav.resources": "Ressources",
+  "nav.account": "Mon compte",
+  "nav.tips": "Conseils",
+  "nav.menu": "Menu",
+  "nav.main": "Navigation principale",
+  "nav.skip": "Aller au contenu",
+  "theme.toggle": "Changer de thème",
+  "theme.light": "Clair",
+  "theme.dark": "Sombre",
+  "lang.toggle": "Changer de langue",
+  "common.soon": "à venir",
+  "common.draft": "Brouillon / à valider",
+  "common.confirmed": "Confirmé",
+  "common.estimated": "Estimation théorique",
+  "common.search": "Recherche",
+  "common.all": "Tous",
+  "common.reset": "Réinitialiser",
+  "common.none": "Aucun",
+  "common.source": "Source",
+  "home.title": "Bienvenue sur Kuroba Builder",
+  "home.lead":
+    "Catalogue de personnages, team builder 3v3, tier list, roadmap des sorties, simulateur de ressources et conseils, pour la version EU/globale du jeu.",
+  "home.status": "Projet en construction",
+  "home.statusText":
+    "Les données sont ajoutées au fil des relevés. Toute valeur manquante est affichée « à venir » : rien n'est inventé.",
+  "home.cta.players": "Voir les personnages",
+  "home.cta.team": "Composer une équipe",
+  "home.card.players": "Fiches, filtres par poste et école, recherche instantanée.",
+  "home.card.team": "Équipe de 3 sur le terrain, bonus, partage par lien.",
+  "home.card.tier": "Classement par poste avec justification (brouillon).",
+  "home.card.roadmap": "Calendrier des sorties, confirmé ou estimé.",
+  "home.card.resources": "Projette tes ressources jusqu'à une date cible.",
+  "home.card.account": "Ton ID et tes persos, stockés uniquement dans ton navigateur.",
+  "home.card.tips": "Conseils de jeu tirés des données relevées.",
+} as const;
+export type Dict = { [K in keyof typeof fr]: string };
+export default fr as Dict;

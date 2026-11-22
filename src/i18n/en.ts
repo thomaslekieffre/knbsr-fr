@@ -1,0 +1,48 @@
+import type { Dict } from "./fr";
+
+const en: Dict = {
+  "site.name": "Kuroba Builder",
+  "site.tagline": "Community tools for Kuroko's Basketball: Street Rivals (EU/global)",
+  "site.disclaimer":
+    "Unofficial fan site. No game art, models or text are reused; portraits are generic placeholders.",
+  "nav.home": "Home",
+  "nav.players": "Characters",
+  "nav.team": "Team builder",
+  "nav.tier": "Tier list",
+  "nav.roadmap": "Roadmap",
+  "nav.resources": "Resources",
+  "nav.account": "My account",
+  "nav.tips": "Tips",
+  "nav.menu": "Menu",
+  "nav.main": "Main navigation",
+  "nav.skip": "Skip to content",
+  "theme.toggle": "Toggle theme",
+  "theme.light": "Light",
+  "theme.dark": "Dark",
+  "lang.toggle": "Change language",
+  "common.soon": "coming soon",
+  "common.draft": "Draft / to be validated",
+  "common.confirmed": "Confirmed",
+  "common.estimated": "Theoretical estimate",
+  "common.search": "Search",
+  "common.all": "All",
+  "common.reset": "Reset",
+  "common.none": "None",
+  "common.source": "Source",
+  "home.title": "Welcome to Kuroba Builder",
+  "home.lead":
+    "Character catalog, 3v3 team builder, tier list, release roadmap, resource simulator and tips for the EU/global version of the game.",
+  "home.status": "Work in progress",
+  "home.statusText":
+    "Data is added as it gets collected. Any missing value is shown as “coming soon”: nothing is made up.",
+  "home.cta.players": "Browse characters",
+  "home.cta.team": "Build a team",
+  "home.card.players": "Profiles, position and school filters, instant search.",
+  "home.card.team": "3-player lineup on the court, bonuses, share by link.",
+  "home.card.tier": "Ranking per position with justification (draft).",
+  "home.card.roadmap": "Release calendar, confirmed or estimated.",
+  "home.card.resources": "Project your resources up to a target date.",
+  "home.card.account": "Your ID and characters, stored only in your browser.",
+  "home.card.tips": "Gameplay tips drawn from the collected data.",
+};
+export default en;
