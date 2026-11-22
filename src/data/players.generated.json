@@ -1,0 +1,524 @@
+[
+  {
+    "slug": "atsushi-murasakibara",
+    "name": "Atsushi Murasakibara",
+    "position": "C",
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": false
+    },
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "daiki-aomine",
+    "name": "Daiki Aomine",
+    "position": "PF",
+    "tags": [
+      "Offense",
+      "Block"
+    ],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "rank": "S",
+      "level": 50,
+      "score": 1614,
+      "talentPct": 61,
+      "owned": true
+    },
+    "school": "To-oh Academy",
+    "cv": "Junichi Suwabe",
+    "title": "Generation of Miracles Ace",
+    "statsBars": {
+      "physical_ability": 5,
+      "special_ability": 5,
+      "spirit": 4,
+      "stamina": 4,
+      "technique": 5
+    },
+    "statsBarsMax": 5,
+    "skillSlots": 5,
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "junpei-hyuga",
+    "name": "Junpei Hyuga",
+    "position": "SG",
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": true,
+      "rank": "D",
+      "level": 1,
+      "talentPct": 0
+    },
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "kazunari-takao",
+    "name": "Kazunari Takao",
+    "position": "PG",
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": false
+    },
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "koji-kobori",
+    "name": "Koji Kobori",
+    "position": "C",
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": false
+    },
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "koki-furihata",
+    "name": "Koki Furihata",
+    "position": "PG",
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": true,
+      "rank": "D",
+      "level": 1,
+      "talentPct": 8
+    },
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "kosuke-wakamatsu",
+    "name": "Kosuke Wakamatsu",
+    "position": "C",
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": false
+    },
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "liu-wei",
+    "name": "Liu Wei",
+    "position": "SF",
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": true,
+      "rank": "C",
+      "level": 20,
+      "talentPct": 4
+    },
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "miracle-tetsuya-kuroko",
+    "name": "Miracle Tetsuya Kuroko",
+    "position": null,
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": false
+    },
+    "special": true,
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "mitsuhiro-hayakawa",
+    "name": "Mitsuhiro Hayakawa",
+    "position": "PF",
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": true,
+      "rank": "S",
+      "level": 50,
+      "talentPct": 100
+    },
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "rinnosuke-mitobe",
+    "name": "Rinnosuke Mitobe",
+    "position": "C",
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": true,
+      "rank": "B",
+      "level": 25,
+      "talentPct": 0
+    },
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "ryo-sakurai",
+    "name": "Ryo Sakurai",
+    "position": "SG",
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": false
+    },
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "ryota-kise",
+    "name": "Ryota Kise",
+    "position": "SF",
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": false
+    },
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "satoshi-tsuchida",
+    "name": "Satoshi Tsuchida",
+    "position": "PF",
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": true,
+      "rank": "D",
+      "level": 1,
+      "talentPct": 0
+    },
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "seijuro-akashi",
+    "name": "Seijuro Akashi",
+    "position": "PG",
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": false
+    },
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "shinji-koganei",
+    "name": "Shinji Koganei",
+    "position": "SF",
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": true,
+      "rank": "D",
+      "level": 1,
+      "talentPct": 0
+    },
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "shintaro-midorima",
+    "name": "Shintaro Midorima",
+    "position": "SG",
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": true,
+      "rank": "S",
+      "level": 50,
+      "talentPct": 9
+    },
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "shoichi-imayoshi",
+    "name": "Shoichi Imayoshi",
+    "position": "PG",
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": false
+    },
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "shun-izuki",
+    "name": "Shun Izuki",
+    "position": "PG",
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": true,
+      "rank": "D",
+      "level": 1,
+      "talentPct": 0
+    },
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "taiga-kagami",
+    "name": "Taiga Kagami",
+    "position": "PF",
+    "tags": [
+      "Block",
+      "Offense"
+    ],
+    "skills": [],
+    "bonds": [
+      {
+        "name": "Fight Together",
+        "progress": "3/12",
+        "members": [
+          "Tetsuya Kuroko",
+          "Taiga Kagami"
+        ],
+        "memberSlugs": [
+          "tetsuya-kuroko",
+          "taiga-kagami"
+        ]
+      },
+      {
+        "name": "Coordinated Counter",
+        "activated": false,
+        "members": [
+          "Taiga Kagami",
+          "Tetsuya Kuroko",
+          "Ryota Kise"
+        ],
+        "memberSlugs": [
+          "taiga-kagami",
+          "tetsuya-kuroko",
+          "ryota-kise"
+        ]
+      }
+    ],
+    "testAccount": {
+      "rank": "S",
+      "level": 50,
+      "score": 1517,
+      "talentPct": 100,
+      "owned": true
+    },
+    "school": "Seirin High School",
+    "cv": "Yuki Ono",
+    "title": "The Light with Hidden Infinite Talent",
+    "awakening": {
+      "level": 3,
+      "stars": 3,
+      "stars_max": 6,
+      "nodes": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V",
+        "VI"
+      ],
+      "nodes_unlocked": [
+        "I",
+        "II",
+        "III"
+      ],
+      "nodes_read": [
+        {
+          "name": "Jump Rebound",
+          "effect": "REB+5",
+          "description": "Each Natural Vertical improvement also increases rebound range by +0.2. Improves up to 5 times.",
+          "_node_index_unknown": true
+        }
+      ]
+    },
+    "statsBars": {
+      "physical_ability": 5,
+      "special_ability": 5,
+      "spirit": 5,
+      "stamina": 4,
+      "technique": 3
+    },
+    "statsBarsMax": 5,
+    "skillSlots": 5,
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "taisuke-otsubo",
+    "name": "Taisuke Otsubo",
+    "position": "C",
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": false
+    },
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "tatsuya-himuro",
+    "name": "Tatsuya Himuro",
+    "position": "SG",
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": true,
+      "rank": "B",
+      "level": 27,
+      "talentPct": 25
+    },
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "tetsuya-kuroko",
+    "name": "Tetsuya Kuroko",
+    "position": null,
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": true,
+      "rank": "C",
+      "level": 20,
+      "talentPct": 16
+    },
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "yoshitaka-moriyama",
+    "name": "Yoshitaka Moriyama",
+    "position": "SG",
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": true,
+      "rank": "D",
+      "level": 1,
+      "talentPct": 0
+    },
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "yukio-kasamatsu",
+    "name": "Yukio Kasamatsu",
+    "position": "PG",
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": true,
+      "rank": "S",
+      "level": 50,
+      "talentPct": 19
+    },
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  },
+  {
+    "slug": "zone-taiga-kagami",
+    "name": "ZONE Taiga Kagami",
+    "position": "PF",
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {
+      "owned": false
+    },
+    "special": true,
+    "sources": [
+      "seed",
+      "datamine"
+    ]
+  }
+]

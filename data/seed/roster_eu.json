@@ -1,0 +1,32 @@
+{
+  "_source": "captures ecran de l'ecran Players > Overview, version EU 101.109.21, releve le 2026-11-22",
+  "_notes": "owned=true : la carte affiche rang/niveau/talent. owned=false : carte a cadre vert, non possedee. Les 2 cartes 'special' (ZONE Kagami, Miracle Kuroko) sont des cartes speciales a part. position '?' = affiche tel quel par le jeu.",
+  "players": [
+    {"name": "Mitsuhiro Hayakawa", "position": "PF", "owned": true, "rank": "S", "level": 50, "talent_pct": 100},
+    {"name": "Taiga Kagami", "position": "PF", "owned": true, "rank": "S", "level": 50, "talent_pct": 100},
+    {"name": "Daiki Aomine", "position": "PF", "owned": true, "rank": "S", "level": 50, "talent_pct": 61},
+    {"name": "Tatsuya Himuro", "position": "SG", "owned": true, "rank": "B", "level": 27, "talent_pct": 25},
+    {"name": "Yukio Kasamatsu", "position": "PG", "owned": true, "rank": "S", "level": 50, "talent_pct": 19},
+    {"name": "Tetsuya Kuroko", "position": "?", "owned": true, "rank": "C", "level": 20, "talent_pct": 16},
+    {"name": "Shintaro Midorima", "position": "SG", "owned": true, "rank": "S", "level": 50, "talent_pct": 9},
+    {"name": "Koki Furihata", "position": "PG", "owned": true, "rank": "D", "level": 1, "talent_pct": 8},
+    {"name": "Liu Wei", "position": "SF", "owned": true, "rank": "C", "level": 20, "talent_pct": 4},
+    {"name": "Rinnosuke Mitobe", "position": "C", "owned": true, "rank": "B", "level": 25, "talent_pct": 0},
+    {"name": "Junpei Hyuga", "position": "SG", "owned": true, "rank": "D", "level": 1, "talent_pct": 0},
+    {"name": "Shun Izuki", "position": "PG", "owned": true, "rank": "D", "level": 1, "talent_pct": 0},
+    {"name": "Shinji Koganei", "position": "SF", "owned": true, "rank": "D", "level": 1, "talent_pct": 0},
+    {"name": "Satoshi Tsuchida", "position": "PF", "owned": true, "rank": "D", "level": 1, "talent_pct": 0},
+    {"name": "Yoshitaka Moriyama", "position": "SG", "owned": true, "rank": "D", "level": 1, "talent_pct": 0},
+    {"name": "ZONE Taiga Kagami", "position": "PF", "owned": false, "special": true},
+    {"name": "Miracle Tetsuya Kuroko", "position": "?", "owned": false, "special": true},
+    {"name": "Ryota Kise", "position": "SF", "owned": false},
+    {"name": "Koji Kobori", "position": "C", "owned": false},
+    {"name": "Taisuke Otsubo", "position": "C", "owned": false},
+    {"name": "Kazunari Takao", "position": "PG", "owned": false},
+    {"name": "Shoichi Imayoshi", "position": "PG", "owned": false},
+    {"name": "Kosuke Wakamatsu", "position": "C", "owned": false},
+    {"name": "Ryo Sakurai", "position": "SG", "owned": false},
+    {"name": "Atsushi Murasakibara", "position": "C", "owned": false},
+    {"name": "Seijuro Akashi", "position": "PG", "owned": false}
+  ]
+}

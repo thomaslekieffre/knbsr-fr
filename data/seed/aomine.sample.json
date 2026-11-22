@@ -1,0 +1,25 @@
+{
+  "_source": "capture ecran emulateur, version EU 101.109.21, compte test",
+  "name": "Daiki Aomine",
+  "school": "To-oh Academy",
+  "position": "PF",
+  "tags": ["Offense", "Block"],
+  "cv": "Junichi Suwabe",
+  "title": "Generation of Miracles Ace",
+  "rank": "S",
+  "level": 50,
+  "level_max": true,
+  "score": 1614,
+  "stats_bars": {
+    "physical_ability": 5,
+    "special_ability": 5,
+    "spirit": 4,
+    "stamina": 4,
+    "technique": 5
+  },
+  "stats_bars_max": 5,
+  "talent_progress_pct": 61,
+  "skill_slots": 5,
+  "tabs": ["Details", "Skin", "Bond", "Awakening"],
+  "_notes": "Les stats sont des barres a 5 segments, sans chiffres sur cet ecran. Les valeurs numeriques sont a chercher dans les ecrans Training, Talent, Bond, Awakening et competences."
+}

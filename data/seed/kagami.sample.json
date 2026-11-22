@@ -1,0 +1,36 @@
+{
+  "_source": "captures ecran emulateur, version EU 101.109.21, compte test",
+  "name": "Taiga Kagami",
+  "school": "Seirin High School",
+  "position": "PF",
+  "tags": ["Block", "Offense"],
+  "cv": "Yuki Ono",
+  "title": "The Light with Hidden Infinite Talent",
+  "rank": "S",
+  "level": 50,
+  "score": 1517,
+  "stats_bars": {"physical_ability": 5, "special_ability": 5, "spirit": 5, "stamina": 4, "technique": 3},
+  "stats_bars_max": 5,
+  "talent_progress_pct": 100,
+  "skill_slots": 5,
+  "bonds": [
+    {"name": "Fight Together", "progress": "3/12", "members": ["Tetsuya Kuroko", "Taiga Kagami"]},
+    {"name": "Coordinated Counter", "activated": false, "members": ["Taiga Kagami", "Tetsuya Kuroko", "Ryota Kise"]}
+  ],
+  "awakening": {
+    "level": 3,
+    "stars": 3,
+    "stars_max": 6,
+    "nodes": ["I", "II", "III", "IV", "V", "VI"],
+    "nodes_unlocked": ["I", "II", "III"],
+    "nodes_read": [
+      {
+        "name": "Jump Rebound",
+        "effect": "REB+5",
+        "description": "Each Natural Vertical improvement also increases rebound range by +0.2. Improves up to 5 times.",
+        "_node_index_unknown": true
+      }
+    ]
+  },
+  "_notes": "Les noeuds d'eveil (I a VI) donnent des chiffres precis dans leur description : il faut taper chaque noeud pour les lire. Les competences (5 icones) et le Talent restent a capturer."
+}

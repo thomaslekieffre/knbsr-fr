@@ -1,0 +1,59 @@
+export type Position = "PG" | "SG" | "SF" | "PF" | "C";
+export const POSITIONS: Position[] = ["PG", "SG", "SF", "PF", "C"];
+
+export type Bond = {
+  name: string;
+  progress?: string; // ex. "3/12"
+  activated?: boolean;
+  members: string[]; // noms tels qu'affichés dans le jeu
+  memberSlugs: string[]; // résolus par scripts/build-data.mjs
+  description?: string;
+};
+
+export type AwakeningNode = { name?: string; effect?: string; description?: string; index?: string };
+export type Awakening = {
+  level?: number;
+  stars?: number;
+  stars_max?: number;
+  nodes?: string[];
+  nodes_unlocked?: string[];
+  nodes_read?: AwakeningNode[];
+};
+
+export type Skill = { name: string; description?: string; type?: string };
+export type Talent = { name?: string; description?: string };
+
+/** Relevé du compte de test : valeurs propres à CE compte, pas des stats intrinsèques du perso. */
+export type TestAccount = { owned?: boolean; rank?: string; level?: number; score?: number; talentPct?: number };
+
+export type Player = {
+  slug: string;
+  name: string;
+  position: Position | null; // null = inconnu / "?" dans le jeu
+  special?: boolean;
+  school?: string;
+  tags: string[];
+  cv?: string;
+  title?: string;
+  image?: string; // optionnel : URL/chemin d'un portrait que TU as le droit d'utiliser
+  statsBars?: Record<string, number>;
+  statsBarsMax?: number;
+  skillSlots?: number;
+  skills: Skill[];
+  talent?: Talent;
+  bonds: Bond[];
+  awakening?: Awakening;
+  testAccount: TestAccount;
+  sources?: string[];
+};
+
+export type RoadmapEntry = {
+  name: string;
+  type: "gacha" | "collab" | "anniversaire" | "event";
+  start: string | null;
+  end: string | null;
+  players: string[];
+  region: "JP" | "EU";
+  status: "confirmed" | "estimated";
+  source: string;
+};
