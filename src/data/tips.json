@@ -1,0 +1,49 @@
+{
+  "_doc": "Conseils de jeu. side: offense | defense | team. Chaque entrée DOIT citer sa source dans les données relevées (champ source). Ne rien ajouter qui ne soit pas dans les données. status: draft tant que non validé en jeu.",
+  "tips": [
+    {
+      "id": "kagami-jump-rebound",
+      "side": "defense",
+      "title_fr": "Éveil de Kagami : portée de rebond",
+      "title_en": "Kagami awakening: rebound range",
+      "text_fr": "Le nœud d'éveil « Jump Rebound » (effet REB+5) indique : chaque amélioration de « Natural Vertical » augmente aussi la portée de rebond de +0,2, jusqu'à 5 améliorations.",
+      "text_en": "The awakening node “Jump Rebound” (effect REB+5) states: each “Natural Vertical” improvement also increases rebound range by +0.2, improving up to 5 times.",
+      "source": "extracted/kagami.sample.json — awakening.nodes_read",
+      "players": ["taiga-kagami"],
+      "status": "draft"
+    },
+    {
+      "id": "tags-offense-block",
+      "side": "offense",
+      "title_fr": "Tags Offense et Block",
+      "title_en": "Offense and Block tags",
+      "text_fr": "Aomine et Kagami affichent tous deux les tags « Offense » et « Block » (tous deux au poste PF). La fiche d'un perso signale ainsi son orientation offensive et son rôle de contre.",
+      "text_en": "Aomine and Kagami both display the “Offense” and “Block” tags (both PF). A character sheet thus flags its offensive orientation and its blocking role.",
+      "source": "extracted/aomine.sample.json et kagami.sample.json — tags, position",
+      "players": ["daiki-aomine", "taiga-kagami"],
+      "status": "draft"
+    },
+    {
+      "id": "bond-membres-requis",
+      "side": "team",
+      "title_fr": "Les bonds dépendent des membres présents",
+      "title_en": "Bonds depend on the members you have",
+      "text_fr": "Le bond « Coordinated Counter » (Kagami, Kuroko, Kise) apparaît comme non activé sur le compte de test, où Kise n'est pas possédé ; « Fight Together » (Kagami, Kuroko) est en progression 3/12. Vérifie les membres d'un bond avant de composer ton équipe.",
+      "text_en": "The “Coordinated Counter” bond (Kagami, Kuroko, Kise) shows as not activated on the test account, where Kise is not owned; “Fight Together” (Kagami, Kuroko) is at 3/12 progress. Check a bond's members before building your team.",
+      "source": "extracted/kagami.sample.json — bonds ; roster_eu_101.109.21.json — Kise owned=false",
+      "players": ["taiga-kagami", "tetsuya-kuroko", "ryota-kise"],
+      "status": "draft"
+    },
+    {
+      "id": "eveil-chiffres",
+      "side": "team",
+      "title_fr": "Lire les nœuds d'éveil",
+      "title_en": "Reading awakening nodes",
+      "text_fr": "L'éveil comporte 6 nœuds (I à VI). Les chiffres précis de chaque effet ne sont visibles qu'en ouvrant la description du nœud ; Kagami a 3 nœuds débloqués sur 6 dans le relevé.",
+      "text_en": "Awakening has 6 nodes (I to VI). The exact figures of each effect are only visible by opening the node description; Kagami has 3 of 6 nodes unlocked in the capture.",
+      "source": "extracted/kagami.sample.json — awakening",
+      "players": ["taiga-kagami"],
+      "status": "draft"
+    }
+  ]
+}
