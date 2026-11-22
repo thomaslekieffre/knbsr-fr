@@ -1,36 +1,74 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Kuroba Builder
 
-## Getting Started
+Site communautaire **non officiel** (FR par défaut, EN en option) pour *Kuroko's Basketball: Street Rivals* (version EU/globale). Aucun visuel, modèle ou texte du jeu n'est repris : les portraits sont des initiales sur fond coloré (couleur d'école), avec un champ `image` optionnel.
 
-First, run the development server:
+## Stack
+
+Next.js (App Router) + TypeScript + Tailwind CSS v4. Données en JSON dans le dépôt, aucune base de données, aucun appel externe. Déployable sur Vercel (non déployé ici).
+
+## Démarrage
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run build        # lance d'abord scripts/build-data.mjs (prebuild)
+npm run typecheck && npm run lint
+npm run dev          # (predev régénère aussi les données)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Pages
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+`/` accueil · `/players` catalogue + `/players/[slug]` fiche · `/team` team builder 3v3 (équipe dans l'URL `?t=slug1,slug2,slug3`) · `/tier-list` · `/roadmap` · `/resources` simulateur · `/account` (localStorage uniquement) · `/tips`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Structure
 
-## Learn More
+```
+data/seed/            copie versionnée du roster EU + exemples (repli hors-ligne)
+data/players/*.json   fiches perso saisies à la main (priorité maximale)
+data/roadmap.json     entrées de roadmap saisies à la main (schéma ci-dessous)
+scripts/build-data.mjs  fusion -> src/data/*.generated.json
+src/data/             JSON générés (committés) + éditables : tierlist.json, resources.json, tips.json
+src/i18n/             dictionnaires fr.ts / en.ts (+ useT / useTr)
+src/lib/              types, accès aux données, logique team, stub d'import de profil
+src/components/       composants UI et vues de pages
+docs/DATA.md          formats JSON détaillés
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Données et fusion
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+`npm run data` (aussi exécuté avant `build` et `dev`) fusionne, du moins prioritaire au plus prioritaire :
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. `data/seed/*` ;
+2. `~/Desktop/kuroko-datamine/extracted/` : `roster_eu_*.json`, `*.sample.json`, `players/<slug>.json` — **lecture seule** (autre chemin via `KUROKO_DATAMINE_DIR`) ;
+3. `data/players/*.json`.
 
-## Deploy on Vercel
+Si le dossier datamine est absent (ex. build Vercel), le repli est `data/seed` + les fichiers `src/data/*.generated.json` déjà committés : **pense à committer les `.generated.json` après un `npm run data`**.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Ajouter un perso
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Automatique : déposer `kuroko-datamine/extracted/players/<slug>.json` (format de `kagami.sample.json`, voir `docs/DATA.md`), puis `npm run data`.
+- Manuel : créer `data/players/<slug>.json` avec au minimum `{ "name": "…" }`, puis `npm run data`. Le `slug` est dérivé du nom (« Taiga Kagami » → `taiga-kagami`) ou fourni via `"slug"`.
+- Les champs manquants s'affichent « à venir » ; rien n'est inventé.
+
+## Mettre à jour la roadmap
+
+Éditer `data/roadmap.json` (liste d'entrées, voir `docs/DATA.md`) ou fournir `kuroko-datamine/extracted/roadmap_jp.json` ; les entrées manuelles l'emportent (clé `region|name|start`). Puis `npm run data`. Règle d'affichage : `status: "confirmed"` = annonce officielle ; `"estimated"` = estimation théorique (badge).
+
+## Autres fichiers éditables
+
+- `src/data/tierlist.json` : `status: "draft"` tant que non validé, `updated` (date ISO), entrées par perso avec justification.
+- `src/data/resources.json` : montants `null` = inconnus (à confirmer). Un exemple **fictif** est chargeable depuis l'interface (badge « exemple »).
+- `src/data/tips.json` : chaque conseil cite sa source dans les données.
+
+## Mon compte / import de captures
+
+100 % local (localStorage). `src/lib/profileImport.ts` contient un **stub documenté** de l'extraction par IA, volontairement non branché : pas d'API externe, pas de serveur, pas de clé dans le dépôt.
+
+## Choix simples faits (à revoir si besoin)
+
+- i18n sans routage par locale : le choix FR/EN est mémorisé en localStorage (le HTML statique est en FR ; l'EN s'applique après hydratation).
+- « Rang », « niveau », « score » et « talent % » viennent du **compte de test** : affichés comme tels, jamais comme caractéristiques intrinsèques ; le filtre « rang » porte sur ce relevé.
+- L'école n'est connue que pour les persos dont la fiche a été relevée (Aomine, Kagami au départ) ; les autres affichent « à venir ». Les valeurs des bonus d'école et de bonds ne sont pas dans les données : le team builder calcule seulement *quels* bonds sont actifs (tous les membres présents) et les écoles communes.
+- Un perso au poste « ? » dans le jeu a `position: null`.
+- Tier list, conseils et roadmap démarrent sans classement/dates inventés.
+- Le sélecteur de joueur du team builder est un `<select>` natif (accessible, simple sur mobile).
+- Next.js 16 : `cacheComponents` du gabarit a été retiré (pages statiques classiques).
