@@ -57,3 +57,6 @@ export type RoadmapEntry = {
   status: "confirmed" | "estimated";
   source: string;
 };
+
+export type TierEntry = { slug: string; position: Position; tier: string; reason_fr?: string; reason_en?: string };
+export type TierList = { status: "draft" | "validated"; updated: string | null; tiers: string[]; entries: TierEntry[] };
