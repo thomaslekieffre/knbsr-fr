@@ -3,13 +3,15 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { useT, type Dict } from "@/i18n";
+import { NAV_ICONS, type NavIconName } from "./icons/NavIcons";
 
-export const NAV: { href: string; key: keyof Dict }[] = [
-  { href: "/players", key: "nav.players" },
-  { href: "/tier-list", key: "nav.tier" },
-  { href: "/events", key: "nav.events" },
-  { href: "/guides", key: "nav.guides" },
-  { href: "/sources", key: "nav.sources" },
+export const NAV: { href: string; key: keyof Dict; icon: NavIconName }[] = [
+  { href: "/", key: "nav.home", icon: "home" },
+  { href: "/players", key: "nav.players", icon: "players" },
+  { href: "/tier-list", key: "nav.tier", icon: "tier" },
+  { href: "/events", key: "nav.events", icon: "events" },
+  { href: "/guides", key: "nav.guides", icon: "guides" },
+  { href: "/sources", key: "nav.sources", icon: "sources" },
 ];
 
 function Logo() {
@@ -40,16 +42,18 @@ export default function Sidebar() {
   }, [open]);
 
   const links = NAV.map((n) => {
-    const active = path === n.href || path.startsWith(n.href + "/");
+    const active = n.href === "/" ? path === "/" : path === n.href || path.startsWith(n.href + "/");
+    const NavIcon = NAV_ICONS[n.icon];
     return (
       <li key={n.href}>
         <Link
           href={n.href}
           onClick={() => setOpen(false)}
           aria-current={active ? "page" : undefined}
-          className={`flex min-h-12 items-center rounded-xl px-4 text-base font-extrabold ${active ? "text-white" : "text-navy-text hover:bg-[#1e3563]"}`}
+          className={`flex min-h-12 items-center gap-3 rounded-xl px-4 text-base font-extrabold ${active ? "text-white" : "text-navy-text hover:bg-[#1e3563]"}`}
           style={active ? { background: "linear-gradient(#2f86f5,#1558c9)" } : { color: active ? undefined : "var(--navy-text)" }}
         >
+          <NavIcon className="shrink-0" />
           {t(n.key)}
         </Link>
       </li>
