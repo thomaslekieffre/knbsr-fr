@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { homeStats, playerStrip, recentEvents, shortName, tierPicks, recentGuides } from "./home.ts";
+import { homeStats, playerStrip, recentEvents, shortName, tierPicks, recentGuides, heroPool, defaultHero, pickHero } from "./home.ts";
 import type { GameEvent, Guide, Player, TierPatch } from "./types.ts";
 
 const pl = (slug: string, o: Partial<Player> = {}) => ({ slug, name: slug, skills: [], testAccount: {}, ...o }) as unknown as Player;
@@ -40,4 +40,26 @@ test("tierPicks : classés S→D sinon non classés", () => {
 test("recentGuides : date décroissante puis slug", () => {
   const g = (slug: string, updated: string) => ({ slug, updated }) as Guide;
   assert.deepEqual(recentGuides([g("b", "2026-01-01"), g("a", "2026-01-01"), g("c", "2026-02-01")], 2).map((x) => x.slug), ["c", "a"]);
+});
+
+test("heroPool : seulement les joueurs avec grand visuel, ordre conservé", () => {
+  const ps = [pl("a", { hasHero: true }), pl("b"), pl("c", { hasHero: true })];
+  assert.deepEqual(heroPool(ps).map((h) => h.slug), ["a", "c"]);
+  assert.deepEqual(heroPool([pl("b")]), []);
+});
+
+test("defaultHero : joueur préféré s'il a un visuel, sinon le premier, sinon null", () => {
+  const pool = [{ slug: "a", name: "A" }, { slug: "k", name: "K" }];
+  assert.equal(defaultHero(pool, "k")?.slug, "k");
+  assert.equal(defaultHero(pool, "zzz")?.slug, "a");
+  assert.equal(defaultHero([], "k"), null);
+});
+
+test("pickHero : évite le dernier, couvre tout le reste, pas de tirage si un seul", () => {
+  const pool = ["a", "b", "c"].map((slug) => ({ slug, name: slug }));
+  assert.deepEqual([0, 0.5, 0.99].map((r) => pickHero(pool, "b", () => r)?.slug), ["a", "c", "c"]);
+  assert.deepEqual([0, 0.4, 0.7, 0.99].map((r) => pickHero(pool, null, () => r)?.slug), ["a", "b", "c", "c"]);
+  assert.equal(pickHero([pool[0]], "a", () => 0.5)?.slug, "a");
+  assert.equal(pickHero([], null, () => 0.5), null);
+  assert.equal(pickHero(pool, "x", () => 1)?.slug, "c");
 });

@@ -11,7 +11,8 @@ import GuidesCard, { type HomeGuide } from "./home/GuidesCard";
 
 /** Tout vient de page.tsx (données générées) : aucune valeur codée en dur ici. */
 export type HomeData = {
-  hero: HeroPlayer | null;
+  hero: HeroPlayer | null; // rendu serveur par défaut
+  heroPool: HeroPlayer[]; // tous les joueurs avec grand visuel (tirage client)
   stats: HomeStats;
   events: HomeEvent[];
   tier: HomeTier | null;
@@ -25,7 +26,7 @@ export default function HomeContent({ data }: { data: HomeData }) {
   return (
     <>
       <TitleBar kicker={t("home.kicker")} title={t("home.titlebar")} />
-      <Hero player={data.hero} />
+      <Hero player={data.hero} pool={data.heroPool} />
       <StatStrip stats={data.stats} />
       <div className="grid items-start gap-5 lg:grid-cols-2">
         <EventsCard events={data.events} />

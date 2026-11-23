@@ -57,3 +57,23 @@ export function tierPicks(patch: TierPatch | undefined, n = 6): { ranked: boolea
 export function recentGuides(guides: Guide[], n = 3): Guide[] {
   return [...guides].sort((a, b) => b.updated.localeCompare(a.updated) || a.slug.localeCompare(b.slug)).slice(0, n);
 }
+
+export type HeroCandidate = { slug: string; name: string };
+
+/** Joueurs ayant un grand visuel (public/heroes/<slug>.jpg, champ hasHero), dans l'ordre des données : la liste se déduit des données, jamais en dur. */
+export function heroPool(players: Pick<Player, "slug" | "name" | "hasHero">[]): HeroCandidate[] {
+  return players.filter((p) => p.hasHero).map((p) => ({ slug: p.slug, name: p.name }));
+}
+
+/** Héros rendu par défaut côté serveur : le joueur mis en avant s'il a un grand visuel, sinon le premier de la liste (null si liste vide). */
+export function defaultHero(pool: HeroCandidate[], preferredSlug?: string): HeroCandidate | null {
+  return pool.find((p) => p.slug === preferredSlug) ?? pool[0] ?? null;
+}
+
+/** Tirage du héros : au hasard dans la liste en évitant le dernier slug affiché ; un seul joueur = pas de tirage. `rand` ∈ [0,1). */
+export function pickHero(pool: HeroCandidate[], lastSlug: string | null | undefined, rand: () => number): HeroCandidate | null {
+  if (pool.length <= 1) return pool[0] ?? null;
+  const others = pool.filter((p) => p.slug !== lastSlug);
+  const from = others.length ? others : pool;
+  return from[Math.min(from.length - 1, Math.floor(rand() * from.length))];
+}
