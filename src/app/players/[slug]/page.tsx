@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: p.name,
     description: `${p.name}${desc ? ` (${desc})` : ""} : stats, compétences, talents, éveil et bonds dans Kuroko's Basketball: Street Rivals.`,
     alternates: { canonical: `/players/${p.slug}` },
-    openGraph: { title: `${p.name} · Kuroba Builder`, type: "article", images: img ? [img] : undefined },
+    openGraph: { title: `${p.name} · Kuroko's Global Guide`, type: "article", images: img ? [img] : undefined },
   };
 }
 

@@ -16,8 +16,8 @@ export default function SourcesView({ events }: { events: GameEvent[] }) {
     <>
       <Notice tone="warn" title={tr("Site de fans non officiel", "Unofficial fan site")}>
         <p className="m-0">{tr(
-          "Kuroba Builder est un site de fans non officiel, non affilié à Five Cross, Quick Magic AI ni aux ayants droit de Kuroko no Basket. Les noms, images et données de jeu appartiennent à leurs propriétaires respectifs.",
-          "Kuroba Builder is an unofficial fan site, not affiliated with Five Cross, Quick Magic AI or the rights holders of Kuroko no Basket. Names, images and game data belong to their respective owners.")}</p>
+          "Kuroko's Global Guide est un site de fans non officiel, non affilié à Five Cross, Quick Magic AI ni aux ayants droit de Kuroko no Basket. Les noms, images et données de jeu appartiennent à leurs propriétaires respectifs.",
+          "Kuroko's Global Guide is an unofficial fan site, not affiliated with Five Cross, Quick Magic AI or the rights holders of Kuroko no Basket. Names, images and game data belong to their respective owners.")}</p>
       </Notice>
 
       <Panel title={tr("Visuels : captures du jeu", "Visuals: game screenshots")} id="visuels">

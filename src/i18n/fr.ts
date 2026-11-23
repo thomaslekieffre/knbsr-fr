@@ -1,6 +1,6 @@
 // Dictionnaire FR = source de vérité des clés ; en.ts doit avoir exactement les mêmes clés (vérifié par le typage).
 const fr = {
-  "site.name": "Kuroba Builder",
+  "site.name": "Kuroko's Global Guide",
   "site.tagline": "Référence communautaire pour Kuroko's Basketball: Street Rivals : joueurs, tier list, événements, guides.",
   "site.version": "Version EU 101.109.21",
   "site.fan": "Site de fans non officiel.",

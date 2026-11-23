@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     title: e.name,
     description: `${e.name} · version EU · ${when} · ${e.status === "confirmed" ? "confirmé" : "théorie"} (Kuroko's Basketball: Street Rivals).`,
     alternates: { canonical: `/events/${e.id}` },
-    openGraph: { title: `${e.name} · Kuroba Builder`, type: "article" },
+    openGraph: { title: `${e.name} · Kuroko's Global Guide`, type: "article" },
   };
 }
 

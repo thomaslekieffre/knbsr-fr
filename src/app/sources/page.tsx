@@ -5,7 +5,7 @@ import { events } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Sources & crédits",
-  description: "D'où viennent les données de Kuroba Builder, leurs limites, et la mention sur les visuels (captures du jeu, site de fans, retrait sur demande).",
+  description: "D'où viennent les données de Kuroko's Global Guide, leurs limites, et la mention sur les visuels (captures du jeu, site de fans, retrait sur demande).",
   alternates: { canonical: "/sources" },
 };
 

@@ -1,4 +1,4 @@
-# Kuroba Builder
+# Kuroko's Global Guide
 
 Site communautaire **non officiel** (FR par défaut, EN en option) de référence pour *Kuroko's Basketball: Street Rivals* : catalogue et fiches des joueurs, événements (chronologie), tier list versionnée par patch, guides, sources & crédits. Design « interface de jeu » (maquettes validées), thème clair.
 

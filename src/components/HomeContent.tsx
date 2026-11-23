@@ -15,7 +15,7 @@ export default function HomeContent({ counts }: { counts: HomeCounts }) {
   ];
   return (
     <>
-      <TitleBar kicker="KUROBA BUILDER" title={t("home.title")} />
+      <TitleBar kicker="KUROKO'S GLOBAL GUIDE" title={t("home.title")} />
       <p className="m-0 max-w-3xl text-lg font-bold leading-relaxed text-[#33466f]">{t("home.lead")}</p>
       <ul className="m-0 grid list-none gap-4 p-0 sm:grid-cols-2">
         {cards.map((c) => (

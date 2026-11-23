@@ -18,7 +18,7 @@ function Logo() {
       <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border-[3px] border-white" style={{ background: "radial-gradient(circle at 35% 30%,#FFB45A,#FF6A00)" }} aria-hidden="true">
         <svg width="22" height="22" viewBox="0 0 30 30"><path d="M15 2v26M2 15h26M5.5 5.5c6 5 13 5 19 0M5.5 24.5c6-5 13-5 19 0" stroke="#7A2E00" strokeWidth="2" fill="none" /></svg>
       </span>
-      <span className="text-xl font-black italic leading-none text-white">KUROBA<br /><span className="text-sky" style={{ color: "var(--sky)" }}>BUILDER</span></span>
+      <span className="text-xl font-black italic leading-none text-white">KUROKO&rsquo;S<br /><span className="text-sky" style={{ color: "var(--sky)" }}>GLOBAL GUIDE</span></span>
     </>
   );
 }

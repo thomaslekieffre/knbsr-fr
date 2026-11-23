@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "Guides",
   description: "Guides de Kuroko's Basketball: Street Rivals : bases, attaque, défense, progression et systèmes, sourcés sur les données relevées en jeu.",
   alternates: { canonical: "/guides" },
-  openGraph: { title: "Guides · Kuroba Builder" },
+  openGraph: { title: "Guides · Kuroko's Global Guide" },
 };
 
 export default function Page() {

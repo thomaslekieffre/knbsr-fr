@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Tier list",
   description: "Tier list par poste de Kuroko's Basketball: Street Rivals, versionnée à chaque patch, avec justification et source pour chaque placement.",
   alternates: { canonical: "/tier-list" },
-  openGraph: { title: "Tier list · Kuroba Builder" },
+  openGraph: { title: "Tier list · Kuroko's Global Guide" },
 };
 
 export default function Page() {

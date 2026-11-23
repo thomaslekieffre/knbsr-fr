@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Événements",
   description: `Tous les événements de Kuroko's Basketball: Street Rivals (${events.length} relevés) : chronologie de la version EU ; confirmé ou théorie, avec sources.`,
   alternates: { canonical: "/events" },
-  openGraph: { title: "Événements · Kuroba Builder" },
+  openGraph: { title: "Événements · Kuroko's Global Guide" },
 };
 
 export default function Page() {

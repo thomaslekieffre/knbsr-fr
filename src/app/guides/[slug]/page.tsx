@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: g.fr.title,
     description: g.fr.summary,
     alternates: { canonical: `/guides/${g.slug}` },
-    openGraph: { title: `${g.fr.title} · Kuroba Builder`, description: g.fr.summary, type: "article", modifiedTime: g.updated },
+    openGraph: { title: `${g.fr.title} · Kuroko's Global Guide`, description: g.fr.summary, type: "article", modifiedTime: g.updated },
   };
 }
 
