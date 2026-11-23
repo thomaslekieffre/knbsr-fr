@@ -54,14 +54,36 @@ Sources : `extracted/events.json` puis `extracted/events_global.json` (liste ou 
 
 **Région affichée : EU uniquement.** Le site ne parle que de la version EU (serveur européen, lancé le 12 nov. 2026). Seuls les événements dont `region` figure dans la liste d'inclusion `INCLUDED_REGIONS = ["EU"]` (`scripts/build-data.mjs`) sont affichés. Toute autre valeur (JP, SEA, US, NA, GLOBAL), ou une région absente, est ignorée à l'affichage ; les fichiers source ne sont ni modifiés ni supprimés, et `npm run data` affiche le nombre d'entrées ignorées. **Étendre plus tard** : ajouter la région voulue à `INCLUDED_REGIONS` (puis réintroduire un champ `region` dans le type `GameEvent`, le filtre et les badges, retirés de l'interface).
 
-Sortie `src/data/events.generated.json` : `status` devient `confirmed` ou `theory` (tout ce qui n'est pas `confirmed`), `sources[]`, `playerSlugs[]`, `id` unique (page `/events/<id>`). `_meta.collected_at` du fichier source va dans `events.meta.generated.json` ; `_meta.limits` n'est pas repris (il décrit une collecte multi-régions). La région n'est pas exposée dans la sortie. **Aucune date n'est estimée par le site.**
+Sortie `src/data/events.generated.json` : `status` devient `confirmed` ou `theory` (tout ce qui n'est pas `confirmed`), `sources[]`, `playerSlugs[]`, `id` unique (page `/events/<id>`). `_meta.collected_at` du fichier source va dans `events.meta.generated.json` ; `_meta.limits` n'est pas repris (il décrit une collecte multi-régions). La région n'est pas exposée dans la sortie. **Aucune date n'est estimée par le site**, à l'exception des dates indicatives de la prévision communautaire (section suivante).
 
 ### Calendrier
 
 - Seuls les événements avec un `start` valide (`YYYY-MM-DD`) sont placés ; `start` null = « Sans date précise ». `end` null = l'événement n'occupe qu'un seul jour, son jour de début (jamais une fin inventée, jamais une barre étirée).
 - Plage de mois navigable calculée à partir des données : premier mois = mois du plus ancien `start` ; dernier mois = mois de la plus tardive des dates (`start` ou `end`) + 1 mois. Ajouter un événement étend la plage sans modifier le code.
 - Couleurs par `type` : `gacha`, `event`, `annonce`, autres (un seul jeu de couleurs) ; `status: confirmed` = barre pleine, `theory` = pointillés.
-- Roadmap : événement `type: "annonce"` dont le nom contient « ordre de sortie » ; `players` dans l'ordre. Tag « Lancement EU » pour les joueurs listés dans un événement `gacha` confirmé, « Supposé » sinon. Portrait : `playerSlugs[i]`, sinon « Nom (Variante) » → `variante-nom` si le fichier existe dans `public/portraits`.
+- Roadmap : générée depuis la prévision (section suivante), plus depuis une annonce. L'ancienne annonce « Ordre de sortie supposé » d'un site de fans est masquée (`HIDDEN_EVENT_IDS` dans `scripts/build-data.mjs`) et retirée de `data/events.json`.
+- Les événements `indicative: true` (prévision) sont exclus de l'accueil (événements récents, compteur).
+
+## Prévision communautaire des bannières (`data/roadmap-forecast.json`)
+
+Transcription d'une infographie communautaire (faits uniquement, image non copiée). Format :
+
+```json
+{ "source": { "name", "author", "visual", "note" },
+  "anchor": { "eventId": "<id dans data/events.json>", "start": "2026-11-12" },
+  "waves": [ { "id": "vague-1", "name": "…", "note": "…|null" } ],
+  "items": [ { "order": 0..12, "wave": "<id de vague>|null (n°0)", "name": "Nom EN", "slug": "<portrait>|null",
+               "variant": "MIRACLE|ZONE|SP|LAST GAME|CLASSIQUE", "nickname": "…|null", "uncertain": false,
+               "weeksAfterPrevious": 2, "companion": { "name", "slug", "variant" } } ] }
+```
+
+`items[0]` (n°0) est l'ancre confirmée (événement « Trial of Shadow & Light ») ; `weeksAfterPrevious` vaut `null` pour lui et un **entier > 0** pour les suivants ; `order` doit être continu 0, 1, 2… ; `companion` (optionnel) sert au n°0 (second joueur du portail). `uncertain: true` = « place pas sûre » (pastille « ? »). `npm run validate:data` contrôle clés, types, ordre, intervalles, vagues et ancre (id existant dans `data/events.json`, même date de début).
+
+**Calcul des dates indicatives** (`scripts/forecast-schema.mjs`, UTC) : début d'une bannière = début de la précédente + `weeksAfterPrevious` × 7 jours, à partir de `anchor.start`. Exemple : n°1 = 2026-11-26, n°2 = 2026-12-10, n°3 = 2026-12-31 … n°12 = 2027-07-08. Interprétation retenue : l'intervalle est le délai entre le **début** d'une bannière et le **début** de la suivante.
+
+**Sortie** : `build-data` crée un événement par bannière n°1 à 12 (id stable `prevision-banniere-NN-<nom>-<variante>`, `type: gacha`, `status: theory`, région EU, sans `end`, `indicative: true`, `source` = nom de la prévision, sans URL) dans `events.generated.json`, et `roadmap-forecast.generated.json` (items avec `start`, `eventId`, `label`) pour le bloc roadmap. Le calendrier les affiche en pointillés et sa plage de mois s'étend automatiquement (dernier mois = août 2027).
+
+**Mettre à jour la prévision** quand elle change : modifier `items` (ordre, variantes, intervalles, `uncertain`) dans `data/roadmap-forecast.json`, ou le remplacer par une nouvelle prévision (nouvelle `source`), puis `npm run validate:data && npm run data`, vérifier `/events` et committer les `.generated.json`. Si une bannière devient officielle, la saisir comme événement `confirmed` dans `data/events.json` et ré-ancrer la prévision (`anchor.eventId` / `anchor.start`, n°0 = cette bannière) en retirant les bannières déjà sorties de `items`.
 
 ## Tier list
 

@@ -30,6 +30,7 @@ npm run tier:new -- <id> "<nom>" <YYYY-MM-DD>   # nouveau patch de tier list (do
 data/seed/              roster EU + exemples (repli hors-ligne)
 data/players/*.json     fiches saisies à la main (priorité maximale)
 data/events.json        événements saisis à la main (liste, prioritaire)
+data/roadmap-forecast.json  prévision communautaire des 12 prochaines bannières (docs/DATA.md)
 data/tierlists/*.json   un fichier par patch de tier list
 content/guides/*.md     guides (<slug>.fr.md + <slug>.en.md)
 public/portraits|heroes visuels du jeu
@@ -45,7 +46,7 @@ docs/                   DATA.md, TIERLIST.md, GUIDES.md
 
 ## Calendrier des événements
 
-`/events` affiche par défaut un **calendrier mensuel** (grille lundi → dimanche, barres d'événements par « couloirs », pleines = confirmé, en pointillés = théorie ; vue agenda sous 768 px) ; la vue **Liste** (chronologie par mois) est la seconde vue. État dans l'URL : `?vue=liste`, `?mois=2026-11`. Les filtres type/statut valent pour les deux vues. La plage de mois est **dérivée des données** (du mois du plus ancien événement daté au mois du dernier événement daté + 1) ; le mois par défaut est le mois courant du navigateur s'il est dans la plage. Les événements sans date de début vont dans « Sans date précise » ; le bloc roadmap vient de l'événement « Ordre de sortie supposé » (absent = bloc masqué). Logique en UTC dans `src/lib/calendar.ts` (sans dépendance), testée par `npm test` (`node --test`).
+`/events` affiche par défaut un **calendrier mensuel** (grille lundi → dimanche, barres d'événements par « couloirs », pleines = confirmé, en pointillés = théorie ; vue agenda sous 768 px) ; la vue **Liste** (chronologie par mois) est la seconde vue. État dans l'URL : `?vue=liste`, `?mois=2026-11`. Les filtres type/statut valent pour les deux vues. La plage de mois est **dérivée des données** (du mois du plus ancien événement daté au mois du dernier événement daté + 1) ; le mois par défaut est le mois courant du navigateur s'il est dans la plage. Les événements sans date de début vont dans « Sans date précise ». Les 12 bannières de la **prévision communautaire** (`data/roadmap-forecast.json`) sont des événements `theory` à date de début **indicative** (sans fin, donc un seul jour, en pointillés) ; le bloc roadmap de la page est généré depuis la même prévision (`src/data/roadmap-forecast.generated.json`) et cliquer une bannière met son marqueur en évidence dans le calendrier. Logique en UTC dans `src/lib/calendar.ts` (sans dépendance), testée par `npm test` (`node --test`).
 
 ## Données et fusion
 
@@ -53,7 +54,7 @@ docs/                   DATA.md, TIERLIST.md, GUIDES.md
 
 ## Règles
 
-- Rien n'est inventé : valeur manquante = « à venir » ; aucune date d'événement estimée ; aucun classement sans justification sourcée.
+- Rien n'est inventé : valeur manquante = « à venir » ; aucune date d'événement estimée, sauf les dates **indicatives** de la prévision communautaire (toujours marquées « théorie ») ; aucun classement sans justification sourcée.
 - « Rang », « niveau », « score », « talent % » viennent du compte de test et sont présentés comme tels.
 - i18n sans routage par locale : choix FR/EN en localStorage ; chaque texte a ses deux langues (dictionnaires typés `src/i18n`, `useTr("fr", "en")`, guides FR+EN obligatoires).
 - Accessibilité : liens/boutons sémantiques, focus visible, contrastes AA, menu latéral devenant menu mobile.

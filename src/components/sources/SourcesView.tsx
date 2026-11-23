@@ -64,11 +64,17 @@ export default function SourcesView({ events }: { events: GameEvent[] }) {
         </Block>
       </Panel>
 
-      <Panel title={tr("Théorie d'ordre de sortie (communautaire)", "Release-order theory (community)")} id="theorie-sortie">
+      <Panel title={tr("Prévision communautaire des bannières", "Community banner forecast")} id="prevision-bannieres">
         <Block>
           <p className="m-0">{tr(
-            "Une théorie communautaire suppose que les prochains portails EU suivent l'ordre de sortie d'un autre serveur (1 portail toutes les 2 semaines pour les 3 premiers, puis 1 toutes les 3 semaines). Elle n'est pas confirmée, aucune date n'est estimée ici (section « Ordre de sortie » du site de fans ci-dessous).",
-            "A community theory assumes the upcoming EU portals follow another server's release order (1 portal every 2 weeks for the first 3, then 1 every 3 weeks). It is unconfirmed and no date is estimated here (“Release order” section of the fan site below).")}</p>
+            "La roadmap et les marqueurs « Bannière n°1 à 12 (prévision) » du calendrier reprennent l'infographie « Les 12 prochaines bannières » de Palmmrs (@palmmrsxo sur TikTok), top player NA, visuel Limulu TV. Seuls les faits sont transcrits (ordre, variantes, surnoms, intervalles) ; l'image n'est pas reproduite.",
+            "The roadmap and the “Banner n°1 to 12 (forecast)” calendar markers reuse the “The next 12 banners” infographic by Palmmrs (@palmmrsxo on TikTok), top NA player, visual by Limulu TV. Only the facts are transcribed (order, variants, nicknames, intervals); the image is not reproduced.")}</p>
+          <p className="m-0">{tr(
+            "Prévision, pas de dates officielles. Version NA, à confirmer en Europe · hors pass saisonnier et invocations tickets roses. Les dates affichées sont indicatives : début de la bannière précédente + intervalle, à partir du 12 nov. 2026 (portail Trial of Shadow & Light, confirmé). Elles sont toujours marquées « théorie ».",
+            "Forecast, no official dates. NA version, to be confirmed in Europe · excludes the seasonal pass and pink-ticket summons. Displayed dates are indicative: previous banner start + interval, from 12 Nov 2026 (Trial of Shadow & Light portal, confirmed). They are always marked “theory”.")}</p>
+          <p className="m-0 text-muted">{tr(
+            "Crédit : Palmmrs (@palmmrsxo, TikTok) pour la prévision ; Limulu TV pour le visuel. Cette prévision remplace l'ancienne théorie d'ordre de sortie d'un site de fans, moins précise.",
+            "Credit: Palmmrs (@palmmrsxo, TikTok) for the forecast; Limulu TV for the visual. It replaces the earlier, less precise release-order theory from a fan site.")}</p>
         </Block>
       </Panel>
 
@@ -76,7 +82,7 @@ export default function SourcesView({ events }: { events: GameEvent[] }) {
         <Block>
           <p className="m-0">
             <a className="font-extrabold text-blue-deep underline" href={FAN_SITE} target="_blank" rel="noopener noreferrer">Street Rivals FR</a>{" "}
-            {tr("(site de fans) : cité comme référence pour la tier list communautaire et pour la théorie d'ordre de sortie ci-dessus. Aucun contenu de ce site n'est repris ici.", "(fan site): cited as a reference for the community tier list and for the release-order theory above. None of its content is reused here.")}
+            {tr("(site de fans) : cité comme référence pour la tier list communautaire. Aucun contenu de ce site n'est repris ici.", "(fan site): cited as a reference for the community tier list. None of its content is reused here.")}
           </p>
         </Block>
       </Panel>
