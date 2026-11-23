@@ -39,7 +39,7 @@ export default function RoadmapView() {
 
   return (
     <>
-      <PageHeader title={t("nav.roadmap")} lead={tr("Calendrier des sorties relevées. Seules les annonces officielles sont « confirmées » ; « estimation » signale une date dont l'année ou le jour est déduit.", "Release calendar as collected. Only official announcements are “confirmed”; “estimate” flags a date whose year or day is inferred."))} />
+      <PageHeader title={t("nav.roadmap")} lead={tr("Calendrier des sorties relevées. Seules les annonces officielles sont « confirmées » ; « estimation » signale une date dont l'année ou le jour est déduit.", "Release calendar as collected. Only official announcements are “confirmed”; “estimate” flags a date whose year or day is inferred.")} />
       <div className="mb-4">
         <Notice tone="info" title={tr("Décalage JP → global : non déterminable", "JP → global offset: cannot be determined")}>
           <p>

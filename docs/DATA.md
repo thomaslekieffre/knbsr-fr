@@ -15,10 +15,12 @@ Même format que `aomine.sample.json` / `kagami.sample.json`. Champs reconnus :
 | `tags` | string[] | ex. `["Offense","Block"]` |
 | `stats_bars` / `stats_bars_max` | `{physical_ability, special_ability, spirit, stamina, technique}` / number | barres du jeu (/5) |
 | `skill_slots` | number | |
-| `skills` | `{name, description?, type?}[]` | à venir (captures) |
-| `talent` | `{name?, description?}` | à venir ; `talent_progress_pct` va dans le compte de test |
-| `bonds` | `{name, progress?, activated?, members: string[], description?}[]` | `members` = noms complets, résolus en slugs |
-| `awakening` | `{level, stars, stars_max, nodes[], nodes_unlocked[], nodes_read:[{name,effect,description}]}` | |
+| `skills` | `{slot?, name, description?, talent_text?, is_ultimate?, type?}[]` | `talent_text` = texte des talents de la compétence (« 「Titre」 texte … ») → `talentText` ; `is_ultimate` → `isUltimate` |
+| `talent` | `{name?, description?}` | optionnel ; `talent_progress_pct` va dans le compte de test |
+| `bonds` | `{name, progress?, activated?, members: string[]\|null, description?}[]` | `members` = noms complets résolus en slugs ; `null` = membres illisibles (affiché « non relevés ») |
+| `awakening` | `{level, stars, stars_max, nodes: [{index, name, effect, description, unlocked}]}` | ancien format (`nodes: ["I",…]`, `nodes_unlocked`, `nodes_read`) encore accepté, normalisé en objets |
+| `tabs` | string[] | informatif |
+| `_unreadable` | string[] | notes de relevé (textes tronqués, éléments déduits), affichées sur la fiche |
 | `image` | string | optionnel : portrait que tu as le droit d'utiliser |
 | `special` | boolean | cartes spéciales (ex. ZONE) |
 | `owned`, `rank`, `level`, `score`, `talent_pct`, `talent_progress_pct` | | **relevé du compte de test** => `testAccount` |
@@ -27,11 +29,25 @@ Le roster (`roster_eu_*.json`) a la forme `{ "players": [ {name, position, owned
 
 Sortie générée (`src/data/players.generated.json`) : tableau de `Player` (voir `src/lib/types.ts`), avec `statsBars`, `skillSlots`, `testAccount: {owned, rank, level, score, talentPct}`, `bonds[].memberSlugs`, `sources`.
 
+### Validation et dossier `_vides`
+
+`npm run validate:data` contrôle clés (toute clé inconnue sans `_` est une erreur) et types, nom obligatoire, `skills[].name`, `bonds[].name`. Fichiers vérifiés : `extracted/players/`, `data/players/`, `data/seed/*.sample.json`. Tout fichier d'un dossier `_vides` (ex. `extracted/_vides/`) est ignoré : c'est l'endroit des coquilles vides (fiches sans données réelles). `build-data` ne lit jamais `_vides`, ignore les `null`/tableaux vides et ne laisse pas une fiche partielle écraser une fiche plus complète.
+
+### Ajouter une fiche
+
+1. Copier `extracted/players/taiga-kagami.json` comme modèle, nommer `<slug>.json` ; ne renseigner que ce qui a été lu (`null` sinon, détails dans `_unreadable`).
+2. `npm run validate:data` puis `npm run data`.
+3. Vérifier `/players/<slug>` puis committer fiche générée (`src/data/*.generated.json`).
+
+### Repli d'école
+
+`school` dans `data/seed/roster_eu.json` : repli uniquement pour les persos dont l'école est certaine (nom lu dans le jeu). Une fiche complète l'emporte toujours.
+
 ## Roadmap (`data/roadmap.json`, `roadmap_jp.json`)
 
 ```json
 [{ "name": "…", "type": "gacha|collab|anniversaire|event", "start": "YYYY-MM-DD", "end": "YYYY-MM-DD",
-   "players": ["Nom complet"], "region": "JP|EU", "status": "confirmed|estimated", "source": "…" }]
+   "players": ["Nom complet"], "region": "JP|GLOBAL|SEA|EU", "status": "confirmed|estimated", "source": "…" }]
 ```
 `roadmap_jp.json` peut aussi être `{ "events": [...] }`. `confirmed` = annonce officielle ; `estimated` = estimation théorique (déduite du calendrier JP).
 

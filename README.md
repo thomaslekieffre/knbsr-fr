@@ -12,12 +12,13 @@ Next.js (App Router) + TypeScript + Tailwind CSS v4. Données en JSON dans le d�
 npm install
 npm run build        # lance d'abord scripts/build-data.mjs (prebuild)
 npm run typecheck && npm run lint
+npm run validate:data  # valide le schéma des fiches (aussi lancé avant build/dev)
 npm run dev          # (predev régénère aussi les données)
 ```
 
 ## Pages
 
-`/` accueil · `/players` catalogue + `/players/[slug]` fiche · `/team` team builder 3v3 (équipe dans l'URL `?t=slug1,slug2,slug3`) · `/tier-list` · `/roadmap` · `/resources` simulateur · `/account` (localStorage uniquement) · `/tips`.
+`/` accueil · `/players` catalogue + `/players/[slug]` fiche · `/team` team builder 3v3 (équipe dans l'URL `?t=slug1,slug2,slug3`) · `/tier-list` · `/roadmap` · `/resources` simulateur · `/account` (localStorage uniquement) · `/tips` · `/sources` (sources & crédits).
 
 ## Structure
 
@@ -43,9 +44,13 @@ docs/DATA.md          formats JSON détaillés
 
 Si le dossier datamine est absent (ex. build Vercel), le repli est `data/seed` + les fichiers `src/data/*.generated.json` déjà committés : **pense à committer les `.generated.json` après un `npm run data`**.
 
+## Valider les fiches
+
+`npm run validate:data` (lancé automatiquement avant `build` et `dev`) vérifie clés et types de `extracted/players/*.json`, `data/players/*.json` et `data/seed/*.sample.json`, et échoue avec un message par fichier/champ. Les clés `_…` sont des commentaires libres ; un type `null` = inconnu. **Le dossier `extracted/_vides/` (coquilles vides) est toujours ignoré** : y ranger toute fiche sans données réelles. Dans `build-data`, une fiche partielle ne remplace jamais une fiche plus complète (compétences, bonds, nœuds d'éveil : le plus riche gagne) et les valeurs `null` sont ignorées.
+
 ## Ajouter un perso
 
-- Automatique : déposer `kuroko-datamine/extracted/players/<slug>.json` (format de `kagami.sample.json`, voir `docs/DATA.md`), puis `npm run data`.
+- Automatique : déposer `kuroko-datamine/extracted/players/<slug>.json` (modèle complet : `taiga-kagami.json` ; voir `docs/DATA.md`), puis `npm run validate:data && npm run data`, et committer les `.generated.json`.
 - Manuel : créer `data/players/<slug>.json` avec au minimum `{ "name": "…" }`, puis `npm run data`. Le `slug` est dérivé du nom (« Taiga Kagami » → `taiga-kagami`) ou fourni via `"slug"`.
 - Les champs manquants s'affichent « à venir » ; rien n'est inventé.
 
@@ -67,7 +72,7 @@ Si le dossier datamine est absent (ex. build Vercel), le repli est `data/seed` +
 
 - i18n sans routage par locale : le choix FR/EN est mémorisé en localStorage (le HTML statique est en FR ; l'EN s'applique après hydratation).
 - « Rang », « niveau », « score » et « talent % » viennent du **compte de test** : affichés comme tels, jamais comme caractéristiques intrinsèques ; le filtre « rang » porte sur ce relevé.
-- L'école n'est connue que pour les persos dont la fiche a été relevée (Aomine, Kagami au départ) ; les autres affichent « à venir ». Les valeurs des bonus d'école et de bonds ne sont pas dans les données : le team builder calcule seulement *quels* bonds sont actifs (tous les membres présents) et les écoles communes.
+- L'école vient des fiches complètes ; à défaut, d'un repli `school` dans `data/seed/roster_eu.json` (uniquement les persos de Seirin, nom d'école lu dans le jeu) ; sinon « à venir ». Ne rien ajouter à ce repli sans source certaine. Les valeurs des bonus d'école et de bonds ne sont pas dans les données : le team builder calcule seulement *quels* bonds sont actifs (tous les membres présents) et les écoles communes.
 - Un perso au poste « ? » dans le jeu a `position: null`.
 - Tier list, conseils et roadmap démarrent sans classement/dates inventés.
 - Le sélecteur de joueur du team builder est un `<select>` natif (accessible, simple sur mobile).
