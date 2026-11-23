@@ -32,18 +32,66 @@ export const slugify = (s) =>
 const POS = new Set(["PG", "SG", "SF", "PF", "C"]);
 const players = new Map(); // slug -> player
 
+const str = (v) => (typeof v === "string" && v.trim() ? v : undefined);
+const clean = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined));
+
+function normSkills(list) {
+  if (!Array.isArray(list)) return [];
+  return list
+    .filter((s) => s && str(s.name))
+    .map((s) => clean({
+      slot: typeof s.slot === "number" ? s.slot : undefined,
+      name: s.name,
+      description: str(s.description),
+      talentText: str(s.talent_text),
+      isUltimate: typeof s.is_ultimate === "boolean" ? s.is_ultimate : undefined,
+      type: str(s.type),
+    }));
+}
+
+function normBonds(list) {
+  if (!Array.isArray(list)) return [];
+  return list
+    .filter((b) => b && str(b.name))
+    .map((b) => clean({
+      name: b.name,
+      progress: str(b.progress),
+      activated: typeof b.activated === "boolean" ? b.activated : undefined,
+      members: Array.isArray(b.members) ? b.members.filter((m) => typeof m === "string") : [],
+      description: str(b.description),
+    }));
+}
+
+// Éveil : accepte l'ancien format (nodes: ["I",..] + nodes_unlocked + nodes_read) et le nouveau (nodes: objets).
+function normAwakening(a) {
+  if (!a || typeof a !== "object" || !Array.isArray(a.nodes)) return undefined;
+  const unlocked = new Set(Array.isArray(a.nodes_unlocked) ? a.nodes_unlocked : []);
+  const nodes = a.nodes.map((n) =>
+    typeof n === "string"
+      ? { index: n, unlocked: unlocked.has(n) }
+      : clean({ index: str(n.index), name: str(n.name), effect: str(n.effect), description: str(n.description), unlocked: typeof n.unlocked === "boolean" ? n.unlocked : undefined }),
+  );
+  return clean({ level: typeof a.level === "number" ? a.level : undefined, stars: typeof a.stars === "number" ? a.stars : undefined, stars_max: typeof a.stars_max === "number" ? a.stars_max : undefined, nodes });
+}
+
 function upsert(raw, kind) {
   if (!raw || !raw.name) return;
   const slug = raw.slug || slugify(raw.name);
   const p = players.get(slug) || { slug, name: raw.name, position: null, tags: [], skills: [], bonds: [], testAccount: {} };
   if (raw.position !== undefined) p.position = POS.has(raw.position) ? raw.position : p.position; // "?" => null
-  for (const k of ["school", "cv", "title", "image", "special", "talent", "awakening", "stats_bars", "stats_bars_max", "skill_slots"]) {
+  for (const k of ["school", "cv", "title", "image", "special", "talent", "stats_bars", "stats_bars_max", "skill_slots"]) {
     if (raw[k] !== undefined && raw[k] !== null) p[k === "stats_bars" ? "statsBars" : k === "stats_bars_max" ? "statsBarsMax" : k === "skill_slots" ? "skillSlots" : k] = raw[k];
   }
+  // Garde anti-écrasement : une fiche partielle (moins d'éléments) ne remplace jamais une fiche plus complète.
+  const skills = normSkills(raw.skills);
+  if (skills.length && skills.length >= p.skills.length) p.skills = skills;
+  const bonds = normBonds(raw.bonds);
+  if (bonds.length && bonds.length >= p.bonds.length) p.bonds = bonds;
   if (Array.isArray(raw.tags) && raw.tags.length) p.tags = raw.tags;
-  if (Array.isArray(raw.skills) && raw.skills.length) p.skills = raw.skills;
-  if (Array.isArray(raw.bonds) && raw.bonds.length) p.bonds = raw.bonds;
+  if (Array.isArray(raw._unreadable) && raw._unreadable.length) p.unreadable = raw._unreadable.filter((x) => typeof x === "string");
   // Relevé du compte de test (rang/niveau/talent propres au compte, pas des stats intrinsèques).
+  const aw = normAwakening(raw.awakening);
+  if (aw && aw.nodes.length >= (p.awakening?.nodes.length ?? 0)) p.awakening = aw;
   const ta = p.testAccount;
   if (raw.owned !== undefined) ta.owned = raw.owned;
   if (raw.rank !== undefined) ta.rank = raw.rank;
@@ -65,6 +113,7 @@ function ingest(file, kind) {
 // 1. seed
 listJson(path.join(root, "data/seed")).forEach((f) => ingest(f, "seed"));
 // 2. datamine
+// Les fiches vides (coquilles) rangées dans extracted/_vides ne sont jamais lues.
 listJson(dmExtracted, (n) => n.startsWith("roster_eu") || n.endsWith(".sample.json")).forEach((f) => ingest(f, "datamine"));
 listJson(path.join(dmExtracted, "players")).forEach((f) => ingest(f, "datamine"));
 // 3. manuel

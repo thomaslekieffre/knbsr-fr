@@ -15,6 +15,13 @@ function Section({ title, children }: { title: string; children: React.ReactNode
   );
 }
 
+/** Découpe « 「Titre」 texte 「Titre」 texte » en entrées ; sans guillemets, renvoie le texte tel quel. */
+function splitTalents(text: string): { title?: string; text: string }[] {
+  const parts = [...text.matchAll(/「([^」]+)」\s*([^「]*)/g)];
+  if (!parts.length) return [{ text }];
+  return parts.map((m) => ({ title: m[1], text: m[2].trim() }));
+}
+
 export default function PlayerDetail({ slug }: { slug: string }) {
   const t = useT();
   const tr = useTr();
@@ -23,7 +30,6 @@ export default function PlayerDetail({ slug }: { slug: string }) {
   const soon = <p className="text-sm text-muted">{t("common.soon")}</p>;
   const ta = p.testAccount;
   const nodes = p.awakening?.nodes ?? [];
-  const unlocked = new Set(p.awakening?.nodes_unlocked ?? []);
 
   return (
     <article>
@@ -73,7 +79,26 @@ export default function PlayerDetail({ slug }: { slug: string }) {
         {p.skills.length ? (
           <ul className="grid gap-2">
             {p.skills.map((s, i) => (
-              <li key={i}><Card><p className="font-medium">{s.name}</p>{s.description && <p className="mt-1 text-sm text-muted">{s.description}</p>}</Card></li>
+              <li key={i}>
+                <Card>
+                  <div className="flex flex-wrap items-center gap-2">
+                    {s.slot != null && <span className="text-xs text-muted">#{s.slot}</span>}
+                    <span className="font-medium">{s.name}</span>
+                    {s.isUltimate && <Badge tone="warn">{tr("Ultime", "Ultimate")}</Badge>}
+                  </div>
+                  {s.description && <p className="mt-1 text-sm text-muted">{s.description}</p>}
+                  {s.talentText && (
+                    <div className="mt-2 border-t border-border pt-2">
+                      <p className="text-xs font-semibold uppercase tracking-wide text-muted">{tr("Talents de la compétence", "Skill talents")}</p>
+                      <ul className="mt-1 grid gap-1 text-sm">
+                        {splitTalents(s.talentText).map((x, j) => (
+                          <li key={j}>{x.title && <span className="font-medium">{x.title} </span>}<span className="text-muted">{x.text}</span></li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                </Card>
+              </li>
             ))}
           </ul>
         ) : soon}
@@ -95,9 +120,9 @@ export default function PlayerDetail({ slug }: { slug: string }) {
                     {b.activated === false && <Badge>{tr("Inactif", "Inactive")}</Badge>}
                   </div>
                   <p className="mt-1 text-sm text-muted">
-                    {b.members.map((m, i) => (
+                    {b.members.length ? b.members.map((m, i) => (
                       <span key={m}>{i > 0 && ", "}{getPlayer(b.memberSlugs[i]) ? <Link className="underline" href={`/players/${b.memberSlugs[i]}`}>{m}</Link> : m}</span>
-                    ))}
+                    )) : tr("Membres non relevés", "Members not collected")}
                   </p>
                 </Card>
               </li>
@@ -112,22 +137,32 @@ export default function PlayerDetail({ slug }: { slug: string }) {
             <p className="text-sm">
               {tr("Niveau", "Level")} {p.awakening.level ?? "–"} · {p.awakening.stars ?? "–"}/{p.awakening.stars_max ?? "–"} ★
             </p>
-            <ol className="mt-2 flex flex-wrap gap-2" aria-label={tr("Nœuds d'éveil", "Awakening nodes")}>
-              {nodes.map((n) => (
-                <li key={n} className={`flex h-9 w-9 items-center justify-center rounded-lg border text-sm font-semibold ${unlocked.has(n) ? "border-accent bg-accent text-accent-fg" : "border-border text-muted"}`}>
-                  <span aria-label={`${n} ${unlocked.has(n) ? tr("débloqué", "unlocked") : tr("verrouillé", "locked")}`}>{n}</span>
+            <ol className="mt-3 grid gap-2" aria-label={tr("Nœuds d'éveil", "Awakening nodes")}>
+              {nodes.map((n, i) => (
+                <li key={i} className={`flex gap-3 rounded-lg border p-3 text-sm ${n.unlocked ? "border-accent" : "border-border opacity-80"}`}>
+                  <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border font-semibold ${n.unlocked ? "border-accent bg-accent text-accent-fg" : "border-border text-muted"}`} aria-hidden="true">{n.index ?? i + 1}</span>
+                  <div>
+                    <p className="font-medium">
+                      {n.name ?? `${tr("Nœud", "Node")} ${n.index ?? i + 1}`}{" "}
+                      {n.effect && <Badge tone="ok">{n.effect}</Badge>}{" "}
+                      <Badge tone={n.unlocked ? "info" : "neutral"}>{n.unlocked ? tr("Débloqué", "Unlocked") : n.unlocked === false ? tr("Verrouillé", "Locked") : tr("État inconnu", "Unknown state")}</Badge>
+                    </p>
+                    {n.description && <p className="mt-1 text-muted">{n.description}</p>}
+                  </div>
                 </li>
               ))}
             </ol>
-            {p.awakening.nodes_read?.map((n, i) => (
-              <div key={i} className="mt-3 border-t border-border pt-2 text-sm">
-                <p className="font-medium">{n.name} {n.effect && <Badge tone="ok">{n.effect}</Badge>}</p>
-                <p className="text-muted">{n.description}</p>
-              </div>
-            ))}
           </Card>
         ) : soon}
       </Section>
+      {p.unreadable && p.unreadable.length > 0 && (
+        <Section title={tr("Notes de relevé", "Collection notes")}>
+          <Card>
+            <p className="text-xs text-muted">{tr("Limites de la lecture des captures (textes tronqués par le jeu, éléments déduits).", "Limits of the screenshot reading (texts truncated by the game, inferred elements).")}</p>
+            <ul className="mt-2 list-disc pl-5 text-sm text-muted">{p.unreadable.map((x, i) => <li key={i}>{x}</li>)}</ul>
+          </Card>
+        </Section>
+      )}
     </article>
   );
 }

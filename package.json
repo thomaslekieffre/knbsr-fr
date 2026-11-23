@@ -9,8 +9,9 @@
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "data": "node scripts/build-data.mjs",
-    "prebuild": "node scripts/build-data.mjs",
-    "predev": "node scripts/build-data.mjs"
+    "prebuild": "node scripts/validate-data.mjs && node scripts/build-data.mjs",
+    "predev": "node scripts/validate-data.mjs && node scripts/build-data.mjs",
+    "validate:data": "node scripts/validate-data.mjs"
   },
   "dependencies": {
     "next": "16.4.6",

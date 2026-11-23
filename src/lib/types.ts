@@ -10,17 +10,15 @@ export type Bond = {
   description?: string;
 };
 
-export type AwakeningNode = { name?: string; effect?: string; description?: string; index?: string };
+export type AwakeningNode = { index?: string; name?: string; effect?: string; description?: string; unlocked?: boolean };
 export type Awakening = {
   level?: number;
   stars?: number;
   stars_max?: number;
-  nodes?: string[];
-  nodes_unlocked?: string[];
-  nodes_read?: AwakeningNode[];
+  nodes: AwakeningNode[]; // normalisé par scripts/build-data.mjs (ancien format chaînes accepté en entrée)
 };
 
-export type Skill = { name: string; description?: string; type?: string };
+export type Skill = { slot?: number; name: string; description?: string; talentText?: string; isUltimate?: boolean; type?: string };
 export type Talent = { name?: string; description?: string };
 
 /** Relevé du compte de test : valeurs propres à CE compte, pas des stats intrinsèques du perso. */
@@ -45,6 +43,7 @@ export type Player = {
   awakening?: Awakening;
   testAccount: TestAccount;
   sources?: string[];
+  unreadable?: string[]; // notes de relevé (textes tronqués / déduits à l'écran)
 };
 
 export type RoadmapEntry = {

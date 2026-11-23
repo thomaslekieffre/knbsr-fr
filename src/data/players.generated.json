@@ -167,19 +167,141 @@
     "slug": "mitsuhiro-hayakawa",
     "name": "Mitsuhiro Hayakawa",
     "position": "PF",
-    "tags": [],
-    "skills": [],
-    "bonds": [],
+    "tags": [
+      "Rebound",
+      "Vertical"
+    ],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Blazing Burst",
+        "description": "Mitsuhiro Hayakawa runs with determination to ignite himself for faster speed. While moving off-ball, tap \"Blazing Burst\"",
+        "talentText": "「Stamina Burn」 Mitsuhiro Hayakawa possesses abundant stamina, constantly burning energy to maintain Blazing Burst for longer periods. 「Blazing Jump」 Mitsuhiro Hayakawa's running start from Blazing Burst provides explosive jumping power, enabling grabs of higher and more distant rebounds. 「Box-Out Advantage」 Mitsuhiro Hayakawa uses the positional advantage from Burning Shrink Box-Out to gain higher rebound competitiveness when contesting for rebounds.",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Signature Board",
+        "description": "Mitsuhiro Hayakawa's elite jumping quickness excels at rebounding. Against front rebounds, he explodes at lightning speed to secure the rebound. In Rebound, tap \"Signature Board\"",
+        "talentText": "「Second-Chance Offense」 Mitsuhiro Hayakawa becomes more aggressive when pursuing offensive rebounds to execute Landing Posters, gaining higher competitive value. 「Board Is Life」 Driven by his obsession with rebounding, Mitsuhiro Hayakawa unleashes jumping ability beyond personal limits to expand rebound range. 「Burning Jump Speed」 Mitsuhiro Hayakawa has faster jumping speed while in Burning Spirit, allowing him to reach the rebound faster and gain higher rebound competitiveness.",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Quick-Release Poster",
+        "description": "Mitsuhiro Hayakawa's elite jumping quickness lets him rise rapidly and poster dunk directly over opponents. Skill zone, hold \"Quick-Release Poster\"",
+        "talentText": "「Quick Release」 Mitsuhiro Hayakawa's explosive jumping speed is so fast that opponents can't react, reducing interference during dunks. 「Reverse Poster」 Mitsuhiro Hayakawa's Reverse Poster has a powerful impact force with a greater chance of posterizing the opponents. 「Ankle Breaker Effect」 Mitsuhiro Hayakawa's post spin move leaves opponents unable to defend immediately, giving Post Spin Posters higher accuracy. 「Tricky Angles」 Mitsuhiro Hayakawa shoots from dead zones at difficult angles, making it hard for opponents to interfere with the shot.",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Hot-Blooded",
+        "description": "Every 3 highlight plays (scores, rebounds, blocks, assists, steals) by Mitsuhiro Hayakawa elevates his passion during transitions. Passion level enhances all attributes. Maximum 5 levels. Achieve multiple highlight plays, passively triggered",
+        "talentText": "「Signature Trait」 Mitsuhiro Hayakawa's abilities further improve in Burning Spirit, with each Burning Spirit level providing additional boosts to rebound range, block range, and dunk accuracy. 「Lightning Cut」 Mitsuhiro Hayakawa spins extremely fast in Burning Spirit, making it difficult for opponents to keep up and increasing the chance of ankle breakers.",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "One-Handed Putback",
+        "description": "Mitsuhiro Hayakawa rises, grabs the rebound one-handed mid-air, and putbacks directly into the rim. Skill zone, tap \"One-Handed Putback\"",
+        "talentText": "「Tomahawk Power」 Mitsuhiro Hayakawa fully utilizes the tomahawk stance when performing Tomahawk Dunks, channeling more power for contact and having a greater chance to posterize opponents. 「Signature Leap」 Mitsuhiro Hayakawa uses incredible jumping ability to leap from greater distances to contest for rebounds. 「Burning Spirit」 Mitsuhiro Hayakawa becomes more excited in Burning Spirit, rapidly recovering energy to use ultimate moves more frequently.",
+        "isUltimate": true
+      }
+    ],
+    "bonds": [
+      {
+        "name": "Fast Recovery",
+        "progress": "4/12",
+        "activated": true,
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "Blue Elite",
+        "activated": false,
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
       "owned": true,
       "rank": "S",
       "level": 50,
-      "talentPct": 100
+      "talentPct": 100,
+      "score": 1284
     },
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "school": "Kaijo High School",
+    "cv": "Kazunori Nomata",
+    "title": "Athletic Hothead!",
+    "statsBars": {
+      "physical_ability": 4,
+      "special_ability": 3,
+      "spirit": 5,
+      "stamina": 5,
+      "technique": 4
+    },
+    "statsBarsMax": 5,
+    "unreadable": [
+      "Texte du Talent de chaque competence reconstitue a partir de _a et _b (chevauchement) ; fin de texte semble complete.",
+      "is_ultimate=true pour le slot 5 deduit de l'icone doree/rouge distincte (aucun libelle 'ultimate' lu a l'ecran) ; le slot 4 Hot-Blooded est passif.",
+      "Descriptions des noeuds II, IV, V et VI tronquees par l'ecran du jeu (texte coupe) : suite non lisible.",
+      "Noeuds I et II 'Awakened' (dores) ; noeud III : bouton Awakening, cout 0/1 ; IV a VI : 'Please unlock the previous awakening skill first'.",
+      "Bonds : seuls les titres et la progression sont ecrits a l'ecran ; membres (portraits sans texte) non lisibles -> null. Bond 'Blue Elite' : progression non affichee (Not Activated).",
+      "Skill 4 : la description inclut le declencheur en texte bleu (Achieve multiple highlight plays, passively triggered)."
+    ],
+    "awakening": {
+      "level": 2,
+      "stars": 2,
+      "stars_max": 6,
+      "nodes": [
+        {
+          "index": "I",
+          "name": "Burning Rebound",
+          "effect": "REB+5",
+          "description": "When Mitsuhiro Hayakawa grabs rebounds successfully, it counts as 2 highlight performances for Hot-Blooded level calculation.",
+          "unlocked": true
+        },
+        {
+          "index": "II",
+          "name": "Explosive Burst",
+          "effect": "Run+5",
+          "description": "When Mitsuhiro Hayakawa's hot-blooded level reaches 2, Blazing Burst evolves into Explosive Burst. More dynamic movements for",
+          "unlocked": true
+        },
+        {
+          "index": "III",
+          "name": "Possession Control",
+          "effect": "Contest+5",
+          "description": "As Mitsuhiro Hayakawa's hot-blooded level increases, ball pickup range during Blazing Burst improves. +0.2 per level.",
+          "unlocked": false
+        },
+        {
+          "index": "IV",
+          "name": "Speed Catch Poster",
+          "effect": "BLK+5",
+          "description": "When Mitsuhiro Hayakawa's hot-blooded level reaches 3, hold Speed Catch Poster to prepare and rise immediately for dunk",
+          "unlocked": false
+        },
+        {
+          "index": "V",
+          "name": "Sixth-Tier Divinity",
+          "effect": "Vertical+5",
+          "description": "Mitsuhiro Hayakawa's level 6 hot-blooded requirement -1 highlight. When hot-blooded reaches 6, Burning Shrink Box-Out and",
+          "unlocked": false
+        },
+        {
+          "index": "VI",
+          "name": "Dead Zone Spin",
+          "effect": "Dunk+5",
+          "description": "Mitsuhiro Hayakawa evolves dunking techniques. When he unlocks Burning Dead Zone Poster, Post Spin Poster can also be used",
+          "unlocked": false
+        }
+      ]
+    }
   },
   {
     "slug": "rinnosuke-mitobe",
@@ -339,11 +461,48 @@
       "Block",
       "Offense"
     ],
-    "skills": [],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Stride Catch & Dunk",
+        "description": "Taiga Kagami strides forward, catches mid-air, and rises for the throwdown. While striding forward, tap \"Stride Catch & Dunk\"",
+        "talentText": "「Giant Stride」 Taiga Kagami's elite conditioning lets him adjust takeoff angle and force based on ball direction. Takes bigger strides to complete catch-and-dunk plays. 「Winning Will」 Taiga Kagami's unshakable conviction to win drives him to give his all for every scoring chance. Dunk accuracy increases. 「Tiger Unleashed」 Taiga Kagami's resolute character shows no fear. Facing blocks, he bulldozes through all opponents like a fierce tiger.",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Spin Stop & Dunk",
+        "description": "During a drive, Taiga Kagami plants and spins to shake his defender, then rises for the dunk. During drive, tap \"Spin Stop & Dunk\"",
+        "talentText": "「Long-Range Spin」 Taiga Kagami's elite vertical lets him complete spiral spins and takeoff dunks in one motion from farther out. 「Shake Free」 Taiga Kagami reads opponents' defensive intentions and uses sudden stops to shake defensive pressure. Opponent contest rate drops. 「Size & Reach」 Taiga Kagami's size and wingspan let him contest rebounds over a larger area.",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Aerial Block",
+        "description": "Taiga Kagami's gifted vertical lets him skyrocket when opponents shoot. Swats shots with ease. When opponent shoots, tap \"Aerial Block\"",
+        "talentText": "「Physical Beast」 Facing opponent layups or dunks, Taiga Kagami uses his strong frame to guard the paint like an impenetrable wall. 「I Got This」 Taiga Kagami's elite wingspan lets him contest rebounds over a larger area. 「High Morale」 Taiga Kagami's morale burns hotter after ambush blocks. Gains extra energy. 「I Can Jump」 Taiga Kagami rises to challenges. Facing opponent layups or dunks, he unleashes elite vertical to intercept at higher elevations.",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Stop & Fadeaway",
+        "description": "Taiga Kagami plants hard, gathers low, then explodes backward for the fadeaway. Skill zone, tap \"Stop & Fadeaway\"",
+        "talentText": "「Precision Fadeaway」 Taiga Kagami maintains stable shooting form during fadeaways. Fadeaway accuracy increases. 「Stop & Go」 Taiga Kagami's sudden stops during high-speed dribbling make it tough for pursuing opponents to defend in time due to momentum. 「Long-Range Fadeaway」 Solid fundamentals support Taiga Kagami's fadeaways from deeper.",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Air Walk",
+        "description": "In non-double dribble state, Taiga Kagami takes off from the free-throw line with the ball and glides through the air for the dunk. Skill zone, tap \"Air Walk\"",
+        "talentText": "「Aerial Clash」 Taiga Kagami's elite physical conditioning lets him adjust collision angles with opponents mid-air. Aerial contest ability increases massively. 「Horizon Leap」 Taiga Kagami's explosive ability lets him take off from deeper. Completes dunks as if leaping over the horizon.",
+        "isUltimate": true
+      }
+    ],
     "bonds": [
       {
         "name": "Fight Together",
         "progress": "3/12",
+        "activated": true,
         "members": [
           "Tetsuya Kuroko",
           "Taiga Kagami"
@@ -378,32 +537,6 @@
     "school": "Seirin High School",
     "cv": "Yuki Ono",
     "title": "The Light with Hidden Infinite Talent",
-    "awakening": {
-      "level": 3,
-      "stars": 3,
-      "stars_max": 6,
-      "nodes": [
-        "I",
-        "II",
-        "III",
-        "IV",
-        "V",
-        "VI"
-      ],
-      "nodes_unlocked": [
-        "I",
-        "II",
-        "III"
-      ],
-      "nodes_read": [
-        {
-          "name": "Jump Rebound",
-          "effect": "REB+5",
-          "description": "Each Natural Vertical improvement also increases rebound range by +0.2. Improves up to 5 times.",
-          "_node_index_unknown": true
-        }
-      ]
-    },
     "statsBars": {
       "physical_ability": 5,
       "special_ability": 5,
@@ -413,9 +546,67 @@
     },
     "statsBarsMax": 5,
     "skillSlots": 5,
+    "awakening": {
+      "level": 3,
+      "stars": 3,
+      "stars_max": 6,
+      "nodes": [
+        {
+          "index": "I",
+          "name": "Jump Rebound",
+          "effect": "REB+5",
+          "description": "Each Natural Vertical improvement also increases rebound range by +0.2. Improves up to 5 times.",
+          "unlocked": true
+        },
+        {
+          "index": "II",
+          "name": "Quick Catch & Dunk",
+          "effect": "Dunk+5",
+          "description": "Through extended teamwork with Kuroko, Taiga Kagami's Catch and Shoot skills become refined. All catch dunk skills gain faster",
+          "unlocked": true
+        },
+        {
+          "index": "III",
+          "name": "Spin Drive",
+          "effect": "Pass+5",
+          "description": "Taiga Kagami's Spin Stop & Dunk skills feature rapid spins as powerful as drives. May break ankles.",
+          "unlocked": true
+        },
+        {
+          "index": "IV",
+          "name": "Alley-Oop",
+          "effect": "Vertical+5",
+          "description": "After Taiga Kagami scores 2 Self Alley-Oop baskets, skill evolves into Alley-Oop. When teammate shots miss, can also use Alley-Oop",
+          "unlocked": false
+        },
+        {
+          "index": "V",
+          "name": "Talent Limits",
+          "effect": "BLK+5",
+          "description": "Taiga Kagami's Natural Vertical usage cap can increase to 8 times. Continuously improves block range and rebound range.",
+          "unlocked": false
+        },
+        {
+          "index": "VI",
+          "name": "Stride Spin",
+          "effect": "Mid-Range Shot+5",
+          "description": "After Taiga Kagami's Natural Vertical improves height twice, Stride Spin unlocks. During Stride Catch & Dunk, tap Stride Spin to plant",
+          "unlocked": false
+        }
+      ]
+    },
     "sources": [
       "seed",
       "datamine"
+    ],
+    "unreadable": [
+      "Texte du Talent de chaque competence reconstitue a partir de _a et _b (chevauchement) ; fin de texte semble complete.",
+      "is_ultimate=true pour le slot 5 deduit de l'icone doree (aucun libelle 'ultimate' lu a l'ecran).",
+      "Descriptions des noeuds II, IV et VI tronquees par l'ecran du jeu (texte coupe) : suite non lisible.",
+      "Noeud IV : non debloque, bouton Awakening, cout 0/1 ; V et VI : 'Please unlock the previous awakening skill first'. Noeuds I-III 'Awakened'.",
+      "Bond 'Coordinated Counter' : progression non affichee (Not Activated).",
+      "Bonds : seuls les titres sont ecrits a l'ecran ; les noms des membres sont deduits des portraits et ne sont pas confirmes par du texte.",
+      "Les captures des dossiers 00_mitsuhiro-hayakawa et 02_daiki-aomine sont des doublons pixel-identiques de celles de Taiga Kagami (le dossier 01 est la seule source valide)."
     ]
   },
   {
