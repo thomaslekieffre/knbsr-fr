@@ -5,8 +5,10 @@ import { useT, useTr } from "@/i18n";
 import { Badge } from "@/components/ui";
 import type { GameEvent } from "@/lib/types";
 import { StatusBadge, typeKeys, useEventLabels } from "./eventUi";
+import EventsCalendar from "./EventsCalendar";
+import { useUrlParams } from "./calendarUi";
 
-export default function EventsView({ events, collectedAt, limits }: { events: GameEvent[]; collectedAt: string | null; limits: string[] }) {
+export default function EventsView({ events, collectedAt, limits, portraitSlugs }: { events: GameEvent[]; collectedAt: string | null; limits: string[]; portraitSlugs: string[] }) {
   const t = useT();
   const tr = useTr();
   const L = useEventLabels();
@@ -14,16 +16,26 @@ export default function EventsView({ events, collectedAt, limits }: { events: Ga
   const [status, setStatus] = useState<"" | GameEvent["status"]>("");
   const [desc, setDesc] = useState(true);
   const types = useMemo(() => typeKeys(events), [events]);
+  const portraits = useMemo(() => new Set(portraitSlugs), [portraitSlugs]);
+  const [params, setParams] = useUrlParams();
+  const isList = params.get("vue") === "liste";
+  const filtered = useMemo(() => events.filter((e) => (!type || e.type === type) && (!status || e.status === status)), [events, type, status]);
+  const viewSwitch = (
+    <div role="group" aria-label={tr("Affichage", "View")} className="flex flex-wrap gap-2">
+      <button type="button" className="pill !min-h-11" aria-pressed={!isList} onClick={() => setParams({ vue: null })}>{tr("Calendrier", "Calendar")}</button>
+      <button type="button" className="pill !min-h-11" aria-pressed={isList} onClick={() => setParams({ vue: "liste" })}>{tr("Liste", "List")}</button>
+    </div>
+  );
 
   const groups = useMemo(() => {
-    const list = events.filter((e) => (!type || e.type === type) && (!status || e.status === status));
+    const list = filtered;
     const m = new Map<string, GameEvent[]>();
     for (const e of list) m.set(e.start?.slice(0, 7) ?? "", [...(m.get(e.start?.slice(0, 7) ?? "") ?? []), e]);
     const dir = desc ? -1 : 1;
     const keys = [...m.keys()].filter(Boolean).sort((a, b) => a.localeCompare(b) * dir);
     if (m.has("")) keys.push("");
     return keys.map((k) => [k, (m.get(k) ?? []).sort((a, b) => String(a.start).localeCompare(String(b.start)) * dir)] as const);
-  }, [events, type, status, desc]);
+  }, [filtered, desc]);
   const shown = groups.reduce((n, [, l]) => n + l.length, 0);
   const dirty = type || status;
 
@@ -48,11 +60,15 @@ export default function EventsView({ events, collectedAt, limits }: { events: Ga
             <option value="theory">{t("common.theory")}</option>
           </select>
         </label>
-        <button type="button" className="btn2 !py-2" aria-pressed={desc} onClick={() => setDesc((d) => !d)}>{desc ? tr("Récents d'abord", "Newest first") : tr("Anciens d'abord", "Oldest first")}</button>
+        {isList && <button type="button" className="btn2 !py-2" aria-pressed={desc} onClick={() => setDesc((d) => !d)}>{desc ? tr("Récents d'abord", "Newest first") : tr("Anciens d'abord", "Oldest first")}</button>}
         {dirty && <button type="button" className="btn2 !py-2" onClick={() => { setType(""); setStatus(""); }}>{t("common.reset")}</button>}
       </form>
-      <p role="status" aria-live="polite" className="m-0 text-sm font-bold text-muted">{shown} / {events.length}</p>
+      <p role="status" aria-live="polite" className="m-0 text-sm font-bold text-muted">{(isList ? shown : filtered.length)} / {events.length}</p>
 
+      {!isList ? (
+        <EventsCalendar events={filtered} allEvents={events} portraits={portraits} monthParam={params.get("mois")} onMonth={(k) => setParams({ mois: k })} viewSwitch={viewSwitch} />
+      ) : (<>
+      <div className="flex flex-wrap items-center justify-end gap-3">{viewSwitch}</div>
       {shown === 0 ? <p className="py-10 text-center font-bold text-muted">{t("common.noResult")}</p> : (
         <div className="flex flex-col gap-2 border-l-4 border-[#b9cdf0] pl-4 sm:pl-6">
           {groups.map(([k, list], gi) => {
@@ -89,6 +105,7 @@ export default function EventsView({ events, collectedAt, limits }: { events: Ga
           })}
         </div>
       )}
+      </>)}
 
       {events.length < 15 && (
         <p className="m-0 rounded-2xl border-[3px] border-dashed border-[#b9cdf0] bg-white/60 px-4 py-3 text-center text-sm font-bold text-muted">

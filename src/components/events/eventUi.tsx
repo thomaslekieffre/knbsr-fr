@@ -10,6 +10,7 @@ const TYPE_LABEL: Record<string, [string, string]> = {
   event: ["Événement", "Event"],
   patch: ["Mise à jour", "Update"],
   player: ["Nouveau perso", "New character"],
+  annonce: ["Annonce", "Announcement"],
 };
 export function useEventLabels() {
   const tr = useTr();
