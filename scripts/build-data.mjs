@@ -197,11 +197,14 @@ for (const e of evOut) {
   e.players = e.players ?? [];
   e.playerSlugs = e.players.map((n) => byName.get(n) ?? null);
 }
+// La région n'est plus exposée : tout événement affiché est EU (voir INCLUDED_REGIONS).
+for (const e of evOut) delete e.region;
 fs.writeFileSync(path.join(dataDir, "events.generated.json"), JSON.stringify(evOut, null, 2) + "\n");
 const evMeta = evJson && !Array.isArray(evJson) && evJson._meta ? evJson._meta : {};
 fs.writeFileSync(path.join(dataDir, "events.meta.generated.json"), JSON.stringify({
   collectedAt: evMeta.collected_at ?? evMeta.collected_on ?? null,
-  limits: typeof evMeta.limits === "string" ? [evMeta.limits] : Array.isArray(evMeta.limits) ? evMeta.limits : [],
+  // `_meta.limits` du fichier source décrit la collecte toutes régions confondues : non affiché (le site ne parle que de l'EU).
+  limits: [],
 }, null, 2) + "\n");
 const rm = evOut;
 // --- Tier lists versionnées (data/tierlists/*.json) -> src/data/tierlists.generated.json (triées par date) ---
