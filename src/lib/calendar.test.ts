@@ -1,8 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {
-  addMonths, buildAgenda, buildMonth, contrast, dayIndex, defaultMonth, findRoadmap, launchPlayers,
-  monthRange, portraitSlug, rangeLabel, splitDated, TYPE_COLORS, type CalEvent,
+  addMonths, buildAgenda, buildMonth, contrast, dayIndex, defaultMonth,
+  monthRange, portraitSlug, rangeLabel, splitDated, TYPE_COLORS, VARIANT_COLORS, type CalEvent,
 } from "./calendar.ts";
 
 const ev = (id: string, start: string | null, end: string | null): CalEvent => ({ id, start, end });
@@ -119,19 +119,16 @@ test("libellés de période accessibles", () => {
   assert.equal(rangeLabel(ev("a", null, null), "fr"), "date non communiquée");
 });
 
-test("roadmap, joueurs de lancement et portraits", () => {
-  const list = [
-    { type: "gacha", status: "confirmed", name: "Trial", players: ["Taiga Kagami (ZONE)"] },
-    { type: "gacha", status: "theory", name: "GoM", players: ["Ryota Kise"] },
-    { type: "annonce", status: "theory", name: "Ordre de sortie suppose des portails", players: ["Taiga Kagami (ZONE)", "Daiki Aomine (ZONE)"] },
-  ];
-  assert.equal(findRoadmap(list)?.name, "Ordre de sortie suppose des portails");
-  assert.equal(findRoadmap(list.slice(0, 2)), undefined);
-  assert.deepEqual([...launchPlayers(list)], ["Taiga Kagami (ZONE)"]);
+test("portraits de la roadmap", () => {
   const av = new Set(["zone-taiga-kagami", "ryota-kise"]);
   assert.equal(portraitSlug("Taiga Kagami (ZONE)", null, av), "zone-taiga-kagami");
   assert.equal(portraitSlug("Daiki Aomine (ZONE)", null, av), null);
   assert.equal(portraitSlug("Ryota Kise", "ryota-kise", av), "ryota-kise");
+  assert.equal(portraitSlug("Nash Gold Jr.", null, av), null);
+});
+
+test("contraste AA des pastilles de variante", () => {
+  for (const [k, c] of Object.entries(VARIANT_COLORS)) assert.ok(contrast(c.ink, c.bg) >= 4.5, k);
 });
 
 test("contraste AA du texte blanc sur les barres pleines", () => {

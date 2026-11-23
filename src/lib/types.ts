@@ -84,3 +84,29 @@ export type GuideCategory = "bases" | "attaque" | "defense" | "progression" | "s
 export const GUIDE_CATEGORIES: GuideCategory[] = ["bases", "attaque", "defense", "progression", "systemes"];
 export type GuideText = { title: string; summary: string; source: string; body: string };
 export type Guide = { slug: string; category: GuideCategory; status: "draft" | "validated"; updated: string; players: string[]; fr: GuideText; en: GuideText };
+
+/** Prévision communautaire des bannières (src/data/roadmap-forecast.generated.json, issu de data/roadmap-forecast.json). Dates = indicatives. */
+export type ForecastVariant = "MIRACLE" | "ZONE" | "SP" | "LAST GAME" | "CLASSIQUE";
+export type ForecastItem = {
+  order: number;
+  wave: string | null;
+  name: string;
+  slug: string | null;
+  variant: ForecastVariant;
+  nickname: string | null;
+  uncertain: boolean;
+  weeksAfterPrevious: number | null;
+  companion?: { name: string; slug: string | null; variant: ForecastVariant };
+  /** Date de début indicative (n°0 : date confirmée de l'ancre). */
+  start: string;
+  end: string | null;
+  label: string;
+  /** Id de l'événement du calendrier (n°0 : événement d'ancre confirmé). */
+  eventId: string;
+};
+export type Forecast = {
+  source: { name: string; author: string; visual: string; note: string };
+  anchor: { eventId: string; start: string };
+  waves: { id: string; name: string; note: string | null }[];
+  items: ForecastItem[];
+};

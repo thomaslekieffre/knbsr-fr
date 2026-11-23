@@ -1,5 +1,5 @@
 "use client";
-import { useMemo, useState } from "react";
+import { useMemo } from "react";
 import { useLang, useTr } from "@/i18n";
 import { addMonths, buildMonth, clampMonth, colorsOf, defaultMonth, isMonthKey, monthLabel, monthRange, splitDated } from "@/lib/calendar";
 import type { GameEvent } from "@/lib/types";
@@ -7,7 +7,6 @@ import AgendaView from "./AgendaView";
 import CalendarGrid from "./CalendarGrid";
 import EventPanel from "./EventPanel";
 import NoDatePanel from "./NoDatePanel";
-import Roadmap from "./Roadmap";
 import { useEventLabels } from "./eventUi";
 import { useToday } from "./calendarUi";
 
@@ -29,18 +28,17 @@ function Legend() {
 
 /**
  * Vue calendrier : contrôles (mois, aujourd'hui, légende), grille (≥ md) ou agenda (mobile),
- * panneau de l'événement sélectionné, « sans date précise » et roadmap.
- * `events` = événements filtrés ; `allEvents` = tous (plage de mois et roadmap ne dépendent pas des filtres).
+ * panneau de l'événement sélectionné et « sans date précise ». La sélection est portée par la page (la roadmap la pilote).
+ * `events` = événements filtrés ; `allEvents` = tous (la plage de mois ne dépend pas des filtres).
  */
-export default function EventsCalendar({ events, allEvents, portraits, monthParam, onMonth, viewSwitch }: {
-  events: GameEvent[]; allEvents: GameEvent[]; portraits: ReadonlySet<string>;
+export default function EventsCalendar({ events, allEvents, portraits, monthParam, onMonth, viewSwitch, selectedId, onSelect: setSelectedId }: {
+  events: GameEvent[]; allEvents: GameEvent[]; portraits: ReadonlySet<string>; selectedId: string | null; onSelect: (id: string | null) => void;
   monthParam: string | null; onMonth: (key: string) => void; viewSwitch: React.ReactNode;
 }) {
   const tr = useTr();
   const { lang } = useLang();
   const locale = lang === "fr" ? "fr-FR" : "en-GB";
   const today = useToday();
-  const [selectedId, setSelectedId] = useState<string | null>(null);
 
   const range = useMemo(() => monthRange(allEvents), [allEvents]);
   const { dated, undated } = useMemo(() => splitDated(events), [events]);
@@ -53,7 +51,6 @@ export default function EventsCalendar({ events, allEvents, portraits, monthPara
           {tr("Aucun événement daté pour le moment : le calendrier s'affichera dès qu'une date sera confirmée.", "No dated event yet: the calendar will appear as soon as a date is confirmed.")}
         </p>
         <NoDatePanel events={undated} />
-        <Roadmap events={allEvents} portraits={portraits} />
       </>
     );
   }
@@ -100,8 +97,6 @@ export default function EventsCalendar({ events, allEvents, portraits, monthPara
           <NoDatePanel events={undated} />
         </aside>
       </div>
-
-      <Roadmap events={allEvents} portraits={portraits} />
     </>
   );
 }

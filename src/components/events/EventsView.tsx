@@ -3,23 +3,33 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useT, useTr } from "@/i18n";
 import { Badge } from "@/components/ui";
-import type { GameEvent } from "@/lib/types";
+import type { Forecast, ForecastItem, GameEvent } from "@/lib/types";
 import { StatusBadge, typeKeys, useEventLabels } from "./eventUi";
 import EventsCalendar from "./EventsCalendar";
+import Roadmap from "./Roadmap";
 import { useUrlParams } from "./calendarUi";
 
-export default function EventsView({ events, collectedAt, limits, portraitSlugs }: { events: GameEvent[]; collectedAt: string | null; limits: string[]; portraitSlugs: string[] }) {
+export default function EventsView({ events, collectedAt, limits, portraitSlugs, forecast }: { events: GameEvent[]; collectedAt: string | null; limits: string[]; portraitSlugs: string[]; forecast: Forecast }) {
   const t = useT();
   const tr = useTr();
   const L = useEventLabels();
   const [type, setType] = useState("");
   const [status, setStatus] = useState<"" | GameEvent["status"]>("");
   const [desc, setDesc] = useState(true);
+  const [selectedId, setSelectedId] = useState<string | null>(null);
   const types = useMemo(() => typeKeys(events), [events]);
   const portraits = useMemo(() => new Set(portraitSlugs), [portraitSlugs]);
   const [params, setParams] = useUrlParams();
   const isList = params.get("vue") === "liste";
   const filtered = useMemo(() => events.filter((e) => (!type || e.type === type) && (!status || e.status === status)), [events, type, status]);
+  /** Roadmap → calendrier : sélectionne le marqueur de la bannière et amène son mois ; retire un filtre qui le masquerait. */
+  const reveal = (item: ForecastItem, toCalendar: boolean) => {
+    const ev = events.find((e) => e.id === item.eventId);
+    if (ev && ((type && ev.type !== type) || (status && ev.status !== status))) { setType(""); setStatus(""); }
+    setSelectedId(item.eventId);
+    if (toCalendar || !isList) setParams({ vue: null, mois: item.start.slice(0, 7) });
+    if (toCalendar) setTimeout(() => document.getElementById("filtres-evenements")?.scrollIntoView({ behavior: "smooth", block: "start" }), 0);
+  };
   const viewSwitch = (
     <div role="group" aria-label={tr("Affichage", "View")} className="flex flex-wrap gap-2">
       <button type="button" className="pill !min-h-11" aria-pressed={!isList} onClick={() => setParams({ vue: null })}>{tr("Calendrier", "Calendar")}</button>
@@ -46,7 +56,7 @@ export default function EventsView({ events, collectedAt, limits, portraitSlugs 
         <Badge tone="warn">? {t("common.theory")}</Badge> {tr("non confirmé (jamais une date inventée)", "unconfirmed (never an invented date)")}
       </div>
 
-      <form onSubmit={(e) => e.preventDefault()} className="flex flex-wrap items-end gap-3.5 rounded-2xl border-[3px] border-white bg-white p-4 shadow-[0_4px_14px_rgba(20,50,110,.15)] sm:px-5" aria-label={tr("Filtres", "Filters")}>
+      <form onSubmit={(e) => e.preventDefault()} className="flex flex-wrap items-end gap-3.5 rounded-2xl border-[3px] border-white bg-white p-4 shadow-[0_4px_14px_rgba(20,50,110,.15)] sm:px-5" aria-label={tr("Filtres", "Filters")} id="filtres-evenements">
         <label className="field">Type
           <select className="input" value={type} onChange={(e) => setType(e.target.value)}>
             <option value="">{t("common.all")}</option>
@@ -66,7 +76,7 @@ export default function EventsView({ events, collectedAt, limits, portraitSlugs 
       <p role="status" aria-live="polite" className="m-0 text-sm font-bold text-muted">{(isList ? shown : filtered.length)} / {events.length}</p>
 
       {!isList ? (
-        <EventsCalendar events={filtered} allEvents={events} portraits={portraits} monthParam={params.get("mois")} onMonth={(k) => setParams({ mois: k })} viewSwitch={viewSwitch} />
+        <EventsCalendar events={filtered} allEvents={events} portraits={portraits} monthParam={params.get("mois")} onMonth={(k) => setParams({ mois: k })} viewSwitch={viewSwitch} selectedId={selectedId} onSelect={setSelectedId} />
       ) : (<>
       <div className="flex flex-wrap items-center justify-end gap-3">{viewSwitch}</div>
       {shown === 0 ? <p className="py-10 text-center font-bold text-muted">{t("common.noResult")}</p> : (
@@ -106,6 +116,8 @@ export default function EventsView({ events, collectedAt, limits, portraitSlugs 
         </div>
       )}
       </>)}
+
+      <Roadmap forecast={forecast} portraits={portraits} selectedId={selectedId} onSelect={(i) => reveal(i, false)} onShow={(i) => reveal(i, true)} />
 
       {events.filter((e) => !e.indicative).length < 15 && (
         <p className="m-0 rounded-2xl border-[3px] border-dashed border-[#b9cdf0] bg-white/60 px-4 py-3 text-center text-sm font-bold text-muted">

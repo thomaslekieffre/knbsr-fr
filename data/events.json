@@ -144,28 +144,6 @@
     "note": "Mentionné dans un extrait de recherche du compte @KBSR_EU ; contenu non lu (X non lisible directement) ; à vérifier en jeu."
   },
   {
-    "id": "2026-xx-eu-annonce-ordre-de-sortie-suppose",
-    "name": "Ordre de sortie supposé des portails EU (théorie de fan, non officielle)",
-    "type": "annonce",
-    "start": null,
-    "end": null,
-    "players": [
-      "Taiga Kagami (ZONE)",
-      "Tetsuya Kuroko (Miracle)",
-      "Daiki Aomine (ZONE)",
-      "Atsushi Murasakibara (ZONE)",
-      "Shintaro Midorima (SP)",
-      "Seijuro Akashi (SP)",
-      "Ryota Kise (SP)"
-    ],
-    "region": "EU",
-    "status": "theory",
-    "sources": [
-      "https://kurokonobasket.streetrivals.workers.dev/fr/"
-    ],
-    "note": "Rythme supposé : 1 portail toutes les 2 semaines (n°1 à n°3), puis toutes les 3 semaines (n°4 à n°13) ; phase 2 LAST GAME ; collab Gintama en parallèle ; aucune date officielle ; théorie d'un membre de la communauté."
-  },
-  {
     "id": "2026-xx-eu-annonce-pre-download-eu",
     "name": "Pré-téléchargement EU ouvert (App Store et Google Play)",
     "type": "annonce",

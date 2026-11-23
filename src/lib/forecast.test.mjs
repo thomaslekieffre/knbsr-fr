@@ -62,5 +62,5 @@ test("calendrier : la plage s'étend jusqu'à août 2027 ; juillet 2027 montre n
   assert.equal(jul.length, 1);
   assert.equal(jul[0].span, 1);
   assert.equal(buildAgenda("2027-07", evs)[0].iso, "2027-07-08");
-  assert.equal(rangeLabel(evs[0], "fr"), "date indicative : vers le 26 novembre 2026, théorie");
+  assert.equal(rangeLabel(evs[0], "fr"), "date indicative : vers le 26 novembre 2026");
 });

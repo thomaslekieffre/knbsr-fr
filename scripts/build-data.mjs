@@ -146,6 +146,9 @@ fs.writeFileSync(path.join(dataDir, "players.generated.json"), JSON.stringify(ou
 // figure ici sont affichés. Tout le reste (JP, SEA, US, NA, GLOBAL, région absente ou inconnue) est ignoré à la fusion,
 // sans jamais modifier ni supprimer les fichiers source. Pour étendre plus tard : ajouter une région à cette liste.
 const INCLUDED_REGIONS = ["EU"];
+// Entrées masquées à l'affichage (sans toucher aux sources) : l'ancien « Ordre de sortie supposé » d'un site de fans,
+// remplacé par la prévision communautaire plus précise (data/roadmap-forecast.json).
+const HIDDEN_EVENT_IDS = new Set(["2026-xx-eu-annonce-ordre-de-sortie-suppose"]);
 const iso = (v) => (typeof v === "string" && /^\d{4}-\d{2}-\d{2}/.test(v) ? v.slice(0, 10) : null);
 const normEvent = (e) => {
   const srcs = [e.source, e.url, ...(Array.isArray(e.sources) ? e.sources : [])].filter((x) => typeof x === "string" && x.trim());
@@ -177,6 +180,7 @@ let skippedEvents = 0;
 const addEvent = (e) => {
   const n = normEvent(e);
   if (!n.name) return;
+  if (n.id && HIDDEN_EVENT_IDS.has(n.id)) return;
   if (!n.region || !INCLUDED_REGIONS.includes(n.region)) { skippedEvents++; return; }
   events.set(evKey(n), clean(n));
 };

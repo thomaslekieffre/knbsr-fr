@@ -173,7 +173,7 @@ export function rangeLabel(e: CalEvent, lang: "fr" | "en"): string {
   const full = (iso: string) => fmt(locale, { day: "numeric", month: "long", year: "numeric" }).format(at(iso));
   const s = e.start!;
   const z = dayIndex(e.end) === null ? null : e.end!;
-  if (e.indicative) return lang === "fr" ? `date indicative : vers le ${full(s)}, théorie` : `indicative date: around ${full(s)}, theory`;
+  if (e.indicative) return lang === "fr" ? `date indicative : vers le ${full(s)}` : `indicative date: around ${full(s)}`;
   if (z === null) return lang === "fr" ? `à partir du ${full(s)}` : `from ${full(s)}`;
   if (dayIndex(z)! <= dayIndex(s)!) return lang === "fr" ? `le ${full(s)}` : `on ${full(s)}`;
   const sameYear = s.slice(0, 4) === z.slice(0, 4);
@@ -189,18 +189,6 @@ export function rangeLabel(e: CalEvent, lang: "fr" | "en"): string {
 
 const norm = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
-/** L'annonce « Ordre de sortie supposé » des données (type annonce, nom contenant « ordre de sortie »), sinon undefined. */
-export function findRoadmap<E extends { type: string; name: string; players: string[] }>(events: E[]): E | undefined {
-  return events.find((e) => e.type === "annonce" && norm(e.name).includes("ordre de sortie") && e.players.length > 0);
-}
-
-/** Joueurs des portails de lancement confirmés : joueurs des événements gacha au statut confirmé. */
-export function launchPlayers<E extends { type: string; status: string; players: string[] }>(events: E[]): Set<string> {
-  const s = new Set<string>();
-  for (const e of events) if (e.type === "gacha" && e.status === "confirmed") for (const p of e.players) s.add(p);
-  return s;
-}
-
 /** Slug de portrait : le slug connu si présent, sinon « Nom (Variante) » → « variante-nom » s'il existe parmi les portraits. */
 export function portraitSlug(name: string, slug: string | null, available: ReadonlySet<string>): string | null {
   if (slug && available.has(slug)) return slug;
@@ -209,6 +197,15 @@ export function portraitSlug(name: string, slug: string | null, available: Reado
   const cand = m ? `${slugify(m[2])}-${slugify(m[1])}` : slugify(name);
   return available.has(cand) ? cand : null;
 }
+
+/** Pastilles de variante de la roadmap (texte `ink` sur fond `bg`, contraste AA). */
+export const VARIANT_COLORS: Record<string, { bg: string; ink: string }> = {
+  MIRACLE: { bg: "#0E7490", ink: "#FFFFFF" }, // cyan
+  ZONE: { bg: "#FACC15", ink: "#3B2300" }, // jaune
+  SP: { bg: "#BE185D", ink: "#FFFFFF" }, // rose
+  "LAST GAME": { bg: "#1F2937", ink: "#FFFFFF" }, // sombre
+  CLASSIQUE: { bg: "#5B6472", ink: "#FFFFFF" }, // gris
+};
 
 /* ---------- Couleurs (blanc sur barre pleine ≥ 4.5:1) ---------- */
 
