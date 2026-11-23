@@ -25,7 +25,7 @@ Même format que `aomine.sample.json` / `kagami.sample.json`. Champs reconnus :
 | `special` | boolean | cartes spéciales (ex. ZONE) |
 | `owned`, `rank`, `level`, `score`, `talent_pct`, `talent_progress_pct` | | **relevé du compte de test** => `testAccount` |
 
-Le roster (`roster_eu_*.json`) a la forme `{ "players": [ {name, position, owned, rank?, level?, talent_pct?, special?} ] }`.
+`level_max` (booléen) → `testAccount.levelMax`. Le roster (`roster_eu_*.json`) a la forme `{ "players": [ {name, position, owned, rank?, level?, talent_pct?, special?} ] }`.
 
 Sortie générée (`src/data/players.generated.json`) : tableau de `Player` (voir `src/lib/types.ts`), avec `statsBars`, `skillSlots`, `testAccount: {owned, rank, level, score, talentPct}`, `bonds[].memberSlugs`, `sources`.
 
@@ -43,26 +43,25 @@ Sortie générée (`src/data/players.generated.json`) : tableau de `Player` (voi
 
 `school` dans `data/seed/roster_eu.json` : repli uniquement pour les persos dont l'école est certaine (nom lu dans le jeu). Une fiche complète l'emporte toujours.
 
-## Roadmap (`data/roadmap.json`, `roadmap_jp.json`)
+## Événements (`extracted/events.json` sinon `extracted/roadmap_jp.json`, + `data/events.json`)
+
+Source : `extracted/events.json` s'il existe, sinon le champ `events` de `roadmap_jp.json` ; `data/events.json` (liste manuelle) l'emporte (clé `region|name|start`). Format d'une entrée (noms de champs tolérants : `name|title`, `start|date|start_date`, `source|url|sources[]`) :
 
 ```json
-[{ "name": "…", "type": "gacha|collab|anniversaire|event", "start": "YYYY-MM-DD", "end": "YYYY-MM-DD",
-   "players": ["Nom complet"], "region": "JP|GLOBAL|SEA|EU", "status": "confirmed|estimated", "source": "…" }]
+{ "id": "optionnel", "name": "…", "type": "gacha|collab|anniversaire|event|patch|player|…", "start": "YYYY-MM-DD", "end": "YYYY-MM-DD|null",
+  "players": ["Nom complet"], "region": "JP|EU|GLOBAL|SEA|US", "status": "confirmed|estimated", "source": "https://…", "note": "…" }
 ```
-`roadmap_jp.json` peut aussi être `{ "events": [...] }`. `confirmed` = annonce officielle ; `estimated` = estimation théorique (déduite du calendrier JP).
 
-## Tier list (`src/data/tierlist.json`)
+Sortie `src/data/events.generated.json` : `status` devient `confirmed` ou `theory` (tout ce qui n'est pas `confirmed`), `sources[]`, `playerSlugs[]`, `id` unique (page `/events/<id>`). `_meta.limits` / `collected_at` du fichier source vont dans `events.meta.generated.json` (affichés sous la chronologie). **Aucune date n'est estimée par le site.**
 
-`{ status: "draft"|"validated", updated: "YYYY-MM-DD"|null, tiers: ["S","A",…], entries: [{ slug, position, tier, reason_fr, reason_en }] }`. Les persos non listés apparaissent dans « Non classés ».
+## Tier list
 
-## Ressources (`src/data/resources.json`)
+Voir `docs/TIERLIST.md` (`data/tierlists/<patchId>.json`, un fichier par patch, généré dans `src/data/tierlists.generated.json`).
 
-`sources[]`: `{ id, label_fr, label_en, kind: per_day|per_week|per_month|per_event, amount: number|null, note }`. `amount: null` = à confirmer. `example_amounts` : valeurs fictives du bouton « exemple ».
+## Guides
 
-## Conseils (`src/data/tips.json`)
+Voir `docs/GUIDES.md` (`content/guides/<slug>.fr.md` + `.en.md`, généré dans `src/data/guides.generated.json`).
 
-`tips[]`: `{ id, side: offense|defense|team, title_fr, title_en, text_fr, text_en, source, players?: slug[], status? }`. `source` obligatoire.
+## Visuels
 
-## État local du navigateur
-
-`kuroba.account` (`{gameId, owned:[{slug, level?, rank?}]}`), `kuroba.resources`, `kuroba.lang`, `kuroba.theme`. Jamais envoyés à un serveur.
+`public/portraits/<slug>.jpg` (288x370) et, si disponible, `public/heroes/<slug>.jpg` (grand visuel de fiche, recadrage x 700-1560, y 40-930 d'une capture `01_details.png`). `build-data` pose `hasPortrait` / `hasHero` sur chaque fiche ; sans grand visuel, la fiche utilise le portrait agrandi sur fond de couleur d'école. Ce sont des captures du jeu, utilisées à titre de site de fans, retirées sur demande des ayants droit.
