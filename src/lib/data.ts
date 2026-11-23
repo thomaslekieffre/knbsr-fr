@@ -1,10 +1,13 @@
 import playersJson from "@/data/players.generated.json";
 import eventsJson from "@/data/events.generated.json";
-import type { GameEvent, Player } from "./types";
+import guidesJson from "@/data/guides.generated.json";
+import type { GameEvent, Guide, Player } from "./types";
 
 export const players = playersJson as unknown as Player[];
 export const events = eventsJson as unknown as GameEvent[];
 
+export const guides = guidesJson as unknown as Guide[];
+export const getGuide = (slug: string) => guides.find((g) => g.slug === slug);
 export const getPlayer = (slug: string) => players.find((p) => p.slug === slug);
 export const getEvent = (id: string) => events.find((e) => e.id === id);
 export const schools = () => [...new Set(players.map((p) => p.school).filter((s): s is string => !!s))].sort();

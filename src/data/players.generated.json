@@ -12,7 +12,9 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   },
   {
     "slug": "daiki-aomine",
@@ -47,7 +49,9 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   },
   {
     "slug": "junpei-hyuga",
@@ -66,7 +70,9 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   },
   {
     "slug": "kazunari-takao",
@@ -81,7 +87,9 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   },
   {
     "slug": "koji-kobori",
@@ -96,7 +104,9 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   },
   {
     "slug": "koki-furihata",
@@ -115,7 +125,9 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   },
   {
     "slug": "kosuke-wakamatsu",
@@ -130,7 +142,9 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   },
   {
     "slug": "liu-wei",
@@ -148,7 +162,9 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   },
   {
     "slug": "miracle-tetsuya-kuroko",
@@ -164,7 +180,9 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   },
   {
     "slug": "mitsuhiro-hayakawa",
@@ -305,7 +323,9 @@
           "unlocked": false
         }
       ]
-    }
+    },
+    "hasPortrait": true,
+    "hasHero": true
   },
   {
     "slug": "rinnosuke-mitobe",
@@ -324,7 +344,9 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   },
   {
     "slug": "ryo-sakurai",
@@ -339,7 +361,9 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   },
   {
     "slug": "ryota-kise",
@@ -354,7 +378,9 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   },
   {
     "slug": "satoshi-tsuchida",
@@ -373,7 +399,9 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   },
   {
     "slug": "seijuro-akashi",
@@ -388,7 +416,9 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   },
   {
     "slug": "shinji-koganei",
@@ -407,7 +437,9 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   },
   {
     "slug": "shintaro-midorima",
@@ -425,7 +457,9 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   },
   {
     "slug": "shoichi-imayoshi",
@@ -440,7 +474,9 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   },
   {
     "slug": "shun-izuki",
@@ -459,7 +495,9 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   },
   {
     "slug": "taiga-kagami",
@@ -616,7 +654,9 @@
       "Bond 'Coordinated Counter' : progression non affichee (Not Activated).",
       "Bonds : seuls les titres sont ecrits a l'ecran ; les noms des membres sont deduits des portraits et ne sont pas confirmes par du texte.",
       "Les captures des dossiers 00_mitsuhiro-hayakawa et 02_daiki-aomine sont des doublons pixel-identiques de celles de Taiga Kagami (le dossier 01 est la seule source valide)."
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": true
   },
   {
     "slug": "taisuke-otsubo",
@@ -631,7 +671,9 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   },
   {
     "slug": "tatsuya-himuro",
@@ -649,7 +691,9 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   },
   {
     "slug": "tetsuya-kuroko",
@@ -668,7 +712,9 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   },
   {
     "slug": "yoshitaka-moriyama",
@@ -686,7 +732,9 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   },
   {
     "slug": "yukio-kasamatsu",
@@ -704,7 +752,9 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   },
   {
     "slug": "zone-taiga-kagami",
@@ -720,6 +770,8 @@
     "sources": [
       "seed",
       "datamine"
-    ]
+    ],
+    "hasPortrait": true,
+    "hasHero": false
   }
 ]

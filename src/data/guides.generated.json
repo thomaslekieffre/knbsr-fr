@@ -1,0 +1,157 @@
+[
+  {
+    "slug": "bonds-membres-requis",
+    "en": {
+      "title": "Bonds depend on the members you have",
+      "summary": "A bond links several characters: check its members, they condition its activation.",
+      "source": "in-game capture, version 101.109.21 (Taiga Kagami bonds); EU roster capture of 2026-11-22",
+      "body": "**Bonds** appear at the bottom of a character's profile: a name, a progress and a state (active or not).\n\n## Example: Taiga Kagami\n\n- \"Fight Together\" (Kagami, Kuroko) is active, at 3/12 progress.\n- \"Coordinated Counter\" (Kagami, Kuroko, Kise) shows as not activated on the test account, where Ryota Kise is not owned.\n\nA bond involving a character missing from the account is therefore observed as not activated. Check a bond's members before building your team.\n\n## Capture limits\n\n- For Mitsuhiro Hayakawa (bonds \"Fast Recovery\", \"Blue Elite\"), only titles and progress are written on screen: members are portraits without text, so the profile shows \"Members not collected\".\n- Exact bond bonuses are not collected yet: the profile does not display them."
+    },
+    "fr": {
+      "title": "Les bonds dépendent des membres présents",
+      "summary": "Un bond lie plusieurs persos : vérifie ses membres, ils conditionnent son activation.",
+      "source": "relevé en jeu, version 101.109.21 (bonds de Taiga Kagami) ; relevé du roster EU du 2026-11-22",
+      "body": "Les **bonds** apparaissent en bas de la fiche d'un perso : un nom, une progression et un état (activé ou non).\n\n## Exemple : Taiga Kagami\n\n- « Fight Together » (Kagami, Kuroko) est activé, avec une progression de 3/12.\n- « Coordinated Counter » (Kagami, Kuroko, Kise) apparaît comme non activé sur le compte de test, où Ryota Kise n'est pas possédé.\n\nUn bond impliquant un perso absent du compte est donc observé comme non activé. Vérifie les membres d'un bond avant de composer ton équipe.\n\n## Limites du relevé\n\n- Chez Mitsuhiro Hayakawa (bonds « Fast Recovery », « Blue Elite »), seuls les titres et la progression sont écrits à l'écran : les membres sont des portraits sans texte, la fiche affiche « Membres non relevés ».\n- Les bonus exacts des bonds ne sont pas relevés pour l'instant : la fiche ne les affiche pas."
+    },
+    "category": "systemes",
+    "status": "draft",
+    "updated": "2026-11-23",
+    "players": [
+      "taiga-kagami",
+      "tetsuya-kuroko",
+      "ryota-kise",
+      "mitsuhiro-hayakawa"
+    ]
+  },
+  {
+    "slug": "competences-et-textes-de-talent",
+    "en": {
+      "title": "Skills and talent texts",
+      "summary": "Five slots, one ultimate skill, and talents that refine each skill: how to read this section.",
+      "source": "in-game capture, version 101.109.21 (Taiga Kagami and Mitsuhiro Hayakawa skills)",
+      "body": "Skills are the core of the profile. Each one shows a name, a description that reminds you **how to trigger it**, and a talent text.\n\n## Slots\n\nBoth captured characters have 5 slots. The fifth is the ultimate skill: Air Walk for Kagami (a run-up from the free-throw line, gliding through the air to finish with a dunk). The ultimate's icon is gold on the profile. Some skills are passive: for Hayakawa, \"Hot-Blooded\" triggers on its own.\n\n## The description: the input to use\n\nThe end of the description gives the input: \"tap\" or \"hold\", and the context (moving, during a drive, when the opponent shoots, in the \"Skill zone\"). Example: \"When opponent shoots, tap \"Aerial Block\"\".\n\n## Talent texts\n\nUnder each skill, the talent text lists several improvements, each introduced by a bracketed title: \"「Giant Stride」\", \"「Winning Will」\", etc. The site splits them so they can be read one by one. The talent percentage (100% for Kagami and Hayakawa) comes from the test account.\n\n## Takeaways\n\n- Read the input in the description first, then the talents.\n- Texts are the game's own (in English): bracketed titles are the official names."
+    },
+    "fr": {
+      "title": "Compétences et textes de talent",
+      "summary": "Cinq emplacements, une compétence ultime, et des talents qui précisent chaque compétence : comment lire cette section.",
+      "source": "relevé en jeu, version 101.109.21 (compétences de Taiga Kagami et de Mitsuhiro Hayakawa)",
+      "body": "Les compétences sont le cœur de la fiche. Chacune affiche un nom, une description qui rappelle **comment la déclencher**, et un texte de talent.\n\n## Les emplacements\n\nLes deux persos relevés ont 5 emplacements. Le cinquième est la compétence ultime : Air Walk chez Kagami (un élan depuis la ligne des lancers francs, dans les airs, pour finir par un dunk). L'icône de l'ultime est dorée sur la fiche. Certaines compétences sont passives : chez Hayakawa, « Hot-Blooded » se déclenche seule.\n\n## La description : l'entrée à utiliser\n\nLa fin de la description indique la commande : « tap » (toucher) ou « hold » (maintenir), et le contexte (en mouvement, pendant un drive, quand l'adversaire tire, dans la « Skill zone »). Exemple : « When opponent shoots, tap \"Aerial Block\" ».\n\n## Les textes de talent\n\nSous chaque compétence, le texte de talent liste plusieurs améliorations, chacune introduite par un titre entre crochets : « 「Giant Stride」 », « 「Winning Will」 », etc. Le site les découpe pour qu'elles soient lisibles une par une. Le pourcentage de talent (100 % pour Kagami et Hayakawa) vient du compte de test.\n\n## À retenir\n\n- Lis d'abord la commande dans la description, ensuite les talents.\n- Les textes sont ceux du jeu (en anglais) : les titres entre crochets sont les noms officiels."
+    },
+    "category": "systemes",
+    "status": "draft",
+    "updated": "2026-11-23",
+    "players": [
+      "taiga-kagami",
+      "mitsuhiro-hayakawa"
+    ]
+  },
+  {
+    "slug": "eveil-kagami-jump-rebound",
+    "en": {
+      "title": "Kagami on defense: block and rebound",
+      "summary": "Aerial Block, Jump Rebound and Talent Limits: what Kagami's texts say about his block and rebound range.",
+      "source": "in-game capture, version 101.109.21 (Taiga Kagami skills and awakening)",
+      "body": "Taiga Kagami carries the \"Block\" tag. Here are the elements of his profile that concern defense, copied from the game.\n\n## Aerial Block\n\nDescription: Kagami \"skyrockets when opponents shoot\" and swats shots with ease. Input: when the opponent shoots, tap \"Aerial Block\". Its talent texts include \"Physical Beast\" (guarding the paint against layups and dunks), \"I Got This\" (contesting rebounds over a larger area) and \"High Morale\" (extra energy after ambush blocks).\n\n## Awakening: Jump Rebound (node I, REB+5)\n\nEach \"Natural Vertical\" improvement also increases rebound range by +0.2, improving up to 5 times.\n\n## Awakening: Talent Limits (node V, BLK+5)\n\nThe \"Natural Vertical\" usage cap can increase to 8 times, continuously improving block range and rebound range. In the capture, this node was still locked.\n\n## Takeaways\n\nBoth nodes build on \"Natural Vertical\": it is the common thread of Kagami's defense. Values are those of the game text in version 101.109.21."
+    },
+    "fr": {
+      "title": "Kagami en défense : contre et rebond",
+      "summary": "Aerial Block, Jump Rebound et Talent Limits : ce que les textes de Kagami disent de sa portée de contre et de rebond.",
+      "source": "relevé en jeu, version 101.109.21 (compétences et éveil de Taiga Kagami)",
+      "body": "Taiga Kagami porte le tag « Block ». Voici les éléments de sa fiche qui concernent la défense, recopiés depuis le jeu.\n\n## Aerial Block\n\nDescription : Kagami « s'élève quand l'adversaire tire » et contre les tirs avec facilité. Commande : quand l'adversaire tire, toucher « Aerial Block ». Ses textes de talent mentionnent notamment « Physical Beast » (garde de la raquette face aux layups et dunks), « I Got This » (contest des rebonds sur une zone plus large) et « High Morale » (énergie supplémentaire après un contre en embuscade).\n\n## Éveil : Jump Rebound (nœud I, REB+5)\n\nChaque amélioration de « Natural Vertical » augmente aussi la portée de rebond de +0,2, jusqu'à 5 améliorations.\n\n## Éveil : Talent Limits (nœud V, BLK+5)\n\nLe plafond d'utilisation de « Natural Vertical » peut monter à 8 fois, et améliore en continu la portée de contre et de rebond. Dans le relevé, ce nœud était encore verrouillé.\n\n## À retenir\n\nLes deux nœuds s'appuient sur « Natural Vertical » : c'est le fil conducteur de la défense de Kagami. Les valeurs sont celles du texte du jeu en version 101.109.21."
+    },
+    "category": "defense",
+    "status": "draft",
+    "updated": "2026-11-23",
+    "players": [
+      "taiga-kagami"
+    ]
+  },
+  {
+    "slug": "eveil-lire-les-noeuds",
+    "en": {
+      "title": "Reading awakening nodes",
+      "summary": "Six nodes (I to VI), one numeric effect each, unlocked in order: how to read a character's awakening.",
+      "source": "in-game capture, version 101.109.21 (Taiga Kagami and Mitsuhiro Hayakawa awakening); awakening release on JP: roadmap (Ver2.0.0, 2024-01-18)",
+      "body": "Awakening is a progression system specific to each character: six nodes numbered I to VI, unlocked one by one. On JP the system was added with version 2.0.0 (January 18, 2024, see the Events page).\n\n## Level and stars\n\nThe profile shows an awakening level and a number of stars out of 6. In the capture, Taiga Kagami has 3 stars out of 6 (3 nodes unlocked) and Mitsuhiro Hayakawa 2 stars out of 6.\n\n## One numeric effect per node\n\nEach node has a name, a short effect and a description. Kagami: REB+5, Dunk+5, Pass+5, Vertical+5, BLK+5 and Mid-Range Shot+5. Hayakawa: REB+5, Run+5, Contest+5, BLK+5, Vertical+5 and Dunk+5. The exact figure of each effect is only visible by opening the node description.\n\n## An order to follow\n\nLater nodes stay locked until the previous one is unlocked: on Hayakawa's profile, nodes IV to VI display \"Please unlock the previous awakening skill first\". Node III offered an awakening button with a cost of 0/1.\n\n## Descriptions are sometimes cut\n\nThe game truncates some descriptions (Hayakawa's nodes II, IV, V and VI, for example). The site's profile copies the text as displayed and flags this limit in the collection notes."
+    },
+    "fr": {
+      "title": "Lire les nœuds d'éveil",
+      "summary": "Six nœuds (I à VI), un effet chiffré, un déblocage dans l'ordre : comment lire l'éveil d'un perso.",
+      "source": "relevé en jeu, version 101.109.21 (éveil de Taiga Kagami et de Mitsuhiro Hayakawa) ; arrivée de l'éveil côté JP : roadmap (Ver2.0.0, 2024-01-18)",
+      "body": "L'éveil est un système de progression propre à chaque perso : six nœuds numérotés I à VI, qui se débloquent un par un. Côté JP, le système a été ajouté avec la version 2.0.0 (18 janvier 2024, voir la page Événements).\n\n## Niveau et étoiles\n\nLa fiche indique un niveau d'éveil et un nombre d'étoiles sur 6. Dans le relevé, Taiga Kagami a 3 étoiles sur 6 (3 nœuds débloqués) et Mitsuhiro Hayakawa 2 étoiles sur 6.\n\n## Un effet chiffré par nœud\n\nChaque nœud porte un nom, un effet court et une description. Chez Kagami : REB+5, Dunk+5, Pass+5, Vertical+5, BLK+5 et Mid-Range Shot+5. Chez Hayakawa : REB+5, Run+5, Contest+5, BLK+5, Vertical+5 et Dunk+5. Le chiffre exact de chaque effet n'est visible qu'en ouvrant la description du nœud.\n\n## Un ordre à respecter\n\nLes nœuds suivants restent verrouillés tant que le précédent n'est pas débloqué : sur la fiche de Hayakawa, les nœuds IV à VI affichent « Please unlock the previous awakening skill first ». Le nœud III proposait un bouton d'éveil avec un coût de 0/1.\n\n## Les descriptions sont parfois coupées\n\nLe jeu tronque certaines descriptions (nœuds II, IV, V et VI de Hayakawa, par exemple). La fiche du site recopie le texte tel qu'affiché et signale cette limite dans les notes de relevé."
+    },
+    "category": "progression",
+    "status": "draft",
+    "updated": "2026-11-23",
+    "players": [
+      "taiga-kagami",
+      "mitsuhiro-hayakawa"
+    ]
+  },
+  {
+    "slug": "hayakawa-hot-blooded",
+    "en": {
+      "title": "Hayakawa: the Hot-Blooded system",
+      "summary": "A passive skill that levels up with highlight plays, and the awakening nodes tied to it.",
+      "source": "in-game capture, version 101.109.21 (Mitsuhiro Hayakawa skills and awakening)",
+      "body": "\"Hot-Blooded\" is Mitsuhiro Hayakawa's 4th-slot skill. It is passive: it triggers on its own.\n\n## The principle\n\nEvery 3 highlight plays (scores, rebounds, blocks, assists, steals), Hayakawa's passion rises during transitions. The passion level enhances all attributes, up to 5 levels (game description).\n\n## The awakening nodes tied to it\n\n- **Burning Rebound** (I, REB+5): a successful rebound counts as 2 highlight plays for the level calculation.\n- **Explosive Burst** (II, Run+5): when the level reaches 2, \"Blazing Burst\" evolves into \"Explosive Burst\".\n- **Possession Control** (III, Contest+5): the level improves ball pickup range during \"Blazing Burst\" (+0.2 per level).\n- **Sixth-Tier Divinity** (V, Vertical+5): the level 6 requirement is 1 highlight lower (description truncated by the game).\n\n## Limit\n\nSeveral descriptions are cut by the game screen: the rest is unreadable in the capture."
+    },
+    "fr": {
+      "title": "Hayakawa : le système Hot-Blooded",
+      "summary": "Une compétence passive qui monte en niveau avec les « highlight plays », et les nœuds d'éveil qui s'y rattachent.",
+      "source": "relevé en jeu, version 101.109.21 (compétences et éveil de Mitsuhiro Hayakawa)",
+      "body": "« Hot-Blooded » est la compétence du 4e emplacement de Mitsuhiro Hayakawa. Elle est passive : elle se déclenche toute seule.\n\n## Le principe\n\nTous les 3 « highlight plays » (scores, rebonds, contres, passes décisives, interceptions), la passion de Hayakawa monte pendant les transitions. Le niveau de passion améliore tous ses attributs, jusqu'à 5 niveaux (description du jeu).\n\n## Les nœuds d'éveil qui s'y rattachent\n\n- **Burning Rebound** (I, REB+5) : un rebond réussi compte comme 2 highlight plays pour le calcul du niveau.\n- **Explosive Burst** (II, Run+5) : quand le niveau atteint 2, « Blazing Burst » évolue en « Explosive Burst ».\n- **Possession Control** (III, Contest+5) : le niveau améliore la portée de ramassage du ballon pendant « Blazing Burst » (+0,2 par niveau).\n- **Sixth-Tier Divinity** (V, Vertical+5) : le niveau 6 demande 1 highlight de moins (description tronquée par le jeu).\n\n## Limite\n\nPlusieurs descriptions sont coupées par l'écran du jeu : la suite est illisible dans le relevé."
+    },
+    "category": "attaque",
+    "status": "draft",
+    "updated": "2026-11-23",
+    "players": [
+      "mitsuhiro-hayakawa"
+    ]
+  },
+  {
+    "slug": "lire-une-fiche-perso",
+    "en": {
+      "title": "Reading a character profile",
+      "summary": "Position, tags, stat bars, rank and score: what each block of the profile tells you, and what it does not.",
+      "source": "in-game capture, version 101.109.21 (Taiga Kagami and Mitsuhiro Hayakawa profiles)",
+      "body": "Each profile on this site mirrors the blocks of the game's \"Details\" screen. Here is how to read them.\n\n## Identity: school, position, tags\n\nThe profile shows the school, the position (PG, SG, SF, PF or C), the voice actor (CV) and **tags**. Taiga Kagami is a PF with the \"Block\" and \"Offense\" tags; Mitsuhiro Hayakawa is a PF with \"Rebound\" and \"Vertical\". Tags sum up the character's orientation; they do not replace reading the skills.\n\n## Stat bars\n\nFive bars rated out of 5: Physical, Special ability, Spirit, Stamina, Technique. Captured for Kagami: 5, 5, 5, 4 and 3; for Hayakawa: 4, 3, 5, 5 and 4. These are the game's bars, not detailed numbers: the game shows no finer precision.\n\n## Rank, level, score, talent %\n\nThese four values come from the **test account** used for the capture: an S rank, level 50 (max level reached) or talent at 100% describe that account, not the character in general. Two players will not have the same values for the same character. On this site, the \"rank\" and \"owned\" filters rely on that capture.\n\n## The following sections\n\n- **Skills**: up to 5 slots, with description and talent texts.\n- **Awakening**: six nodes numbered I to VI.\n- **Bonds**: links with other characters.\n\nMissing data is shown as \"coming soon\": it has not been collected yet."
+    },
+    "fr": {
+      "title": "Lire une fiche perso",
+      "summary": "Poste, tags, barres de stats, rang et score : ce que chaque bloc de la fiche indique, et ce qu'il ne dit pas.",
+      "source": "relevé en jeu, version 101.109.21 (fiches Taiga Kagami et Mitsuhiro Hayakawa)",
+      "body": "Chaque fiche du site reprend les blocs de l'écran « Détails » du jeu. Voici comment les lire.\n\n## Identité : école, poste, tags\n\nLa fiche affiche l'école, le poste (PG, SG, SF, PF ou C), le doubleur (CV) et des **tags**. Taiga Kagami est PF avec les tags « Block » et « Offense » ; Mitsuhiro Hayakawa est PF avec « Rebound » et « Vertical ». Les tags résument l'orientation du perso, ils ne remplacent pas la lecture de ses compétences.\n\n## Les barres de stats\n\nCinq barres notées sur 5 : Physique, Capacité spéciale, Mental, Endurance, Technique. Exemple relevé pour Kagami : 5, 5, 5, 4 et 3 ; pour Hayakawa : 4, 3, 5, 5 et 4. Ce sont les barres du jeu, pas des valeurs chiffrées détaillées : le jeu n'affiche pas plus de précision.\n\n## Rang, niveau, score, talent %\n\nCes quatre valeurs viennent du **compte de test** utilisé pour le relevé : un rang S, un niveau 50 (niveau max atteint) ou un talent à 100 % décrivent ce compte, pas le perso en général. Deux joueurs n'ont donc pas les mêmes valeurs pour le même perso. Sur le site, les filtres « rang » et « possédé » portent sur ce relevé.\n\n## Les sections suivantes\n\n- **Compétences** : jusqu'à 5 emplacements, avec description et textes de talent.\n- **Éveil** : six nœuds numérotés I à VI.\n- **Bonds** : liens avec d'autres persos.\n\nUne donnée absente est affichée « à venir » : elle n'a pas encore été relevée."
+    },
+    "category": "bases",
+    "status": "draft",
+    "updated": "2026-11-23",
+    "players": [
+      "taiga-kagami",
+      "mitsuhiro-hayakawa"
+    ]
+  },
+  {
+    "slug": "tags-offense-block",
+    "en": {
+      "title": "Offense and Block tags",
+      "summary": "What a profile's tags say about a character's orientation, with Aomine and Kagami as examples.",
+      "source": "in-game capture, version 101.109.21 (Taiga Kagami and Mitsuhiro Hayakawa profiles); sample profile Daiki Aomine",
+      "body": "Each profile shows one or more **tags**. They act as a quick marker before you read the skills.\n\n## Offense and Block\n\nDaiki Aomine and Taiga Kagami both display the \"Offense\" and \"Block\" tags (both PF): the offensive orientation and the blocking role are flagged right on the profile. For Kagami the skills confirm it: three dunk/shot skills (\"Stride Catch & Dunk\", \"Spin Stop & Dunk\", \"Stop & Fadeaway\"), a block (\"Aerial Block\") and the ultimate \"Air Walk\".\n\n## Other tags captured\n\nMitsuhiro Hayakawa (PF) displays \"Rebound\" and \"Vertical\": his \"Signature Board\" skill triggers on rebounds.\n\n## Limit\n\nThe game gives no official definition of tags in the captured screens: this guide describes what is observed on profiles, not a game rule."
+    },
+    "fr": {
+      "title": "Tags Offense et Block",
+      "summary": "Ce que les tags de la fiche indiquent sur l'orientation d'un perso, avec les exemples d'Aomine et de Kagami.",
+      "source": "relevé en jeu, version 101.109.21 (fiches Taiga Kagami et Mitsuhiro Hayakawa) ; fiche exemple Daiki Aomine",
+      "body": "Chaque fiche affiche un ou plusieurs **tags**. Ils servent de repère rapide avant de lire les compétences.\n\n## Offense et Block\n\nDaiki Aomine et Taiga Kagami affichent tous deux les tags « Offense » et « Block » (tous deux au poste PF) : l'orientation offensive et le rôle de contre sont signalés dès la fiche. Chez Kagami, les compétences le confirment : trois dunks/tirs (« Stride Catch & Dunk », « Spin Stop & Dunk », « Stop & Fadeaway »), un contre (« Aerial Block ») et l'ultime « Air Walk ».\n\n## Autres tags relevés\n\nMitsuhiro Hayakawa (PF) affiche « Rebound » et « Vertical » : sa compétence « Signature Board » se déclenche au rebond.\n\n## Limite\n\nLe jeu ne donne pas de définition officielle des tags dans les captures relevées : ce guide décrit ce qui est observé sur les fiches, pas une règle de jeu."
+    },
+    "category": "attaque",
+    "status": "draft",
+    "updated": "2026-11-23",
+    "players": [
+      "taiga-kagami",
+      "mitsuhiro-hayakawa",
+      "daiki-aomine"
+    ]
+  }
+]

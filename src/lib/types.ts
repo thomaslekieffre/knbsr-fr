@@ -33,6 +33,8 @@ export type Player = {
   tags: string[];
   cv?: string;
   title?: string;
+  hasPortrait?: boolean; // public/portraits/<slug>.jpg présent
+  hasHero?: boolean; // public/heroes/<slug>.jpg présent
   image?: string; // optionnel : URL/chemin d'un portrait que TU as le droit d'utiliser
   statsBars?: Record<string, number>;
   statsBarsMax?: number;
@@ -66,11 +68,21 @@ export type GameEvent = {
 
 export const TIERS = ["S", "A", "B", "C", "D"] as const;
 export type Tier = (typeof TIERS)[number];
-export type TierPlacement = { slug: string; reason?: string; source?: string };
-/** data/tierlists/<patchId>.json */
+export type TierKey = Tier | "unranked";
+export type TierPos = Position | "?";
+export const TIER_POS: TierPos[] = ["PG", "SG", "SF", "PF", "C", "?"];
+/** Texte simple (langue de rédaction) ou bilingue. */
+export type Loc = string | { fr?: string; en?: string };
+export type TierPlacement = { slug: string; reason?: Loc; source?: string };
+/** data/tierlists/<patchId>.json (copié tel quel dans src/data/tierlists.generated.json) */
 export type TierPatch = {
   patch: { id: string; name: string; date: string; region: string };
   draft?: boolean;
-  positions: Record<Position, Partial<Record<Tier | "unranked", TierPlacement[]>>>;
-  notes?: string;
+  positions: Partial<Record<TierPos, Partial<Record<TierKey, TierPlacement[]>>>>;
+  notes?: Loc;
 };
+
+export type GuideCategory = "bases" | "attaque" | "defense" | "progression" | "systemes";
+export const GUIDE_CATEGORIES: GuideCategory[] = ["bases", "attaque", "defense", "progression", "systemes"];
+export type GuideText = { title: string; summary: string; source: string; body: string };
+export type Guide = { slug: string; category: GuideCategory; status: "draft" | "validated"; updated: string; players: string[]; fr: GuideText; en: GuideText };

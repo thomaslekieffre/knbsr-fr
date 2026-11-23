@@ -1,0 +1,84 @@
+"use client";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useEffect, useRef, useState } from "react";
+import { useT, type Dict } from "@/i18n";
+
+export const NAV: { href: string; key: keyof Dict }[] = [
+  { href: "/players", key: "nav.players" },
+  { href: "/tier-list", key: "nav.tier" },
+  { href: "/events", key: "nav.events" },
+  { href: "/guides", key: "nav.guides" },
+  { href: "/sources", key: "nav.sources" },
+];
+
+function Logo() {
+  return (
+    <>
+      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border-[3px] border-white" style={{ background: "radial-gradient(circle at 35% 30%,#FFB45A,#FF6A00)" }} aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 30 30"><path d="M15 2v26M2 15h26M5.5 5.5c6 5 13 5 19 0M5.5 24.5c6-5 13-5 19 0" stroke="#7A2E00" strokeWidth="2" fill="none" /></svg>
+      </span>
+      <span className="text-xl font-black italic leading-none text-white">KUROBA<br /><span className="text-sky" style={{ color: "var(--sky)" }}>BUILDER</span></span>
+    </>
+  );
+}
+
+/** Menu latéral (bureau) qui devient barre supérieure + menu déroulant (mobile). */
+export default function Sidebar() {
+  const t = useT();
+  const path = usePathname();
+  const [open, setOpen] = useState(false);
+  const btn = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") { setOpen(false); btn.current?.focus(); }
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [open]);
+
+  const links = NAV.map((n) => {
+    const active = path === n.href || path.startsWith(n.href + "/");
+    return (
+      <li key={n.href}>
+        <Link
+          href={n.href}
+          onClick={() => setOpen(false)}
+          aria-current={active ? "page" : undefined}
+          className={`flex min-h-12 items-center rounded-xl px-4 text-base font-extrabold ${active ? "text-white" : "text-navy-text hover:bg-[#1e3563]"}`}
+          style={active ? { background: "linear-gradient(#2f86f5,#1558c9)" } : { color: active ? undefined : "var(--navy-text)" }}
+        >
+          {t(n.key)}
+        </Link>
+      </li>
+    );
+  });
+
+  return (
+    <aside className="dark-surface z-40 shrink-0 text-white lg:sticky lg:top-0 lg:flex lg:h-screen lg:w-[232px] lg:flex-col" style={{ background: "linear-gradient(#12203C,#0C1730)" }}>
+      <div className="flex items-center justify-between gap-3 px-4 py-3 lg:block lg:px-6 lg:pb-5 lg:pt-6">
+        <Link href="/" className="flex items-center gap-2.5" aria-label={`${t("site.name")} – ${t("nav.home")}`}>
+          <Logo />
+        </Link>
+        <button
+          ref={btn}
+          type="button"
+          className="btn2 !min-h-11 !px-4 !py-1.5 lg:hidden"
+          aria-expanded={open}
+          aria-controls="main-nav"
+          onClick={() => setOpen((o) => !o)}
+        >
+          {open ? t("nav.close") : t("nav.menu")}
+        </button>
+      </div>
+      <nav id="main-nav" aria-label={t("nav.main")} className={`${open ? "block" : "hidden"} px-3.5 pb-4 lg:block lg:flex-1`}>
+        <ul className="m-0 flex list-none flex-col gap-1.5 p-0">{links}</ul>
+      </nav>
+      <div className="hidden px-6 py-5 text-xs leading-normal lg:block" style={{ color: "#9db0d6" }}>
+        {t("site.fan")}<br />{t("site.version")}
+      </div>
+    </aside>
+  );
+}

@@ -5,13 +5,12 @@ export default function LangToggle() {
   const { lang, setLang } = useLang();
   const t = useT();
   return (
-    <button
-      type="button"
-      onClick={() => setLang(lang === "fr" ? "en" : "fr")}
-      aria-label={t("lang.toggle")}
-      className="h-10 min-w-10 rounded-lg border border-border bg-surface px-2 text-sm font-semibold uppercase hover:bg-surface-2"
-    >
-      {lang === "fr" ? "EN" : "FR"}
-    </button>
+    <div role="group" aria-label={t("lang.toggle")} className="flex gap-2.5">
+      {(["fr", "en"] as const).map((l) => (
+        <button key={l} type="button" className="btn2 !px-5 !py-2" aria-pressed={lang === l} onClick={() => setLang(l)} lang={l}>
+          {l.toUpperCase()}
+        </button>
+      ))}
+    </div>
   );
 }
