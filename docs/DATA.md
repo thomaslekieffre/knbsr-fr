@@ -58,7 +58,7 @@ Sortie `src/data/events.generated.json` : `status` devient `confirmed` ou `theor
 
 ### Calendrier
 
-- Seuls les événements avec un `start` valide (`YYYY-MM-DD`) sont placés ; `start` null = « Sans date précise ». `end` null = barre ouverte jusqu'à la fin de la grille (jamais une fin inventée).
+- Seuls les événements avec un `start` valide (`YYYY-MM-DD`) sont placés ; `start` null = « Sans date précise ». `end` null = l'événement n'occupe qu'un seul jour, son jour de début (jamais une fin inventée, jamais une barre étirée).
 - Plage de mois navigable calculée à partir des données : premier mois = mois du plus ancien `start` ; dernier mois = mois de la plus tardive des dates (`start` ou `end`) + 1 mois. Ajouter un événement étend la plage sans modifier le code.
 - Couleurs par `type` : `gacha`, `event`, `annonce`, autres (un seul jeu de couleurs) ; `status: confirmed` = barre pleine, `theory` = pointillés.
 - Roadmap : événement `type: "annonce"` dont le nom contient « ordre de sortie » ; `players` dans l'ordre. Tag « Lancement EU » pour les joueurs listés dans un événement `gacha` confirmé, « Supposé » sinon. Portrait : `playerSlugs[i]`, sinon « Nom (Variante) » → `variante-nom` si le fichier existe dans `public/portraits`.

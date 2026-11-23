@@ -75,15 +75,15 @@ export type CalWeek<E extends CalEvent> = { days: CalDay[]; bars: CalBar<E>[]; l
 
 type Placed<E extends CalEvent> = { event: E; a: number; z: number; open: boolean };
 
-/** Événements datés (début valide), triés : début, puis durée décroissante, puis id. Fin absente = ouvert. */
-export function placeEvents<E extends CalEvent>(events: E[], gridEnd: number): Placed<E>[] {
+/** Événements datés (début valide), triés : début, puis durée décroissante, puis id. Fin absente = un seul jour (le jour de début), jamais une barre étirée. */
+export function placeEvents<E extends CalEvent>(events: E[]): Placed<E>[] {
   const out: Placed<E>[] = [];
   for (const event of events) {
     const a = dayIndex(event.start);
     if (a === null) continue;
     const e = dayIndex(event.end);
     const open = e === null;
-    out.push({ event, a, z: open ? gridEnd : Math.max(e, a), open });
+    out.push({ event, a, z: open ? a : Math.max(e, a), open });
   }
   return out.sort((p, q) => p.a - q.a || q.z - q.a - (p.z - p.a) || p.event.id.localeCompare(q.event.id));
 }
@@ -94,7 +94,7 @@ export function buildMonth<E extends CalEvent>(key: string, events: E[]): CalWee
   const mEnd = monthEndIndex(key);
   const gridStart = mStart - weekdayOf(mStart);
   const gridEnd = mEnd + (6 - weekdayOf(mEnd));
-  const placed = placeEvents(events, gridEnd);
+  const placed = placeEvents(events);
   const weeks: CalWeek<E>[] = [];
   for (let lo = gridStart; lo <= gridEnd; lo += 7) {
     const hi = lo + 6;
@@ -107,7 +107,7 @@ export function buildMonth<E extends CalEvent>(key: string, events: E[]): CalWee
       let lane = 0;
       while (lanes[lane] !== undefined && lanes[lane] >= c0) lane++;
       lanes[lane] = c1;
-      bars.push({ event: p.event, col: c0, span: c1 - c0 + 1, lane, before: p.a < lo, after: p.z > hi || p.open });
+      bars.push({ event: p.event, col: c0, span: c1 - c0 + 1, lane, before: p.a < lo, after: p.z > hi });
     }
     const days: CalDay[] = [];
     for (let i = 0; i < 7; i++) {
@@ -128,7 +128,7 @@ export function buildAgenda<E extends CalEvent>(key: string, events: E[]): { iso
   const mStart = monthStartIndex(key);
   const mEnd = monthEndIndex(key);
   const byDay = new Map<number, AgendaItem<E>[]>();
-  for (const p of placeEvents(events, Number.MAX_SAFE_INTEGER)) {
+  for (const p of placeEvents(events)) {
     if (p.a > mEnd || p.z < mStart) continue;
     const day = Math.max(p.a, mStart);
     byDay.set(day, [...(byDay.get(day) ?? []), { event: p.event, continued: p.a < mStart }]);

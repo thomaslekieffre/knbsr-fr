@@ -24,11 +24,11 @@ test("événement d'un jour : une barre, une colonne, pas de flèche", () => {
   assert.deepEqual([b[0].col, b[0].span, b[0].lane, b[0].before, b[0].after], [3, 1, 0, false, false]);
 });
 
-test("fin absente = barre ouverte jusqu'à la fin de la grille", () => {
+test("fin absente = une seule case (le jour de début), pas de flèche", () => {
   const w = buildMonth("2026-11", [ev("a", "2026-11-12", null)]);
-  assert.equal(w[1].bars.length, 0);
-  assert.deepEqual([w[2].bars[0].col, w[2].bars[0].span, w[2].bars[0].after, w[2].bars[0].before], [3, 4, true, false]);
-  for (const i of [3, 4, 5]) assert.deepEqual([w[i].bars[0].col, w[i].bars[0].span, w[i].bars[0].before, w[i].bars[0].after], [0, 7, true, true]);
+  assert.deepEqual(w.map((x) => x.bars.length), [0, 0, 1, 0, 0, 0]);
+  const b = w[2].bars[0];
+  assert.deepEqual([b.col, b.span, b.lane, b.before, b.after], [3, 1, 0, false, false]);
 });
 
 test("découpe par semaine d'un événement du 12 au 25 nov.", () => {
@@ -63,7 +63,7 @@ test("chevauchement de 5 événements : 5 couloirs distincts, jamais de collisio
 
 test("événements sans date de début ignorés par la grille ; split daté / sans date", () => {
   const list = [ev("a", null, null), ev("b", null, "2026-11-20"), ev("c", "2026-11-12", null), ev("d", "pas-une-date", null)];
-  assert.equal(buildMonth("2026-11", list).flatMap((w) => w.bars).length, 4); // c : 4 semaines
+  assert.equal(buildMonth("2026-11", list).flatMap((w) => w.bars).length, 1); // c : un seul jour (pas de fin)
   const s = splitDated(list);
   assert.deepEqual(s.dated.map((e) => e.id), ["c"]);
   assert.deepEqual(s.undated.map((e) => e.id), ["a", "b", "d"]);
@@ -102,14 +102,12 @@ test("dates invalides refusées, UTC stable", () => {
   assert.equal(dayIndex("2026-11-12")! - dayIndex("2026-11-11")!, 1);
 });
 
-test("vue agenda : jours avec événements, continués et ouverts", () => {
+test("vue agenda : un événement sans fin n'apparaît que son jour de début", () => {
   const list = [ev("a", "2026-11-12", "2026-11-25"), ev("b", "2026-11-12", null), ev("c", "2026-11-05", "2026-11-05")];
   const a = buildAgenda("2026-11", list);
   assert.deepEqual(a.map((d) => d.iso), ["2026-11-05", "2026-11-12"]);
-  assert.deepEqual(a[1].items.map((i) => i.event.id), ["b", "a"]); // l'ouvert (le plus long) d'abord
-  const dec = buildAgenda("2026-12", list);
-  assert.deepEqual(dec.map((d) => d.iso), ["2026-12-01"]); // seul l'ouvert continue
-  assert.deepEqual(dec[0].items.map((i) => [i.event.id, i.continued]), [["b", true]]);
+  assert.deepEqual(a[1].items.map((i) => i.event.id), ["a", "b"]); // le plus long d'abord
+  assert.deepEqual(buildAgenda("2026-12", list), []); // rien ne continue sans date de fin
 });
 
 test("libellés de période accessibles", () => {
