@@ -1,0 +1,31 @@
+{
+  "source": {
+    "name": "Prévision communautaire « Les 12 prochaines bannières »",
+    "author": "Palmmrs (@palmmrsxo sur TikTok), top player NA",
+    "visual": "Infographie Limulu TV",
+    "note": "Prévision, pas de dates officielles. Version NA, à confirmer en Europe · hors pass saisonnier et invocations tickets roses."
+  },
+  "anchor": {
+    "eventId": "2026-11-12-eu-event-trial-of-shadow-and-light",
+    "start": "2026-11-12"
+  },
+  "waves": [
+    { "id": "vague-1", "name": "Vague 1 · ZONE et SP", "note": "Collab Gintama : peu probable chez nous" },
+    { "id": "vague-2", "name": "Vague 2 · LAST GAME, le film", "note": null }
+  ],
+  "items": [
+    { "order": 0, "wave": null, "name": "Tetsuya Kuroko", "slug": "miracle-tetsuya-kuroko", "variant": "MIRACLE", "nickname": null, "uncertain": false, "weeksAfterPrevious": null, "companion": { "name": "Taiga Kagami", "slug": "zone-taiga-kagami", "variant": "ZONE" } },
+    { "order": 1, "wave": "vague-1", "name": "Daiki Aomine", "slug": "daiki-aomine", "variant": "ZONE", "nickname": null, "uncertain": false, "weeksAfterPrevious": 2 },
+    { "order": 2, "wave": "vague-1", "name": "Atsushi Murasakibara", "slug": "atsushi-murasakibara", "variant": "ZONE", "nickname": null, "uncertain": false, "weeksAfterPrevious": 2 },
+    { "order": 3, "wave": "vague-1", "name": "Shintaro Midorima", "slug": "shintaro-midorima", "variant": "SP", "nickname": "Diviner", "uncertain": false, "weeksAfterPrevious": 3 },
+    { "order": 4, "wave": "vague-1", "name": "Seijuro Akashi", "slug": "seijuro-akashi", "variant": "SP", "nickname": null, "uncertain": false, "weeksAfterPrevious": 3 },
+    { "order": 5, "wave": "vague-1", "name": "Ryota Kise", "slug": "ryota-kise", "variant": "SP", "nickname": "Perfect Copy", "uncertain": false, "weeksAfterPrevious": 3 },
+    { "order": 6, "wave": "vague-2", "name": "Taiga Kagami", "slug": "zone-taiga-kagami", "variant": "LAST GAME", "nickname": null, "uncertain": false, "weeksAfterPrevious": 3 },
+    { "order": 7, "wave": "vague-2", "name": "Nash Gold Jr.", "slug": null, "variant": "CLASSIQUE", "nickname": null, "uncertain": true, "weeksAfterPrevious": 3 },
+    { "order": 8, "wave": "vague-2", "name": "Jason Silver", "slug": null, "variant": "CLASSIQUE", "nickname": null, "uncertain": true, "weeksAfterPrevious": 3 },
+    { "order": 9, "wave": "vague-2", "name": "Daiki Aomine", "slug": "daiki-aomine", "variant": "LAST GAME", "nickname": null, "uncertain": false, "weeksAfterPrevious": 3 },
+    { "order": 10, "wave": "vague-2", "name": "Atsushi Murasakibara", "slug": "atsushi-murasakibara", "variant": "LAST GAME", "nickname": null, "uncertain": false, "weeksAfterPrevious": 3 },
+    { "order": 11, "wave": "vague-2", "name": "Ryota Kise", "slug": "ryota-kise", "variant": "LAST GAME", "nickname": null, "uncertain": true, "weeksAfterPrevious": 3 },
+    { "order": 12, "wave": "vague-2", "name": "Shintaro Midorima", "slug": "shintaro-midorima", "variant": "LAST GAME", "nickname": null, "uncertain": false, "weeksAfterPrevious": 3 }
+  ]
+}
