@@ -141,11 +141,10 @@ fs.writeFileSync(path.join(dataDir, "players.generated.json"), JSON.stringify(ou
 // --- Événements ---
 // Source : extracted/events.json s'il existe, (liste ou champ events). Puis data/events.json (manuel, prioritaire).
 // Tolérant sur les noms de champs (name|title, start|date|start_date, source|url|sources[], status|confirmed) ; aucune date n'est jamais estimée ici.
-// Régions connues d'une entrée source (NA est un synonyme de US, affiché « NA/US »).
-const REGIONS = ["JP", "EU", "GLOBAL", "SEA", "US", "NA"];
-// Le site ne parle que de la version globale : les événements de ces régions sont ignorés à la fusion
-// (les données source ne sont jamais modifiées ni supprimées). Une région absente ou inconnue est aussi ignorée.
-const EXCLUDED_REGIONS = ["JP"];
+// Régions affichées : liste d'INCLUSION. Le site ne parle que de la version EU : seuls les événements dont la région
+// figure ici sont affichés. Tout le reste (JP, SEA, US, NA, GLOBAL, région absente ou inconnue) est ignoré à la fusion,
+// sans jamais modifier ni supprimer les fichiers source. Pour étendre plus tard : ajouter une région à cette liste.
+const INCLUDED_REGIONS = ["EU"];
 const iso = (v) => (typeof v === "string" && /^\d{4}-\d{2}-\d{2}/.test(v) ? v.slice(0, 10) : null);
 const normEvent = (e) => {
   const srcs = [e.source, e.url, ...(Array.isArray(e.sources) ? e.sources : [])].filter((x) => typeof x === "string" && x.trim());
@@ -158,7 +157,7 @@ const normEvent = (e) => {
     start: iso(e.start ?? e.date ?? e.start_date),
     end: iso(e.end ?? e.end_date),
     players: Array.isArray(e.players) ? e.players.filter((x) => typeof x === "string") : [],
-    region: REGIONS.includes(reg) ? reg : null,
+    region: reg || null,
     status: confirmed ? "confirmed" : "theory",
     sources: [...new Set(srcs)],
     note: str(e.note),
@@ -174,11 +173,11 @@ let skippedEvents = 0;
 const addEvent = (e) => {
   const n = normEvent(e);
   if (!n.name) return;
-  if (!n.region || EXCLUDED_REGIONS.includes(n.region)) { skippedEvents++; return; }
+  if (!n.region || !INCLUDED_REGIONS.includes(n.region)) { skippedEvents++; return; }
   events.set(evKey(n), clean(n));
 };
 for (const e of evList) addEvent(e);
-// Événements de la version globale (EU/NA/US/SEA/GLOBAL) : fichier complémentaire, prioritaire sur events.json à id égal.
+// Événements complémentaires (toutes régions possibles, filtrées par INCLUDED_REGIONS) : fichier complémentaire, prioritaire sur events.json à id égal.
 const evGlobalFile = path.join(dmExtracted, "events_global.json");
 const evGlobalJson = fs.existsSync(evGlobalFile) ? readJson(evGlobalFile) : null;
 const evGlobalList = Array.isArray(evGlobalJson) ? evGlobalJson : Array.isArray(evGlobalJson?.events) ? evGlobalJson.events : [];
@@ -225,4 +224,4 @@ if (gl.errors.length) { console.error("[build-data] guides invalides :"); gl.err
 fs.writeFileSync(path.join(dataDir, "guides.generated.json"), JSON.stringify(gl.guides, null, 2) + "\n");
 
 console.log(`[build-data] ${patches.length} patch(s) de tier list, ${gl.guides.length} guide(s) ;`);
-console.log(`[build-data] ${out.length} persos, ${rm.length} événements affichés, ${skippedEvents} ignorés (région exclue ou inconnue) (${fs.existsSync(evSrc) ? path.basename(evSrc) : "aucune source"}) ; datamine ${fs.existsSync(dm) ? "trouvé" : "absent -> seed"}`);
+console.log(`[build-data] ${out.length} persos, ${rm.length} événements affichés, ${skippedEvents} ignorés (hors INCLUDED_REGIONS) (${fs.existsSync(evSrc) ? path.basename(evSrc) : "aucune source"}) ; datamine ${fs.existsSync(dm) ? "trouvé" : "absent -> seed"}`);
