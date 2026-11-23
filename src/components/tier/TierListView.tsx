@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useLang, useT, useTr } from "@/i18n";
 import { Badge, Notice, PosTag } from "@/components/ui";
+import { shortName } from "@/lib/home";
 import { diffPatches, loc, patches, placements, tierOf } from "@/lib/tierlists";
 import { TIERS, TIER_POS, type TierKey, type TierPos } from "@/lib/types";
 
@@ -13,7 +14,6 @@ const TIER_BG: Record<string, string> = {
   S: "linear-gradient(#e8770a,#c85a00)", A: "linear-gradient(#e5565b,#c63238)", B: "linear-gradient(#a05be0,#7f37c4)",
   C: "linear-gradient(#2796d6,#146fa6)", D: "linear-gradient(#32b366,#1a8546)", unranked: "linear-gradient(#6b7794,#4f5c79)",
 };
-const short = (n: string) => { const w = n.split(" "); return w.length > 2 ? `${w[0]} ${w[w.length - 1]}` : w[w.length - 1]; };
 
 export default function TierListView({ players }: { players: Record<string, TierPlayer> }) {
   const t = useT();
@@ -116,7 +116,7 @@ export default function TierListView({ players }: { players: Record<string, Tier
                           <button type="button" onClick={() => setSel(e.slug)} aria-pressed={on} aria-label={pl.name} className="relative block w-[84px] overflow-hidden rounded-[10px] border-[3px] bg-slate text-left sm:w-24" style={{ borderColor: on ? "var(--orange-bright)" : "#fff", outline: on ? "2px solid var(--orange)" : undefined }}>
                             {pl.hasPortrait ? <Image src={`/portraits/${pl.slug}.jpg`} alt="" width={288} height={370} sizes="96px" className="block aspect-[288/340] w-full object-cover" /> : <span className="block aspect-[288/340]" />}
                             <PosTag pos={pl.position} size="sm" />
-                            <span className="absolute inset-x-0 bottom-0 bg-gradient-to-b from-transparent to-[rgba(10,16,36,.95)] px-[3px] pb-[3px] pt-3 text-center text-[11px] font-extrabold leading-[1.1] text-white">{short(pl.name)}</span>
+                            <span className="absolute inset-x-0 bottom-0 bg-gradient-to-b from-transparent to-[rgba(10,16,36,.95)] px-[3px] pb-[3px] pt-3 text-center text-[11px] font-extrabold leading-[1.1] text-white">{shortName(pl.name)}</span>
                           </button>
                         </li>
                       );
