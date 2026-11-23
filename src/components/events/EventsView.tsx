@@ -3,22 +3,22 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useT, useTr } from "@/i18n";
 import { Badge, Notice } from "@/components/ui";
-import { EVENT_REGIONS, type EventRegion, type GameEvent } from "@/lib/types";
+import { EVENT_REGION_GROUPS, regionLabel, type GameEvent } from "@/lib/types";
 import { StatusBadge, typeKeys, useEventLabels } from "./eventUi";
 
 export default function EventsView({ events, collectedAt, limits }: { events: GameEvent[]; collectedAt: string | null; limits: string[] }) {
   const t = useT();
   const tr = useTr();
   const L = useEventLabels();
-  const [region, setRegion] = useState<"" | EventRegion>("");
+  const [region, setRegion] = useState("");
   const [type, setType] = useState("");
   const [status, setStatus] = useState<"" | GameEvent["status"]>("");
   const [desc, setDesc] = useState(true);
   const types = useMemo(() => typeKeys(events), [events]);
-  const regions = EVENT_REGIONS.filter((r) => events.some((e) => e.region === r));
+  const regions = EVENT_REGION_GROUPS.filter((g) => events.some((e) => (g.regions as readonly string[]).includes(e.region))).map((g) => g.label);
 
   const groups = useMemo(() => {
-    const list = events.filter((e) => (!region || e.region === region) && (!type || e.type === type) && (!status || e.status === status));
+    const list = events.filter((e) => (!region || regionLabel(e.region) === region) && (!type || e.type === type) && (!status || e.status === status));
     const m = new Map<string, GameEvent[]>();
     for (const e of list) m.set(e.start?.slice(0, 7) ?? "", [...(m.get(e.start?.slice(0, 7) ?? "") ?? []), e]);
     const dir = desc ? -1 : 1;
@@ -31,11 +31,11 @@ export default function EventsView({ events, collectedAt, limits }: { events: Ga
 
   return (
     <>
-      <Notice tone="info" title={tr("Décalage JP → global : non déterminable", "JP → global offset: cannot be determined")}>
-        <p className="m-0">{tr("Le contenu global ne reprend pas l'ordre JP et aucun décalage fiable ne peut en être déduit. Les dates JP sont données à titre d'historique uniquement.", "Global content does not follow the JP order and no reliable offset can be derived. JP dates are shown as history only.")}</p>
+      <Notice tone="info" title={tr("Roadmap non annoncée", "Roadmap not announced")}>
         <p className="m-0">
-          {tr("Une théorie communautaire suppose que la version globale suit l'ordre du serveur NA (1 portail toutes les 2 semaines pour les 3 premiers, puis 1 toutes les 3 semaines). Elle n'est pas confirmée ; aucune date EU n'est estimée ici.", "A community theory assumes the global version follows the NA server order (1 portal every 2 weeks for the first 3, then 1 every 3 weeks). It is unconfirmed; no EU date is estimated here.")}{" "}
-          <Link href="/sources#theorie-sortie" className="font-extrabold underline">{tr("Voir la théorie et ses sources", "See the theory and its sources")}</Link>
+          {tr("La roadmap des prochaines sorties de la version globale n'est pas annoncée officiellement. Une théorie communautaire suppose que la globale suit l'ordre du serveur NA (1 portail toutes les 2 semaines pour les 3 premiers, puis 1 toutes les 3 semaines). Elle n'est pas confirmée, aucune date n'est estimée ici.", "The roadmap for upcoming releases of the global version has not been officially announced. A community theory assumes the global version follows the NA server order (1 portal every 2 weeks for the first 3, then 1 every 3 weeks). It is unconfirmed and no date is estimated here.")}{" "}
+          <a href="https://kurokonobasket.streetrivals.workers.dev/fr/" target="_blank" rel="noopener noreferrer" className="font-extrabold underline">{tr("Théorie (Street Rivals FR, section « Ordre de sortie »)", "Theory (Street Rivals FR, “Release order” section)")}</a>{" · "}
+          <Link href="/sources#theorie-sortie" className="font-extrabold underline">{tr("Sources", "Sources")}</Link>
         </p>
       </Notice>
 
@@ -80,7 +80,7 @@ export default function EventsView({ events, collectedAt, limits }: { events: Ga
                     <li key={e.id}>
                       <article className="panel h-full p-4">
                         <div className="flex flex-wrap items-center gap-2">
-                          <Badge tone="info">{e.region}</Badge>
+                          <Badge tone="info">{regionLabel(e.region)}</Badge>
                           <Badge>{L.type(e.type)}</Badge>
                           <StatusBadge status={e.status} />
                         </div>
@@ -102,6 +102,12 @@ export default function EventsView({ events, collectedAt, limits }: { events: Ga
             );
           })}
         </div>
+      )}
+
+      {events.length < 15 && (
+        <p className="m-0 rounded-2xl border-[3px] border-dashed border-[#b9cdf0] bg-white/60 px-4 py-3 text-center text-sm font-bold text-muted">
+          {tr("Peu d'événements pour l'instant : la liste sera complétée avec les annonces du jeu.", "Few events for now: the list will be completed with in-game announcements.")}
+        </p>
       )}
 
       <div className="rounded-2xl border-[3px] border-white bg-white/70 p-4 text-[13px] leading-relaxed text-muted">

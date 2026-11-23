@@ -6,7 +6,7 @@ import meta from "@/data/events.meta.generated.json";
 
 export const metadata: Metadata = {
   title: "Événements",
-  description: `Tous les événements de Kuroko's Basketball: Street Rivals (${events.length} relevés) : chronologie JP, EU, global, SEA, US ; confirmé ou théorie, avec sources.`,
+  description: `Tous les événements de Kuroko's Basketball: Street Rivals (${events.length} relevés) : chronologie de la version globale (GLOBAL, EU, NA/US, SEA) ; confirmé ou théorie, avec sources.`,
   alternates: { canonical: "/events" },
   openGraph: { title: "Événements · Kuroba Builder" },
 };

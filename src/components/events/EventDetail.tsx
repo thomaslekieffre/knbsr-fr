@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useT, useTr } from "@/i18n";
 import { Panel, Soon } from "@/components/ui";
 import { getPlayer } from "@/lib/data";
-import type { GameEvent } from "@/lib/types";
+import { regionLabel, type GameEvent } from "@/lib/types";
 import { StatusBadge, useEventLabels } from "./eventUi";
 import { Badge } from "@/components/ui";
 
@@ -16,7 +16,7 @@ export default function EventDetail({ event: e }: { event: GameEvent }) {
     <article className="flex flex-col gap-5">
       <header className="flex flex-col gap-3">
         <div className="flex flex-wrap items-center gap-2">
-          <Badge tone="info">{e.region}</Badge><Badge>{L.type(e.type)}</Badge><StatusBadge status={e.status} />
+          <Badge tone="info">{regionLabel(e.region)}</Badge><Badge>{L.type(e.type)}</Badge><StatusBadge status={e.status} />
         </div>
         <h2 className="m-0 text-3xl font-black leading-tight sm:text-4xl">{e.name}</h2>
         <p className="m-0 text-lg font-extrabold text-[#33466f]"><time>{L.range(e)}</time></p>
