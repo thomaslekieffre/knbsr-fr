@@ -37,7 +37,7 @@ const fr = {
     "Tous les persos, tous les événements, une tier list qui suit les patchs, les compétences et des guides. Rien n'est inventé : une donnée manquante s'affiche « à venir ».",
   "home.players": "Fiches complètes : stats, compétences, talents, éveil, bonds.",
   "home.tier": "Classement par poste, versionné à chaque patch.",
-  "home.events": "Chronologie de la version globale (GLOBAL, EU, NA/US, SEA), confirmé ou théorie.",
+  "home.events": "Chronologie de la version EU, confirmé ou théorie.",
   "home.guides": "Systèmes et mécaniques, sourcés sur les données relevées.",
   "home.sources": "D'où viennent les données, et leurs limites.",
   "home.count.players": "persos",

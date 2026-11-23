@@ -2,52 +2,39 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useT, useTr } from "@/i18n";
-import { Badge, Notice } from "@/components/ui";
-import { EVENT_REGION_GROUPS, regionLabel, type GameEvent } from "@/lib/types";
+import { Badge } from "@/components/ui";
+import type { GameEvent } from "@/lib/types";
 import { StatusBadge, typeKeys, useEventLabels } from "./eventUi";
 
 export default function EventsView({ events, collectedAt, limits }: { events: GameEvent[]; collectedAt: string | null; limits: string[] }) {
   const t = useT();
   const tr = useTr();
   const L = useEventLabels();
-  const [region, setRegion] = useState("");
   const [type, setType] = useState("");
   const [status, setStatus] = useState<"" | GameEvent["status"]>("");
   const [desc, setDesc] = useState(true);
   const types = useMemo(() => typeKeys(events), [events]);
-  const regions = EVENT_REGION_GROUPS.filter((g) => events.some((e) => (g.regions as readonly string[]).includes(e.region))).map((g) => g.label);
 
   const groups = useMemo(() => {
-    const list = events.filter((e) => (!region || regionLabel(e.region) === region) && (!type || e.type === type) && (!status || e.status === status));
+    const list = events.filter((e) => (!type || e.type === type) && (!status || e.status === status));
     const m = new Map<string, GameEvent[]>();
     for (const e of list) m.set(e.start?.slice(0, 7) ?? "", [...(m.get(e.start?.slice(0, 7) ?? "") ?? []), e]);
     const dir = desc ? -1 : 1;
     const keys = [...m.keys()].filter(Boolean).sort((a, b) => a.localeCompare(b) * dir);
     if (m.has("")) keys.push("");
     return keys.map((k) => [k, (m.get(k) ?? []).sort((a, b) => String(a.start).localeCompare(String(b.start)) * dir)] as const);
-  }, [events, region, type, status, desc]);
+  }, [events, type, status, desc]);
   const shown = groups.reduce((n, [, l]) => n + l.length, 0);
-  const dirty = region || type || status;
+  const dirty = type || status;
 
   return (
     <>
-      <Notice tone="info" title={tr("Roadmap non annoncée", "Roadmap not announced")}>
-        <p className="m-0">
-          {tr("La roadmap des prochaines sorties de la version globale n'est pas annoncée officiellement. Une théorie communautaire suppose que la globale suit l'ordre du serveur NA (1 portail toutes les 2 semaines pour les 3 premiers, puis 1 toutes les 3 semaines). Elle n'est pas confirmée, aucune date n'est estimée ici.", "The roadmap for upcoming releases of the global version has not been officially announced. A community theory assumes the global version follows the NA server order (1 portal every 2 weeks for the first 3, then 1 every 3 weeks). It is unconfirmed and no date is estimated here.")}{" "}
-          <a href="https://kurokonobasket.streetrivals.workers.dev/fr/" target="_blank" rel="noopener noreferrer" className="font-extrabold underline">{tr("Théorie (Street Rivals FR, section « Ordre de sortie »)", "Theory (Street Rivals FR, “Release order” section)")}</a>{" · "}
-          <Link href="/sources#theorie-sortie" className="font-extrabold underline">{tr("Sources", "Sources")}</Link>
-        </p>
-      </Notice>
-
       <div className="flex flex-wrap items-center gap-2 text-sm font-bold text-muted">
         <Badge tone="ok">✓ {t("common.confirmed")}</Badge> {tr("annonce officielle sourcée", "official, sourced announcement")}
         <Badge tone="warn">? {t("common.theory")}</Badge> {tr("non confirmé (jamais une date inventée)", "unconfirmed (never an invented date)")}
       </div>
 
       <form onSubmit={(e) => e.preventDefault()} className="flex flex-wrap items-end gap-3.5 rounded-2xl border-[3px] border-white bg-white p-4 shadow-[0_4px_14px_rgba(20,50,110,.15)] sm:px-5" aria-label={tr("Filtres", "Filters")}>
-        <div role="group" aria-label={tr("Région", "Region")} className="flex flex-wrap gap-2">
-          {(["", ...regions] as const).map((r) => <button key={r || "all"} type="button" className="pill" aria-pressed={region === r} onClick={() => setRegion(r)}>{r || `${tr("Région", "Region")} : ${t("common.all")}`}</button>)}
-        </div>
         <label className="field">Type
           <select className="input" value={type} onChange={(e) => setType(e.target.value)}>
             <option value="">{t("common.all")}</option>
@@ -62,7 +49,7 @@ export default function EventsView({ events, collectedAt, limits }: { events: Ga
           </select>
         </label>
         <button type="button" className="btn2 !py-2" aria-pressed={desc} onClick={() => setDesc((d) => !d)}>{desc ? tr("Récents d'abord", "Newest first") : tr("Anciens d'abord", "Oldest first")}</button>
-        {dirty && <button type="button" className="btn2 !py-2" onClick={() => { setRegion(""); setType(""); setStatus(""); }}>{t("common.reset")}</button>}
+        {dirty && <button type="button" className="btn2 !py-2" onClick={() => { setType(""); setStatus(""); }}>{t("common.reset")}</button>}
       </form>
       <p role="status" aria-live="polite" className="m-0 text-sm font-bold text-muted">{shown} / {events.length}</p>
 
@@ -80,7 +67,6 @@ export default function EventsView({ events, collectedAt, limits }: { events: Ga
                     <li key={e.id}>
                       <article className="panel h-full p-4">
                         <div className="flex flex-wrap items-center gap-2">
-                          <Badge tone="info">{regionLabel(e.region)}</Badge>
                           <Badge>{L.type(e.type)}</Badge>
                           <StatusBadge status={e.status} />
                         </div>
@@ -106,7 +92,7 @@ export default function EventsView({ events, collectedAt, limits }: { events: Ga
 
       {events.length < 15 && (
         <p className="m-0 rounded-2xl border-[3px] border-dashed border-[#b9cdf0] bg-white/60 px-4 py-3 text-center text-sm font-bold text-muted">
-          {tr("Peu d'événements pour l'instant : la liste sera complétée avec les annonces du jeu.", "Few events for now: the list will be completed with in-game announcements.")}
+          {tr("événements EU relevés jusqu'ici, à compléter", "EU events collected so far, to be completed")}
         </p>
       )}
 

@@ -38,7 +38,7 @@ const en: Dict = {
     "Every character, every event, a tier list that follows patches, skills and guides. Nothing is made up: missing data shows as “coming soon”.",
   "home.players": "Full profiles: stats, skills, talents, awakening, bonds.",
   "home.tier": "Ranking per position, versioned at every patch.",
-  "home.events": "Global version timeline (GLOBAL, EU, NA/US, SEA), confirmed or theory.",
+  "home.events": "EU version timeline, confirmed or theory.",
   "home.guides": "Systems and mechanics, sourced from collected data.",
   "home.sources": "Where the data comes from, and its limits.",
   "home.count.players": "characters",

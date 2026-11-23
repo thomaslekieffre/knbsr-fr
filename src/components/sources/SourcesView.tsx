@@ -1,7 +1,7 @@
 "use client";
 import { useTr } from "@/i18n";
 import { Notice, Panel } from "@/components/ui";
-import { regionLabel, type GameEvent } from "@/lib/types";
+import type { GameEvent } from "@/lib/types";
 
 const FAN_SITE = "https://kurokonobasket.streetrivals.workers.dev/fr/";
 
@@ -51,12 +51,12 @@ export default function SourcesView({ events }: { events: GameEvent[] }) {
       <Panel title={tr("Événements sourcés", "Sourced events")} id="evenements">
         <Block>
           <p className="m-0 text-muted">{tr(
-            "Version globale uniquement. Faits publics (noms, dates, types), textes reformulés. La liste est incomplète : le détail des limites figure sur la page Événements. Source de chaque entrée :",
-            "Global version only. Public facts (names, dates, types), texts rephrased. The list is incomplete: the limits are detailed on the Events page. Source of each entry:")}</p>
+            "Version EU uniquement. Faits publics (noms, dates, types), textes reformulés. La liste est incomplète : le détail des limites figure sur la page Événements. Source de chaque entrée :",
+            "EU version only. Public facts (names, dates, types), texts rephrased. The list is incomplete: the limits are detailed on the Events page. Source of each entry:")}</p>
           <ul className="m-0 grid list-none gap-1.5 p-0 text-sm">
             {withSrc.map((e) => (
               <li key={e.id} className="break-words">
-                <span className="font-extrabold">{e.name}</span> <span className="text-muted">({regionLabel(e.region)}{e.start ? `, ${e.start}` : ""})</span>{" "}
+                <span className="font-extrabold">{e.name}</span> <span className="text-muted">{e.start ? `(${e.start})` : ""}</span>{" "}
                 {e.sources.filter((s) => /^https?:\/\//.test(s)).map((s, i) => <a key={s} className="mr-2 font-bold text-blue-deep underline" href={s} target="_blank" rel="noopener noreferrer">{i ? `[${i + 1}]` : s.replace(/^https?:\/\//, "").slice(0, 60)}</a>)}
               </li>
             ))}
@@ -67,8 +67,8 @@ export default function SourcesView({ events }: { events: GameEvent[] }) {
       <Panel title={tr("Théorie d'ordre de sortie (communautaire)", "Release-order theory (community)")} id="theorie-sortie">
         <Block>
           <p className="m-0">{tr(
-            "La roadmap des prochaines sorties de la version globale n'est pas annoncée officiellement. Une théorie communautaire suppose que la globale suit l'ordre du serveur NA : un portail toutes les 2 semaines pour les 3 premiers, puis un toutes les 3 semaines. Elle n'est pas confirmée : elle n'est utilisée ici qu'à titre d'hypothèse et aucune date n'en est déduite (section « Ordre de sortie » du site de fans ci-dessous).",
-            "The roadmap for upcoming releases of the global version has not been officially announced. A community theory assumes the global version follows the NA server's order: one gacha portal every 2 weeks for the first 3, then one every 3 weeks. It is unconfirmed: it is only used here as a hypothesis and no date is derived from it (“Release order” section of the fan site below).")}</p>
+            "Une théorie communautaire suppose que les prochains portails EU suivent l'ordre de sortie d'un autre serveur (1 portail toutes les 2 semaines pour les 3 premiers, puis 1 toutes les 3 semaines). Elle n'est pas confirmée, aucune date n'est estimée ici (section « Ordre de sortie » du site de fans ci-dessous).",
+            "A community theory assumes the upcoming EU portals follow another server's release order (1 portal every 2 weeks for the first 3, then 1 every 3 weeks). It is unconfirmed and no date is estimated here (“Release order” section of the fan site below).")}</p>
         </Block>
       </Panel>
 

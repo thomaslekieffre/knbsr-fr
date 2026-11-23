@@ -48,17 +48,6 @@ export type Player = {
   unreadable?: string[]; // notes de relevé (textes tronqués / déduits à l'écran)
 };
 
-/** Seules ces régions sont affichées (la version globale) ; les entrées d'une autre région sont ignorées à la fusion. */
-export type EventRegion = "GLOBAL" | "EU" | "NA" | "US" | "SEA";
-/** Groupes de filtre, dans l'ordre d'affichage. NA et US sont regroupés sous « NA/US ». */
-export const EVENT_REGION_GROUPS = [
-  { label: "GLOBAL", regions: ["GLOBAL"] },
-  { label: "EU", regions: ["EU"] },
-  { label: "NA/US", regions: ["NA", "US"] },
-  { label: "SEA", regions: ["SEA"] },
-] as const satisfies readonly { label: string; regions: readonly EventRegion[] }[];
-export const regionLabel = (r: EventRegion): string => EVENT_REGION_GROUPS.find((g) => (g.regions as readonly string[]).includes(r))?.label ?? r;
-
 /** Événement : `confirmed` = annonce officielle ; `theory` = non confirmé. Aucune date n'est estimée par le site. */
 export type GameEvent = {
   id: string;
@@ -68,7 +57,6 @@ export type GameEvent = {
   end: string | null;
   players: string[];
   playerSlugs: (string | null)[];
-  region: EventRegion;
   status: "confirmed" | "theory";
   sources: string[];
   note?: string;
