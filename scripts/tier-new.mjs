@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Crée le patch de tier list suivant en copiant le dernier : npm run tier:new -- <id> "<nom>" <YYYY-MM-DD> [région]
-// Les persos apparus depuis (src/data/players.generated.json) sont ajoutés en « unranked ». Le nouveau patch est marqué draft.
+// Les joueurs apparus depuis (src/data/players.generated.json) sont ajoutés en « unranked ». Le nouveau patch est marqué draft.
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -27,7 +27,7 @@ next.patch = { id, name, date, region: regionArg || prev.patch.region };
 next.draft = true;
 delete next.notes;
 
-// Ajoute les persos qui ne figurent dans aucun rang du patch copié.
+// Ajoute les joueurs qui ne figurent dans aucun rang du patch copié.
 const known = new Set(Object.values(next.positions).flatMap((t) => Object.values(t).flat().map((e) => e.slug)));
 const playersFile = path.join(root, "src/data/players.generated.json");
 let added = 0;
@@ -42,5 +42,5 @@ if (fs.existsSync(playersFile)) {
 const errs = validateTierPatch(next);
 if (errs.length) fail(`le patch copié est invalide :\n  - ${errs.join("\n  - ")}`);
 fs.writeFileSync(target, JSON.stringify(next, null, 2) + "\n");
-console.log(`[tier:new] ${path.relative(root, target)} créé depuis « ${prev.patch.name} » (${added} perso(s) ajouté(s) en non classés, draft: true).`);
+console.log(`[tier:new] ${path.relative(root, target)} créé depuis « ${prev.patch.name} » (${added} joueur(s) ajouté(s) en non classés, draft: true).`);
 console.log("Étapes suivantes : éditer les rangs (reason + source obligatoires), puis `npm run validate:data && npm run data`.");

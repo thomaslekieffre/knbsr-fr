@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Valide le schéma des fiches perso (clés + types) et échoue avec un message clair.
+// Valide le schéma des fiches joueur (clés + types) et échoue avec un message clair.
 // Fichiers vérifiés : <datamine>/extracted/players/*.json, data/players/*.json, data/seed/*.sample.json.
 // Tout fichier situé dans un dossier `_vides` est ignoré (coquilles vides).
 // Les clés commençant par `_` sont des commentaires libres.

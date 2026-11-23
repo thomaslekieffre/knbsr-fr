@@ -2,7 +2,7 @@
 
 Tous les JSON sont en UTF-8. Les clés commençant par `_` sont des commentaires ignorés. Toute donnée absente = champ omis (affiché « à venir »).
 
-## Fiche perso (entrée : `data/players/<slug>.json` ou `kuroko-datamine/extracted/players/<slug>.json`)
+## Fiche joueur (entrée : `data/players/<slug>.json` ou `kuroko-datamine/extracted/players/<slug>.json`)
 
 Même format que `aomine.sample.json` / `kagami.sample.json`. Champs reconnus :
 
@@ -41,7 +41,7 @@ Sortie générée (`src/data/players.generated.json`) : tableau de `Player` (voi
 
 ### Repli d'école
 
-`school` dans `data/seed/roster_eu.json` : repli uniquement pour les persos dont l'école est certaine (nom lu dans le jeu). Une fiche complète l'emporte toujours.
+`school` dans `data/seed/roster_eu.json` : repli uniquement pour les joueurs dont l'école est certaine (nom lu dans le jeu). Une fiche complète l'emporte toujours.
 
 ## Événements (`extracted/events.json` + `data/events.json`)
 
@@ -61,7 +61,7 @@ Sortie `src/data/events.generated.json` : `status` devient `confirmed` ou `theor
 - Seuls les événements avec un `start` valide (`YYYY-MM-DD`) sont placés ; `start` null = « Sans date précise ». `end` null = barre ouverte jusqu'à la fin de la grille (jamais une fin inventée).
 - Plage de mois navigable calculée à partir des données : premier mois = mois du plus ancien `start` ; dernier mois = mois de la plus tardive des dates (`start` ou `end`) + 1 mois. Ajouter un événement étend la plage sans modifier le code.
 - Couleurs par `type` : `gacha`, `event`, `annonce`, autres (un seul jeu de couleurs) ; `status: confirmed` = barre pleine, `theory` = pointillés.
-- Roadmap : événement `type: "annonce"` dont le nom contient « ordre de sortie » ; `players` dans l'ordre. Tag « Lancement EU » pour les persos listés dans un événement `gacha` confirmé, « Supposé » sinon. Portrait : `playerSlugs[i]`, sinon « Nom (Variante) » → `variante-nom` si le fichier existe dans `public/portraits`.
+- Roadmap : événement `type: "annonce"` dont le nom contient « ordre de sortie » ; `players` dans l'ordre. Tag « Lancement EU » pour les joueurs listés dans un événement `gacha` confirmé, « Supposé » sinon. Portrait : `playerSlugs[i]`, sinon « Nom (Variante) » → `variante-nom` si le fichier existe dans `public/portraits`.
 
 ## Tier list
 

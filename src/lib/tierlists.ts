@@ -12,7 +12,7 @@ export const placements = (p: TierPatch, pos: TierPos, tier: TierKey): TierPlace
 export const rankedCount = (p: TierPatch) =>
   TIER_POS.reduce((n, pos) => n + TIERS.reduce((m, t) => m + placements(p, pos, t).length, 0), 0);
 
-/** Rang d'un perso dans un patch : un rang, "unranked", ou null s'il est absent du patch. */
+/** Rang d'un joueur dans un patch : un rang, "unranked", ou null s'il est absent du patch. */
 export function tierOf(p: TierPatch | undefined, slug: string): TierKey | null {
   if (!p) return null;
   for (const pos of TIER_POS) for (const t of [...TIERS, "unranked" as const]) if (placements(p, pos, t).some((e) => e.slug === slug)) return t;

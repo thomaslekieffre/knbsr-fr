@@ -1,6 +1,6 @@
 # Kuroba Builder
 
-Site communautaire **non officiel** (FR par défaut, EN en option) de référence pour *Kuroko's Basketball: Street Rivals* : catalogue et fiches des persos, événements (chronologie), tier list versionnée par patch, guides, sources & crédits. Design « interface de jeu » (maquettes validées), thème clair.
+Site communautaire **non officiel** (FR par défaut, EN en option) de référence pour *Kuroko's Basketball: Street Rivals* : catalogue et fiches des joueurs, événements (chronologie), tier list versionnée par patch, guides, sources & crédits. Design « interface de jeu » (maquettes validées), thème clair.
 
 Les visuels (portraits, grands visuels) sont des **captures du jeu**, utilisées à titre de site de fans et retirées sur demande des ayants droit (mention dans le pied de page et sur `/sources`).
 

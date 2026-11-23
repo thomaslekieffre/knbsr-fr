@@ -193,7 +193,7 @@ export function findRoadmap<E extends { type: string; name: string; players: str
   return events.find((e) => e.type === "annonce" && norm(e.name).includes("ordre de sortie") && e.players.length > 0);
 }
 
-/** Persos des portails de lancement confirmés : joueurs des événements gacha au statut confirmé. */
+/** Joueurs des portails de lancement confirmés : joueurs des événements gacha au statut confirmé. */
 export function launchPlayers<E extends { type: string; status: string; players: string[] }>(events: E[]): Set<string> {
   const s = new Set<string>();
   for (const e of events) if (e.type === "gacha" && e.status === "confirmed") for (const p of e.players) s.add(p);

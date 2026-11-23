@@ -21,7 +21,7 @@ export type Awakening = {
 export type Skill = { slot?: number; name: string; description?: string; talentText?: string; isUltimate?: boolean; type?: string };
 export type Talent = { name?: string; description?: string };
 
-/** Relevé du compte de test : valeurs propres à CE compte, pas des stats intrinsèques du perso. */
+/** Relevé du compte de test : valeurs propres à CE compte, pas des stats intrinsèques du joueur. */
 export type TestAccount = { owned?: boolean; rank?: string; level?: number; levelMax?: boolean; score?: number; talentPct?: number };
 
 export type Player = {

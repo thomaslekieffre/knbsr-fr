@@ -10,7 +10,7 @@ title: Titre du guide
 summary: Une phrase qui résume le guide (liste et métadonnées).
 category: bases            # bases | attaque | defense | progression | systemes
 status: draft              # draft tant que non validé en jeu, puis validated
-source: relevé en jeu, version 101.109.21 (ce qui a été relevé, sur quel perso)
+source: relevé en jeu, version 101.109.21 (ce qui a été relevé, sur quel joueur)
 updated: 2026-11-23        # YYYY-MM-DD
 players: taiga-kagami      # optionnel : slugs séparés par des virgules
 ---

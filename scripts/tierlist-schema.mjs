@@ -5,7 +5,7 @@ const isStr = (v) => typeof v === "string" && v.trim() !== "";
 const isObj = (v) => v && typeof v === "object" && !Array.isArray(v);
 const isLoc = (v) => typeof v === "string" || (isObj(v) && ("fr" in v || "en" in v) && Object.values(v).every((x) => typeof x === "string"));
 
-/** Renvoie la liste des erreurs. `slugs` (Map slug -> position|null) active la vérification des persos. */
+/** Renvoie la liste des erreurs. `slugs` (Map slug -> position|null) active la vérification des joueurs. */
 export function validateTierPatch(j, slugs = null, file = "$") {
   const errs = [];
   if (!isObj(j)) return [`${file} : objet attendu`];
@@ -32,12 +32,12 @@ export function validateTierPatch(j, slugs = null, file = "$") {
         if (!isObj(e) || !isStr(e.slug)) return errs.push(`${at}.slug : chaîne non vide attendue`);
         if (e.reason !== undefined && !isLoc(e.reason)) errs.push(`${at}.reason : chaîne ou {fr,en} attendu`);
         if (e.source !== undefined && typeof e.source !== "string") errs.push(`${at}.source : chaîne attendue`);
-        if (tier !== "unranked" && !isStr(e.reason)) errs.push(`${at} : un perso classé doit avoir une "reason" (justification)`);
-        if (tier !== "unranked" && !e.source) errs.push(`${at} : un perso classé doit avoir une "source"`);
+        if (tier !== "unranked" && !isStr(e.reason)) errs.push(`${at} : un joueur classé doit avoir une "reason" (justification)`);
+        if (tier !== "unranked" && !e.source) errs.push(`${at} : un joueur classé doit avoir une "source"`);
         if (seen.has(e.slug)) errs.push(`${at} : ${e.slug} déjà présent (${seen.get(e.slug)})`);
         seen.set(e.slug, `${pos}.${tier}`);
         if (slugs) {
-          if (!slugs.has(e.slug)) errs.push(`${at} : perso inconnu « ${e.slug} »`);
+          if (!slugs.has(e.slug)) errs.push(`${at} : joueur inconnu « ${e.slug} »`);
           else if ((slugs.get(e.slug) ?? "?") !== pos) errs.push(`${at} : ${e.slug} est au poste ${slugs.get(e.slug) ?? "?"}, pas ${pos}`);
         }
       });

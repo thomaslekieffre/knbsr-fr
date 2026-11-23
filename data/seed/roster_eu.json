@@ -1,6 +1,6 @@
 {
   "_source": "captures ecran de l'ecran Players > Overview, version EU 101.109.21, releve le 2026-11-22",
-  "_school_note": "school = repli UNIQUEMENT pour les persos de Seirin High School (nom d'école exact lu sur la fiche de Taiga Kagami, appartenance à Seirin non ambiguë). Toute autre école reste vide tant qu'une fiche relevée ne la donne pas ; une fiche complète (extracted/players) l'emporte toujours.",
+  "_school_note": "school = repli UNIQUEMENT pour les joueurs de Seirin High School (nom d'école exact lu sur la fiche de Taiga Kagami, appartenance à Seirin non ambiguë). Toute autre école reste vide tant qu'une fiche relevée ne la donne pas ; une fiche complète (extracted/players) l'emporte toujours.",
   "_notes": "owned=true : la carte affiche rang/niveau/talent. owned=false : carte a cadre vert, non possedee. Les 2 cartes 'special' (ZONE Kagami, Miracle Kuroko) sont des cartes speciales a part. position '?' = affiche tel quel par le jeu.",
   "players": [
     {"name": "Mitsuhiro Hayakawa", "position": "PF", "owned": true, "rank": "S", "level": 50, "talent_pct": 100},

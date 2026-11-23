@@ -17,7 +17,7 @@ export function parseGuide(text) {
   return { meta, body: m[2].trim() };
 }
 
-/** Renvoie { guides, errors } ; slugs = Set des persos connus (facultatif). */
+/** Renvoie { guides, errors } ; slugs = Set des joueurs connus (facultatif). */
 export function loadGuides(dir, slugs = null) {
   const errors = [];
   const bySlug = new Map();
@@ -34,7 +34,7 @@ export function loadGuides(dir, slugs = null) {
     if (g.meta.updated && !/^\d{4}-\d{2}-\d{2}$/.test(g.meta.updated)) errors.push(`${f} : updated doit être YYYY-MM-DD`);
     if (g.body.length < 40) errors.push(`${f} : corps vide`);
     const pl = (g.meta.players ?? "").split(",").map((s) => s.trim()).filter(Boolean);
-    if (slugs) for (const s of pl) if (!slugs.has(s)) errors.push(`${f} : perso inconnu « ${s} »`);
+    if (slugs) for (const s of pl) if (!slugs.has(s)) errors.push(`${f} : joueur inconnu « ${s} »`);
     const e = bySlug.get(slug) ?? { slug };
     e[lang] = { title: g.meta.title, summary: g.meta.summary, source: g.meta.source, body: g.body };
     if (lang === "fr") Object.assign(e, { category: g.meta.category, status: g.meta.status, updated: g.meta.updated, players: pl });

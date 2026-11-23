@@ -121,7 +121,7 @@ test("libellés de période accessibles", () => {
   assert.equal(rangeLabel(ev("a", null, null), "fr"), "date non communiquée");
 });
 
-test("roadmap, persos de lancement et portraits", () => {
+test("roadmap, joueurs de lancement et portraits", () => {
   const list = [
     { type: "gacha", status: "confirmed", name: "Trial", players: ["Taiga Kagami (ZONE)"] },
     { type: "gacha", status: "theory", name: "GoM", players: ["Ryota Kise"] },

@@ -122,7 +122,7 @@ listJson(path.join(dmExtracted, "players")).forEach((f) => ingest(f, "datamine")
 // 3. manuel
 listJson(path.join(root, "data/players")).forEach((f) => ingest(f, "manual"));
 
-// Résolution des membres de bonds en slugs quand le perso existe.
+// Résolution des membres de bonds en slugs quand le joueur existe.
 const byName = new Map([...players.values()].map((p) => [p.name, p.slug]));
 for (const p of players.values()) {
   p.bonds = p.bonds.map((b) => ({ ...b, memberSlugs: (b.members || []).map((m) => byName.get(m) || slugify(m)) }));
@@ -227,4 +227,4 @@ if (gl.errors.length) { console.error("[build-data] guides invalides :"); gl.err
 fs.writeFileSync(path.join(dataDir, "guides.generated.json"), JSON.stringify(gl.guides, null, 2) + "\n");
 
 console.log(`[build-data] ${patches.length} patch(s) de tier list, ${gl.guides.length} guide(s) ;`);
-console.log(`[build-data] ${out.length} persos, ${rm.length} événements affichés, ${skippedEvents} ignorés (hors INCLUDED_REGIONS) (${fs.existsSync(evSrc) ? path.basename(evSrc) : "aucune source"}) ; datamine ${fs.existsSync(dm) ? "trouvé" : "absent -> seed"}`);
+console.log(`[build-data] ${out.length} joueurs, ${rm.length} événements affichés, ${skippedEvents} ignorés (hors INCLUDED_REGIONS) (${fs.existsSync(evSrc) ? path.basename(evSrc) : "aucune source"}) ; datamine ${fs.existsSync(dm) ? "trouvé" : "absent -> seed"}`);
