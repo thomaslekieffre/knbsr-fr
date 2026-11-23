@@ -40,7 +40,7 @@ docs/                   DATA.md, TIERLIST.md, GUIDES.md
 
 ## Données et fusion
 
-`npm run data` (avant `build` et `dev`) fusionne, du moins au plus prioritaire : `data/seed/*` ; `~/Desktop/kuroko-datamine/extracted/` (`roster_eu_*.json`, `*.sample.json`, `players/<slug>.json`, `events.json` sinon `roadmap_jp.json`) en **lecture seule** (autre chemin : `KUROKO_DATAMINE_DIR`) ; `data/players/*.json` et `data/events.json`. Sans datamine (ex. Vercel), les `.generated.json` committés servent : **committer les `.generated.json` après `npm run data`**. Une fiche partielle n'écrase jamais une fiche plus complète ; `extracted/_vides/` est ignoré. Détails : `docs/DATA.md`.
+`npm run data` (avant `build` et `dev`) fusionne, du moins au plus prioritaire : `data/seed/*` ; `~/Desktop/kuroko-datamine/extracted/` (`roster_eu_*.json`, `*.sample.json`, `players/<slug>.json`, `events.json`, version globale uniquement) en **lecture seule** (autre chemin : `KUROKO_DATAMINE_DIR`) ; `data/players/*.json` et `data/events.json`. Sans datamine (ex. Vercel), les `.generated.json` committés servent : **committer les `.generated.json` après `npm run data`**. Une fiche partielle n'écrase jamais une fiche plus complète ; `extracted/_vides/` est ignoré. Détails : `docs/DATA.md`.
 
 ## Règles
 

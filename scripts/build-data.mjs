@@ -139,7 +139,7 @@ fs.mkdirSync(dataDir, { recursive: true });
 fs.writeFileSync(path.join(dataDir, "players.generated.json"), JSON.stringify(out, null, 2) + "\n");
 
 // --- Événements ---
-// Source : extracted/events.json s'il existe, sinon extracted/roadmap_jp.json (champ events). Puis data/events.json (manuel, prioritaire).
+// Source : extracted/events.json s'il existe, (liste ou champ events). Puis data/events.json (manuel, prioritaire).
 // Tolérant sur les noms de champs (name|title, start|date|start_date, source|url|sources[], status|confirmed) ; aucune date n'est jamais estimée ici.
 // Régions connues d'une entrée source (NA est un synonyme de US, affiché « NA/US »).
 const REGIONS = ["JP", "EU", "GLOBAL", "SEA", "US", "NA"];
@@ -166,8 +166,7 @@ const normEvent = (e) => {
 };
 const events = new Map();
 const eventsFile = path.join(dmExtracted, "events.json");
-const jpFile = path.join(dmExtracted, "roadmap_jp.json");
-const evSrc = fs.existsSync(eventsFile) ? eventsFile : jpFile;
+const evSrc = eventsFile;
 const evJson = fs.existsSync(evSrc) ? readJson(evSrc) : null;
 const evList = Array.isArray(evJson) ? evJson : Array.isArray(evJson?.events) ? evJson.events : [];
 const evKey = (e) => `${e.region}|${e.name}|${e.start}`;
