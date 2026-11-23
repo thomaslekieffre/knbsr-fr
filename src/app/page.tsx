@@ -17,7 +17,7 @@ export default function Home() {
   const data: HomeData = {
     hero: hero ?? null,
     heroPool: pool,
-    stats: homeStats(players, events),
+    stats: homeStats(players, events.filter((e) => !e.indicative)),
     events: recentEvents(events).map(({ id, name, start, status }) => ({ id, name, start, status })),
     tier: patch
       ? {

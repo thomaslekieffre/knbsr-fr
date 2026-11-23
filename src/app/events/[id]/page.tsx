@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const { id } = await params;
   const e = getEvent(id);
   if (!e) return { title: "Événement" };
-  const when = e.start ? (e.end ? `${e.start} → ${e.end}` : e.start) : "date non communiquée";
+  const when = e.start ? (e.end ? `${e.start} → ${e.end}` : e.indicative ? `${e.start} (date indicative)` : e.start) : "date non communiquée";
   return {
     title: e.name,
     description: `${e.name} · version EU · ${when} · ${e.status === "confirmed" ? "confirmé" : "théorie"} (Kuroko's Basketball: Street Rivals).`,

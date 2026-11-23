@@ -3,7 +3,7 @@
  * (aucun décalage de fuseau). Aucun import : le module est testable par `node --test`.
  */
 
-export type CalEvent = { id: string; start: string | null; end: string | null };
+export type CalEvent = { id: string; start: string | null; end: string | null; indicative?: boolean };
 
 const DAY = 86_400_000;
 const ISO = /^(\d{4})-(\d{2})-(\d{2})$/;
@@ -173,6 +173,7 @@ export function rangeLabel(e: CalEvent, lang: "fr" | "en"): string {
   const full = (iso: string) => fmt(locale, { day: "numeric", month: "long", year: "numeric" }).format(at(iso));
   const s = e.start!;
   const z = dayIndex(e.end) === null ? null : e.end!;
+  if (e.indicative) return lang === "fr" ? `date indicative : vers le ${full(s)}, théorie` : `indicative date: around ${full(s)}, theory`;
   if (z === null) return lang === "fr" ? `à partir du ${full(s)}` : `from ${full(s)}`;
   if (dayIndex(z)! <= dayIndex(s)!) return lang === "fr" ? `le ${full(s)}` : `on ${full(s)}`;
   const sameYear = s.slice(0, 4) === z.slice(0, 4);

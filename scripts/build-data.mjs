@@ -12,6 +12,7 @@ import os from "node:os";
 import { fileURLToPath } from "node:url";
 import { validateTierPatch } from "./tierlist-schema.mjs";
 import { loadGuides } from "./guides-schema.mjs";
+import { validateForecast, computeForecast, forecastEvents, bannerLabel } from "./forecast-schema.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dm = process.env.KUROKO_DATAMINE_DIR || path.join(os.homedir(), "Desktop", "kuroko-datamine");
@@ -161,6 +162,9 @@ const normEvent = (e) => {
     status: confirmed ? "confirmed" : "theory",
     sources: [...new Set(srcs)],
     note: str(e.note),
+    // Prévision communautaire : date indicative calculée (jamais une date officielle) ; slugs de joueurs fournis par la prévision.
+    indicative: e.indicative === true ? true : undefined,
+    playerSlugs: Array.isArray(e.playerSlugs) ? e.playerSlugs : undefined,
   };
 };
 const events = new Map();
@@ -184,6 +188,14 @@ const evGlobalList = Array.isArray(evGlobalJson) ? evGlobalJson : Array.isArray(
 for (const e of evGlobalList) addEvent(e);
 const manual = readJson(path.join(root, "data/events.json")) || [];
 for (const e of manual) addEvent(e);
+// Prévision communautaire des bannières (data/roadmap-forecast.json) : un événement « théorie » par bannière n°1..12, date de début indicative, sans fin.
+const forecastFile = path.join(root, "data/roadmap-forecast.json");
+const forecast = fs.existsSync(forecastFile) ? readJson(forecastFile) : null;
+if (forecast) {
+  const errs = validateForecast(forecast);
+  if (errs.length) { console.error("[build-data] prévision invalide (data/roadmap-forecast.json) :"); errs.forEach((m) => console.error(`  - ${m}`)); process.exit(1); }
+  for (const e of forecastEvents(forecast)) addEvent(e);
+}
 const evOut = [...events.values()].sort((a, b) => String(a.start ?? "9999").localeCompare(String(b.start ?? "9999")) || a.name.localeCompare(b.name));
 const usedIds = new Set();
 for (const e of evOut) {
@@ -195,11 +207,24 @@ for (const e of evOut) {
   e.id = id;
   e.sources = e.sources ?? [];
   e.players = e.players ?? [];
-  e.playerSlugs = e.players.map((n) => byName.get(n) ?? null);
+  e.playerSlugs = e.playerSlugs ?? e.players.map((n) => byName.get(n) ?? null);
 }
 // La région n'est plus exposée : tout événement affiché est EU (voir INCLUDED_REGIONS).
 for (const e of evOut) delete e.region;
 fs.writeFileSync(path.join(dataDir, "events.generated.json"), JSON.stringify(evOut, null, 2) + "\n");
+// Prévision pour l'interface : items avec date de début indicative et id d'événement (n°0 = événement d'ancre confirmé).
+if (forecast) {
+  const fEvents = forecastEvents(forecast);
+  const anchorEvent = evOut.find((e) => e.id === forecast.anchor.eventId);
+  if (!anchorEvent) { console.error(`[build-data] événement d'ancre introuvable : ${forecast.anchor.eventId}`); process.exit(1); }
+  const items = computeForecast(forecast).map((it) => ({
+    ...it,
+    label: bannerLabel(it),
+    eventId: it.order === 0 ? forecast.anchor.eventId : fEvents[it.order - 1].id,
+    end: it.order === 0 ? anchorEvent.end ?? null : null,
+  }));
+  fs.writeFileSync(path.join(dataDir, "roadmap-forecast.generated.json"), JSON.stringify({ source: forecast.source, anchor: forecast.anchor, waves: forecast.waves, items }, null, 2) + "\n");
+}
 const evMeta = evJson && !Array.isArray(evJson) && evJson._meta ? evJson._meta : {};
 fs.writeFileSync(path.join(dataDir, "events.meta.generated.json"), JSON.stringify({
   collectedAt: evMeta.collected_at ?? evMeta.collected_on ?? null,

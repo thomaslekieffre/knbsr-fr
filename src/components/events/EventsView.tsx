@@ -107,7 +107,7 @@ export default function EventsView({ events, collectedAt, limits, portraitSlugs 
       )}
       </>)}
 
-      {events.length < 15 && (
+      {events.filter((e) => !e.indicative).length < 15 && (
         <p className="m-0 rounded-2xl border-[3px] border-dashed border-[#b9cdf0] bg-white/60 px-4 py-3 text-center text-sm font-bold text-muted">
           {tr("événements EU relevés jusqu'ici, à compléter", "EU events collected so far, to be completed")}
         </p>

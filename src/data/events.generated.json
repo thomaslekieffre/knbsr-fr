@@ -162,6 +162,234 @@
     "playerSlugs": []
   },
   {
+    "id": "prevision-banniere-01-daiki-aomine-zone",
+    "name": "Bannière n°1 : Aomine ZONE (prévision)",
+    "type": "gacha",
+    "start": "2026-11-26",
+    "end": null,
+    "players": [
+      "Daiki Aomine (ZONE)"
+    ],
+    "status": "theory",
+    "sources": [
+      "Prévision communautaire « Les 12 prochaines bannières »"
+    ],
+    "note": "Date indicative déduite des intervalles de la prévision communautaire (non officielle, version NA à confirmer en Europe).",
+    "indicative": true,
+    "playerSlugs": [
+      "daiki-aomine"
+    ]
+  },
+  {
+    "id": "prevision-banniere-02-atsushi-murasakibara-zone",
+    "name": "Bannière n°2 : Murasakibara ZONE (prévision)",
+    "type": "gacha",
+    "start": "2026-12-10",
+    "end": null,
+    "players": [
+      "Atsushi Murasakibara (ZONE)"
+    ],
+    "status": "theory",
+    "sources": [
+      "Prévision communautaire « Les 12 prochaines bannières »"
+    ],
+    "note": "Date indicative déduite des intervalles de la prévision communautaire (non officielle, version NA à confirmer en Europe).",
+    "indicative": true,
+    "playerSlugs": [
+      "atsushi-murasakibara"
+    ]
+  },
+  {
+    "id": "prevision-banniere-03-shintaro-midorima-sp",
+    "name": "Bannière n°3 : Midorima SP « Diviner » (prévision)",
+    "type": "gacha",
+    "start": "2026-12-31",
+    "end": null,
+    "players": [
+      "Shintaro Midorima (SP)"
+    ],
+    "status": "theory",
+    "sources": [
+      "Prévision communautaire « Les 12 prochaines bannières »"
+    ],
+    "note": "Date indicative déduite des intervalles de la prévision communautaire (non officielle, version NA à confirmer en Europe).",
+    "indicative": true,
+    "playerSlugs": [
+      "shintaro-midorima"
+    ]
+  },
+  {
+    "id": "prevision-banniere-04-seijuro-akashi-sp",
+    "name": "Bannière n°4 : Akashi SP (prévision)",
+    "type": "gacha",
+    "start": "2027-01-21",
+    "end": null,
+    "players": [
+      "Seijuro Akashi (SP)"
+    ],
+    "status": "theory",
+    "sources": [
+      "Prévision communautaire « Les 12 prochaines bannières »"
+    ],
+    "note": "Date indicative déduite des intervalles de la prévision communautaire (non officielle, version NA à confirmer en Europe).",
+    "indicative": true,
+    "playerSlugs": [
+      "seijuro-akashi"
+    ]
+  },
+  {
+    "id": "prevision-banniere-05-ryota-kise-sp",
+    "name": "Bannière n°5 : Kise SP « Perfect Copy » (prévision)",
+    "type": "gacha",
+    "start": "2027-02-11",
+    "end": null,
+    "players": [
+      "Ryota Kise (SP)"
+    ],
+    "status": "theory",
+    "sources": [
+      "Prévision communautaire « Les 12 prochaines bannières »"
+    ],
+    "note": "Date indicative déduite des intervalles de la prévision communautaire (non officielle, version NA à confirmer en Europe).",
+    "indicative": true,
+    "playerSlugs": [
+      "ryota-kise"
+    ]
+  },
+  {
+    "id": "prevision-banniere-06-taiga-kagami-last-game",
+    "name": "Bannière n°6 : Kagami LAST GAME (prévision)",
+    "type": "gacha",
+    "start": "2027-03-04",
+    "end": null,
+    "players": [
+      "Taiga Kagami (LAST GAME)"
+    ],
+    "status": "theory",
+    "sources": [
+      "Prévision communautaire « Les 12 prochaines bannières »"
+    ],
+    "note": "Date indicative déduite des intervalles de la prévision communautaire (non officielle, version NA à confirmer en Europe).",
+    "indicative": true,
+    "playerSlugs": [
+      "zone-taiga-kagami"
+    ]
+  },
+  {
+    "id": "prevision-banniere-07-nash-gold-jr-classique",
+    "name": "Bannière n°7 : Nash Gold Jr. CLASSIQUE (prévision)",
+    "type": "gacha",
+    "start": "2027-03-25",
+    "end": null,
+    "players": [
+      "Nash Gold Jr. (CLASSIQUE)"
+    ],
+    "status": "theory",
+    "sources": [
+      "Prévision communautaire « Les 12 prochaines bannières »"
+    ],
+    "note": "Date indicative déduite des intervalles de la prévision communautaire (non officielle, version NA à confirmer en Europe) ; place pas sûre.",
+    "indicative": true,
+    "playerSlugs": [
+      null
+    ]
+  },
+  {
+    "id": "prevision-banniere-08-jason-silver-classique",
+    "name": "Bannière n°8 : Jason Silver CLASSIQUE (prévision)",
+    "type": "gacha",
+    "start": "2027-04-15",
+    "end": null,
+    "players": [
+      "Jason Silver (CLASSIQUE)"
+    ],
+    "status": "theory",
+    "sources": [
+      "Prévision communautaire « Les 12 prochaines bannières »"
+    ],
+    "note": "Date indicative déduite des intervalles de la prévision communautaire (non officielle, version NA à confirmer en Europe) ; place pas sûre.",
+    "indicative": true,
+    "playerSlugs": [
+      null
+    ]
+  },
+  {
+    "id": "prevision-banniere-09-daiki-aomine-last-game",
+    "name": "Bannière n°9 : Aomine LAST GAME (prévision)",
+    "type": "gacha",
+    "start": "2027-05-06",
+    "end": null,
+    "players": [
+      "Daiki Aomine (LAST GAME)"
+    ],
+    "status": "theory",
+    "sources": [
+      "Prévision communautaire « Les 12 prochaines bannières »"
+    ],
+    "note": "Date indicative déduite des intervalles de la prévision communautaire (non officielle, version NA à confirmer en Europe).",
+    "indicative": true,
+    "playerSlugs": [
+      "daiki-aomine"
+    ]
+  },
+  {
+    "id": "prevision-banniere-10-atsushi-murasakibara-last-game",
+    "name": "Bannière n°10 : Murasakibara LAST GAME (prévision)",
+    "type": "gacha",
+    "start": "2027-05-27",
+    "end": null,
+    "players": [
+      "Atsushi Murasakibara (LAST GAME)"
+    ],
+    "status": "theory",
+    "sources": [
+      "Prévision communautaire « Les 12 prochaines bannières »"
+    ],
+    "note": "Date indicative déduite des intervalles de la prévision communautaire (non officielle, version NA à confirmer en Europe).",
+    "indicative": true,
+    "playerSlugs": [
+      "atsushi-murasakibara"
+    ]
+  },
+  {
+    "id": "prevision-banniere-11-ryota-kise-last-game",
+    "name": "Bannière n°11 : Kise LAST GAME (prévision)",
+    "type": "gacha",
+    "start": "2027-06-17",
+    "end": null,
+    "players": [
+      "Ryota Kise (LAST GAME)"
+    ],
+    "status": "theory",
+    "sources": [
+      "Prévision communautaire « Les 12 prochaines bannières »"
+    ],
+    "note": "Date indicative déduite des intervalles de la prévision communautaire (non officielle, version NA à confirmer en Europe) ; place pas sûre.",
+    "indicative": true,
+    "playerSlugs": [
+      "ryota-kise"
+    ]
+  },
+  {
+    "id": "prevision-banniere-12-shintaro-midorima-last-game",
+    "name": "Bannière n°12 : Midorima LAST GAME (prévision)",
+    "type": "gacha",
+    "start": "2027-07-08",
+    "end": null,
+    "players": [
+      "Shintaro Midorima (LAST GAME)"
+    ],
+    "status": "theory",
+    "sources": [
+      "Prévision communautaire « Les 12 prochaines bannières »"
+    ],
+    "note": "Date indicative déduite des intervalles de la prévision communautaire (non officielle, version NA à confirmer en Europe).",
+    "indicative": true,
+    "playerSlugs": [
+      "shintaro-midorima"
+    ]
+  },
+  {
     "id": "2026-xx-eu-annonce-ordre-de-sortie-suppose",
     "name": "Ordre de sortie supposé des portails EU (théorie de fan, non officielle)",
     "type": "annonce",

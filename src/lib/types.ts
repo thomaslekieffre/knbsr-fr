@@ -60,6 +60,8 @@ export type GameEvent = {
   status: "confirmed" | "theory";
   sources: string[];
   note?: string;
+  /** Date de début indicative calculée à partir d'une prévision communautaire (jamais officielle) : toujours `theory`, sans fin. */
+  indicative?: boolean;
 };
 
 export const TIERS = ["S", "A", "B", "C", "D"] as const;

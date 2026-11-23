@@ -24,7 +24,8 @@ export function useEventLabels() {
     month: (k: string) => new Date(k + "-01T00:00:00").toLocaleDateString(locale, { month: "long" }),
     range: (e: GameEvent) => {
       const f = (d: string) => new Date(d + "T00:00:00").toLocaleDateString(locale, { day: "numeric", month: "short", year: "numeric" });
-      return e.start ? (e.end ? `${f(e.start)} → ${f(e.end)}` : f(e.start)) : t("common.soon");
+      const base = e.start ? (e.end ? `${f(e.start)} → ${f(e.end)}` : f(e.start)) : t("common.soon");
+      return e.start && e.indicative ? `${base} (${tr("date indicative", "indicative date")})` : base;
     },
   };
 }

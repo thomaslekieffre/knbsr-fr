@@ -35,7 +35,7 @@ export function playerStrip<T extends Pick<Player, "skills" | "awakening" | "tes
 export function recentEvents(events: GameEvent[], n = 5): GameEvent[] {
   return events
     .map((e, i) => ({ e, i }))
-    .filter((x) => !!x.e.start)
+    .filter((x) => !!x.e.start && !x.e.indicative) // les dates indicatives (prévision) ne sont pas des événements survenus
     .sort((a, b) => b.e.start!.localeCompare(a.e.start!) || Number(b.e.status === "confirmed") - Number(a.e.status === "confirmed") || a.i - b.i)
     .slice(0, n)
     .map((x) => x.e);

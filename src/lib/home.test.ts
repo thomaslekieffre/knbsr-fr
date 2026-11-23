@@ -29,6 +29,11 @@ test("recentEvents : datés seulement, récents d'abord, confirmés d'abord à �
   assert.deepEqual(r.map((e) => e.id), ["c", "b", "a"]);
 });
 
+test("recentEvents ignore les dates indicatives de la prévision", () => {
+  const ev = (id: string, start: string, indicative?: boolean) => ({ id, start, status: "theory", indicative }) as GameEvent;
+  assert.deepEqual(recentEvents([ev("a", "2026-11-12"), ev("p", "2026-11-26", true)]).map((e) => e.id), ["a"]);
+});
+
 test("tierPicks : classés S→D sinon non classés", () => {
   const unranked = { patch: { id: "p", name: "P", date: "2026-01-01", region: "EU" }, positions: { PG: { unranked: [{ slug: "a" }, { slug: "b" }] }, SG: { unranked: [{ slug: "c" }] } } } as TierPatch;
   assert.deepEqual(tierPicks(unranked, 2), { ranked: false, slugs: ["a", "b"] });
