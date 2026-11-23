@@ -3,11 +3,11 @@ title: Reading awakening nodes
 summary: Six nodes (I to VI), one numeric effect each, unlocked in order: how to read a character's awakening.
 category: progression
 status: draft
-source: in-game capture, version 101.109.21 (Taiga Kagami and Mitsuhiro Hayakawa awakening); awakening release on JP: roadmap (Ver2.0.0, 2024-01-18)
+source: in-game capture, version 101.109.21 (Taiga Kagami and Mitsuhiro Hayakawa awakening)
 updated: 2026-11-23
 players: taiga-kagami, mitsuhiro-hayakawa
 ---
-Awakening is a progression system specific to each character: six nodes numbered I to VI, unlocked one by one. On JP the system was added with version 2.0.0 (January 18, 2024, see the Events page).
+Awakening is a progression system specific to each character: six nodes numbered I to VI, unlocked one by one.
 
 ## Level and stars
 
