@@ -121,3 +121,7 @@ a { color: inherit; text-decoration: none; }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Héros de l'accueil : mobile = texte sur fond clair puis visuel sur fond rouge ; desktop = grande diagonale rouge à droite. */
+.hero-bg { background: linear-gradient(180deg, #f4f7fd 0 52%, #b4505a 52% 100%); }
+@media (min-width: 1024px) { .hero-bg { background: linear-gradient(115deg, #f4f7fd 0 54%, #b4505a 54% 100%); } }
