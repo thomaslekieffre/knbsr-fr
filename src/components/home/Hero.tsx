@@ -27,7 +27,7 @@ export default function Hero({ player }: { player: HeroPlayer | null }) {
             height={890}
             priority
             sizes="(min-width: 1024px) 400px, 340px"
-            className="absolute bottom-0 left-1/2 h-[104%] w-auto max-w-none -translate-x-1/2 lg:left-auto lg:right-[-10px] lg:h-[112%] lg:translate-x-0"
+            className="absolute bottom-0 left-1/2 h-[104%] w-auto max-w-none -translate-x-1/2 lg:left-auto lg:right-[-10px] lg:h-[112%] lg:translate-x-0 lg:[-webkit-mask-image:linear-gradient(to_right,transparent_0,#000_20%)] lg:[mask-image:linear-gradient(to_right,transparent_0,#000_20%)]"
           />
         )}
       </div>

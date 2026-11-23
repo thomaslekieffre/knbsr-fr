@@ -5,10 +5,13 @@ import { latestPatch } from "@/lib/tierlists";
 
 const portrait = (p: { slug: string; name: string; school?: string; hasPortrait?: boolean }) => ({ slug: p.slug, name: p.name, school: p.school, hasPortrait: p.hasPortrait });
 
+const HERO_SLUG = "taiga-kagami";
+
 export default function Home() {
   const patch = latestPatch();
   const picks = tierPicks(patch);
-  const hero = players.find((p) => isFullSheet(p) && p.hasHero);
+  // Joueur mis en avant sur l'accueil : Taiga Kagami (choix éditorial). Repli : premier joueur avec fiche complète et grand visuel.
+  const hero = players.find((p) => p.slug === HERO_SLUG && p.hasHero) ?? players.find((p) => isFullSheet(p) && p.hasHero);
   const data: HomeData = {
     hero: hero ? { slug: hero.slug, name: hero.name } : null,
     stats: homeStats(players, events),
