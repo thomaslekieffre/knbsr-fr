@@ -45,16 +45,16 @@ Sortie générée (`src/data/players.generated.json`) : tableau de `Player` (voi
 
 ## Événements (`extracted/events.json` + `data/events.json`)
 
-Source : `extracted/events.json` (liste ou champ `events`) ; `data/events.json` (liste manuelle) l'emporte (clé `region|name|start`). Format d'une entrée (noms de champs tolérants : `name|title`, `start|date|start_date`, `source|url|sources[]`) :
+Sources : `extracted/events.json` puis `extracted/events_global.json` (liste ou champ `events`), puis `data/events.json` (liste manuelle) ; chaque source l'emporte sur la précédente. Fusion par `id` (à défaut clé `region|name|start`). Format d'une entrée (noms de champs tolérants : `name|title`, `start|date|start_date`, `source|url|sources[]`) :
 
 ```json
 { "id": "optionnel", "name": "…", "type": "gacha|collab|anniversaire|event|patch|player|…", "start": "YYYY-MM-DD", "end": "YYYY-MM-DD|null",
-  "players": ["Nom complet"], "region": "GLOBAL|EU|NA|US|SEA", "status": "confirmed|estimated", "source": "https://…", "note": "…" }
+  "players": ["Nom complet"], "region": "EU", "status": "confirmed|estimated", "source": "https://…", "note": "…" }
 ```
 
-**Régions et périmètre.** Le site ne parle que de la version globale : un événement n'est affiché que si `region` ∈ {`GLOBAL`, `EU`, `NA`, `US`, `SEA`} (`NA` et `US` sont équivalents et affichés « NA/US »). Les entrées d'une autre région, notamment `JP`, ou sans région valide sont **volontairement ignorées** à la fusion (constante `EXCLUDED_REGIONS` dans `scripts/build-data.mjs`) ; les données source ne sont ni modifiées ni supprimées, et `npm run data` affiche le nombre d'entrées ignorées.
+**Région affichée : EU uniquement.** Le site ne parle que de la version EU (serveur européen, lancé le 12 nov. 2026). Seuls les événements dont `region` figure dans la liste d'inclusion `INCLUDED_REGIONS = ["EU"]` (`scripts/build-data.mjs`) sont affichés. Toute autre valeur (JP, SEA, US, NA, GLOBAL), ou une région absente, est ignorée à l'affichage ; les fichiers source ne sont ni modifiés ni supprimés, et `npm run data` affiche le nombre d'entrées ignorées. **Étendre plus tard** : ajouter la région voulue à `INCLUDED_REGIONS` (puis réintroduire un champ `region` dans le type `GameEvent`, le filtre et les badges, retirés de l'interface).
 
-Sortie `src/data/events.generated.json` : `status` devient `confirmed` ou `theory` (tout ce qui n'est pas `confirmed`), `sources[]`, `playerSlugs[]`, `id` unique (page `/events/<id>`). `_meta.limits` / `collected_at` du fichier source vont dans `events.meta.generated.json` (affichés sous la chronologie). **Aucune date n'est estimée par le site.**
+Sortie `src/data/events.generated.json` : `status` devient `confirmed` ou `theory` (tout ce qui n'est pas `confirmed`), `sources[]`, `playerSlugs[]`, `id` unique (page `/events/<id>`). `_meta.collected_at` du fichier source va dans `events.meta.generated.json` ; `_meta.limits` n'est pas repris (il décrit une collecte multi-régions). La région n'est pas exposée dans la sortie. **Aucune date n'est estimée par le site.**
 
 ## Tier list
 
