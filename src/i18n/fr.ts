@@ -4,6 +4,7 @@ const fr = {
   "site.tagline": "Outils communautaires pour Kuroko's Basketball: Street Rivals (EU/global)",
   "site.disclaimer":
     "Site de fans non officiel. Aucun visuel, modèle ou texte du jeu n'est repris ; les portraits sont des emplacements génériques.",
+  "footer.sources": "Sources & crédits",
   "nav.home": "Accueil",
   "nav.players": "Personnages",
   "nav.team": "Team builder",

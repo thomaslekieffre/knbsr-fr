@@ -5,6 +5,7 @@ const en: Dict = {
   "site.tagline": "Community tools for Kuroko's Basketball: Street Rivals (EU/global)",
   "site.disclaimer":
     "Unofficial fan site. No game art, models or text are reused; portraits are generic placeholders.",
+  "footer.sources": "Sources & credits",
   "nav.home": "Home",
   "nav.players": "Characters",
   "nav.team": "Team builder",
