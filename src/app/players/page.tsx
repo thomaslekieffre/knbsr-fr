@@ -5,9 +5,9 @@ import { players, schools } from "@/lib/data";
 import { toCard } from "@/lib/cards";
 
 export const metadata: Metadata = {
-  title: "Personnages",
-  description: `Catalogue des ${players.length} personnages de Kuroko's Basketball: Street Rivals : filtres par poste, école et rang, recherche.`,
-  openGraph: { title: "Personnages · Kuroba Builder", images: ["/portraits/taiga-kagami.jpg"] },
+  title: "Joueurs",
+  description: `Catalogue des ${players.length} joueurs de Kuroko's Basketball: Street Rivals : filtres par poste, école et rang, recherche.`,
+  openGraph: { title: "Joueurs · Kuroba Builder", images: ["/portraits/taiga-kagami.jpg"] },
   alternates: { canonical: "/players" },
 };
 

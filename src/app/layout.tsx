@@ -9,7 +9,7 @@ import { SITE_NAME, SITE_URL } from "@/lib/site";
 const nunito = Nunito({ variable: "--font-nunito", subsets: ["latin"], weight: ["400", "700", "800", "900"], style: ["normal", "italic"], display: "swap" });
 
 const DESCRIPTION =
-  "Site de fans non officiel pour Kuroko's Basketball: Street Rivals : tous les persos, tous les événements, tier list par patch, compétences et guides.";
+  "Site de fans non officiel pour Kuroko's Basketball: Street Rivals : tous les joueurs, tous les événements, tier list par patch, compétences et guides.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

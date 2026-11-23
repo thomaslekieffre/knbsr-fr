@@ -29,7 +29,7 @@ export default function SourcesView({ events }: { events: GameEvent[] }) {
         </Block>
       </Panel>
 
-      <Panel title={tr("Données des personnages", "Character data")}>
+      <Panel title={tr("Données des joueurs", "Player data")}>
         <Block>
           <p className="m-0">{tr(
             "Les fiches viennent de captures d'écran du jeu, version EU (101.109.21), relevées sur un compte de test. Roster et statut « possédé » : relevé du 2026-11-22. Les textes de compétences, talents, nœuds d'éveil et bonds sont recopiés tels qu'affichés à l'écran (en anglais).",

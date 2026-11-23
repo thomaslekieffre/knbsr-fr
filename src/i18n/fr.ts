@@ -1,14 +1,14 @@
 // Dictionnaire FR = source de vérité des clés ; en.ts doit avoir exactement les mêmes clés (vérifié par le typage).
 const fr = {
   "site.name": "Kuroba Builder",
-  "site.tagline": "Référence communautaire pour Kuroko's Basketball: Street Rivals : persos, tier list, événements, guides.",
+  "site.tagline": "Référence communautaire pour Kuroko's Basketball: Street Rivals : joueurs, tier list, événements, guides.",
   "site.version": "Version EU 101.109.21",
   "site.fan": "Site de fans non officiel.",
   "footer.visuals":
     "Les visuels sont des captures du jeu, utilisées à titre de site de fans ; ils seront retirés sur demande des ayants droit.",
   "footer.sources": "Sources & crédits",
   "nav.home": "Accueil",
-  "nav.players": "Persos",
+  "nav.players": "Joueurs",
   "nav.tier": "Tier list",
   "nav.events": "Événements",
   "nav.guides": "Guides",
@@ -34,13 +34,13 @@ const fr = {
   "common.visual": "Visuel : capture du jeu (site de fans, retrait sur demande des ayants droit).",
   "home.title": "Le guide communautaire de Street Rivals",
   "home.lead":
-    "Tous les persos, tous les événements, une tier list qui suit les patchs, les compétences et des guides. Rien n'est inventé : une donnée manquante s'affiche « à venir ».",
+    "Tous les joueurs, tous les événements, une tier list qui suit les patchs, les compétences et des guides. Rien n'est inventé : une donnée manquante s'affiche « à venir ».",
   "home.players": "Fiches complètes : stats, compétences, talents, éveil, bonds.",
   "home.tier": "Classement par poste, versionné à chaque patch.",
   "home.events": "Chronologie de la version EU, confirmé ou théorie.",
   "home.guides": "Systèmes et mécaniques, sourcés sur les données relevées.",
   "home.sources": "D'où viennent les données, et leurs limites.",
-  "home.count.players": "persos",
+  "home.count.players": "joueurs",
   "home.count.events": "événements",
   "home.count.patch": "dernier patch",
   "home.count.guides": "guides",

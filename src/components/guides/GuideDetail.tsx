@@ -55,7 +55,7 @@ export default function GuideDetail({ guide: g }: { guide: Guide }) {
             </div>
           </Panel>
           {related.length > 0 && (
-            <Panel title={tr("Persos cités", "Characters mentioned")}>
+            <Panel title={tr("Joueurs cités", "Players mentioned")}>
               <ul className="m-0 flex list-none flex-col gap-1 p-4">
                 {related.map((p) => <li key={p.slug}><Link href={`/players/${p.slug}`} className="font-bold text-blue-deep underline">{p.name}</Link></li>)}
               </ul>

@@ -10,7 +10,7 @@ export const generateStaticParams = () => players.map((p) => ({ slug: p.slug }))
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const p = getPlayer(slug);
-  if (!p) return { title: "Personnage" };
+  if (!p) return { title: "Joueur" };
   const desc = [p.position, p.school, p.title].filter(Boolean).join(" · ");
   const img = p.hasHero ? `/heroes/${p.slug}.jpg` : p.hasPortrait ? `/portraits/${p.slug}.jpg` : undefined;
   return {
@@ -27,7 +27,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   if (!p) notFound();
   return (
     <>
-      <TrTitleBar kicker={["FICHE PERSO", "CHARACTER PROFILE"]} title={["Détails", "Details"]} backHref="/players" />
+      <TrTitleBar kicker={["FICHE JOUEUR", "PLAYER PROFILE"]} title={["Détails", "Details"]} backHref="/players" />
       <PlayerDetail player={p} />
     </>
   );

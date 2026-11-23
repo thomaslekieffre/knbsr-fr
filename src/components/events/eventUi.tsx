@@ -9,7 +9,7 @@ const TYPE_LABEL: Record<string, [string, string]> = {
   anniversaire: ["Anniversaire", "Anniversary"],
   event: ["Événement", "Event"],
   patch: ["Mise à jour", "Update"],
-  player: ["Nouveau perso", "New character"],
+  player: ["Nouveau joueur", "New player"],
   annonce: ["Annonce", "Announcement"],
 };
 export function useEventLabels() {

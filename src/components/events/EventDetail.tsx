@@ -23,7 +23,7 @@ export default function EventDetail({ event: e }: { event: GameEvent }) {
         {e.status === "theory" && <p className="m-0 text-sm font-bold text-[#8f4300]">{tr("Théorie : cette entrée n'est pas confirmée officiellement.", "Theory: this entry is not officially confirmed.")}</p>}
       </header>
       {e.players.length > 0 && (
-        <Panel title={tr("Persos concernés", "Characters involved")}>
+        <Panel title={tr("Joueurs concernés", "Players involved")}>
           <ul className="m-0 flex list-none flex-wrap gap-3 p-5">
             {e.players.map((n, j) => {
               const slug = e.playerSlugs[j];

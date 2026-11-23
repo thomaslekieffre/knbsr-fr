@@ -2,14 +2,14 @@ import type { Dict } from "./fr";
 
 const en: Dict = {
   "site.name": "Kuroba Builder",
-  "site.tagline": "Community reference for Kuroko's Basketball: Street Rivals: characters, tier list, events, guides.",
+  "site.tagline": "Community reference for Kuroko's Basketball: Street Rivals: players, tier list, events, guides.",
   "site.version": "EU version 101.109.21",
   "site.fan": "Unofficial fan site.",
   "footer.visuals":
     "Visuals are game screenshots, used as a fan site; they will be removed at the rights holders' request.",
   "footer.sources": "Sources & credits",
   "nav.home": "Home",
-  "nav.players": "Characters",
+  "nav.players": "Players",
   "nav.tier": "Tier list",
   "nav.events": "Events",
   "nav.guides": "Guides",
@@ -35,13 +35,13 @@ const en: Dict = {
   "common.visual": "Visual: game screenshot (fan site, removed at the rights holders' request).",
   "home.title": "The community guide to Street Rivals",
   "home.lead":
-    "Every character, every event, a tier list that follows patches, skills and guides. Nothing is made up: missing data shows as “coming soon”.",
+    "Every player, every event, a tier list that follows patches, skills and guides. Nothing is made up: missing data shows as “coming soon”.",
   "home.players": "Full profiles: stats, skills, talents, awakening, bonds.",
   "home.tier": "Ranking per position, versioned at every patch.",
   "home.events": "EU version timeline, confirmed or theory.",
   "home.guides": "Systems and mechanics, sourced from collected data.",
   "home.sources": "Where the data comes from, and its limits.",
-  "home.count.players": "characters",
+  "home.count.players": "players",
   "home.count.events": "events",
   "home.count.patch": "latest patch",
   "home.count.guides": "guides",

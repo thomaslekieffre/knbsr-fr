@@ -95,7 +95,7 @@ export default function TierListView({ players }: { players: Record<string, Tier
       ) : (
         <div className="flex flex-wrap items-start gap-5">
           <div className="flex min-w-0 flex-[2_1_560px] flex-col gap-3">
-            {!rankedHere && <p className="m-0 rounded-xl bg-white/70 p-3 text-sm font-bold text-muted">{tr("Aucun perso classé à ce poste dans ce patch.", "No ranked character at this position in this patch.")}</p>}
+            {!rankedHere && <p className="m-0 rounded-xl bg-white/70 p-3 text-sm font-bold text-muted">{tr("Aucun joueur classé à ce poste dans ce patch.", "No ranked player at this position in this patch.")}</p>}
             {rows.map((k) => {
               const list = placements(cur, pos, k);
               if (k === "unranked" && list.length === 0) return null;
@@ -121,7 +121,7 @@ export default function TierListView({ players }: { players: Record<string, Tier
                         </li>
                       );
                     })}
-                    {list.length === 0 && <li className="text-sm font-bold text-muted">{tr("Aucun perso dans ce rang pour l'instant", "No character in this tier yet")}</li>}
+                    {list.length === 0 && <li className="text-sm font-bold text-muted">{tr("Aucun joueur dans ce rang pour l'instant", "No player in this tier yet")}</li>}
                   </ul>
                 </section>
               );
@@ -130,7 +130,7 @@ export default function TierListView({ players }: { players: Record<string, Tier
 
           <aside className="flex min-w-0 flex-[1_1_300px] flex-col gap-4" aria-live="polite">
             <section className="panel">
-              <h2 className="panel-head m-0 !text-lg">{tr("Perso sélectionné", "Selected character")}</h2>
+              <h2 className="panel-head m-0 !text-lg">{tr("Joueur sélectionné", "Selected player")}</h2>
               <div className="flex flex-col gap-3.5 p-5">
                 {selected ? (
                   <>
@@ -151,7 +151,7 @@ export default function TierListView({ players }: { players: Record<string, Tier
                     </div>
                     <Link href={`/players/${selected.slug}`} className="btn self-start !py-2 !text-[15px]">{tr("Fiche complète", "Full profile")}</Link>
                   </>
-                ) : <p className="m-0 text-sm font-bold text-muted">{tr("Sélectionne un perso pour voir sa justification et sa source.", "Select a character to see its reason and source.")}</p>}
+                ) : <p className="m-0 text-sm font-bold text-muted">{tr("Sélectionne un joueur pour voir sa justification et sa source.", "Select a player to see their reason and source.")}</p>}
               </div>
             </section>
             <div className="rounded-2xl border-[3px] border-[#ffd9a8] bg-[#fff4e6] p-5">

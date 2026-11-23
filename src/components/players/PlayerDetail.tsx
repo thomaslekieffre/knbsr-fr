@@ -227,5 +227,5 @@ export default function PlayerDetail({ player: p }: { player: Player }) {
   );
 }
 
-// Un lien n'est affiché que si le perso existe dans le catalogue.
+// Un lien n'est affiché que si le joueur existe dans le catalogue.
 const getPlayerLink = (slug?: string) => (slug ? getPlayer(slug) : undefined);
