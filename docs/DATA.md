@@ -56,6 +56,13 @@ Sources : `extracted/events.json` puis `extracted/events_global.json` (liste ou 
 
 Sortie `src/data/events.generated.json` : `status` devient `confirmed` ou `theory` (tout ce qui n'est pas `confirmed`), `sources[]`, `playerSlugs[]`, `id` unique (page `/events/<id>`). `_meta.collected_at` du fichier source va dans `events.meta.generated.json` ; `_meta.limits` n'est pas repris (il décrit une collecte multi-régions). La région n'est pas exposée dans la sortie. **Aucune date n'est estimée par le site.**
 
+### Calendrier
+
+- Seuls les événements avec un `start` valide (`YYYY-MM-DD`) sont placés ; `start` null = « Sans date précise ». `end` null = barre ouverte jusqu'à la fin de la grille (jamais une fin inventée).
+- Plage de mois navigable calculée à partir des données : premier mois = mois du plus ancien `start` ; dernier mois = mois de la plus tardive des dates (`start` ou `end`) + 1 mois. Ajouter un événement étend la plage sans modifier le code.
+- Couleurs par `type` : `gacha`, `event`, `annonce`, autres (un seul jeu de couleurs) ; `status: confirmed` = barre pleine, `theory` = pointillés.
+- Roadmap : événement `type: "annonce"` dont le nom contient « ordre de sortie » ; `players` dans l'ordre. Tag « Lancement EU » pour les persos listés dans un événement `gacha` confirmé, « Supposé » sinon. Portrait : `playerSlugs[i]`, sinon « Nom (Variante) » → `variante-nom` si le fichier existe dans `public/portraits`.
+
 ## Tier list
 
 Voir `docs/TIERLIST.md` (`data/tierlists/<patchId>.json`, un fichier par patch, généré dans `src/data/tierlists.generated.json`).

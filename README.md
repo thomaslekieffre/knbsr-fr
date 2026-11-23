@@ -14,6 +14,7 @@ Next.js 16 (App Router, pages statiques) + TypeScript + Tailwind CSS v4, police 
 npm install
 npm run validate:data  # schéma des fiches, tier lists, guides (aussi avant build/dev)
 npm run typecheck && npm run lint
+npm test               # logique du calendrier (node --test)
 npm run build          # prebuild : validate-data + build-data
 npm run dev
 npm run tier:new -- <id> "<nom>" <YYYY-MM-DD>   # nouveau patch de tier list (docs/TIERLIST.md)
@@ -21,7 +22,7 @@ npm run tier:new -- <id> "<nom>" <YYYY-MM-DD>   # nouveau patch de tier list (do
 
 ## Pages
 
-`/` · `/players` + `/players/[slug]` · `/tier-list` · `/events` + `/events/[id]` · `/guides` + `/guides/[slug]` · `/sources` · `sitemap.xml`, `robots.txt`, 404.
+`/` · `/players` + `/players/[slug]` · `/tier-list` · `/events` (calendrier ou liste) + `/events/[id]` · `/guides` + `/guides/[slug]` · `/sources` · `sitemap.xml`, `robots.txt`, 404.
 
 ## Structure
 
@@ -37,6 +38,10 @@ src/data/*.generated.json  JSON générés (à committer)
 src/components, src/lib, src/i18n
 docs/                   DATA.md, TIERLIST.md, GUIDES.md
 ```
+
+## Calendrier des événements
+
+`/events` affiche par défaut un **calendrier mensuel** (grille lundi → dimanche, barres d'événements par « couloirs », pleines = confirmé, en pointillés = théorie ; vue agenda sous 768 px) ; la vue **Liste** (chronologie par mois) est la seconde vue. État dans l'URL : `?vue=liste`, `?mois=2026-11`. Les filtres type/statut valent pour les deux vues. La plage de mois est **dérivée des données** (du mois du plus ancien événement daté au mois du dernier événement daté + 1) ; le mois par défaut est le mois courant du navigateur s'il est dans la plage. Les événements sans date de début vont dans « Sans date précise » ; le bloc roadmap vient de l'événement « Ordre de sortie supposé » (absent = bloc masqué). Logique en UTC dans `src/lib/calendar.ts` (sans dépendance), testée par `npm test` (`node --test`).
 
 ## Données et fusion
 
