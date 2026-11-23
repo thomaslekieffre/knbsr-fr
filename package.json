@@ -11,7 +11,8 @@
     "data": "node scripts/build-data.mjs",
     "prebuild": "node scripts/validate-data.mjs && node scripts/build-data.mjs",
     "predev": "node scripts/validate-data.mjs && node scripts/build-data.mjs",
-    "validate:data": "node scripts/validate-data.mjs"
+    "validate:data": "node scripts/validate-data.mjs",
+    "tier:new": "node scripts/tier-new.mjs"
   },
   "dependencies": {
     "next": "16.4.6",

@@ -10,6 +10,8 @@ import fs from "node:fs";
 import path from "node:path";
 import os from "node:os";
 import { fileURLToPath } from "node:url";
+import { validateTierPatch } from "./tierlist-schema.mjs";
+import { loadGuides } from "./guides-schema.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dm = process.env.KUROKO_DATAMINE_DIR || path.join(os.homedir(), "Desktop", "kuroko-datamine");
@@ -126,6 +128,11 @@ for (const p of players.values()) {
   p.bonds = p.bonds.map((b) => ({ ...b, memberSlugs: (b.members || []).map((m) => byName.get(m) || slugify(m)) }));
 }
 
+// Visuels présents dans public/ (portraits/<slug>.jpg, heroes/<slug>.jpg) : indicateurs pour l'affichage.
+for (const p of players.values()) {
+  p.hasPortrait = fs.existsSync(path.join(root, "public/portraits", `${p.slug}.jpg`));
+  p.hasHero = fs.existsSync(path.join(root, "public/heroes", `${p.slug}.jpg`));
+}
 const out = [...players.values()].sort((a, b) => a.name.localeCompare(b.name));
 const dataDir = path.join(root, "src/data");
 fs.mkdirSync(dataDir, { recursive: true });
@@ -141,6 +148,7 @@ const normEvent = (e) => {
   const reg = String(e.region ?? "JP").toUpperCase();
   const confirmed = e.status === "confirmed" || e.confirmed === true;
   return {
+    id: typeof e.id === "string" && slugify(e.id) ? slugify(e.id).slice(0, 90) : undefined,
     name: String(e.name ?? e.title ?? "").trim(),
     type: String(e.type ?? "event").toLowerCase().trim() || "event",
     start: iso(e.start ?? e.date ?? e.start_date),
@@ -165,7 +173,7 @@ for (const e of manual) { const n = normEvent(e); if (n.name) events.set(evKey(n
 const evOut = [...events.values()].sort((a, b) => String(a.start ?? "9999").localeCompare(String(b.start ?? "9999")) || a.name.localeCompare(b.name));
 const usedIds = new Set();
 for (const e of evOut) {
-  let id = slugify(`${e.region}-${e.start ?? "tbd"}-${e.name}`).slice(0, 80) || "event";
+  let id = e.id || slugify(`${e.region}-${e.start ?? "tbd"}-${e.name}`).slice(0, 80) || "event";
   let n = 2;
   const base = id;
   while (usedIds.has(id)) id = `${base}-${n++}`;
@@ -176,5 +184,30 @@ for (const e of evOut) {
   e.playerSlugs = e.players.map((n) => byName.get(n) ?? null);
 }
 fs.writeFileSync(path.join(dataDir, "events.generated.json"), JSON.stringify(evOut, null, 2) + "\n");
+const evMeta = evJson && !Array.isArray(evJson) && evJson._meta ? evJson._meta : {};
+fs.writeFileSync(path.join(dataDir, "events.meta.generated.json"), JSON.stringify({
+  collectedAt: evMeta.collected_at ?? evMeta.collected_on ?? null,
+  limits: typeof evMeta.limits === "string" ? [evMeta.limits] : Array.isArray(evMeta.limits) ? evMeta.limits : [],
+}, null, 2) + "\n");
 const rm = evOut;
+// --- Tier lists versionnées (data/tierlists/*.json) -> src/data/tierlists.generated.json (triées par date) ---
+const slugPos = new Map([...players.values()].map((p) => [p.slug, p.position ?? "?"]));
+const patches = [];
+let tierBad = 0;
+for (const f of listJson(path.join(root, "data/tierlists"))) {
+  const j = readJson(f);
+  const errs = validateTierPatch(j, slugPos, path.basename(f));
+  if (errs.length) { tierBad++; console.error(`[build-data] tier list invalide ${f}`); errs.forEach((m) => console.error(`  - ${m}`)); continue; }
+  patches.push(j);
+}
+if (tierBad) process.exit(1);
+patches.sort((a, b) => a.patch.date.localeCompare(b.patch.date) || a.patch.id.localeCompare(b.patch.id));
+fs.writeFileSync(path.join(dataDir, "tierlists.generated.json"), JSON.stringify(patches, null, 2) + "\n");
+
+// --- Guides (content/guides/*.md) -> src/data/guides.generated.json ---
+const gl = loadGuides(path.join(root, "content/guides"), new Set(slugPos.keys()));
+if (gl.errors.length) { console.error("[build-data] guides invalides :"); gl.errors.forEach((m) => console.error(`  - ${m}`)); process.exit(1); }
+fs.writeFileSync(path.join(dataDir, "guides.generated.json"), JSON.stringify(gl.guides, null, 2) + "\n");
+
+console.log(`[build-data] ${patches.length} patch(s) de tier list, ${gl.guides.length} guide(s) ;`);
 console.log(`[build-data] ${out.length} persos, ${rm.length} événements (${fs.existsSync(evSrc) ? path.basename(evSrc) : "aucune source"}) ; datamine ${fs.existsSync(dm) ? "trouvé" : "absent -> seed"}`);

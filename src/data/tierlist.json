@@ -1,7 +1,0 @@
-{
-  "_doc": "Tier list par poste. Éditer à la main. status: draft tant que non validé. updated: date ISO (YYYY-MM-DD) de la dernière mise à jour. tiers: ordre d'affichage. entries: { slug, position, tier, reason_fr, reason_en }.",
-  "status": "draft",
-  "updated": null,
-  "tiers": ["S", "A", "B", "C", "D"],
-  "entries": []
-}
