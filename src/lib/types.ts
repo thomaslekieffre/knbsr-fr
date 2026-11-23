@@ -22,7 +22,7 @@ export type Skill = { slot?: number; name: string; description?: string; talentT
 export type Talent = { name?: string; description?: string };
 
 /** Relevé du compte de test : valeurs propres à CE compte, pas des stats intrinsèques du perso. */
-export type TestAccount = { owned?: boolean; rank?: string; level?: number; score?: number; talentPct?: number };
+export type TestAccount = { owned?: boolean; rank?: string; level?: number; levelMax?: boolean; score?: number; talentPct?: number };
 
 export type Player = {
   slug: string;
@@ -46,16 +46,31 @@ export type Player = {
   unreadable?: string[]; // notes de relevé (textes tronqués / déduits à l'écran)
 };
 
-export type RoadmapEntry = {
+export type EventRegion = "JP" | "EU" | "GLOBAL" | "SEA" | "US";
+export const EVENT_REGIONS: EventRegion[] = ["JP", "EU", "GLOBAL", "SEA", "US"];
+
+/** Événement : `confirmed` = annonce officielle ; `theory` = non confirmé. Aucune date n'est estimée par le site. */
+export type GameEvent = {
+  id: string;
   name: string;
-  type: "gacha" | "collab" | "anniversaire" | "event";
+  type: string; // gacha | collab | anniversaire | event | player | … (libre)
   start: string | null;
   end: string | null;
   players: string[];
-  region: "JP" | "EU" | "GLOBAL" | "SEA";
-  status: "confirmed" | "estimated";
-  source: string;
+  playerSlugs: (string | null)[];
+  region: EventRegion;
+  status: "confirmed" | "theory";
+  sources: string[];
+  note?: string;
 };
 
-export type TierEntry = { slug: string; position: Position; tier: string; reason_fr?: string; reason_en?: string };
-export type TierList = { status: "draft" | "validated"; updated: string | null; tiers: string[]; entries: TierEntry[] };
+export const TIERS = ["S", "A", "B", "C", "D"] as const;
+export type Tier = (typeof TIERS)[number];
+export type TierPlacement = { slug: string; reason?: string; source?: string };
+/** data/tierlists/<patchId>.json */
+export type TierPatch = {
+  patch: { id: string; name: string; date: string; region: string };
+  draft?: boolean;
+  positions: Record<Position, Partial<Record<Tier | "unranked", TierPlacement[]>>>;
+  notes?: string;
+};

@@ -1,14 +1,15 @@
 import playersJson from "@/data/players.generated.json";
-import roadmapJson from "@/data/roadmap.generated.json";
-import type { Player, RoadmapEntry } from "./types";
+import eventsJson from "@/data/events.generated.json";
+import type { GameEvent, Player } from "./types";
 
 export const players = playersJson as unknown as Player[];
-export const roadmap = roadmapJson as unknown as RoadmapEntry[];
+export const events = eventsJson as unknown as GameEvent[];
 
 export const getPlayer = (slug: string) => players.find((p) => p.slug === slug);
+export const getEvent = (id: string) => events.find((e) => e.id === id);
 export const schools = () => [...new Set(players.map((p) => p.school).filter((s): s is string => !!s))].sort();
 
-/** Couleur déterministe (teinte) pour les portraits génériques : dérivée de l'école, sinon du nom. */
+/** Teinte déterministe pour les fonds sans visuel : dérivée de l'école, sinon du nom. */
 export function hueOf(p: Pick<Player, "school" | "name">): number {
   const s = p.school || p.name;
   let h = 0;
@@ -17,3 +18,5 @@ export function hueOf(p: Pick<Player, "school" | "name">): number {
 }
 export const initials = (name: string) =>
   name.split(/\s+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
+/** Comparaison sans accents ni casse. */
+export const norm = (s: string) => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();

@@ -1,0 +1,629 @@
+[
+  {
+    "name": "Lancement JP du jeu",
+    "type": "event",
+    "start": "2023-11-16",
+    "end": null,
+    "players": [],
+    "region": "JP",
+    "status": "confirmed",
+    "sources": [
+      "https://www.animenewsnetwork.com/news/2023-11-06/kuroko-basketball-street-rivals-3d-mobile-game-launches-on-november-16/.204139"
+    ],
+    "note": "Editeur Five Cross",
+    "id": "jp-2023-11-16-lancement-jp-du-jeu",
+    "playerSlugs": []
+  },
+  {
+    "name": "Aomine Daiki (PF) - gacha limite",
+    "type": "gacha",
+    "start": "2023-12-15",
+    "end": "2024-01-04",
+    "players": [
+      "Daiki Aomine"
+    ],
+    "region": "JP",
+    "status": "confirmed",
+    "sources": [
+      "https://ascii.jp/elem/000/004/175/4175786/"
+    ],
+    "note": "Puis boutique d'echange diamant des le 2024-01-05 ; epreuve/box gacha jusqu'au 2023-12-27",
+    "id": "jp-2023-12-15-aomine-daiki-pf-gacha-limite",
+    "playerSlugs": [
+      "daiki-aomine"
+    ]
+  },
+  {
+    "name": "Ver2.0.0 - Murasakibara Atsushi (C) + systeme d'eveil",
+    "type": "gacha",
+    "start": "2024-01-18",
+    "end": "2024-02-07",
+    "players": [
+      "Atsushi Murasakibara"
+    ],
+    "region": "JP",
+    "status": "confirmed",
+    "sources": [
+      "https://ascii.jp/elem/000/004/180/4180199/"
+    ],
+    "note": "Ajout eveil, Camp Beta ; boutique diamant des le 2024-02-08",
+    "id": "jp-2024-01-18-ver2-0-0-murasakibara-atsushi-c-systeme-d-eveil",
+    "playerSlugs": [
+      "atsushi-murasakibara"
+    ]
+  },
+  {
+    "name": "Himuro Tatsuya (SG) - gacha limite",
+    "type": "gacha",
+    "start": "2024-02-28",
+    "end": "2024-03-20",
+    "players": [
+      "Tatsuya Himuro"
+    ],
+    "region": "JP",
+    "status": "confirmed",
+    "sources": [
+      "https://ascii.jp/elem/000/004/186/4186638/"
+    ],
+    "note": "Debut apres maintenance du 28/02 ; annee 2024 deduite de l'ordre des articles",
+    "id": "jp-2024-02-28-himuro-tatsuya-sg-gacha-limite",
+    "playerSlugs": [
+      "tatsuya-himuro"
+    ]
+  },
+  {
+    "name": "ZONE Kagami Taiga (PF) + Golden Week",
+    "type": "gacha",
+    "start": "2024-05-01",
+    "end": "2024-05-22",
+    "players": [
+      "Taiga Kagami (ZONE)"
+    ],
+    "region": "JP",
+    "status": "confirmed",
+    "sources": [
+      "https://ascii.jp/elem/000/004/196/4196877/"
+    ],
+    "note": "Campagne Golden Week 05-01 a 05-15",
+    "id": "jp-2024-05-01-zone-kagami-taiga-pf-golden-week",
+    "playerSlugs": [
+      null
+    ]
+  },
+  {
+    "name": "Ver8.0.0 - Mibuchi Reo (SG)",
+    "type": "gacha",
+    "start": "2025-02-19",
+    "end": "2025-03-12",
+    "players": [
+      "Reo Mibuchi"
+    ],
+    "region": "JP",
+    "status": "confirmed",
+    "sources": [
+      "https://prtimes.jp/main/html/rd/p/000000123.000068357.html"
+    ],
+    "note": "Bonus premier achat : Hyuga, Hayakawa, Kobori au choix",
+    "id": "jp-2025-02-19-ver8-0-0-mibuchi-reo-sg",
+    "playerSlugs": [
+      null
+    ]
+  },
+  {
+    "name": "Collab Gintama",
+    "type": "collab",
+    "start": "2025-04-23",
+    "end": "2025-05-21",
+    "players": [
+      "Gintoki Sakata",
+      "Kagura",
+      "Toshiro Hijikata",
+      "Sogo Okita",
+      "Shinpachi (arbitre)"
+    ],
+    "region": "JP",
+    "status": "confirmed",
+    "sources": [
+      "https://prtimes.jp/main/html/rd/p/000000128.000068357.html"
+    ],
+    "note": "Gintoki offert a la connexion",
+    "id": "jp-2025-04-23-collab-gintama",
+    "playerSlugs": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "name": "Hanamiya Makoto (PG) - gacha limite",
+    "type": "gacha",
+    "start": "2025-06-04",
+    "end": "2025-06-25",
+    "players": [
+      "Makoto Hanamiya"
+    ],
+    "region": "JP",
+    "status": "confirmed",
+    "sources": [
+      "https://prtimes.jp/main/html/rd/p/000000136.000068357.html"
+    ],
+    "note": "Skin collab NBA 'Bucks' en box gacha",
+    "id": "jp-2025-06-04-hanamiya-makoto-pg-gacha-limite",
+    "playerSlugs": [
+      null
+    ]
+  },
+  {
+    "name": "Nash Gold Jr (PG) - gacha limite",
+    "type": "gacha",
+    "start": "2025-08-06",
+    "end": "2025-08-27",
+    "players": [
+      "Nash Gold Jr."
+    ],
+    "region": "JP",
+    "status": "theory",
+    "sources": [
+      "https://premium.gamepedia.jp/hobby/archives/15102"
+    ],
+    "note": "Source ecrit 2024 mais maj 2025-08-07 : annee incertaine",
+    "id": "jp-2025-08-06-nash-gold-jr-pg-gacha-limite",
+    "playerSlugs": [
+      null
+    ]
+  },
+  {
+    "name": "LAST GAME Hyuga (SG)",
+    "type": "gacha",
+    "start": "2025-12-03",
+    "end": "2025-12-24",
+    "players": [
+      "Junpei Hyuga (LAST GAME)"
+    ],
+    "region": "JP",
+    "status": "confirmed",
+    "sources": [
+      "https://news.game.matomame.jp/article/90ce992e-cffd-11f0-97fc-9ca3ba08d54b"
+    ],
+    "note": "Annee d'apres date de publication de l'article",
+    "id": "jp-2025-12-03-last-game-hyuga-sg",
+    "playerSlugs": [
+      null
+    ]
+  },
+  {
+    "name": "LAST GAME Aomine (PF)",
+    "type": "gacha",
+    "start": "2026-01-01",
+    "end": "2026-01-21",
+    "players": [
+      "Daiki Aomine (LAST GAME)"
+    ],
+    "region": "JP",
+    "status": "confirmed",
+    "sources": [
+      "https://prtimes.jp/main/html/rd/p/000000167.000068357.html"
+    ],
+    "note": "Skin 'Shadow Inferno'",
+    "id": "jp-2026-01-01-last-game-aomine-pf",
+    "playerSlugs": [
+      null
+    ]
+  },
+  {
+    "name": "Haizaki Shogo (SF)",
+    "type": "gacha",
+    "start": "2026-01-21",
+    "end": "2026-02-11",
+    "players": [
+      "Shogo Haizaki"
+    ],
+    "region": "JP",
+    "status": "confirmed",
+    "sources": [
+      "https://prtimes.jp/main/html/rd/p/000000170.000068357.html"
+    ],
+    "note": "Skin 'Street Ash'",
+    "id": "jp-2026-01-21-haizaki-shogo-sf",
+    "playerSlugs": [
+      null
+    ]
+  },
+  {
+    "name": "Pre-enregistrement SEA (ID, MY, PH, SG, TH)",
+    "type": "event",
+    "start": "2026-01-21",
+    "end": null,
+    "players": [
+      "Tetsuya Kuroko",
+      "Taiga Kagami"
+    ],
+    "region": "SEA",
+    "status": "confirmed",
+    "sources": [
+      "https://gamingonphone.com/news/kurokos-basketball-street-rivals-brings-the-beloved-anime-basketball-action-in-real-time-pre-registration-now-live-in-sea/"
+    ],
+    "note": "Date de l'article ; sortie SEA annoncee le 2026-03-11",
+    "id": "sea-2026-01-21-pre-enregistrement-sea-id-my-ph-sg-th",
+    "playerSlugs": [
+      "tetsuya-kuroko",
+      "taiga-kagami"
+    ]
+  },
+  {
+    "name": "Collab NBA Legends - Tracy McGrady (SF)",
+    "type": "collab",
+    "start": "2026-02-04",
+    "end": null,
+    "players": [
+      "Tracy McGrady"
+    ],
+    "region": "JP",
+    "status": "confirmed",
+    "sources": [
+      "https://prtimes.jp/main/html/rd/p/000000172.000068357.html"
+    ],
+    "note": "Premiere legende NBA ; quatre autres annoncees non nommees",
+    "id": "jp-2026-02-04-collab-nba-legends-tracy-mcgrady-sf",
+    "playerSlugs": [
+      null
+    ]
+  },
+  {
+    "name": "Lancement global / SEA de Kuroko's Basketball SR",
+    "type": "event",
+    "start": "2026-03-11",
+    "end": null,
+    "players": [
+      "Tetsuya Kuroko",
+      "Taiga Kagami",
+      "Ryota Kise",
+      "Taiga Kagami (ZONE)",
+      "Tetsuya Kuroko (Miracle)"
+    ],
+    "region": "GLOBAL",
+    "status": "confirmed",
+    "sources": [
+      "https://www.droidgamers.com/news/kurokos-basketball/"
+    ],
+    "note": "Editeur cite : LMD Games ; persos de lancement partiels, liste complete non verifiee",
+    "id": "global-2026-03-11-lancement-global-sea-de-kuroko-s-basketball-sr",
+    "playerSlugs": [
+      "tetsuya-kuroko",
+      "taiga-kagami",
+      "ryota-kise",
+      null,
+      null
+    ]
+  },
+  {
+    "name": "LAST GAME Murasakibara",
+    "type": "gacha",
+    "start": "2026-03-11",
+    "end": "2026-04-05",
+    "players": [
+      "Atsushi Murasakibara (LAST GAME)"
+    ],
+    "region": "JP",
+    "status": "confirmed",
+    "sources": [
+      "https://prtimes.jp/main/html/rd/p/000000179.000068357.html"
+    ],
+    "note": "Skin 'Shield of Order'",
+    "id": "jp-2026-03-11-last-game-murasakibara",
+    "playerSlugs": [
+      null
+    ]
+  },
+  {
+    "name": "Miyaji Kiyoshi (SF)",
+    "type": "gacha",
+    "start": "2026-04-01",
+    "end": "2026-04-22",
+    "players": [
+      "Kiyoshi Miyaji"
+    ],
+    "region": "JP",
+    "status": "confirmed",
+    "sources": [
+      "https://prtimes.jp/main/html/rd/p/000000182.000068357.html"
+    ],
+    "id": "jp-2026-04-01-miyaji-kiyoshi-sf",
+    "playerSlugs": [
+      null
+    ]
+  },
+  {
+    "name": "Collab NBA Legends - Ray Allen (SG)",
+    "type": "collab",
+    "start": "2026-04-22",
+    "end": null,
+    "players": [
+      "Ray Allen"
+    ],
+    "region": "JP",
+    "status": "confirmed",
+    "sources": [
+      "https://prtimes.jp/main/html/rd/p/000000186.000068357.html"
+    ],
+    "note": "Debut apres maintenance",
+    "id": "jp-2026-04-22-collab-nba-legends-ray-allen-sg",
+    "playerSlugs": [
+      null
+    ]
+  },
+  {
+    "name": "LAST GAME Kuroko",
+    "type": "gacha",
+    "start": "2026-05-27",
+    "end": "2026-06-17",
+    "players": [
+      "Tetsuya Kuroko (LAST GAME)"
+    ],
+    "region": "JP",
+    "status": "confirmed",
+    "sources": [
+      "https://prtimes.jp/main/html/rd/p/000000188.000068357.html"
+    ],
+    "id": "jp-2026-05-27-last-game-kuroko",
+    "playerSlugs": [
+      null
+    ]
+  },
+  {
+    "name": "App Store global : Perfect Kise (limite) + evenement Perfect Ace",
+    "type": "gacha",
+    "start": "2026-06-04",
+    "end": null,
+    "players": [
+      "Ryota Kise (Perfect)"
+    ],
+    "region": "GLOBAL",
+    "status": "theory",
+    "sources": [
+      "https://apps.apple.com/us/app/kurokos-basketball-sr/id6756696362"
+    ],
+    "note": "Version 2.206 ; annee non indiquee sur la page",
+    "id": "global-2026-06-04-app-store-global-perfect-kise-limite-evenement-perfect-ace",
+    "playerSlugs": [
+      null
+    ]
+  },
+  {
+    "name": "Collab NBA Legends - Dennis Rodman (PF)",
+    "type": "collab",
+    "start": "2026-07-01",
+    "end": null,
+    "players": [
+      "Dennis Rodman"
+    ],
+    "region": "JP",
+    "status": "confirmed",
+    "sources": [
+      "https://prtimes.jp/main/html/rd/p/000000192.000068357.html"
+    ],
+    "note": "Debut apres maintenance",
+    "id": "jp-2026-07-01-collab-nba-legends-dennis-rodman-pf",
+    "playerSlugs": [
+      null
+    ]
+  },
+  {
+    "name": "Fete des 10 millions d'utilisateurs mondiaux",
+    "type": "event",
+    "start": "2026-07-01",
+    "end": null,
+    "players": [],
+    "region": "JP",
+    "status": "confirmed",
+    "sources": [
+      "https://prtimes.jp/main/html/rd/p/000000192.000068357.html"
+    ],
+    "note": "Un joueur au choix offert ; gacha evenement associe",
+    "id": "jp-2026-07-01-fete-des-10-millions-d-utilisateurs-mondiaux",
+    "playerSlugs": []
+  },
+  {
+    "name": "LAST GAME Midorima",
+    "type": "gacha",
+    "start": "2026-07-29",
+    "end": "2026-08-19",
+    "players": [
+      "Shintaro Midorima (LAST GAME)"
+    ],
+    "region": "JP",
+    "status": "confirmed",
+    "sources": [
+      "https://prtimes.jp/main/html/rd/p/000000194.000068357.html"
+    ],
+    "note": "Skin 'Morning Garden'",
+    "id": "jp-2026-07-29-last-game-midorima",
+    "playerSlugs": [
+      null
+    ]
+  },
+  {
+    "name": "Collab NBA Legends - Jason Williams (PG)",
+    "type": "collab",
+    "start": "2026-08-26",
+    "end": null,
+    "players": [
+      "Jason Williams"
+    ],
+    "region": "JP",
+    "status": "confirmed",
+    "sources": [
+      "https://prtimes.jp/main/html/rd/p/000000197.000068357.html"
+    ],
+    "note": "Debut apres maintenance",
+    "id": "jp-2026-08-26-collab-nba-legends-jason-williams-pg",
+    "playerSlugs": [
+      null
+    ]
+  },
+  {
+    "name": "App Store global : Aomine + celebration demi-anniversaire",
+    "type": "player",
+    "start": "2026-09-03",
+    "end": null,
+    "players": [
+      "Daiki Aomine"
+    ],
+    "region": "GLOBAL",
+    "status": "theory",
+    "sources": [
+      "https://apps.apple.com/us/app/kurokos-basketball-sr/id6756696362"
+    ],
+    "note": "Version 2.211 ; annee non indiquee",
+    "id": "global-2026-09-03-app-store-global-aomine-celebration-demi-anniversaire",
+    "playerSlugs": [
+      "daiki-aomine"
+    ]
+  },
+  {
+    "name": "Shin'naru Hikari Kagami (forme film)",
+    "type": "gacha",
+    "start": "2026-09-23",
+    "end": "2026-10-21",
+    "players": [
+      "Taiga Kagami (New Light)"
+    ],
+    "region": "JP",
+    "status": "confirmed",
+    "sources": [
+      "https://prtimes.jp/main/html/rd/p/000000201.000068357.html"
+    ],
+    "note": "Skin 'Flame Soul'",
+    "id": "jp-2026-09-23-shin-naru-hikari-kagami-forme-film",
+    "playerSlugs": [
+      null
+    ]
+  },
+  {
+    "name": "Collab NBA Legends - Tim Duncan (C)",
+    "type": "collab",
+    "start": "2026-10-28",
+    "end": null,
+    "players": [
+      "Tim Duncan"
+    ],
+    "region": "JP",
+    "status": "confirmed",
+    "sources": [
+      "https://prtimes.jp/main/html/rd/p/000000205.000068357.html"
+    ],
+    "note": "Debut apres maintenance",
+    "id": "jp-2026-10-28-collab-nba-legends-tim-duncan-c",
+    "playerSlugs": [
+      null
+    ]
+  },
+  {
+    "name": "3e anniversaire + LAST GAME Rassemblement des Miracles",
+    "type": "anniversaire",
+    "start": "2026-11-04",
+    "end": null,
+    "players": [
+      "Seijuro Akashi (LAST GAME)"
+    ],
+    "region": "JP",
+    "status": "confirmed",
+    "sources": [
+      "https://prtimes.jp/main/html/rd/p/000000207.000068357.html"
+    ],
+    "note": "Persos Generation des Miracles LAST GAME obtenables gratuitement ; skin Rosso Festa pour Akashi",
+    "id": "jp-2026-11-04-3e-anniversaire-last-game-rassemblement-des-miracles",
+    "playerSlugs": [
+      null
+    ]
+  },
+  {
+    "name": "App Store global : gacha Midorima limite",
+    "type": "gacha",
+    "start": "2026-11-05",
+    "end": null,
+    "players": [
+      "Shintaro Midorima"
+    ],
+    "region": "GLOBAL",
+    "status": "theory",
+    "sources": [
+      "https://apps.apple.com/us/app/kurokos-basketball-sr/id6756696362"
+    ],
+    "note": "Version 3.302 ; variante non precisee",
+    "id": "global-2026-11-05-app-store-global-gacha-midorima-limite",
+    "playerSlugs": [
+      "shintaro-midorima"
+    ]
+  },
+  {
+    "name": "Lancement EU de Kuroko's Basketball SR",
+    "type": "event",
+    "start": "2026-11-12",
+    "end": null,
+    "players": [],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "https://x.com/KBSR_EU/status/2120457225655505147"
+    ],
+    "note": "17:00 UTC+9 ; vu via extrait de recherche ; pre-telechargement ouvert avant",
+    "id": "eu-2026-11-12-lancement-eu-de-kuroko-s-basketball-sr",
+    "playerSlugs": []
+  },
+  {
+    "name": "Annonce EU : '7 jours avant' (pre-enregistrement)",
+    "type": "event",
+    "start": null,
+    "end": null,
+    "players": [],
+    "region": "EU",
+    "status": "theory",
+    "sources": [
+      "https://x.com/KBSR_EU/status/2118282181986394372"
+    ],
+    "note": "Date du tweet non lisible ; environ 2026-11-05 par deduction, non verifie",
+    "id": "eu-tbd-annonce-eu-7-jours-avant-pre-enregistrement",
+    "playerSlugs": []
+  },
+  {
+    "name": "Campagne 2 millions d'utilisateurs JP - Kise 'Kanzen Muketsu' (SF)",
+    "type": "event",
+    "start": null,
+    "end": null,
+    "players": [
+      "Ryota Kise"
+    ],
+    "region": "JP",
+    "status": "theory",
+    "sources": [
+      "https://gamebiz.jp/news/397741"
+    ],
+    "note": "Titre vu en resultat de recherche ; page illisible, date non trouvee",
+    "id": "jp-tbd-campagne-2-millions-d-utilisateurs-jp-kise-kanzen-muketsu-sf",
+    "playerSlugs": [
+      "ryota-kise"
+    ]
+  },
+  {
+    "name": "Ver4.0.0 - Hayama Kotaro (SF), Cinq Generaux sans couronne",
+    "type": "gacha",
+    "start": null,
+    "end": null,
+    "players": [
+      "Kotaro Hayama"
+    ],
+    "region": "JP",
+    "status": "theory",
+    "sources": [
+      "https://gamebiz.jp/news/387205"
+    ],
+    "note": "Page illisible (403), date non trouvee",
+    "id": "jp-tbd-ver4-0-0-hayama-kotaro-sf-cinq-generaux-sans-couronne",
+    "playerSlugs": [
+      null
+    ]
+  }
+]

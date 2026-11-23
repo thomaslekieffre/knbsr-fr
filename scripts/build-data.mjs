@@ -97,6 +97,7 @@ function upsert(raw, kind) {
   if (raw.rank !== undefined) ta.rank = raw.rank;
   if (raw.level !== undefined) ta.level = raw.level;
   if (raw.score !== undefined) ta.score = raw.score;
+  if (typeof raw.level_max === "boolean") ta.levelMax = raw.level_max;
   if (raw.talent_pct !== undefined) ta.talentPct = raw.talent_pct;
   if (raw.talent_progress_pct !== undefined) ta.talentPct = raw.talent_progress_pct;
   p.sources = [...new Set([...(p.sources || []), kind])];
@@ -130,25 +131,50 @@ const dataDir = path.join(root, "src/data");
 fs.mkdirSync(dataDir, { recursive: true });
 fs.writeFileSync(path.join(dataDir, "players.generated.json"), JSON.stringify(out, null, 2) + "\n");
 
-// --- Roadmap ---
-const normEntry = (e) => ({
-  name: String(e.name ?? ""),
-  type: ["gacha", "collab", "anniversaire", "event"].includes(e.type) ? e.type : "event",
-  start: e.start ?? null,
-  end: e.end ?? null,
-  players: Array.isArray(e.players) ? e.players : [],
-  region: ["EU", "GLOBAL", "SEA"].includes(e.region) ? e.region : "JP",
-  status: e.status === "confirmed" ? "confirmed" : "estimated",
-  source: e.source ?? "",
-});
-const roadmap = new Map();
+// --- Événements ---
+// Source : extracted/events.json s'il existe, sinon extracted/roadmap_jp.json (champ events). Puis data/events.json (manuel, prioritaire).
+// Tolérant sur les noms de champs (name|title, start|date|start_date, source|url|sources[], status|confirmed) ; aucune date n'est jamais estimée ici.
+const REGIONS = ["JP", "EU", "GLOBAL", "SEA", "US"];
+const iso = (v) => (typeof v === "string" && /^\d{4}-\d{2}-\d{2}/.test(v) ? v.slice(0, 10) : null);
+const normEvent = (e) => {
+  const srcs = [e.source, e.url, ...(Array.isArray(e.sources) ? e.sources : [])].filter((x) => typeof x === "string" && x.trim());
+  const reg = String(e.region ?? "JP").toUpperCase();
+  const confirmed = e.status === "confirmed" || e.confirmed === true;
+  return {
+    name: String(e.name ?? e.title ?? "").trim(),
+    type: String(e.type ?? "event").toLowerCase().trim() || "event",
+    start: iso(e.start ?? e.date ?? e.start_date),
+    end: iso(e.end ?? e.end_date),
+    players: Array.isArray(e.players) ? e.players.filter((x) => typeof x === "string") : [],
+    region: REGIONS.includes(reg) ? reg : "JP",
+    status: confirmed ? "confirmed" : "theory",
+    sources: [...new Set(srcs)],
+    note: str(e.note),
+  };
+};
+const events = new Map();
+const eventsFile = path.join(dmExtracted, "events.json");
 const jpFile = path.join(dmExtracted, "roadmap_jp.json");
-const jp = fs.existsSync(jpFile) ? readJson(jpFile) : null;
-const jpList = Array.isArray(jp) ? jp : Array.isArray(jp?.events) ? jp.events : [];
-for (const e of jpList) roadmap.set(`${e.region}|${e.name}|${e.start}`, normEntry(e));
-const manual = readJson(path.join(root, "data/roadmap.json")) || [];
-for (const e of manual) roadmap.set(`${e.region}|${e.name}|${e.start}`, normEntry(e)); // manuel prioritaire
-const rm = [...roadmap.values()].sort((a, b) => String(a.start).localeCompare(String(b.start)));
-fs.writeFileSync(path.join(dataDir, "roadmap.generated.json"), JSON.stringify(rm, null, 2) + "\n");
-
-console.log(`[build-data] ${out.length} persos, ${rm.length} entrées roadmap (datamine ${fs.existsSync(dm) ? "trouvé" : "absent -> seed"})`);
+const evSrc = fs.existsSync(eventsFile) ? eventsFile : jpFile;
+const evJson = fs.existsSync(evSrc) ? readJson(evSrc) : null;
+const evList = Array.isArray(evJson) ? evJson : Array.isArray(evJson?.events) ? evJson.events : [];
+const evKey = (e) => `${e.region}|${e.name}|${e.start}`;
+for (const e of evList) { const n = normEvent(e); if (n.name) events.set(evKey(n), clean(n)); }
+const manual = readJson(path.join(root, "data/events.json")) || [];
+for (const e of manual) { const n = normEvent(e); if (n.name) events.set(evKey(n), clean(n)); }
+const evOut = [...events.values()].sort((a, b) => String(a.start ?? "9999").localeCompare(String(b.start ?? "9999")) || a.name.localeCompare(b.name));
+const usedIds = new Set();
+for (const e of evOut) {
+  let id = slugify(`${e.region}-${e.start ?? "tbd"}-${e.name}`).slice(0, 80) || "event";
+  let n = 2;
+  const base = id;
+  while (usedIds.has(id)) id = `${base}-${n++}`;
+  usedIds.add(id);
+  e.id = id;
+  e.sources = e.sources ?? [];
+  e.players = e.players ?? [];
+  e.playerSlugs = e.players.map((n) => byName.get(n) ?? null);
+}
+fs.writeFileSync(path.join(dataDir, "events.generated.json"), JSON.stringify(evOut, null, 2) + "\n");
+const rm = evOut;
+console.log(`[build-data] ${out.length} persos, ${rm.length} événements (${fs.existsSync(evSrc) ? path.basename(evSrc) : "aucune source"}) ; datamine ${fs.existsSync(dm) ? "trouvé" : "absent -> seed"}`);
