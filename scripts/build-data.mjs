@@ -141,11 +141,15 @@ fs.writeFileSync(path.join(dataDir, "players.generated.json"), JSON.stringify(ou
 // --- Événements ---
 // Source : extracted/events.json s'il existe, sinon extracted/roadmap_jp.json (champ events). Puis data/events.json (manuel, prioritaire).
 // Tolérant sur les noms de champs (name|title, start|date|start_date, source|url|sources[], status|confirmed) ; aucune date n'est jamais estimée ici.
-const REGIONS = ["JP", "EU", "GLOBAL", "SEA", "US"];
+// Régions connues d'une entrée source (NA est un synonyme de US, affiché « NA/US »).
+const REGIONS = ["JP", "EU", "GLOBAL", "SEA", "US", "NA"];
+// Le site ne parle que de la version globale : les événements de ces régions sont ignorés à la fusion
+// (les données source ne sont jamais modifiées ni supprimées). Une région absente ou inconnue est aussi ignorée.
+const EXCLUDED_REGIONS = ["JP"];
 const iso = (v) => (typeof v === "string" && /^\d{4}-\d{2}-\d{2}/.test(v) ? v.slice(0, 10) : null);
 const normEvent = (e) => {
   const srcs = [e.source, e.url, ...(Array.isArray(e.sources) ? e.sources : [])].filter((x) => typeof x === "string" && x.trim());
-  const reg = String(e.region ?? "JP").toUpperCase();
+  const reg = String(e.region ?? "").toUpperCase();
   const confirmed = e.status === "confirmed" || e.confirmed === true;
   return {
     id: typeof e.id === "string" && slugify(e.id) ? slugify(e.id).slice(0, 90) : undefined,
@@ -154,7 +158,7 @@ const normEvent = (e) => {
     start: iso(e.start ?? e.date ?? e.start_date),
     end: iso(e.end ?? e.end_date),
     players: Array.isArray(e.players) ? e.players.filter((x) => typeof x === "string") : [],
-    region: REGIONS.includes(reg) ? reg : "JP",
+    region: REGIONS.includes(reg) ? reg : null,
     status: confirmed ? "confirmed" : "theory",
     sources: [...new Set(srcs)],
     note: str(e.note),
@@ -167,9 +171,16 @@ const evSrc = fs.existsSync(eventsFile) ? eventsFile : jpFile;
 const evJson = fs.existsSync(evSrc) ? readJson(evSrc) : null;
 const evList = Array.isArray(evJson) ? evJson : Array.isArray(evJson?.events) ? evJson.events : [];
 const evKey = (e) => `${e.region}|${e.name}|${e.start}`;
-for (const e of evList) { const n = normEvent(e); if (n.name) events.set(evKey(n), clean(n)); }
+let skippedEvents = 0;
+const addEvent = (e) => {
+  const n = normEvent(e);
+  if (!n.name) return;
+  if (!n.region || EXCLUDED_REGIONS.includes(n.region)) { skippedEvents++; return; }
+  events.set(evKey(n), clean(n));
+};
+for (const e of evList) addEvent(e);
 const manual = readJson(path.join(root, "data/events.json")) || [];
-for (const e of manual) { const n = normEvent(e); if (n.name) events.set(evKey(n), clean(n)); }
+for (const e of manual) addEvent(e);
 const evOut = [...events.values()].sort((a, b) => String(a.start ?? "9999").localeCompare(String(b.start ?? "9999")) || a.name.localeCompare(b.name));
 const usedIds = new Set();
 for (const e of evOut) {
@@ -210,4 +221,4 @@ if (gl.errors.length) { console.error("[build-data] guides invalides :"); gl.err
 fs.writeFileSync(path.join(dataDir, "guides.generated.json"), JSON.stringify(gl.guides, null, 2) + "\n");
 
 console.log(`[build-data] ${patches.length} patch(s) de tier list, ${gl.guides.length} guide(s) ;`);
-console.log(`[build-data] ${out.length} persos, ${rm.length} événements (${fs.existsSync(evSrc) ? path.basename(evSrc) : "aucune source"}) ; datamine ${fs.existsSync(dm) ? "trouvé" : "absent -> seed"}`);
+console.log(`[build-data] ${out.length} persos, ${rm.length} événements affichés, ${skippedEvents} ignorés (région exclue ou inconnue) (${fs.existsSync(evSrc) ? path.basename(evSrc) : "aucune source"}) ; datamine ${fs.existsSync(dm) ? "trouvé" : "absent -> seed"}`);
