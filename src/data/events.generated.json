@@ -15,6 +15,21 @@
     "playerSlugs": []
   },
   {
+    "id": "2026-01-20-sea-patch-app-store-sea-version-1-106",
+    "name": "App Store SEA (id 6755416367) : version 1.106 (pre-lancement)",
+    "type": "patch",
+    "start": "2026-01-20",
+    "end": null,
+    "players": [],
+    "region": "SEA",
+    "status": "theory",
+    "sources": [
+      "https://apps.apple.com/ph/app/kurokos-basketball-sr/id6755416367"
+    ],
+    "note": "Editeur LMD Games HongKong ; annee 2026 deduite (page sans annee) ; date = mise en ligne du build, pas forcement de l'evenement ; fiche distincte de l'id US 6756696362",
+    "playerSlugs": []
+  },
+  {
     "id": "2026-01-21-sea-event-pre-enregistrement-sea-id-my-ph-sg-th",
     "name": "Pre-enregistrement SEA (ID, MY, PH, SG, TH)",
     "type": "event",
@@ -36,6 +51,21 @@
     ]
   },
   {
+    "id": "2026-01-24-sea-patch-app-store-sea-version-1-108",
+    "name": "App Store SEA : version 1.108",
+    "type": "patch",
+    "start": "2026-01-24",
+    "end": null,
+    "players": [],
+    "region": "SEA",
+    "status": "theory",
+    "sources": [
+      "https://apps.apple.com/ph/app/kurokos-basketball-sr/id6755416367"
+    ],
+    "note": "annee 2026 deduite (page sans annee) ; date = mise en ligne du build, pas forcement de l'evenement",
+    "playerSlugs": []
+  },
+  {
     "id": "2026-02-24-global-patch-app-store-global-version-1-119",
     "name": "App Store global : version 1.119",
     "type": "patch",
@@ -48,6 +78,21 @@
       "https://apps.apple.com/us/app/kurokos-basketball-sr/id6756696362"
     ],
     "note": "Sans annee ; deduite",
+    "playerSlugs": []
+  },
+  {
+    "id": "2026-02-24-sea-patch-app-store-sea-version-1-118",
+    "name": "App Store SEA : version 1.118",
+    "type": "patch",
+    "start": "2026-02-24",
+    "end": null,
+    "players": [],
+    "region": "SEA",
+    "status": "theory",
+    "sources": [
+      "https://apps.apple.com/ph/app/kurokos-basketball-sr/id6755416367"
+    ],
+    "note": "annee 2026 deduite (page sans annee) ; date = mise en ligne du build, pas forcement de l'evenement ; le build US 1.119 sort le meme jour",
     "playerSlugs": []
   },
   {
@@ -78,6 +123,25 @@
     ]
   },
   {
+    "id": "2026-03-24-sea-player-app-store-sea-otsubo-wish-gacha",
+    "name": "App Store SEA : Taisuke Otsubo rejoint le Wish Gacha (v1.121)",
+    "type": "player",
+    "start": "2026-03-24",
+    "end": null,
+    "players": [
+      "Taisuke Otsubo"
+    ],
+    "region": "SEA",
+    "status": "theory",
+    "sources": [
+      "https://apps.apple.com/ph/app/kurokos-basketball-sr/id6755416367"
+    ],
+    "note": "annee 2026 deduite (page sans annee) ; date = mise en ligne du build, pas forcement de l'evenement",
+    "playerSlugs": [
+      "taisuke-otsubo"
+    ]
+  },
+  {
     "id": "2026-06-04-global-gacha-app-store-global-perfect-kise-limite-evenement-per",
     "name": "App Store global : Perfect Kise (limite) + evenement Perfect Ace",
     "type": "gacha",
@@ -97,22 +161,81 @@
     ]
   },
   {
+    "id": "2026-06-04-sea-collab-gintama",
+    "name": "Collab Gintama (SEA, v2.213)",
+    "type": "collab",
+    "start": "2026-06-04",
+    "end": null,
+    "players": [
+      "Gintoki Sakata",
+      "Kagura",
+      "Toshiro Hijikata",
+      "Sogo Okita"
+    ],
+    "region": "SEA",
+    "status": "theory",
+    "sources": [
+      "https://apps.apple.com/ph/app/kurokos-basketball-sr/id6755416367"
+    ],
+    "note": "annee 2026 deduite (page sans annee) ; date = mise en ligne du build, pas forcement de l'evenement ; un avis joueur indique que le serveur US/EU n'a pas eu cette collab ; fin inconnue ; collab JP du 2025-04-23 pour le contenu",
+    "playerSlugs": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
     "id": "2026-09-03-global-player-app-store-global-aomine-celebration-demi-anniversa",
-    "name": "App Store global : Aomine + celebration demi-anniversaire",
+    "name": "App Store global (US) : LAST GAME Aomine + demi-anniversaire (v2.211)",
     "type": "player",
     "start": "2026-09-03",
     "end": null,
     "players": [
-      "Daiki Aomine"
+      "Daiki Aomine (LAST GAME)"
     ],
-    "region": "GLOBAL",
+    "region": "US",
     "status": "theory",
     "sources": [
       "https://apps.apple.com/us/app/kurokos-basketball-sr/id6756696362"
     ],
-    "note": "Version 2.211 ; annee non indiquee",
+    "note": "CORRECTION de l'entree existante (meme id) : les notes US nomment 'LAST GAME Daiki Aomine' (nouveau joueur) et le debut de la celebration du demi-anniversaire ; region plutot US (fiche id 6756696362). annee 2026 deduite (page sans annee) ; date = mise en ligne du build, pas forcement de l'evenement",
     "playerSlugs": [
-      "daiki-aomine"
+      null
+    ]
+  },
+  {
+    "id": "2026-09-17-sea-anniversaire-demi-anniversaire-sea",
+    "name": "Celebration du demi-anniversaire (SEA, v2.219)",
+    "type": "anniversaire",
+    "start": "2026-09-17",
+    "end": null,
+    "players": [],
+    "region": "SEA",
+    "status": "theory",
+    "sources": [
+      "https://apps.apple.com/ph/app/kurokos-basketball-sr/id6755416367"
+    ],
+    "note": "annee 2026 deduite (page sans annee) ; date = mise en ligne du build, pas forcement de l'evenement ; cote US la meme celebration apparait des le 2026-09-03 (v2.211)",
+    "playerSlugs": []
+  },
+  {
+    "id": "2026-10-29-sea-gacha-last-game-aomine",
+    "name": "LAST GAME Aomine : gacha joueur limite (SEA, v3.304)",
+    "type": "gacha",
+    "start": "2026-10-29",
+    "end": null,
+    "players": [
+      "Daiki Aomine (LAST GAME)"
+    ],
+    "region": "SEA",
+    "status": "theory",
+    "sources": [
+      "https://apps.apple.com/ph/app/kurokos-basketball-sr/id6755416367"
+    ],
+    "note": "annee 2026 deduite (page sans annee) ; date = mise en ligne du build, pas forcement de l'evenement ; le serveur US a eu LAST GAME Aomine le 2026-09-03 ; SEA a ~8 semaines de decalage",
+    "playerSlugs": [
+      null
     ]
   },
   {
@@ -132,21 +255,105 @@
   },
   {
     "id": "2026-11-05-global-gacha-app-store-global-gacha-midorima-limite",
-    "name": "App Store global : gacha Midorima limite",
+    "name": "App Store global (US) : LAST GAME Midorima, gacha joueur limite (v3.302)",
     "type": "gacha",
     "start": "2026-11-05",
     "end": null,
     "players": [
-      "Shintaro Midorima"
+      "Shintaro Midorima (LAST GAME)"
     ],
-    "region": "GLOBAL",
+    "region": "US",
     "status": "theory",
     "sources": [
       "https://apps.apple.com/us/app/kurokos-basketball-sr/id6756696362"
     ],
-    "note": "Version 3.302 ; variante non precisee",
+    "note": "CORRECTION de l'entree existante (meme id) : la variante est LAST GAME ; annee 2026 deduite (page sans annee) ; date = mise en ligne du build, pas forcement de l'evenement",
     "playerSlugs": [
-      "shintaro-midorima"
+      null
+    ]
+  },
+  {
+    "id": "2026-11-12-eu-event-back-to-school-season",
+    "name": "Back-to-School Season (lancement EU)",
+    "type": "event",
+    "start": "2026-11-12",
+    "end": "2026-11-25",
+    "players": [
+      "Taiga Kagami (ZONE)",
+      "Tetsuya Kuroko",
+      "Mitsuhiro Hayakawa"
+    ],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "https://kurokonobasket.streetrivals.workers.dev/fr/"
+    ],
+    "note": "Sous-activites : recompenses de connexion, boutique d'echange (School Festival Exchange Coin), Medal Collection, Goldfish Scooping, Lucky Flip (grand prix : ZONE Kagami Crimson Flame Thunder) ; fin a 05:59 UTC",
+    "playerSlugs": [
+      null,
+      "tetsuya-kuroko",
+      "mitsuhiro-hayakawa"
+    ]
+  },
+  {
+    "id": "2026-11-12-eu-event-codes-cadeau-lancement",
+    "name": "Codes cadeau de lancement EU (KBSREU1112, KBSREU1113, KBSREU1114)",
+    "type": "event",
+    "start": "2026-11-12",
+    "end": "2026-12-12",
+    "players": [],
+    "region": "EU",
+    "status": "theory",
+    "sources": [
+      "https://kurokonobasket.streetrivals.workers.dev/fr/"
+    ],
+    "note": "KBSREU1112 valable jusqu'au 11 dec., KBSREU1113 jusqu'au 12 dec., KBSREU1114 sans limite annoncee ; la date de debut est supposee ; autres codes (vip666, vip888, KRKSGIFT) sans limite",
+    "playerSlugs": []
+  },
+  {
+    "id": "2026-11-12-eu-event-generation-of-miracles-treasure",
+    "name": "Generation of Miracles Treasure (portail permanent EU)",
+    "type": "gacha",
+    "start": "2026-11-12",
+    "end": null,
+    "players": [
+      "Ryota Kise",
+      "Shintaro Midorima",
+      "Daiki Aomine",
+      "Atsushi Murasakibara",
+      "Seijuro Akashi"
+    ],
+    "region": "EU",
+    "status": "theory",
+    "sources": [
+      "https://kurokonobasket.streetrivals.workers.dev/fr/"
+    ],
+    "note": "Disponible en permanence selon le site de fans ; Wish Player garanti en 120 tirages ; la date de debut est celle du lancement, pas donnee explicitement",
+    "playerSlugs": [
+      "ryota-kise",
+      "shintaro-midorima",
+      "daiki-aomine",
+      "atsushi-murasakibara",
+      "seijuro-akashi"
+    ]
+  },
+  {
+    "id": "2026-11-12-eu-event-himuro-battle-pass",
+    "name": "Himuro Battle Pass (EU)",
+    "type": "event",
+    "start": "2026-11-12",
+    "end": "2026-11-30",
+    "players": [
+      "Tatsuya Himuro"
+    ],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "https://kurokonobasket.streetrivals.workers.dev/fr/"
+    ],
+    "note": "Jusqu'au 30 nov. 23:59 UTC",
+    "playerSlugs": [
+      "tatsuya-himuro"
     ]
   },
   {
@@ -162,6 +369,124 @@
       "https://x.com/KBSR_EU/status/2120457225655505147"
     ],
     "note": "17:00 UTC+9 ; vu via extrait de recherche ; pre-telechargement ouvert avant",
+    "playerSlugs": []
+  },
+  {
+    "id": "2026-11-12-eu-event-season-1-ranked-season",
+    "name": "Season 1 Ranked Season (EU)",
+    "type": "event",
+    "start": "2026-11-12",
+    "end": null,
+    "players": [
+      "Mitsuhiro Hayakawa"
+    ],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "https://kurokonobasket.streetrivals.workers.dev/fr/"
+    ],
+    "note": "Debut au lancement ; fin non indiquee ; recompense Hayakawa 'Burning Rookie' aux points d'activite",
+    "playerSlugs": [
+      "mitsuhiro-hayakawa"
+    ]
+  },
+  {
+    "id": "2026-11-12-eu-event-trial-of-shadow-and-light",
+    "name": "Trial of Shadow & Light (lancement EU)",
+    "type": "gacha",
+    "start": "2026-11-12",
+    "end": "2026-11-25",
+    "players": [
+      "Taiga Kagami (ZONE)",
+      "Tetsuya Kuroko (Miracle)",
+      "Tetsuya Kuroko (SP)"
+    ],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "https://kurokonobasket.streetrivals.workers.dev/fr/"
+    ],
+    "note": "Portail ZONE Kagami ou Miracle Kuroko, garanti en 120 tirages ; fin a 05:59 UTC ; missions d'echange de cartes d'entrainement ; source : site de fans cite",
+    "playerSlugs": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "2026-11-18-eu-gacha-evenement-gacha-18-novembre-a-confirmer",
+    "name": "Evenement gacha EU annonce pour le 18/11 (a confirmer)",
+    "type": "gacha",
+    "start": "2026-11-18",
+    "end": null,
+    "players": [],
+    "region": "EU",
+    "status": "theory",
+    "sources": [
+      "https://x.com/KBSR_EU"
+    ],
+    "note": "Mentionne dans un extrait de recherche du compte @KBSR_EU ; contenu non lu (X non lisible directement) ; a verifier en jeu",
+    "playerSlugs": []
+  },
+  {
+    "id": "2026-xx-global-annonce-pre-enregistrement-2-69m",
+    "name": "Compteur de pre-enregistrement global : environ 2,69 millions",
+    "type": "annonce",
+    "start": null,
+    "end": null,
+    "players": [],
+    "region": "GLOBAL",
+    "status": "theory",
+    "sources": [
+      "https://kurokosea.lmdgame.com/en"
+    ],
+    "note": "Chiffre releve via un extrait de recherche du site global ; date du releve inconnue",
+    "playerSlugs": []
+  },
+  {
+    "id": "2026-xx-eu-annonce-ordre-de-sortie-suppose",
+    "name": "Ordre de sortie suppose des portails EU (theorie de fan, non officiel)",
+    "type": "annonce",
+    "start": null,
+    "end": null,
+    "players": [
+      "Taiga Kagami (ZONE)",
+      "Tetsuya Kuroko (Miracle)",
+      "Daiki Aomine (ZONE)",
+      "Atsushi Murasakibara (ZONE)",
+      "Shintaro Midorima (SP)",
+      "Seijuro Akashi (SP)",
+      "Ryota Kise (SP)"
+    ],
+    "region": "EU",
+    "status": "theory",
+    "sources": [
+      "https://kurokonobasket.streetrivals.workers.dev/fr/"
+    ],
+    "note": "Rythme suppose : 1 portail/2 sem. (n1-n3) puis /3 sem. (n4-n13) ; phase 2 LAST GAME ; collab Gintama en parallele ; aucune date officielle ; theorie d'un membre de la communaute",
+    "playerSlugs": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "2026-xx-eu-annonce-pre-download-eu",
+    "name": "Pre-telechargement EU ouvert (App Store et Google Play)",
+    "type": "annonce",
+    "start": null,
+    "end": null,
+    "players": [],
+    "region": "EU",
+    "status": "theory",
+    "sources": [
+      "https://x.com/KBSR_EU/status/2120457225655505147"
+    ],
+    "note": "Annonce posterieure a l'annonce '7 jours avant' (2026-11-05) et anterieure au lancement ; date exacte inconnue",
     "playerSlugs": []
   }
 ]

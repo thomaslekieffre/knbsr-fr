@@ -169,7 +169,7 @@ const eventsFile = path.join(dmExtracted, "events.json");
 const evSrc = eventsFile;
 const evJson = fs.existsSync(evSrc) ? readJson(evSrc) : null;
 const evList = Array.isArray(evJson) ? evJson : Array.isArray(evJson?.events) ? evJson.events : [];
-const evKey = (e) => `${e.region}|${e.name}|${e.start}`;
+const evKey = (e) => (e.id ? `id:${e.id}` : `${e.region}|${e.name}|${e.start}`); // l'id stable l'emporte : une entrée corrigée remplace l'ancienne
 let skippedEvents = 0;
 const addEvent = (e) => {
   const n = normEvent(e);
@@ -178,6 +178,11 @@ const addEvent = (e) => {
   events.set(evKey(n), clean(n));
 };
 for (const e of evList) addEvent(e);
+// Événements de la version globale (EU/NA/US/SEA/GLOBAL) : fichier complémentaire, prioritaire sur events.json à id égal.
+const evGlobalFile = path.join(dmExtracted, "events_global.json");
+const evGlobalJson = fs.existsSync(evGlobalFile) ? readJson(evGlobalFile) : null;
+const evGlobalList = Array.isArray(evGlobalJson) ? evGlobalJson : Array.isArray(evGlobalJson?.events) ? evGlobalJson.events : [];
+for (const e of evGlobalList) addEvent(e);
 const manual = readJson(path.join(root, "data/events.json")) || [];
 for (const e of manual) addEvent(e);
 const evOut = [...events.values()].sort((a, b) => String(a.start ?? "9999").localeCompare(String(b.start ?? "9999")) || a.name.localeCompare(b.name));
