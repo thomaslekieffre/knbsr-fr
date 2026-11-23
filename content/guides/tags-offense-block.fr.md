@@ -1,6 +1,6 @@
 ---
 title: Tags Offense et Block
-summary: Ce que les tags de la fiche indiquent sur l'orientation d'un perso, avec les exemples d'Aomine et de Kagami.
+summary: Ce que les tags de la fiche indiquent sur l'orientation d'un joueur, avec les exemples d'Aomine et de Kagami.
 category: attaque
 status: draft
 source: relevé en jeu, version 101.109.21 (fiches Taiga Kagami et Mitsuhiro Hayakawa) ; fiche exemple Daiki Aomine

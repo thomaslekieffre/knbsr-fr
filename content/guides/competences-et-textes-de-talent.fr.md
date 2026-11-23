@@ -11,7 +11,7 @@ Les compétences sont le cœur de la fiche. Chacune affiche un nom, une descript
 
 ## Les emplacements
 
-Les deux persos relevés ont 5 emplacements. Le cinquième est la compétence ultime : Air Walk chez Kagami (un élan depuis la ligne des lancers francs, dans les airs, pour finir par un dunk). L'icône de l'ultime est dorée sur la fiche. Certaines compétences sont passives : chez Hayakawa, « Hot-Blooded » se déclenche seule.
+Les deux joueurs relevés ont 5 emplacements. Le cinquième est la compétence ultime : Air Walk chez Kagami (un élan depuis la ligne des lancers francs, dans les airs, pour finir par un dunk). L'icône de l'ultime est dorée sur la fiche. Certaines compétences sont passives : chez Hayakawa, « Hot-Blooded » se déclenche seule.
 
 ## La description : l'entrée à utiliser
 

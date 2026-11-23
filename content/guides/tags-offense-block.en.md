@@ -1,6 +1,6 @@
 ---
 title: Offense and Block tags
-summary: What a profile's tags say about a character's orientation, with Aomine and Kagami as examples.
+summary: What a profile's tags say about a player's orientation, with Aomine and Kagami as examples.
 category: attaque
 status: draft
 source: in-game capture, version 101.109.21 (Taiga Kagami and Mitsuhiro Hayakawa profiles); sample profile Daiki Aomine

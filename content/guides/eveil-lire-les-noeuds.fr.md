@@ -1,13 +1,13 @@
 ---
 title: Lire les nœuds d'éveil
-summary: Six nœuds (I à VI), un effet chiffré, un déblocage dans l'ordre : comment lire l'éveil d'un perso.
+summary: Six nœuds (I à VI), un effet chiffré, un déblocage dans l'ordre : comment lire l'éveil d'un joueur.
 category: progression
 status: draft
 source: relevé en jeu, version 101.109.21 (éveil de Taiga Kagami et de Mitsuhiro Hayakawa)
 updated: 2026-11-23
 players: taiga-kagami, mitsuhiro-hayakawa
 ---
-L'éveil est un système de progression propre à chaque perso : six nœuds numérotés I à VI, qui se débloquent un par un.
+L'éveil est un système de progression propre à chaque joueur : six nœuds numérotés I à VI, qui se débloquent un par un.
 
 ## Niveau et étoiles
 

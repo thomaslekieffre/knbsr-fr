@@ -1,5 +1,5 @@
 ---
-title: Reading a character profile
+title: Reading a player profile
 summary: Position, tags, stat bars, rank and score: what each block of the profile tells you, and what it does not.
 category: bases
 status: draft
@@ -11,7 +11,7 @@ Each profile on this site mirrors the blocks of the game's "Details" screen. Her
 
 ## Identity: school, position, tags
 
-The profile shows the school, the position (PG, SG, SF, PF or C), the voice actor (CV) and **tags**. Taiga Kagami is a PF with the "Block" and "Offense" tags; Mitsuhiro Hayakawa is a PF with "Rebound" and "Vertical". Tags sum up the character's orientation; they do not replace reading the skills.
+The profile shows the school, the position (PG, SG, SF, PF or C), the voice actor (CV) and **tags**. Taiga Kagami is a PF with the "Block" and "Offense" tags; Mitsuhiro Hayakawa is a PF with "Rebound" and "Vertical". Tags sum up the player's orientation; they do not replace reading the skills.
 
 ## Stat bars
 
@@ -19,12 +19,12 @@ Five bars rated out of 5: Physical, Special ability, Spirit, Stamina, Technique.
 
 ## Rank, level, score, talent %
 
-These four values come from the **test account** used for the capture: an S rank, level 50 (max level reached) or talent at 100% describe that account, not the character in general. Two players will not have the same values for the same character. On this site, the "rank" and "owned" filters rely on that capture.
+These four values come from the **test account** used for the capture: an S rank, level 50 (max level reached) or talent at 100% describe that account, not the player in general. Two accounts will not have the same values for the same player. On this site, the "rank" and "owned" filters rely on that capture.
 
 ## The following sections
 
 - **Skills**: up to 5 slots, with description and talent texts.
 - **Awakening**: six nodes numbered I to VI.
-- **Bonds**: links with other characters.
+- **Bonds**: links with other players.
 
 Missing data is shown as "coming soon": it has not been collected yet.

@@ -11,7 +11,7 @@ Skills are the core of the profile. Each one shows a name, a description that re
 
 ## Slots
 
-Both captured characters have 5 slots. The fifth is the ultimate skill: Air Walk for Kagami (a run-up from the free-throw line, gliding through the air to finish with a dunk). The ultimate's icon is gold on the profile. Some skills are passive: for Hayakawa, "Hot-Blooded" triggers on its own.
+Both captured players have 5 slots. The fifth is the ultimate skill: Air Walk for Kagami (a run-up from the free-throw line, gliding through the air to finish with a dunk). The ultimate's icon is gold on the profile. Some skills are passive: for Hayakawa, "Hot-Blooded" triggers on its own.
 
 ## The description: the input to use
 
