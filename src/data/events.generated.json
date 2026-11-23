@@ -1,7 +1,7 @@
 [
   {
     "id": "2026-11-05-eu-event-annonce-eu-7-jours-avant-pre-enregistrement",
-    "name": "Annonce EU : '7 jours avant' (pre-enregistrement)",
+    "name": "Annonce EU : « 7 jours avant » (pré-enregistrement)",
     "type": "event",
     "start": "2026-11-05",
     "end": null,
@@ -10,7 +10,7 @@
     "sources": [
       "https://x.com/KBSR_EU/status/2118282181986394372"
     ],
-    "note": "Date deduite de l'horodatage de l'ID du tweet (2026-11-05 UTC) ; coherent avec lancement le 2026-11-12",
+    "note": "Date déduite de l'horodatage de l'ID du tweet (2026-11-05 UTC) ; cohérent avec un lancement le 2026-11-12.",
     "playerSlugs": []
   },
   {
@@ -28,7 +28,7 @@
     "sources": [
       "https://kurokonobasket.streetrivals.workers.dev/fr/"
     ],
-    "note": "Sous-activites : recompenses de connexion, boutique d'echange (School Festival Exchange Coin), Medal Collection, Goldfish Scooping, Lucky Flip (grand prix : ZONE Kagami Crimson Flame Thunder) ; fin a 05:59 UTC",
+    "note": "Sous-activités : récompenses de connexion, boutique d'échange (School Festival Exchange Coin), Medal Collection, Goldfish Scooping, Lucky Flip (grand prix : ZONE Kagami Crimson Flame Thunder) ; fin à 05:59 UTC.",
     "playerSlugs": [
       null,
       "tetsuya-kuroko",
@@ -46,7 +46,7 @@
     "sources": [
       "https://kurokonobasket.streetrivals.workers.dev/fr/"
     ],
-    "note": "KBSREU1112 valable jusqu'au 11 dec., KBSREU1113 jusqu'au 12 dec., KBSREU1114 sans limite annoncee ; la date de debut est supposee ; autres codes (vip666, vip888, KRKSGIFT) sans limite",
+    "note": "KBSREU1112 valable jusqu'au 11 déc., KBSREU1113 jusqu'au 12 déc., KBSREU1114 sans limite annoncée ; la date de début est supposée ; autres codes (vip666, vip888, KRKSGIFT) sans limite.",
     "playerSlugs": []
   },
   {
@@ -66,7 +66,7 @@
     "sources": [
       "https://kurokonobasket.streetrivals.workers.dev/fr/"
     ],
-    "note": "Disponible en permanence selon le site de fans ; Wish Player garanti en 120 tirages ; la date de debut est celle du lancement, pas donnee explicitement",
+    "note": "Disponible en permanence selon le site de fans ; Wish Player garanti en 120 tirages ; la date de début est celle du lancement, non donnée explicitement.",
     "playerSlugs": [
       "ryota-kise",
       "shintaro-midorima",
@@ -88,14 +88,14 @@
     "sources": [
       "https://kurokonobasket.streetrivals.workers.dev/fr/"
     ],
-    "note": "Jusqu'au 30 nov. 23:59 UTC",
+    "note": "Jusqu'au 30 nov. 23:59 UTC.",
     "playerSlugs": [
       "tatsuya-himuro"
     ]
   },
   {
     "id": "2026-11-12-eu-event-lancement-eu-de-kuroko-s-basketball-sr",
-    "name": "Lancement EU de Kuroko's Basketball SR",
+    "name": "Lancement EU de Kuroko's Basketball: SR",
     "type": "event",
     "start": "2026-11-12",
     "end": null,
@@ -104,7 +104,7 @@
     "sources": [
       "https://x.com/KBSR_EU/status/2120457225655505147"
     ],
-    "note": "17:00 UTC+9 ; vu via extrait de recherche ; pre-telechargement ouvert avant",
+    "note": "17:00 UTC+9 ; vu via un extrait de recherche ; pré-téléchargement ouvert avant.",
     "playerSlugs": []
   },
   {
@@ -120,7 +120,7 @@
     "sources": [
       "https://kurokonobasket.streetrivals.workers.dev/fr/"
     ],
-    "note": "Debut au lancement ; fin non indiquee ; recompense Hayakawa 'Burning Rookie' aux points d'activite",
+    "note": "Début au lancement ; fin non indiquée ; récompense Hayakawa « Burning Rookie » aux points d'activité.",
     "playerSlugs": [
       "mitsuhiro-hayakawa"
     ]
@@ -140,7 +140,7 @@
     "sources": [
       "https://kurokonobasket.streetrivals.workers.dev/fr/"
     ],
-    "note": "Portail ZONE Kagami ou Miracle Kuroko, garanti en 120 tirages ; fin a 05:59 UTC ; missions d'echange de cartes d'entrainement ; source : site de fans cite",
+    "note": "Portail ZONE Kagami ou Miracle Kuroko, garanti en 120 tirages ; fin à 05:59 UTC ; missions d'échange de cartes d'entraînement ; source : site de fans cité.",
     "playerSlugs": [
       null,
       null,
@@ -149,7 +149,7 @@
   },
   {
     "id": "2026-11-18-eu-gacha-evenement-gacha-18-novembre-a-confirmer",
-    "name": "Evenement gacha EU annonce pour le 18/11 (a confirmer)",
+    "name": "Événement gacha EU annoncé pour le 18/11 (à confirmer)",
     "type": "gacha",
     "start": "2026-11-18",
     "end": null,
@@ -158,12 +158,12 @@
     "sources": [
       "https://x.com/KBSR_EU"
     ],
-    "note": "Mentionne dans un extrait de recherche du compte @KBSR_EU ; contenu non lu (X non lisible directement) ; a verifier en jeu",
+    "note": "Mentionné dans un extrait de recherche du compte @KBSR_EU ; contenu non lu (X non lisible directement) ; à vérifier en jeu.",
     "playerSlugs": []
   },
   {
     "id": "2026-xx-eu-annonce-ordre-de-sortie-suppose",
-    "name": "Ordre de sortie suppose des portails EU (theorie de fan, non officiel)",
+    "name": "Ordre de sortie supposé des portails EU (théorie de fan, non officielle)",
     "type": "annonce",
     "start": null,
     "end": null,
@@ -180,7 +180,7 @@
     "sources": [
       "https://kurokonobasket.streetrivals.workers.dev/fr/"
     ],
-    "note": "Rythme suppose : 1 portail/2 sem. (n1-n3) puis /3 sem. (n4-n13) ; phase 2 LAST GAME ; collab Gintama en parallele ; aucune date officielle ; theorie d'un membre de la communaute",
+    "note": "Rythme supposé : 1 portail toutes les 2 semaines (n°1 à n°3), puis toutes les 3 semaines (n°4 à n°13) ; phase 2 LAST GAME ; collab Gintama en parallèle ; aucune date officielle ; théorie d'un membre de la communauté.",
     "playerSlugs": [
       null,
       null,
@@ -193,7 +193,7 @@
   },
   {
     "id": "2026-xx-eu-annonce-pre-download-eu",
-    "name": "Pre-telechargement EU ouvert (App Store et Google Play)",
+    "name": "Pré-téléchargement EU ouvert (App Store et Google Play)",
     "type": "annonce",
     "start": null,
     "end": null,
@@ -202,7 +202,7 @@
     "sources": [
       "https://x.com/KBSR_EU/status/2120457225655505147"
     ],
-    "note": "Annonce posterieure a l'annonce '7 jours avant' (2026-11-05) et anterieure au lancement ; date exacte inconnue",
+    "note": "Annonce postérieure à l'annonce « 7 jours avant » (2026-11-05) et antérieure au lancement ; date exacte inconnue.",
     "playerSlugs": []
   }
 ]
