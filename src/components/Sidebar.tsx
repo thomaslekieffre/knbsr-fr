@@ -65,7 +65,7 @@ export default function Sidebar() {
         <button
           ref={btn}
           type="button"
-          className="btn2 !min-h-11 !px-4 !py-1.5 lg:hidden"
+          className="btn2 !min-h-11 !px-4 !py-1.5 lg:!hidden"
           aria-expanded={open}
           aria-controls="main-nav"
           onClick={() => setOpen((o) => !o)}
