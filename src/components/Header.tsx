@@ -8,12 +8,9 @@ import LangToggle from "./LangToggle";
 
 export const NAV: { href: string; key: keyof Dict }[] = [
   { href: "/players", key: "nav.players" },
-  { href: "/team", key: "nav.team" },
   { href: "/tier-list", key: "nav.tier" },
   { href: "/roadmap", key: "nav.roadmap" },
-  { href: "/resources", key: "nav.resources" },
   { href: "/tips", key: "nav.tips" },
-  { href: "/account", key: "nav.account" },
 ];
 
 export default function Header() {
