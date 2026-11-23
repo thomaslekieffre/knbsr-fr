@@ -16,6 +16,7 @@ export const metadata: Metadata = {
   title: { default: `${SITE_NAME} – Street Rivals`, template: `%s · ${SITE_NAME}` },
   description: DESCRIPTION,
   applicationName: SITE_NAME,
+  icons: { icon: [{ url: "/favicon.svg", type: "image/svg+xml" }] },
   openGraph: { type: "website", siteName: SITE_NAME, title: SITE_NAME, description: DESCRIPTION, locale: "fr_FR", alternateLocale: ["en_GB"], images: ["/portraits/taiga-kagami.jpg"] },
   twitter: { card: "summary", title: SITE_NAME, description: DESCRIPTION },
 };

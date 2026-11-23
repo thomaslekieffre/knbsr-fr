@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useT, useTr } from "@/i18n";
+import BallIcon from "./icons/BallIcon";
 import LangToggle from "./LangToggle";
 
 /** Barre de titre de page : pastille ronde + bandeau incliné (+ bascule FR/EN). h1 = titre. */
@@ -16,7 +17,7 @@ export default function TitleBar({ kicker, title, backHref }: { kicker: string; 
           </Link>
         ) : (
           <span className={circle} aria-hidden="true">
-            <svg width="30" height="30" viewBox="0 0 30 30"><circle cx="15" cy="15" r="13" fill="#ff8a1f" /><path d="M15 2v26M2 15h26M5.5 5.5c6 5 13 5 19 0M5.5 24.5c6-5 13-5 19 0" stroke="#7a2e00" strokeWidth="2" fill="none" /></svg>
+            <BallIcon size={36} />
           </span>
         )}
         <div className="titlebar min-w-0">
