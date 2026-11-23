@@ -52,7 +52,7 @@ export type RoadmapEntry = {
   start: string | null;
   end: string | null;
   players: string[];
-  region: "JP" | "EU";
+  region: "JP" | "EU" | "GLOBAL" | "SEA";
   status: "confirmed" | "estimated";
   source: string;
 };

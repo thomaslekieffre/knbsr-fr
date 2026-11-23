@@ -137,7 +137,7 @@ const normEntry = (e) => ({
   start: e.start ?? null,
   end: e.end ?? null,
   players: Array.isArray(e.players) ? e.players : [],
-  region: e.region === "EU" ? "EU" : "JP",
+  region: ["EU", "GLOBAL", "SEA"].includes(e.region) ? e.region : "JP",
   status: e.status === "confirmed" ? "confirmed" : "estimated",
   source: e.source ?? "",
 });

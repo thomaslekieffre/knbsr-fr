@@ -18,7 +18,7 @@ export default function RoadmapView() {
   const t = useT();
   const tr = useTr();
   const { lang } = useLang();
-  const [region, setRegion] = useState<"" | "JP" | "EU">("");
+  const [region, setRegion] = useState<"" | RoadmapEntry["region"]>("");
   const [type, setType] = useState("");
   const [status, setStatus] = useState("");
   const locale = lang === "fr" ? "fr-FR" : "en-GB";
@@ -39,15 +39,32 @@ export default function RoadmapView() {
 
   return (
     <>
-      <PageHeader title={t("nav.roadmap")} lead={tr("Calendrier des sorties. Les dates EU déduites du calendrier JP sont des estimations théoriques ; seules les annonces officielles sont « confirmées ».", "Release calendar. EU dates deduced from the JP calendar are theoretical estimates; only official announcements are “confirmed”.")} />
+      <PageHeader title={t("nav.roadmap")} lead={tr("Calendrier des sorties relevées. Seules les annonces officielles sont « confirmées » ; « estimation » signale une date dont l'année ou le jour est déduit.", "Release calendar as collected. Only official announcements are “confirmed”; “estimate” flags a date whose year or day is inferred."))} />
+      <div className="mb-4">
+        <Notice tone="info" title={tr("Décalage JP → global : non déterminable", "JP → global offset: cannot be determined")}>
+          <p>
+            {tr(
+              "Le contenu global ne reprend pas l'ordre JP et aucun décalage fiable ne peut en être déduit. Les dates JP sont données à titre d'historique uniquement.",
+              "Global content does not follow the JP order and no reliable offset can be derived. JP dates are shown as history only.",
+            )}
+          </p>
+          <p className="mt-1">
+            {tr(
+              "Une théorie communautaire suppose que la version globale suit l'ordre du serveur NA (1 portail toutes les 2 semaines pour les 3 premiers, puis 1 toutes les 3 semaines). Elle n'est pas confirmée ; aucune date EU n'est estimée ici.",
+              "A community theory assumes the global version follows the NA server order (1 portal every 2 weeks for the first 3, then 1 every 3 weeks). It is unconfirmed; no EU date is estimated here.",
+            )}{" "}
+            <Link href="/sources#theorie-sortie" className="underline">{tr("Voir la théorie et ses sources", "See the theory and its sources")}</Link>
+          </p>
+        </Notice>
+      </div>
       <div className="mb-4 flex flex-wrap gap-2 text-sm">
         <Badge tone="ok">{t("common.confirmed")}</Badge>
         <Badge tone="warn">{t("common.estimated")}</Badge>
       </div>
       <div className="mb-6 grid grid-cols-3 gap-3 sm:max-w-xl">
         <label className="grid gap-1 text-sm font-medium">{tr("Région", "Region")}
-          <select value={region} onChange={(e) => setRegion(e.target.value as "" | "JP" | "EU")} className={inputCls}>
-            <option value="">{t("common.all")}</option><option>JP</option><option>EU</option>
+          <select value={region} onChange={(e) => setRegion(e.target.value as "" | RoadmapEntry["region"])} className={inputCls}>
+            <option value="">{t("common.all")}</option><option>JP</option><option>GLOBAL</option><option>SEA</option><option>EU</option>
           </select>
         </label>
         <label className="grid gap-1 text-sm font-medium">Type
