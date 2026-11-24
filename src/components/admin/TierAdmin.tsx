@@ -5,7 +5,7 @@ import { TierBoard, type TierPlayer } from "@/components/tier/parts";
 import { SCOPES } from "@/lib/tierScope";
 import { TIERS, type TierKey, type TierPatch } from "@/lib/types";
 import { decodeTierlist } from "@/lib/userTierlist";
-import { extractShareData } from "@/lib/admin/validate";
+import { extractShareData } from "@/lib/admin/shareLink";
 import { TIER_ROWS, emptyPatch, joinLoc, locParts, movePlayer, newPatchFrom, placementOf, setPlacement, slugsByRow } from "@/lib/admin/tierEdit";
 import { getBundle, jsonText, listDir, readFile, type PlayerRow } from "./api";
 import TierRows from "./TierRows";

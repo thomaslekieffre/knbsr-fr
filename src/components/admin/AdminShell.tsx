@@ -1,13 +1,10 @@
-import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import AdminNav from "@/components/admin/AdminNav";
+import AdminNav from "./AdminNav";
 import { Notice } from "@/components/ui";
 
-export const metadata: Metadata = { title: "Admin local", robots: { index: false, follow: false, nocache: true } };
-export const dynamic = "force-dynamic";
-
-export default function AdminLayout({ children }: { children: React.ReactNode }) {
-  // Seconde barrière : ce fichier n'est de toute façon une route que pour `next dev` (voir next.config.ts).
+/** Cadre commun des pages /admin (pas de layout.dev.tsx : le générateur de types de Next ne le gère pas avec pageExtensions). */
+export default function AdminShell({ children }: { children: React.ReactNode }) {
+  // Seconde barrière : les pages `.dev.tsx` ne sont de toute façon des routes que pour `next dev` (voir next.config.ts).
   if (process.env.NODE_ENV !== "development") notFound();
   return (
     <div className="flex flex-col gap-5">
