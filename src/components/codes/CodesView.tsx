@@ -43,7 +43,7 @@ export default function CodesView({ codes }: { codes: GiftCode[] }) {
                 <div className="min-w-[200px] flex-1">
                   <p className={`m-0 font-mono text-xl font-black tracking-wide ${expired ? "text-muted line-through" : "text-ink"}`}>{c.code}</p>
                   <p className="m-0 mt-1 text-sm text-muted">
-                    {c.reward ?? tr("Récompense inconnue", "Reward unknown")} · {c.region === "eu" ? "EU" : c.region === "global" ? tr("serveur global/NA", "global/NA server") : tr("serveur non précisé", "server not specified")} ·{" "}
+                    {c.reward ?? tr("Récompense inconnue", "Reward unknown")} ·{" "}
                     <a href={c.source} rel="noopener noreferrer" target="_blank">{tr("source", "source")}</a>
                   </p>
                 </div>
