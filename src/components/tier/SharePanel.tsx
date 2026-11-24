@@ -5,10 +5,11 @@ import { useTr } from "@/i18n";
 import { Panel } from "@/components/ui";
 import { copyText } from "@/lib/clipboard";
 import { countPlayers, sharePath, type UserTierlist } from "@/lib/userTierlist";
+import ExportButton from "./ExportButton";
 import type { TierPlayer } from "./parts";
 
 /** Partage d'une liste : lien (donnée dans le fragment d'URL, jamais envoyée à un serveur), page de lecture, copie. */
-export function SharePanel({ list }: { list: UserTierlist; players?: Record<string, TierPlayer> }) {
+export function SharePanel({ list, players }: { list: UserTierlist; players: Record<string, TierPlayer> }) {
   const tr = useTr();
   const [msg, setMsg] = useState("");
   const n = countPlayers(list.tiers);
@@ -31,6 +32,7 @@ export function SharePanel({ list }: { list: UserTierlist; players?: Record<stri
               <div className="flex flex-wrap gap-3">
                 <button type="button" className="btn !py-2.5" onClick={copy}>{tr("Copier le lien", "Copy link")}</button>
                 <Link href={path} className="btn2 !py-2.5">{tr("Ouvrir la page de partage", "Open the share page")}</Link>
+                <ExportButton list={list} players={players} />
               </div>
             </>
           )}

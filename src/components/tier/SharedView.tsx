@@ -10,6 +10,7 @@ import {
   CURRENT_KEY, LISTS_KEY, CREATE_PATH, countPlayers, dataFromHash, decodeTierlist, newId, parseLocalLists,
   type KnownPlayers, type LocalTierlist, type TierlistError,
 } from "@/lib/userTierlist";
+import ExportButton from "./ExportButton";
 import { TierBoard, type TierPlayer } from "./parts";
 
 const NO_LISTS: unknown[] = [];
@@ -82,17 +83,11 @@ function Loaded({ players }: { players: Record<string, TierPlayer> }) {
           <button type="button" className="btn !py-2.5" onClick={copy}>{tr("Copier le lien", "Copy link")}</button>
           <Link href={`${CREATE_PATH}${hash}`} className="btn2 !py-2.5">{tr("Dupliquer pour la modifier", "Duplicate to edit")}</Link>
           <button type="button" className="btn2 !py-2.5" onClick={save} disabled={saved}>{tr("Enregistrer dans mes listes", "Save to my lists")}</button>
-          <ExportSlot list={list} players={players} />
+          <ExportButton list={list} players={players} />
         </div>
         <p className="m-0 text-sm font-bold text-muted" role="status" aria-live="polite">{msg}</p>
       </section>
       <TierBoard tiers={list.tiers} players={players} />
     </div>
   );
-}
-
-/** Emplacement de l'export image (ajouté dans le commit suivant). */
-function ExportSlot(_props: { list: unknown; players: unknown }) {
-  void _props;
-  return null;
 }

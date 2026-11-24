@@ -216,7 +216,7 @@ function CreatorLoaded({ players }: { players: Record<string, TierPlayer> }) {
         </div>
       </div>
 
-      <SharePanel list={list} />
+      <SharePanel list={list} players={players} />
 
       <Panel title={tr("Mes tier lists", "My tier lists")} aside={`${lists.length}`}>
         <div className="flex flex-col gap-3 p-5">
