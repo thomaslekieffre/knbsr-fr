@@ -3,14 +3,13 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useT, useTr } from "@/i18n";
 import { Badge } from "@/components/ui";
-import type { Forecast, ForecastItem, GameEvent } from "@/lib/types";
+import type { GameEvent } from "@/lib/types";
 import { StatusBadge, typeKeys, useEventLabels } from "./eventUi";
 import EventsCalendar from "./EventsCalendar";
-import Roadmap from "./Roadmap";
 import { useToday, useUrlParams } from "./calendarUi";
 import { groupEvents, type GroupKey } from "@/lib/eventGroups";
 
-export default function EventsView({ events, collectedAt, limits, portraitSlugs, forecast }: { events: GameEvent[]; collectedAt: string | null; limits: string[]; portraitSlugs: string[]; forecast: Forecast }) {
+export default function EventsView({ events, collectedAt, limits, portraitSlugs }: { events: GameEvent[]; collectedAt: string | null; limits: string[]; portraitSlugs: string[] }) {
   const t = useT();
   const tr = useTr();
   const L = useEventLabels();
@@ -22,14 +21,6 @@ export default function EventsView({ events, collectedAt, limits, portraitSlugs,
   const [params, setParams] = useUrlParams();
   const isList = params.get("vue") === "liste";
   const filtered = useMemo(() => events.filter((e) => (!type || e.type === type) && (!status || e.status === status)), [events, type, status]);
-  /** Roadmap → calendrier : sélectionne le marqueur de la bannière et amène son mois ; retire un filtre qui le masquerait. */
-  const reveal = (item: ForecastItem, toCalendar: boolean) => {
-    const ev = events.find((e) => e.id === item.eventId);
-    if (ev && ((type && ev.type !== type) || (status && ev.status !== status))) { setType(""); setStatus(""); }
-    setSelectedId(item.eventId);
-    if (toCalendar || !isList) setParams({ vue: null, mois: item.start.slice(0, 7) });
-    if (toCalendar) setTimeout(() => document.getElementById("filtres-evenements")?.scrollIntoView({ behavior: "smooth", block: "start" }), 0);
-  };
   const viewSwitch = (
     <div role="group" aria-label={tr("Affichage", "View")} className="flex flex-wrap gap-2">
       <button type="button" className="pill !min-h-11" aria-pressed={!isList} onClick={() => setParams({ vue: null })}>{tr("Calendrier", "Calendar")}</button>
@@ -105,8 +96,6 @@ export default function EventsView({ events, collectedAt, limits, portraitSlugs,
         </div>
       )}
       </>)}
-
-      <Roadmap forecast={forecast} portraits={portraits} selectedId={selectedId} onSelect={(i) => reveal(i, false)} onShow={(i) => reveal(i, true)} />
 
       {events.filter((e) => !e.indicative).length < 15 && (
         <p className="m-0 rounded-2xl border-[3px] border-dashed border-[#b9cdf0] bg-white/60 px-4 py-3 text-center text-sm font-bold text-muted">
