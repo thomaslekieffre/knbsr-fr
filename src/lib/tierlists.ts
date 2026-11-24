@@ -2,8 +2,8 @@ import patchesJson from "@/data/tierlists.generated.json";
 import { diffScope, type TierScope } from "./tierScope.ts";
 import { TIERS, TIER_POS, type Loc, type TierKey, type TierPatch, type TierPlacement, type TierPos } from "./types";
 
-/** Patchs triés par date croissante : le dernier est la version courante. */
-export const patches = patchesJson as unknown as TierPatch[];
+/** Patchs triés par date croissante : le dernier est la version courante. Les brouillons ne sont publiés qu'en local (jamais en production). */
+export const patches = (patchesJson as unknown as TierPatch[]).filter((p) => process.env.NODE_ENV !== "production" || !p.draft);
 export const latestPatch = () => patches[patches.length - 1];
 
 export const loc = (v: Loc | undefined, lang: "fr" | "en"): string | undefined =>
