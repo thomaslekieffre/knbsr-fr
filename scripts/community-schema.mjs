@@ -4,7 +4,6 @@ const TIERS = ["S", "A", "B", "C", "D"];
 const SCOPES = ["global", "PG", "SG", "SF", "PF", "C"];
 const isObj = (v) => v && typeof v === "object" && !Array.isArray(v);
 const isStr = (v) => typeof v === "string" && v.trim() !== "";
-// eslint-disable-next-line no-control-regex
 const CTRL = /[\u0000-\u001f\u007f-\u009f‪-‮⁦-⁩]/;
 export const COMMUNITY_MAX = { title: 60, author: 40, players: 80 };
 
