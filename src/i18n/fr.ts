@@ -12,6 +12,7 @@ const fr = {
   "nav.tier": "Tier list",
   "nav.events": "Événements",
   "nav.guides": "Guides",
+  "nav.codes": "Codes",
   "nav.sources": "Sources",
   "nav.menu": "Menu",
   "nav.close": "Fermer le menu",

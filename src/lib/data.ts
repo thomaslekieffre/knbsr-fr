@@ -2,11 +2,14 @@ import playersJson from "@/data/players.generated.json";
 import eventsJson from "@/data/events.generated.json";
 import guidesJson from "@/data/guides.generated.json";
 import forecastJson from "@/data/roadmap-forecast.generated.json";
+import codesJson from "../../data/codes.json";
+import type { GiftCode } from "./codes";
 import type { Forecast, GameEvent, Guide, Player } from "./types";
 
 export const players = playersJson as unknown as Player[];
 export const events = eventsJson as unknown as GameEvent[];
 
+export const codes = (codesJson as { codes: GiftCode[] }).codes;
 export const forecast = forecastJson as unknown as Forecast;
 export const guides = guidesJson as unknown as Guide[];
 export const getGuide = (slug: string) => guides.find((g) => g.slug === slug);

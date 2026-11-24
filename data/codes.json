@@ -1,0 +1,9 @@
+{
+  "_note": "Codes cadeau. expires = dernier jour de validité (YYYY-MM-DD, jour inclus) ; null = fin inconnue. verified = testé ou confirmé sur le serveur EU. Les codes viennent de listes communautaires (serveur global/NA) : aucun n'est confirmé sur EU tant que verified vaut false.",
+  "codes": [
+    { "code": "KRKSGIFT", "reward": null, "region": "global", "expires": null, "verified": false, "added": "2026-10-18", "source": "https://rallycodes.com/games/kurokos-basketball-street-rivals/" },
+    { "code": "SHADOWLIGHT", "reward": null, "region": "global", "expires": null, "verified": false, "added": "2026-10-18", "source": "https://rallycodes.com/games/kurokos-basketball-street-rivals/" },
+    { "code": "KNBSR2026", "reward": null, "region": "global", "expires": null, "verified": false, "added": "2026-10-18", "source": "https://rallycodes.com/games/kurokos-basketball-street-rivals/" },
+    { "code": "KBSRLAUNCH311", "reward": null, "region": "global", "expires": "2026-04-10", "verified": false, "added": "2026-04-02", "source": "https://prodigygamers.com/2026/04/02/kurokos-basketball-street-rivals-all-working-gift-code-redeems/" }
+  ]
+}

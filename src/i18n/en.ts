@@ -13,6 +13,7 @@ const en: Dict = {
   "nav.tier": "Tier list",
   "nav.events": "Events",
   "nav.guides": "Guides",
+  "nav.codes": "Codes",
   "nav.sources": "Sources",
   "nav.menu": "Menu",
   "nav.close": "Close menu",
