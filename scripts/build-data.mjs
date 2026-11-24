@@ -11,6 +11,7 @@ import path from "node:path";
 import os from "node:os";
 import { fileURLToPath } from "node:url";
 import { validateTierPatch } from "./tierlist-schema.mjs";
+import { validateCommunityList } from "./community-schema.mjs";
 import { loadGuides } from "./guides-schema.mjs";
 import { validateForecast, computeForecast, forecastEvents, bannerLabel } from "./forecast-schema.mjs";
 
@@ -251,10 +252,27 @@ if (tierBad) process.exit(1);
 patches.sort((a, b) => a.patch.date.localeCompare(b.patch.date) || a.patch.id.localeCompare(b.patch.id));
 fs.writeFileSync(path.join(dataDir, "tierlists.generated.json"), JSON.stringify(patches, null, 2) + "\n");
 
+// --- Tier lists communautaires (data/community-tierlists/*.json) -> src/data/community-tierlists.generated.json (récentes d'abord) ---
+const community = [];
+let communityBad = 0;
+const communityIds = new Set();
+for (const f of listJson(path.join(root, "data/community-tierlists"))) {
+  const j = readJson(f);
+  const errs = validateCommunityList(j, slugPos, path.basename(f));
+  if (j?.id && j.id !== path.basename(f, ".json")) errs.push(`id (« ${j.id} ») doit être égal au nom du fichier`);
+  if (j?.id && communityIds.has(j.id)) errs.push("id en double");
+  if (j?.id) communityIds.add(j.id);
+  if (errs.length) { communityBad++; console.error(`[build-data] tier list communautaire invalide ${f}`); errs.forEach((m) => console.error(`  - ${m}`)); continue; }
+  community.push(j);
+}
+if (communityBad) process.exit(1);
+community.sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
+fs.writeFileSync(path.join(dataDir, "community-tierlists.generated.json"), JSON.stringify(community, null, 2) + "\n");
+
 // --- Guides (content/guides/*.md) -> src/data/guides.generated.json ---
 const gl = loadGuides(path.join(root, "content/guides"), new Set(slugPos.keys()));
 if (gl.errors.length) { console.error("[build-data] guides invalides :"); gl.errors.forEach((m) => console.error(`  - ${m}`)); process.exit(1); }
 fs.writeFileSync(path.join(dataDir, "guides.generated.json"), JSON.stringify(gl.guides, null, 2) + "\n");
 
-console.log(`[build-data] ${patches.length} patch(s) de tier list, ${gl.guides.length} guide(s) ;`);
+console.log(`[build-data] ${patches.length} patch(s) de tier list, ${community.length} tier list(s) communautaire(s), ${gl.guides.length} guide(s) ;`);
 console.log(`[build-data] ${out.length} joueurs, ${rm.length} événements affichés, ${skippedEvents} ignorés (hors INCLUDED_REGIONS) (${fs.existsSync(evSrc) ? path.basename(evSrc) : "aucune source"}) ; datamine ${fs.existsSync(dm) ? "trouvé" : "absent -> seed"}`);

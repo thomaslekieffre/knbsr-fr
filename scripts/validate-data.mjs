@@ -8,6 +8,7 @@ import path from "node:path";
 import os from "node:os";
 import { fileURLToPath } from "node:url";
 import { validateTierPatch } from "./tierlist-schema.mjs";
+import { validateCommunityList } from "./community-schema.mjs";
 import { loadGuides } from "./guides-schema.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -123,6 +124,23 @@ for (const f of tierFiles) {
     errs.forEach((m) => console.error(`  - ${m}`));
   }
 }
+// Tier lists communautaires : data/community-tierlists/*.json (structure ; les slugs sont vérifiés par build-data).
+const communityFiles = list(path.join(root, "data/community-tierlists"));
+for (const f of communityFiles) {
+  let errs;
+  try {
+    const j = JSON.parse(fs.readFileSync(f, "utf8"));
+    errs = validateCommunityList(j, null, path.basename(f));
+    if (j?.id && j.id !== path.basename(f, ".json")) errs.push(`id (« ${j.id} ») doit être égal au nom du fichier`);
+  } catch (e) {
+    errs = [`JSON illisible : ${e.message}`];
+  }
+  if (errs.length) {
+    bad++;
+    console.error(`\n[validate:data] ERREUR ${f}`);
+    errs.forEach((m) => console.error(`  - ${m}`));
+  }
+}
 // Guides : content/guides/<slug>.fr.md + .en.md (front matter obligatoire).
 const guideRes = loadGuides(path.join(root, "content/guides"));
 if (guideRes.errors.length) {
@@ -134,4 +152,4 @@ if (bad) {
   console.error(`\n[validate:data] ${bad} fichier(s) invalide(s) sur ${files.length}. Corrige-les (voir docs/DATA.md) ou range les coquilles vides dans extracted/_vides.`);
   process.exit(1);
 }
-console.log(`[validate:data] ${files.length} fichier(s) de fiche et ${tierFiles.length} patch(s) de tier list, ${guideRes.guides.length} guide(s) valides (extracted/_vides ignoré)`);
+console.log(`[validate:data] ${files.length} fichier(s) de fiche et ${tierFiles.length} patch(s) de tier list, ${communityFiles.length} tier list(s) communautaire(s), ${guideRes.guides.length} guide(s) valides (extracted/_vides ignoré)`);
