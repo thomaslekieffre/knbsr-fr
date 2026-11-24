@@ -1,10 +1,11 @@
 import type { MetadataRoute } from "next";
 import { events, guides, players } from "@/lib/data";
 import { SITE_URL } from "@/lib/site";
+import { SCOPES, scopeSlug } from "@/lib/tierScope";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
-  const fixed = ["", "/players", "/tier-list", "/events", "/guides", "/codes", "/sources"].map((p) => ({ url: `${SITE_URL}${p}`, lastModified: now }));
+  const fixed = ["", "/players", "/tier-list", ...SCOPES.map((s) => `/tier-list/${scopeSlug(s)}`), "/tier-list/creer", "/events", "/guides", "/codes", "/sources"].map((p) => ({ url: `${SITE_URL}${p}`, lastModified: now }));
   return [
     ...fixed,
     ...players.map((p) => ({ url: `${SITE_URL}/players/${p.slug}`, lastModified: now })),
