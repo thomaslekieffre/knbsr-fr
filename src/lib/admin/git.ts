@@ -23,7 +23,6 @@ export const COMMIT_MAX = 200;
 export type MessageCheck = { ok: true; message: string } | { ok: false; reason: string };
 export function checkCommitMessage(raw: unknown): MessageCheck {
   if (typeof raw !== "string") return { ok: false, reason: "Message de commit obligatoire." };
-  // eslint-disable-next-line no-control-regex
   if (/[\u0000-\u0008\u000b-\u001f\u007f]/.test(raw)) return { ok: false, reason: "Caractères de contrôle interdits dans le message." };
   const message = raw.trim();
   if (!message) return { ok: false, reason: "Message de commit obligatoire." };
