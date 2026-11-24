@@ -13,6 +13,7 @@ test("sans date : actif si vérifié, sinon non vérifié", () => {
   assert.equal(codeStatus(c("A", null, true), "2026-11-24").state, "open");
   assert.equal(codeStatus(c("A", null, false), "2026-11-24").state, "unverified");
 });
+test("permanent",()=>{ assert.equal(codeStatus({ expires: null, verified: false, permanent: true }, "2026-11-24").state, "permanent"); });
 test("tri : limité (proche d'abord), actif, non vérifié, périmé", () => {
   const l = [c("E", "2026-11-01"), c("U", null, false), c("O", null), c("L2", "2026-12-10"), c("L1", "2026-11-26")];
   assert.deepEqual(sortCodes(l, "2026-11-24").map((x) => x.code), ["L1", "L2", "O", "U", "E"]);

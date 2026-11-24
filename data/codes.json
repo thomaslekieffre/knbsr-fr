@@ -1,9 +1,95 @@
 {
-  "_note": "Codes cadeau. expires = dernier jour de validité (YYYY-MM-DD, jour inclus) ; null = fin inconnue. verified = testé ou confirmé sur le serveur EU. Les codes viennent de listes communautaires (serveur global/NA) : aucun n'est confirmé sur EU tant que verified vaut false.",
-  "codes": [
-    { "code": "KRKSGIFT", "reward": null, "region": "global", "expires": null, "verified": false, "added": "2026-10-18", "source": "https://rallycodes.com/games/kurokos-basketball-street-rivals/" },
-    { "code": "SHADOWLIGHT", "reward": null, "region": "global", "expires": null, "verified": false, "added": "2026-10-18", "source": "https://rallycodes.com/games/kurokos-basketball-street-rivals/" },
-    { "code": "KNBSR2026", "reward": null, "region": "global", "expires": null, "verified": false, "added": "2026-10-18", "source": "https://rallycodes.com/games/kurokos-basketball-street-rivals/" },
-    { "code": "KBSRLAUNCH311", "reward": null, "region": "global", "expires": "2026-04-10", "verified": false, "added": "2026-04-02", "source": "https://prodigygamers.com/2026/04/02/kurokos-basketball-street-rivals-all-working-gift-code-redeems/" }
-  ]
+ "_note": "Codes cadeau. expires = dernier jour de validité (YYYY-MM-DD, jour inclus) ; permanent = indiqué « permanent » par la source ; verified = testé par nous sur le serveur EU. Dates de fin : gachactu.com (relevé le 2026-11-24). Récompenses KBSREU : memuplay.com (16 nov.). Le compte officiel X @KBSR_EU n'a pas pu être lu (erreur 402).",
+ "codes": [
+  {
+   "code": "LimuluTV",
+   "reward": null,
+   "region": "unknown",
+   "expires": "2026-11-24",
+   "permanent": false,
+   "verified": false,
+   "added": "2026-11-24",
+   "source": "https://gachactu.com/jeu.php?id=60&section=codes"
+  },
+  {
+   "code": "KBSREU1112",
+   "reward": "Miracle Treasure Coupon ×1, Diamants ×100, Or ×200",
+   "region": "eu",
+   "expires": "2026-12-11",
+   "permanent": false,
+   "verified": false,
+   "added": "2026-11-24",
+   "source": "https://gachactu.com/jeu.php?id=60&section=codes"
+  },
+  {
+   "code": "KBSREU1113",
+   "reward": "Miracle Treasure Coupon ×2, Training Manual ×10",
+   "region": "eu",
+   "expires": "2026-12-11",
+   "permanent": false,
+   "verified": false,
+   "added": "2026-11-24",
+   "source": "https://gachactu.com/jeu.php?id=60&section=codes"
+  },
+  {
+   "code": "KBSREU1114",
+   "reward": "Ability Voucher ×2, Ability Material ×100",
+   "region": "eu",
+   "expires": "2026-12-13",
+   "permanent": false,
+   "verified": false,
+   "added": "2026-11-24",
+   "source": "https://gachactu.com/jeu.php?id=60&section=codes"
+  },
+  {
+   "code": "KBSREU1115",
+   "reward": "Advanced Training Manual ×20",
+   "region": "eu",
+   "expires": "2026-12-14",
+   "permanent": false,
+   "verified": false,
+   "added": "2026-11-24",
+   "source": "https://gachactu.com/jeu.php?id=60&section=codes"
+  },
+  {
+   "code": "KRKSGIFT",
+   "reward": null,
+   "region": "unknown",
+   "expires": null,
+   "permanent": true,
+   "verified": false,
+   "added": "2026-11-24",
+   "source": "https://gachactu.com/jeu.php?id=60&section=codes"
+  },
+  {
+   "code": "vip888",
+   "reward": null,
+   "region": "unknown",
+   "expires": null,
+   "permanent": true,
+   "verified": false,
+   "added": "2026-11-24",
+   "source": "https://gachactu.com/jeu.php?id=60&section=codes"
+  },
+  {
+   "code": "vip666",
+   "reward": null,
+   "region": "unknown",
+   "expires": null,
+   "permanent": true,
+   "verified": false,
+   "added": "2026-11-24",
+   "source": "https://gachactu.com/jeu.php?id=60&section=codes"
+  },
+  {
+   "code": "KBSRLAUNCH311",
+   "reward": "Miraculous Treasure Coupon ×1, Diamants ×100, Or ×200",
+   "region": "global",
+   "expires": "2026-04-10",
+   "permanent": false,
+   "verified": false,
+   "added": "2026-04-02",
+   "source": "https://prodigygamers.com/2026/04/02/kurokos-basketball-street-rivals-all-working-gift-code-redeems/"
+  }
+ ]
 }
