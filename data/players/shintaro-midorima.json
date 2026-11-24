@@ -1,0 +1,32 @@
+{
+ "_source": "noms et ordre des competences releves sur le site communautaire Street Rivals FR (faits uniquement) ; descriptions a ecrire d'apres le jeu",
+ "slug": "shintaro-midorima",
+ "name": "Shintaro Midorima",
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Violin Dribble",
+   "is_ultimate": false
+  },
+  {
+   "slot": 2,
+   "name": "Ready Catch 3-Pointer",
+   "is_ultimate": false
+  },
+  {
+   "slot": 3,
+   "name": "Pendulum Spin Jumper",
+   "is_ultimate": false
+  },
+  {
+   "slot": 4,
+   "name": "Emerald Block",
+   "is_ultimate": false
+  },
+  {
+   "slot": 5,
+   "name": "Deep Three",
+   "is_ultimate": true
+  }
+ ]
+}

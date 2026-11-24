@@ -1,0 +1,32 @@
+{
+ "_source": "noms et ordre des competences releves sur le site communautaire Street Rivals FR (faits uniquement) ; descriptions a ecrire d'apres le jeu",
+ "slug": "ryo-sakurai",
+ "name": "Ryo Sakurai",
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Quick Shot",
+   "is_ultimate": false
+  },
+  {
+   "slot": 2,
+   "name": "Defensive Stance",
+   "is_ultimate": false
+  },
+  {
+   "slot": 3,
+   "name": "Assault Boost",
+   "is_ultimate": false
+  },
+  {
+   "slot": 4,
+   "name": "Catch Pump Fake Drive",
+   "is_ultimate": false
+  },
+  {
+   "slot": 5,
+   "name": "Three-Point Assault",
+   "is_ultimate": true
+  }
+ ]
+}

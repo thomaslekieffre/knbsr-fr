@@ -1,0 +1,32 @@
+{
+ "_source": "noms et ordre des competences releves sur le site communautaire Street Rivals FR (faits uniquement) ; descriptions a ecrire d'apres le jeu",
+ "slug": "tetsuya-kuroko",
+ "name": "Tetsuya Kuroko",
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Ignite Pass",
+   "is_ultimate": false
+  },
+  {
+   "slot": 2,
+   "name": "Drive Steal",
+   "is_ultimate": false
+  },
+  {
+   "slot": 3,
+   "name": "Shadow Interception",
+   "is_ultimate": false
+  },
+  {
+   "slot": 4,
+   "name": "Loose Ball Read",
+   "is_ultimate": false
+  },
+  {
+   "slot": 5,
+   "name": "Misdirection",
+   "is_ultimate": true
+  }
+ ]
+}

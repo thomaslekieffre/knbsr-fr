@@ -4,14 +4,46 @@
     "name": "Atsushi Murasakibara",
     "position": "C",
     "tags": [],
-    "skills": [],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Crush Block",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Ultra High Rebound",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Destruction Dunk",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Ultra-Wide Range Defense",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Thor's Hammer",
+        "isUltimate": true
+      },
+      {
+        "slot": 6,
+        "name": "The Shield of Aegis",
+        "isUltimate": true
+      }
+    ],
     "bonds": [],
     "testAccount": {
       "owned": false
     },
     "sources": [
       "seed",
-      "datamine"
+      "datamine",
+      "manual"
     ],
     "hasPortrait": true,
     "hasHero": false
@@ -24,7 +56,33 @@
       "Offense",
       "Block"
     ],
-    "skills": [],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Ultra High-Speed Drive",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Instant Fade",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Glide Dunk",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Raid Block",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Formless Shot",
+        "isUltimate": true
+      }
+    ],
     "bonds": [],
     "testAccount": {
       "rank": "S",
@@ -48,7 +106,8 @@
     "skillSlots": 5,
     "sources": [
       "seed",
-      "datamine"
+      "datamine",
+      "manual"
     ],
     "hasPortrait": true,
     "hasHero": false
@@ -58,7 +117,33 @@
     "name": "Junpei Hyuga",
     "position": "SG",
     "tags": [],
-    "skills": [],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Catch & Shoot",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Cross Drive Jumper",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Forward Burst",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Desperate Intercept",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Persona Disorder",
+        "isUltimate": true
+      }
+    ],
     "bonds": [],
     "testAccount": {
       "owned": true,
@@ -69,7 +154,8 @@
     "school": "Seirin High School",
     "sources": [
       "seed",
-      "datamine"
+      "datamine",
+      "manual"
     ],
     "hasPortrait": true,
     "hasHero": false
@@ -79,14 +165,41 @@
     "name": "Kazunari Takao",
     "position": "PG",
     "tags": [],
-    "skills": [],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Sidestep Drive",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Falcon Strike Layup",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "No-Look Pass",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Swipe Steal",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Hawk Eye",
+        "isUltimate": true
+      }
+    ],
     "bonds": [],
     "testAccount": {
       "owned": false
     },
     "sources": [
       "seed",
-      "datamine"
+      "datamine",
+      "manual"
     ],
     "hasPortrait": true,
     "hasHero": false
@@ -96,14 +209,41 @@
     "name": "Koji Kobori",
     "position": "C",
     "tags": [],
-    "skills": [],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Power Spin Box-Out",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Catch & Shoot",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Sidestep Rebound",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Paint Pass Swat",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Horseback Shot",
+        "isUltimate": false
+      }
+    ],
     "bonds": [],
     "testAccount": {
       "owned": false
     },
     "sources": [
       "seed",
-      "datamine"
+      "datamine",
+      "manual"
     ],
     "hasPortrait": true,
     "hasHero": false
@@ -113,7 +253,33 @@
     "name": "Koki Furihata",
     "position": "PG",
     "tags": [],
-    "skills": [],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Quick Layup",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Ultimate Speed",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Lightning Steal",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Two-Arm Quick Pass",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Crossover Layup",
+        "isUltimate": true
+      }
+    ],
     "bonds": [],
     "testAccount": {
       "owned": true,
@@ -124,7 +290,8 @@
     "school": "Seirin High School",
     "sources": [
       "seed",
-      "datamine"
+      "datamine",
+      "manual"
     ],
     "hasPortrait": true,
     "hasHero": false
@@ -134,14 +301,41 @@
     "name": "Kosuke Wakamatsu",
     "position": "C",
     "tags": [],
-    "skills": [],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Midair Block",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Catch & Straight-Arm Quick Shot",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Stride Tomahawk",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Sky-High Board Grab",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Rage Ignition",
+        "isUltimate": true
+      }
+    ],
     "bonds": [],
     "testAccount": {
       "owned": false
     },
     "sources": [
       "seed",
-      "datamine"
+      "datamine",
+      "manual"
     ],
     "hasPortrait": true,
     "hasHero": false
@@ -332,7 +526,33 @@
     "name": "Rinnosuke Mitobe",
     "position": "C",
     "tags": [],
-    "skills": [],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Catch & Layup",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Screen & Roll",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Textbook Guarding",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Hook Shot",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Sky Hook",
+        "isUltimate": true
+      }
+    ],
     "bonds": [],
     "testAccount": {
       "owned": true,
@@ -343,7 +563,8 @@
     "school": "Seirin High School",
     "sources": [
       "seed",
-      "datamine"
+      "datamine",
+      "manual"
     ],
     "hasPortrait": true,
     "hasHero": false
@@ -353,14 +574,41 @@
     "name": "Ryo Sakurai",
     "position": "SG",
     "tags": [],
-    "skills": [],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Quick Shot",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Defensive Stance",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Assault Boost",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Catch Pump Fake Drive",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Three-Point Assault",
+        "isUltimate": true
+      }
+    ],
     "bonds": [],
     "testAccount": {
       "owned": false
     },
     "sources": [
       "seed",
-      "datamine"
+      "datamine",
+      "manual"
     ],
     "hasPortrait": true,
     "hasHero": false
@@ -370,14 +618,41 @@
     "name": "Ryota Kise",
     "position": "SF",
     "tags": [],
-    "skills": [],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Tomahawk Dunk",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Rhythmic Drive",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Low Swipe",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Step-Back Jumper",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Copy",
+        "isUltimate": false
+      }
+    ],
     "bonds": [],
     "testAccount": {
       "owned": false
     },
     "sources": [
       "seed",
-      "datamine"
+      "datamine",
+      "manual"
     ],
     "hasPortrait": true,
     "hasHero": false
@@ -387,7 +662,28 @@
     "name": "Satoshi Tsuchida",
     "position": "PF",
     "tags": [],
-    "skills": [],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Barrier Jumper",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Nimble Spin",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Nimble Layup",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Tomahawk Dunk",
+        "isUltimate": true
+      }
+    ],
     "bonds": [],
     "testAccount": {
       "owned": true,
@@ -398,7 +694,8 @@
     "school": "Seirin High School",
     "sources": [
       "seed",
-      "datamine"
+      "datamine",
+      "manual"
     ],
     "hasPortrait": true,
     "hasHero": false
@@ -408,14 +705,41 @@
     "name": "Seijuro Akashi",
     "position": "PG",
     "tags": [],
-    "skills": [],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Crossover",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Quick Stop Shot",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Graceful Layup",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Lurking Steal",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Emperor Eye",
+        "isUltimate": true
+      }
+    ],
     "bonds": [],
     "testAccount": {
       "owned": false
     },
     "sources": [
       "seed",
-      "datamine"
+      "datamine",
+      "manual"
     ],
     "hasPortrait": true,
     "hasHero": false
@@ -425,7 +749,33 @@
     "name": "Shinji Koganei",
     "position": "SF",
     "tags": [],
-    "skills": [],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Wildcat Rush",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Nimble Fadeaway",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Cat Leap Pickup",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Wild Block",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Full-Court Shot",
+        "isUltimate": true
+      }
+    ],
     "bonds": [],
     "testAccount": {
       "owned": true,
@@ -436,7 +786,8 @@
     "school": "Seirin High School",
     "sources": [
       "seed",
-      "datamine"
+      "datamine",
+      "manual"
     ],
     "hasPortrait": true,
     "hasHero": false
@@ -446,7 +797,33 @@
     "name": "Shintaro Midorima",
     "position": "SG",
     "tags": [],
-    "skills": [],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Violin Dribble",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Ready Catch 3-Pointer",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Pendulum Spin Jumper",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Emerald Block",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Deep Three",
+        "isUltimate": true
+      }
+    ],
     "bonds": [],
     "testAccount": {
       "owned": true,
@@ -456,7 +833,8 @@
     },
     "sources": [
       "seed",
-      "datamine"
+      "datamine",
+      "manual"
     ],
     "hasPortrait": true,
     "hasHero": false
@@ -466,14 +844,41 @@
     "name": "Shoichi Imayoshi",
     "position": "PG",
     "tags": [],
-    "skills": [],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Catch & Shoot",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Hook Layup",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Drive Steal",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Speed Dribble",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Buzzer-Beater 3-Pointer",
+        "isUltimate": true
+      }
+    ],
     "bonds": [],
     "testAccount": {
       "owned": false
     },
     "sources": [
       "seed",
-      "datamine"
+      "datamine",
+      "manual"
     ],
     "hasPortrait": true,
     "hasHero": false
@@ -483,7 +888,33 @@
     "name": "Shun Izuki",
     "position": "PG",
     "tags": [],
-    "skills": [],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Spin Drive",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Drive Jumper",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Sidestep Layup",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Dive for Ball",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Eagle Eye",
+        "isUltimate": true
+      }
+    ],
     "bonds": [],
     "testAccount": {
       "owned": true,
@@ -494,7 +925,8 @@
     "school": "Seirin High School",
     "sources": [
       "seed",
-      "datamine"
+      "datamine",
+      "manual"
     ],
     "hasPortrait": true,
     "hasHero": false
@@ -680,7 +1112,33 @@
     "name": "Tatsuya Himuro",
     "position": "SG",
     "tags": [],
-    "skills": [],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Ultra Orthodox Jumper",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Turning Drive",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Ice Step Burst",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Ultra Orthodox Quick Pass",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Mirage Shot",
+        "isUltimate": true
+      }
+    ],
     "bonds": [],
     "testAccount": {
       "owned": true,
@@ -690,7 +1148,8 @@
     },
     "sources": [
       "seed",
-      "datamine"
+      "datamine",
+      "manual"
     ],
     "hasPortrait": true,
     "hasHero": false
@@ -700,7 +1159,33 @@
     "name": "Tetsuya Kuroko",
     "position": null,
     "tags": [],
-    "skills": [],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Ignite Pass",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Drive Steal",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Shadow Interception",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Loose Ball Read",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Misdirection",
+        "isUltimate": true
+      }
+    ],
     "bonds": [],
     "testAccount": {
       "owned": true,
@@ -711,7 +1196,8 @@
     "school": "Seirin High School",
     "sources": [
       "seed",
-      "datamine"
+      "datamine",
+      "manual"
     ],
     "hasPortrait": true,
     "hasHero": false
@@ -721,7 +1207,33 @@
     "name": "Yoshitaka Moriyama",
     "position": "SG",
     "tags": [],
-    "skills": [],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Irregular Shot",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Lateral Drive",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Sprint Fake Cut",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "One-Handed Contest",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "No-Spin Shot",
+        "isUltimate": false
+      }
+    ],
     "bonds": [],
     "testAccount": {
       "owned": true,
@@ -731,7 +1243,8 @@
     },
     "sources": [
       "seed",
-      "datamine"
+      "datamine",
+      "manual"
     ],
     "hasPortrait": true,
     "hasHero": false
@@ -741,7 +1254,33 @@
     "name": "Yukio Kasamatsu",
     "position": "PG",
     "tags": [],
-    "skills": [],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Flash Steal",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Full-Speed Drive",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Spin Jumper",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Rugby Pass",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Kaijo Radiance",
+        "isUltimate": false
+      }
+    ],
     "bonds": [],
     "testAccount": {
       "owned": true,
@@ -751,7 +1290,8 @@
     },
     "sources": [
       "seed",
-      "datamine"
+      "datamine",
+      "manual"
     ],
     "hasPortrait": true,
     "hasHero": false

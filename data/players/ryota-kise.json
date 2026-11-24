@@ -1,0 +1,32 @@
+{
+ "_source": "noms et ordre des competences releves sur le site communautaire Street Rivals FR (faits uniquement) ; descriptions a ecrire d'apres le jeu",
+ "slug": "ryota-kise",
+ "name": "Ryota Kise",
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Tomahawk Dunk",
+   "is_ultimate": false
+  },
+  {
+   "slot": 2,
+   "name": "Rhythmic Drive",
+   "is_ultimate": false
+  },
+  {
+   "slot": 3,
+   "name": "Low Swipe",
+   "is_ultimate": false
+  },
+  {
+   "slot": 4,
+   "name": "Step-Back Jumper",
+   "is_ultimate": false
+  },
+  {
+   "slot": 5,
+   "name": "Copy",
+   "is_ultimate": false
+  }
+ ]
+}

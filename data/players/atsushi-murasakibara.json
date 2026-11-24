@@ -1,0 +1,37 @@
+{
+ "_source": "noms et ordre des competences releves sur le site communautaire Street Rivals FR (faits uniquement) ; descriptions a ecrire d'apres le jeu",
+ "slug": "atsushi-murasakibara",
+ "name": "Atsushi Murasakibara",
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Crush Block",
+   "is_ultimate": false
+  },
+  {
+   "slot": 2,
+   "name": "Ultra High Rebound",
+   "is_ultimate": false
+  },
+  {
+   "slot": 3,
+   "name": "Destruction Dunk",
+   "is_ultimate": false
+  },
+  {
+   "slot": 4,
+   "name": "Ultra-Wide Range Defense",
+   "is_ultimate": false
+  },
+  {
+   "slot": 5,
+   "name": "Thor's Hammer",
+   "is_ultimate": true
+  },
+  {
+   "slot": 6,
+   "name": "The Shield of Aegis",
+   "is_ultimate": true
+  }
+ ]
+}

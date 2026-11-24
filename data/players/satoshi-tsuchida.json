@@ -1,0 +1,27 @@
+{
+ "_source": "noms et ordre des competences releves sur le site communautaire Street Rivals FR (faits uniquement) ; descriptions a ecrire d'apres le jeu",
+ "slug": "satoshi-tsuchida",
+ "name": "Satoshi Tsuchida",
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Barrier Jumper",
+   "is_ultimate": false
+  },
+  {
+   "slot": 2,
+   "name": "Nimble Spin",
+   "is_ultimate": false
+  },
+  {
+   "slot": 3,
+   "name": "Nimble Layup",
+   "is_ultimate": false
+  },
+  {
+   "slot": 4,
+   "name": "Tomahawk Dunk",
+   "is_ultimate": true
+  }
+ ]
+}

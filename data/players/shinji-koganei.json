@@ -1,0 +1,32 @@
+{
+ "_source": "noms et ordre des competences releves sur le site communautaire Street Rivals FR (faits uniquement) ; descriptions a ecrire d'apres le jeu",
+ "slug": "shinji-koganei",
+ "name": "Shinji Koganei",
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Wildcat Rush",
+   "is_ultimate": false
+  },
+  {
+   "slot": 2,
+   "name": "Nimble Fadeaway",
+   "is_ultimate": false
+  },
+  {
+   "slot": 3,
+   "name": "Cat Leap Pickup",
+   "is_ultimate": false
+  },
+  {
+   "slot": 4,
+   "name": "Wild Block",
+   "is_ultimate": false
+  },
+  {
+   "slot": 5,
+   "name": "Full-Court Shot",
+   "is_ultimate": true
+  }
+ ]
+}

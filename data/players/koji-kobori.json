@@ -1,0 +1,32 @@
+{
+ "_source": "noms et ordre des competences releves sur le site communautaire Street Rivals FR (faits uniquement) ; descriptions a ecrire d'apres le jeu",
+ "slug": "koji-kobori",
+ "name": "Koji Kobori",
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Power Spin Box-Out",
+   "is_ultimate": false
+  },
+  {
+   "slot": 2,
+   "name": "Catch & Shoot",
+   "is_ultimate": false
+  },
+  {
+   "slot": 3,
+   "name": "Sidestep Rebound",
+   "is_ultimate": false
+  },
+  {
+   "slot": 4,
+   "name": "Paint Pass Swat",
+   "is_ultimate": false
+  },
+  {
+   "slot": 5,
+   "name": "Horseback Shot",
+   "is_ultimate": false
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "_source": "noms et ordre des competences releves sur le site communautaire Street Rivals FR (faits uniquement) ; descriptions a ecrire d'apres le jeu",
+ "slug": "yoshitaka-moriyama",
+ "name": "Yoshitaka Moriyama",
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Irregular Shot",
+   "is_ultimate": false
+  },
+  {
+   "slot": 2,
+   "name": "Lateral Drive",
+   "is_ultimate": false
+  },
+  {
+   "slot": 3,
+   "name": "Sprint Fake Cut",
+   "is_ultimate": false
+  },
+  {
+   "slot": 4,
+   "name": "One-Handed Contest",
+   "is_ultimate": false
+  },
+  {
+   "slot": 5,
+   "name": "No-Spin Shot",
+   "is_ultimate": false
+  }
+ ]
+}

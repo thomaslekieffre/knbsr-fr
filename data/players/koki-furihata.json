@@ -1,0 +1,32 @@
+{
+ "_source": "noms et ordre des competences releves sur le site communautaire Street Rivals FR (faits uniquement) ; descriptions a ecrire d'apres le jeu",
+ "slug": "koki-furihata",
+ "name": "Koki Furihata",
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Quick Layup",
+   "is_ultimate": false
+  },
+  {
+   "slot": 2,
+   "name": "Ultimate Speed",
+   "is_ultimate": false
+  },
+  {
+   "slot": 3,
+   "name": "Lightning Steal",
+   "is_ultimate": false
+  },
+  {
+   "slot": 4,
+   "name": "Two-Arm Quick Pass",
+   "is_ultimate": false
+  },
+  {
+   "slot": 5,
+   "name": "Crossover Layup",
+   "is_ultimate": true
+  }
+ ]
+}
