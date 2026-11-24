@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# admin local : sauvegardes (hors dépôt) et dossiers de build alternatifs
+/.admin-backup/
+/.next-*/
