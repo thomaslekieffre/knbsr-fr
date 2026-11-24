@@ -147,9 +147,12 @@ fs.writeFileSync(path.join(dataDir, "players.generated.json"), JSON.stringify(ou
 // figure ici sont affichés. Tout le reste (JP, SEA, US, NA, GLOBAL, région absente ou inconnue) est ignoré à la fusion,
 // sans jamais modifier ni supprimer les fichiers source. Pour étendre plus tard : ajouter une région à cette liste.
 const INCLUDED_REGIONS = ["EU"];
-// Entrées masquées à l'affichage (sans toucher aux sources) : l'ancien « Ordre de sortie supposé » d'un site de fans,
-// remplacé par la prévision communautaire plus précise (data/roadmap-forecast.json).
-const HIDDEN_EVENT_IDS = new Set(["2026-xx-eu-annonce-ordre-de-sortie-suppose"]);
+// Entrées masquées à l'affichage (sans toucher aux sources) : liste d'identifiants dans data/hidden-events.json
+// (ex. l'ancien « Ordre de sortie supposé » d'un site de fans, remplacé par la prévision communautaire data/roadmap-forecast.json).
+// Fichier modifiable depuis l'admin local (/admin/evenements) ; absent = rien de masqué.
+const hiddenFile = path.join(root, "data/hidden-events.json");
+const hiddenJson = fs.existsSync(hiddenFile) ? readJson(hiddenFile) : null;
+const HIDDEN_EVENT_IDS = new Set(Array.isArray(hiddenJson) ? hiddenJson.filter((x) => typeof x === "string") : []);
 const iso = (v) => (typeof v === "string" && /^\d{4}-\d{2}-\d{2}/.test(v) ? v.slice(0, 10) : null);
 const normEvent = (e) => {
   const srcs = [e.source, e.url, ...(Array.isArray(e.sources) ? e.sources : [])].filter((x) => typeof x === "string" && x.trim());
