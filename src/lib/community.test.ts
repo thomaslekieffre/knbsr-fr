@@ -8,7 +8,8 @@ const ok = () => ({ v: 1, id: "ma-liste", scope: "global", title: "Ma liste", au
 
 test("liste communautaire valide", () => assert.deepEqual(validate(ok(), slugs, "f"), []));
 test("contact optionnel, mais https obligatoire", () => {
-  const { contact: _c, ...noContact } = ok();
+  const noContact: Record<string, unknown> = ok();
+  delete noContact.contact;
   assert.deepEqual(validate(noContact, slugs, "f"), []);
   assert.ok(validate({ ...ok(), contact: "javascript:alert(1)" }, slugs, "f").some((m) => /contact/.test(m)));
 });

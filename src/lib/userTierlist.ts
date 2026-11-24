@@ -29,7 +29,6 @@ export type TierlistError =
 export type Result<T> = { ok: true; value: T } | { ok: false; error: TierlistError; detail?: string };
 const fail = (error: TierlistError, detail?: string): { ok: false; error: TierlistError; detail?: string } => ({ ok: false, error, detail });
 
-// eslint-disable-next-line no-control-regex
 const UNSAFE = /[\u0000-\u001f\u007f-\u009f​-‏‪-‮⁦-⁩﻿]/g;
 /** Retire contrôles et marques bidirectionnelles, compacte les espaces, tronque (en points de code). */
 export function sanitizeText(s: string, max: number): string {
