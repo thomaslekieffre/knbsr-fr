@@ -129,8 +129,8 @@ export default function Roadmap({ forecast, portraits, selectedId, onSelect, onS
           {tr("Source", "Source")} : {source.author} ; {tr("visuel", "visual")} {source.visual.replace(/^Infographie /, "")}. {tr(source.note, "Forecast, no official dates. NA version, to be confirmed in Europe · excludes the seasonal pass and pink-ticket summons.")}
         </p>
         <p className="m-0 mt-1">{tr(
-          "Chaque date affichée est indicative : elle est calculée à partir des intervalles de la prévision (délai entre le début d'une bannière et celui de la suivante, à partir du 12 nov. 2026).",
-          "Every date shown is indicative: it is computed from the forecast's intervals (delay between the start of one banner and the next, from 12 Nov 2026).")}</p>
+          "Chaque date affichée est indicative : elle est calculée à partir des intervalles de la prévision (n°1 = fin du portail actuel, le 25 nov. 2026, puis délai entre le début d'une bannière et celui de la suivante).",
+          "Every date shown is indicative: it is computed from the forecast's intervals (no. 1 = end of the current portal, 25 Nov 2026, then delay between the start of one banner and the next).")}</p>
         {waves.map((w) => { const n = waveNote(w.id, w.note); return n ? <p key={w.id} className="m-0 mt-1 font-bold">{n}</p> : null; })}
       </aside>
     </section>

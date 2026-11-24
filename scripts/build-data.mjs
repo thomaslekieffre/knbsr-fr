@@ -221,6 +221,7 @@ if (forecast) {
   const fEvents = forecastEvents(forecast);
   const anchorEvent = evOut.find((e) => e.id === forecast.anchor.eventId);
   if (!anchorEvent) { console.error(`[build-data] événement d'ancre introuvable : ${forecast.anchor.eventId}`); process.exit(1); }
+  if (anchorEvent.end !== forecast.anchor.end || anchorEvent.start !== forecast.anchor.start) { console.error(`[build-data] l'ancre de la prévision (${forecast.anchor.start} → ${forecast.anchor.end}) ne correspond pas à l'événement ${anchorEvent.id} (${anchorEvent.start} → ${anchorEvent.end})`); process.exit(1); }
   const items = computeForecast(forecast).map((it) => ({
     ...it,
     label: bannerLabel(it),

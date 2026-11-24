@@ -31,7 +31,7 @@ test("recentEvents : datés seulement, récents d'abord, confirmés d'abord à �
 
 test("recentEvents ignore les dates indicatives de la prévision", () => {
   const ev = (id: string, start: string, indicative?: boolean) => ({ id, start, status: "theory", indicative }) as GameEvent;
-  assert.deepEqual(recentEvents([ev("a", "2026-11-12"), ev("p", "2026-11-26", true)]).map((e) => e.id), ["a"]);
+  assert.deepEqual(recentEvents([ev("a", "2026-11-12"), ev("p", "2026-11-25", true)]).map((e) => e.id), ["a"]);
 });
 
 test("tierPicks : classés S→D sinon non classés", () => {

@@ -26,16 +26,22 @@ test("validation : ordre, intervalles, variantes, clés inconnues, ancre", () =>
   assert.match(validateForecast(forecast, new Set(["autre"])).join("|"), /anchor\.eventId/);
   const f = clone(); f.anchor.start = "2026-02-30";
   assert.match(validateForecast(f).join("|"), /anchor\.start/);
+  const h = clone(); delete h.anchor.end;
+  assert.match(validateForecast(h).join("|"), /anchor\.end/);
+  const k = clone(); k.anchor.end = "2026-11-12";
+  assert.match(validateForecast(k).join("|"), /postérieure/);
   const g = clone(); g.items[5].wave = "vague-9";
   assert.match(validateForecast(g).join("|"), /vague inconnue/);
 });
 
-test("dates indicatives : début précédent + intervalle × 7 jours depuis le 12 nov. 2026", () => {
+test("dates indicatives : n°1 = fin de l'ancre (25 nov. 2026), puis début précédent + intervalle × 7 jours", () => {
   const items = computeForecast(forecast);
   assert.deepEqual(items.map((i) => i.start), [
-    "2026-11-12", "2026-11-26", "2026-12-10", "2026-12-31", "2027-01-21", "2027-02-11", "2027-03-04",
-    "2027-03-25", "2027-04-15", "2027-05-06", "2027-05-27", "2027-06-17", "2027-07-08",
+    "2026-11-12", "2026-11-25", "2026-12-09", "2026-12-30", "2027-01-20", "2027-02-10", "2027-03-03",
+    "2027-03-24", "2027-04-14", "2027-05-05", "2027-05-26", "2027-06-16", "2027-07-07",
   ]);
+  // même jour de la semaine (mercredi) pour tous les changements de bannière
+  assert.ok(items.slice(1).every((i) => new Date(`${i.start}T00:00:00Z`).getUTCDay() === 3));
   assert.equal(addDays("2026-12-31", 21), "2027-01-21");
 });
 
@@ -50,17 +56,18 @@ test("événements générés : gacha, théorie, EU, sans fin, indicatifs, ids s
   }
   assert.equal(evs[2].name, "Bannière n°3 : Midorima SP « Diviner » (prévision)");
   assert.match(evs[6].note, /place pas sûre/);
+  assert.match(evs[0].note, /Date indicative : changement de bannière à la fin du portail précédent, puis intervalles de la prévision/);
   assert.doesNotMatch(evs[0].note, /place pas sûre/);
   assert.deepEqual(evs[6].playerSlugs, [null]);
   assert.equal(bannerLabel(forecast.items[5]), "Kise SP « Perfect Copy »");
 });
 
-test("calendrier : la plage s'étend jusqu'à août 2027 ; juillet 2027 montre n°12 un seul jour", () => {
+test("calendrier : la plage s'étend jusqu'à août 2027 ; juillet 2027 montre n°12 (7 juil.) un seul jour", () => {
   const evs = forecastEvents(forecast).map(({ id, start, end, indicative }) => ({ id, start, end, indicative }));
   assert.deepEqual(monthRange(evs), { first: "2026-11", last: "2027-08" });
   const jul = buildMonth("2027-07", evs).flatMap((w) => w.bars);
   assert.equal(jul.length, 1);
   assert.equal(jul[0].span, 1);
-  assert.equal(buildAgenda("2027-07", evs)[0].iso, "2027-07-08");
-  assert.equal(rangeLabel(evs[0], "fr"), "date indicative : vers le 26 novembre 2026");
+  assert.equal(buildAgenda("2027-07", evs)[0].iso, "2027-07-07");
+  assert.equal(rangeLabel(evs[0], "fr"), "date indicative : vers le 25 novembre 2026");
 });

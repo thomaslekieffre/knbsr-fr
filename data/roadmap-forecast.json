@@ -7,7 +7,8 @@
   },
   "anchor": {
     "eventId": "2026-11-12-eu-event-trial-of-shadow-and-light",
-    "start": "2026-11-12"
+    "start": "2026-11-12",
+    "end": "2026-11-25"
   },
   "waves": [
     { "id": "vague-1", "name": "Vague 1 · ZONE et SP", "note": "Collab Gintama : peu probable chez nous" },

@@ -31,10 +31,12 @@ export function validateForecast(j, eventIds = null) {
   }
   if (!isObj(j.anchor)) errs.push("anchor : objet attendu");
   else {
-    keys(j.anchor, ["eventId", "start"], errs, "anchor");
+    keys(j.anchor, ["eventId", "start", "end"], errs, "anchor");
     if (!isStr(j.anchor.eventId)) errs.push("anchor.eventId : chaîne non vide obligatoire");
     else if (eventIds && !eventIds.has(j.anchor.eventId)) errs.push(`anchor.eventId : « ${j.anchor.eventId} » introuvable dans data/events.json`);
     if (!validIso(j.anchor.start)) errs.push("anchor.start : date YYYY-MM-DD valide obligatoire");
+    if (!validIso(j.anchor.end)) errs.push("anchor.end : date YYYY-MM-DD valide obligatoire (fin du portail d'ancre = début de la bannière n°1)");
+    else if (validIso(j.anchor.start) && j.anchor.end <= j.anchor.start) errs.push("anchor.end : doit être postérieure à anchor.start");
   }
   const waveIds = new Set();
   if (!Array.isArray(j.waves)) errs.push("waves : tableau attendu");
@@ -84,20 +86,22 @@ const shortOf = (it) => (it.slug ? it.name.split(/\s+/).slice(-1)[0] : it.name);
 export const bannerLabel = (it) => `${shortOf(it)} ${it.variant}${it.nickname ? ` « ${it.nickname} »` : ""}`;
 
 /**
- * Dates indicatives : début précédent + weeksAfterPrevious × 7 jours, à partir de l'ancre.
- * Retourne les items avec `start` (ISO) ; n°0 = date de l'ancre.
+ * Dates indicatives : n°1 = date de FIN de l'ancre (changement de bannière à la fin du portail actuel) ;
+ * ensuite n°k = début de n°(k-1) + weeksAfterPrevious × 7 jours (même jour de la semaine).
+ * Retourne les items avec `start` (ISO) ; n°0 = date de début de l'ancre.
  */
 export function computeForecast(j) {
   let cur = j.anchor.start;
   return j.items.map((it) => {
-    if (it.order > 0) cur = addDays(cur, it.weeksAfterPrevious * 7);
+    if (it.order === 1) cur = j.anchor.end;
+    else if (it.order > 1) cur = addDays(cur, it.weeksAfterPrevious * 7);
     return { ...it, start: cur };
   });
 }
 
 /** Événements (format brut de build-data) des bannières n°1..12 : gacha, théorie, EU, sans date de fin. */
 export function forecastEvents(j) {
-  const NOTE = "Date indicative déduite des intervalles de la prévision communautaire (non officielle, version NA à confirmer en Europe)";
+  const NOTE = "Date indicative : changement de bannière à la fin du portail précédent, puis intervalles de la prévision (non officielle, version NA à confirmer en Europe)";
   return computeForecast(j).filter((it) => it.order > 0).map((it) => ({
     id: `prevision-banniere-${String(it.order).padStart(2, "0")}-${it.name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}-${it.variant.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`,
     name: `Bannière n°${it.order} : ${bannerLabel(it)} (prévision)`,

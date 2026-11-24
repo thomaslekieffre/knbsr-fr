@@ -106,7 +106,7 @@ export type ForecastItem = {
 };
 export type Forecast = {
   source: { name: string; author: string; visual: string; note: string };
-  anchor: { eventId: string; start: string };
+  anchor: { eventId: string; start: string; end: string };
   waves: { id: string; name: string; note: string | null }[];
   items: ForecastItem[];
 };
