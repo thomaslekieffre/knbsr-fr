@@ -9,14 +9,12 @@ import { useHash, useHydrated } from "@/lib/useBrowser";
 import { SCOPES, emptyTiers, scopeSlug, type TierScope } from "@/lib/tierScope";
 import { TIERS, type Tier } from "@/lib/types";
 import {
-  MAX_AUTHOR, MAX_TITLE, countPlayers, dataFromHash, decodeTierlist, defaultTitle, fitToScope, moveSlug, newId, parseLocalLists, slugsOf,
+  CURRENT_KEY, LISTS_KEY, MAX_AUTHOR, MAX_TITLE, countPlayers, dataFromHash, decodeTierlist, defaultTitle, fitToScope, moveSlug, newId, parseLocalLists, slugsOf,
   type KnownPlayers, type LocalTierlist,
 } from "@/lib/userTierlist";
 import { PlayerTile, ROW_CLS, TierLabel, type TierPlayer } from "./parts";
 import { SharePanel } from "./SharePanel";
 
-const LISTS_KEY = "kuroba.tierlists.v1";
-const CURRENT_KEY = "kuroba.tierlists.current";
 const NO_LISTS: unknown[] = [];
 
 const stamp = () => Date.now();
@@ -218,7 +216,7 @@ function CreatorLoaded({ players }: { players: Record<string, TierPlayer> }) {
         </div>
       </div>
 
-      <SharePanel list={list} players={players} />
+      <SharePanel list={list} />
 
       <Panel title={tr("Mes tier lists", "My tier lists")} aside={`${lists.length}`}>
         <div className="flex flex-col gap-3 p-5">

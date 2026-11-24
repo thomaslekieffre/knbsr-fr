@@ -119,6 +119,10 @@ export function decodeTierlist(data: string, known: KnownPlayers): Result<UserTi
   return validateTierlist({ v, scope: scope === "g" ? "global" : scope, title, author, tiers }, known);
 }
 
+/** Clés localStorage (listes enregistrées, liste ouverte). */
+export const LISTS_KEY = "kuroba.tierlists.v1";
+export const CURRENT_KEY = "kuroba.tierlists.current";
+
 export const SHARE_PATH = "/tier-list/partage";
 export const CREATE_PATH = "/tier-list/creer";
 
