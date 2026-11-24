@@ -36,20 +36,6 @@
     ]
   },
   {
-    "id": "2026-11-12-eu-event-codes-cadeau-lancement",
-    "name": "Codes cadeau de lancement EU (KBSREU1112, KBSREU1113, KBSREU1114)",
-    "type": "event",
-    "start": "2026-11-12",
-    "end": "2026-12-12",
-    "players": [],
-    "status": "theory",
-    "sources": [
-      "https://kurokonobasket.streetrivals.workers.dev/fr/"
-    ],
-    "note": "KBSREU1112 valable jusqu'au 11 déc., KBSREU1113 jusqu'au 12 déc., KBSREU1114 sans limite annoncée ; la date de début est supposée ; autres codes (vip666, vip888, KRKSGIFT) sans limite.",
-    "playerSlugs": []
-  },
-  {
     "id": "2026-11-12-eu-event-generation-of-miracles-treasure",
     "name": "Generation of Miracles Treasure (portail permanent EU)",
     "type": "gacha",
