@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { TrTitleBar } from "@/components/TitleBar";
 import EventsView from "@/components/events/EventsView";
 import { events, players } from "@/lib/data";
-import meta from "@/data/events.meta.generated.json";
 
 export const metadata: Metadata = {
   title: "Événements",
@@ -15,7 +14,7 @@ export default function Page() {
   return (
     <>
       <TrTitleBar kicker={["ÉVÉNEMENTS", "EVENTS"]} title={[`${events.length} événements · calendrier`, `${events.length} events · calendar`]} />
-      <EventsView events={events} collectedAt={meta.collectedAt} limits={meta.limits} portraitSlugs={players.filter((p) => p.hasPortrait).map((p) => p.slug)} />
+      <EventsView events={events} portraitSlugs={players.filter((p) => p.hasPortrait).map((p) => p.slug)} />
     </>
   );
 }

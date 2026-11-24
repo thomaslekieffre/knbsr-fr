@@ -9,7 +9,7 @@ import EventsCalendar from "./EventsCalendar";
 import { useToday, useUrlParams } from "./calendarUi";
 import { groupEvents, type GroupKey } from "@/lib/eventGroups";
 
-export default function EventsView({ events, collectedAt, limits, portraitSlugs }: { events: GameEvent[]; collectedAt: string | null; limits: string[]; portraitSlugs: string[] }) {
+export default function EventsView({ events, portraitSlugs }: { events: GameEvent[]; portraitSlugs: string[] }) {
   const t = useT();
   const tr = useTr();
   const L = useEventLabels();
@@ -96,17 +96,6 @@ export default function EventsView({ events, collectedAt, limits, portraitSlugs 
         </div>
       )}
       </>)}
-
-      {events.filter((e) => !e.indicative).length < 15 && (
-        <p className="m-0 rounded-2xl border-[3px] border-dashed border-[#b9cdf0] bg-white/60 px-4 py-3 text-center text-sm font-bold text-muted">
-          {tr("événements EU relevés jusqu'ici, à compléter", "EU events collected so far, to be completed")}
-        </p>
-      )}
-
-      <div className="rounded-2xl border-[3px] border-white bg-white/70 p-4 text-[13px] leading-relaxed text-muted">
-        <p className="m-0 font-bold">{tr("Limites de la collecte", "Collection limits")}{collectedAt ? ` (${tr("relevé le", "collected on")} ${collectedAt})` : ""} :</p>
-        {limits.length ? limits.map((l, i) => <p key={i} className="m-0 mt-1">{l}</p>) : <p className="m-0 mt-1">{tr("Liste probablement incomplète.", "The list is probably incomplete.")}</p>}
-      </div>
     </>
   );
 }
