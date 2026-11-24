@@ -234,12 +234,6 @@ if (forecast) {
   }));
   fs.writeFileSync(path.join(dataDir, "roadmap-forecast.generated.json"), JSON.stringify({ source: forecast.source, anchor: forecast.anchor, waves: forecast.waves, items }, null, 2) + "\n");
 }
-const evMeta = evJson && !Array.isArray(evJson) && evJson._meta ? evJson._meta : {};
-fs.writeFileSync(path.join(dataDir, "events.meta.generated.json"), JSON.stringify({
-  collectedAt: evMeta.collected_at ?? evMeta.collected_on ?? null,
-  // `_meta.limits` du fichier source décrit la collecte toutes régions confondues : non affiché (le site ne parle que de l'EU).
-  limits: [],
-}, null, 2) + "\n");
 const rm = evOut;
 // --- Tier lists versionnées (data/tierlists/*.json) -> src/data/tierlists.generated.json (triées par date) ---
 const slugPos = new Map([...players.values()].map((p) => [p.slug, p.position ?? "?"]));

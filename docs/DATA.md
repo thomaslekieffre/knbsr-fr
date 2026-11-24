@@ -54,7 +54,7 @@ Sources : `extracted/events.json` puis `extracted/events_global.json` (liste ou 
 
 **Région affichée : EU uniquement.** Le site ne parle que de la version EU (serveur européen, lancé le 12 nov. 2026). Seuls les événements dont `region` figure dans la liste d'inclusion `INCLUDED_REGIONS = ["EU"]` (`scripts/build-data.mjs`) sont affichés. Toute autre valeur (JP, SEA, US, NA, GLOBAL), ou une région absente, est ignorée à l'affichage ; les fichiers source ne sont ni modifiés ni supprimés, et `npm run data` affiche le nombre d'entrées ignorées. **Étendre plus tard** : ajouter la région voulue à `INCLUDED_REGIONS` (puis réintroduire un champ `region` dans le type `GameEvent`, le filtre et les badges, retirés de l'interface).
 
-Sortie `src/data/events.generated.json` : `status` devient `confirmed` ou `theory` (tout ce qui n'est pas `confirmed`), `sources[]`, `playerSlugs[]`, `id` unique (page `/events/<id>`). `_meta.collected_at` du fichier source va dans `events.meta.generated.json` ; `_meta.limits` n'est pas repris (il décrit une collecte multi-régions). La région n'est pas exposée dans la sortie. **Aucune date n'est estimée par le site**, à l'exception des dates indicatives de la prévision communautaire (section suivante).
+Sortie `src/data/events.generated.json` : `status` devient `confirmed` ou `theory` (tout ce qui n'est pas `confirmed`), `sources[]`, `playerSlugs[]`, `id` unique (page `/events/<id>`). `_meta` du fichier source n'est pas repris (il décrit une collecte multi-régions). La région n'est pas exposée dans la sortie. **Aucune date n'est estimée par le site**, à l'exception des dates indicatives de la prévision communautaire (section suivante).
 
 ### Calendrier
 
