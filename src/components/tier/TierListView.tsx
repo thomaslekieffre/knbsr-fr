@@ -1,28 +1,25 @@
 "use client";
 import Image from "next/image";
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { useLang, useT, useTr } from "@/i18n";
-import { Badge, Notice, PosTag } from "@/components/ui";
-import { shortName } from "@/lib/home";
-import { diffPatches, loc, patches, placements, tierOf } from "@/lib/tierlists";
-import { TIERS, TIER_POS, type TierKey, type TierPos } from "@/lib/types";
+import { Badge, Notice } from "@/components/ui";
+import { loc, patches } from "@/lib/tierlists";
+import { ROUTE_SCOPES, diffScope, entriesOf, hasEntries, hasGlobal, isRanked, scopeSlug, tierIn, type TierScope } from "@/lib/tierScope";
+import { TIERS, type TierKey } from "@/lib/types";
+import { PlayerTile, ROW_CLS, TierLabel, type TierPlayer } from "./parts";
 
-export type TierPlayer = { slug: string; name: string; school?: string; position: string | null; hasPortrait?: boolean };
+export type { TierPlayer };
 
-const TIER_BG: Record<string, string> = {
-  S: "linear-gradient(#e8770a,#c85a00)", A: "linear-gradient(#e5565b,#c63238)", B: "linear-gradient(#a05be0,#7f37c4)",
-  C: "linear-gradient(#2796d6,#146fa6)", D: "linear-gradient(#32b366,#1a8546)", unranked: "linear-gradient(#6b7794,#4f5c79)",
-};
-
-export default function TierListView({ players }: { players: Record<string, TierPlayer> }) {
+export default function TierListView({ players, scope, initialPatchId }: { players: Record<string, TierPlayer>; scope: TierScope; initialPatchId?: string }) {
   const t = useT();
   const tr = useTr();
   const { lang } = useLang();
-  const [patchId, setPatchId] = useState(patches[patches.length - 1]?.patch.id ?? "");
-  const [pos, setPos] = useState<TierPos>("PG");
+  const [patchId, setPatchId] = useState(patches.some((p) => p.patch.id === initialPatchId) ? initialPatchId! : patches[patches.length - 1]?.patch.id ?? "");
   const [view, setView] = useState<"tiers" | "changes">("tiers");
   const [sel, setSel] = useState<string | null>(null);
+  const isGlobal = scope === "global";
+  const scopeLabel = isGlobal ? tr("Globale", "Global") : scope === "?" ? tr("Poste ?", "Position ?") : scope;
 
   const idx = Math.max(0, patches.findIndex((p) => p.patch.id === patchId));
   const cur = patches[idx];
@@ -31,25 +28,26 @@ export default function TierListView({ players }: { players: Record<string, Tier
   const locale = lang === "fr" ? "fr-FR" : "en-GB";
   const fmt = (d: string) => new Date(d + "T00:00:00").toLocaleDateString(locale, { day: "numeric", month: "long", year: "numeric" });
 
-  const tabs = useMemo(() => TIER_POS.filter((p) => p !== "?" || Object.keys(cur?.positions["?"] ?? {}).length > 0), [cur]);
   if (!cur) return <p>{t("common.soon")}</p>;
+  const tabs = ROUTE_SCOPES.filter((p) => p !== "?" || hasEntries(cur, "?") || scope === "?");
 
   const rows: TierKey[] = [...TIERS, "unranked"];
   const selected = sel ? players[sel] : null;
-  const selPlacement = sel ? TIER_POS.flatMap((p) => [...TIERS, "unranked" as const].flatMap((k) => placements(cur, p, k))).find((e) => e.slug === sel) : undefined;
-  const selTier = sel ? tierOf(cur, sel) : null;
+  const selPlacement = sel ? rows.flatMap((k) => entriesOf(cur, scope, k)).find((e) => e.slug === sel) : undefined;
+  const selTier = sel ? tierIn(cur, scope, sel) : null;
   const reason = loc(selPlacement?.reason, lang);
   const notes = loc(cur.notes, lang);
-  const changes = diffPatches(prev, cur, pos);
+  const changes = diffScope(prev, cur, scope);
   const KIND = { new: tr("Nouveau", "New"), up: tr("Monté", "Up"), down: tr("Descendu", "Down"), removed: tr("Retiré du classement", "Dropped from ranking") };
-  const rankedHere = TIERS.some((k) => placements(cur, pos, k).length > 0);
+  const rankedHere = isRanked(cur, scope);
+  const globalMissing = isGlobal && !hasGlobal(cur);
 
   return (
     <>
       <div className="flex flex-wrap items-end justify-between gap-4">
-        <div role="group" aria-label={tr("Poste", "Position")} className="flex flex-wrap gap-2">
-          {tabs.map((p) => <button key={p} type="button" className="pill !px-6 !text-base" aria-pressed={pos === p} onClick={() => { setPos(p); setSel(null); }}>{p === "?" ? tr("Poste ?", "Position ?") : p}</button>)}
-        </div>
+        <nav aria-label={tr("Périmètre de la tier list", "Tier list scope")} className="flex flex-wrap gap-2">
+          {tabs.map((p) => <Link key={p} href={`/tier-list/${scopeSlug(p)}${patchId !== patches[patches.length - 1]?.patch.id ? `?patch=${encodeURIComponent(patchId)}` : ""}`} className="pill !px-6 !text-base" aria-current={p === scope ? "page" : undefined}>{p === "global" ? tr("Globale", "Global") : p === "?" ? tr("Poste ?", "Position ?") : p}</Link>)}
+        </nav>
         <label className="field">{tr("Patch", "Patch")}
           <select className="input" value={patchId} onChange={(e) => { setPatchId(e.target.value); setSel(null); }}>
             {[...patches].reverse().map((p, i) => <option key={p.patch.id} value={p.patch.id}>{p.patch.name}{i === 0 ? ` – ${tr("dernier", "latest")}` : ""}{p.draft ? ` (${tr("brouillon", "draft")})` : ""}</option>)}
@@ -75,10 +73,10 @@ export default function TierListView({ players }: { players: Record<string, Tier
 
       {view === "changes" ? (
         <section aria-label={tr("Changements", "Changes")} className="panel">
-          <h2 className="panel-head m-0">{tr("Changements", "Changes")} · {pos}{prev && <span className="text-[15px] not-italic">{tr("depuis", "since")} {prev.patch.name}</span>}</h2>
+          <h2 className="panel-head m-0">{tr("Changements", "Changes")} · {scopeLabel}{prev && <span className="text-[15px] not-italic">{tr("depuis", "since")} {prev.patch.name}</span>}</h2>
           <div className="p-5">
             {!prev ? <p className="m-0 font-bold text-muted">{tr("Premier patch : aucun patch précédent à comparer.", "First patch: no previous patch to compare with.")}</p>
-              : changes.length === 0 ? <p className="m-0 font-bold text-muted">{tr("Aucun changement à ce poste depuis le patch précédent.", "No change at this position since the previous patch.")}</p>
+              : changes.length === 0 ? <p className="m-0 font-bold text-muted">{tr("Aucun changement dans cette tier list depuis le patch précédent.", "No change in this tier list since the previous patch.")}</p>
               : (
                 <ul className="m-0 flex list-none flex-col gap-2 p-0">
                   {changes.map((c) => (
@@ -95,31 +93,20 @@ export default function TierListView({ players }: { players: Record<string, Tier
       ) : (
         <div className="flex flex-wrap items-start gap-5">
           <div className="flex min-w-0 flex-[2_1_560px] flex-col gap-3">
-            {!rankedHere && <p className="m-0 rounded-xl bg-white/70 p-3 text-sm font-bold text-muted">{tr("Aucun joueur classé à ce poste dans ce patch.", "No ranked player at this position in this patch.")}</p>}
-            {rows.map((k) => {
-              const list = placements(cur, pos, k);
+            {globalMissing
+              ? <Notice tone="info" title={tr("Pas encore établie", "Not established yet")}><p className="m-0">{tr("La tier list globale (tous postes confondus) n'est pas encore établie pour ce patch : elle est publiée à la main, jamais déduite des classements par poste.", "The global tier list (all positions) has not been established for this patch yet: it is published by hand, never derived from the per-position rankings.")}</p></Notice>
+              : !rankedHere && <p className="m-0 rounded-xl bg-white/70 p-3 text-sm font-bold text-muted">{isGlobal ? tr("Aucun joueur classé dans la globale pour ce patch.", "No ranked player in the global list for this patch.") : tr("Aucun joueur classé à ce poste dans ce patch.", "No ranked player at this position in this patch.")}</p>}
+            {!globalMissing && rows.map((k) => {
+              const list = entriesOf(cur, scope, k);
               if (k === "unranked" && list.length === 0) return null;
               return (
-                <section key={k} aria-label={k === "unranked" ? tr("Non classés", "Unranked") : `Tier ${k}`} className="flex min-h-[136px] overflow-hidden rounded-2xl border-4 border-white bg-white shadow-[0_5px_14px_rgba(20,50,110,.18)]">
-                  <div className="flex w-[84px] shrink-0 items-center justify-center sm:w-[110px]" style={{ background: TIER_BG[k], clipPath: "polygon(0 0,100% 0,86% 100%,0 100%)" }}>
-                    {k === "unranked"
-                      ? <span className="px-2 text-center text-sm font-black italic leading-tight text-white">{tr("Non classés", "Unranked")}</span>
-                      : <span className="text-6xl font-black italic text-white [text-shadow:0_3px_0_rgba(0,0,0,.25)] sm:text-7xl" aria-hidden="true">{k}</span>}
-                  </div>
+                <section key={k} aria-label={k === "unranked" ? tr("Non classés", "Unranked") : `Tier ${k}`} className={ROW_CLS}>
+                  <TierLabel k={k} />
                   <ul className="m-0 flex flex-1 list-none flex-wrap items-center gap-3 p-3.5 pl-2">
                     {list.map((e) => {
                       const pl = players[e.slug];
                       if (!pl) return null;
-                      const on = sel === e.slug;
-                      return (
-                        <li key={e.slug}>
-                          <button type="button" onClick={() => setSel(e.slug)} aria-pressed={on} aria-label={pl.name} className="relative block w-[84px] overflow-hidden rounded-[10px] border-[3px] bg-slate text-left sm:w-24" style={{ borderColor: on ? "var(--orange-bright)" : "#fff", outline: on ? "2px solid var(--orange)" : undefined }}>
-                            {pl.hasPortrait ? <Image src={`/portraits/${pl.slug}.jpg`} alt="" width={288} height={370} sizes="96px" className="block aspect-[288/340] w-full object-cover" /> : <span className="block aspect-[288/340]" />}
-                            <PosTag pos={pl.position} size="sm" />
-                            <span className="absolute inset-x-0 bottom-0 bg-gradient-to-b from-transparent to-[rgba(10,16,36,.95)] px-[3px] pb-[3px] pt-3 text-center text-[11px] font-extrabold leading-[1.1] text-white">{shortName(pl.name)}</span>
-                          </button>
-                        </li>
-                      );
+                      return <li key={e.slug}><PlayerTile player={pl} selected={sel === e.slug} onClick={() => setSel(e.slug)} /></li>;
                     })}
                     {list.length === 0 && <li className="text-sm font-bold text-muted">{tr("Aucun joueur dans ce rang pour l'instant", "No player in this tier yet")}</li>}
                   </ul>

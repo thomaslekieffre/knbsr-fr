@@ -57,6 +57,10 @@ export function diffScope(prev: TierPatch | undefined, cur: TierPatch, scope: Ti
 }
 
 export const SCOPES: TierScope[] = ["global", "PG", "SG", "SF", "PF", "C"];
-/** Segment d'URL <-> périmètre : global, pg, sg, sf, pf, c. */
-export const scopeSlug = (s: TierScope): string => s.toLowerCase();
-export const scopeFromSlug = (v: string): TierScope | null => SCOPES.find((s) => scopeSlug(s) === v) ?? null;
+/** Périmètres routables : la globale, les 5 postes, et « ? » (joueurs au poste inconnu, page `inconnu`, visible seulement si des données existent). */
+export const ROUTE_SCOPES: TierScope[] = [...SCOPES, "?"];
+/** Segment d'URL <-> périmètre : global, pg, sg, sf, pf, c, inconnu. */
+export const scopeSlug = (s: TierScope): string => (s === "?" ? "inconnu" : s.toLowerCase());
+export const scopeFromSlug = (v: string): TierScope | null => ROUTE_SCOPES.find((s) => scopeSlug(s) === v) ?? null;
+/** Vrai si le périmètre a au moins une entrée (classée ou non) dans ce patch. */
+export const hasEntries = (p: TierPatch, scope: TierScope): boolean => (["S", "A", "B", "C", "D", "unranked"] as TierKey[]).some((k) => entriesOf(p, scope, k).length > 0);

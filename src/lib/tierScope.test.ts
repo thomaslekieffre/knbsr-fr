@@ -41,6 +41,7 @@ test("diff de la globale", () => {
 test("segments d'URL des périmètres", () => {
   assert.equal(scopeFromSlug("global"), "global");
   assert.equal(scopeFromSlug("pg"), "PG");
+  assert.equal(scopeFromSlug("inconnu"), "?");
   assert.equal(scopeFromSlug("x"), null);
   assert.equal(scopeFromSlug("PG"), null);
 });

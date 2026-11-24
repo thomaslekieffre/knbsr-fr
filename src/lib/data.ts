@@ -28,3 +28,7 @@ export const initials = (name: string) =>
   name.split(/\s+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
 /** Comparaison sans accents ni casse. */
 export const norm = (s: string) => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
+
+/** Joueurs sous forme légère pour les vues de tier list (portrait, poste, école) : transmis aux composants clients. */
+export const tierPlayerMap = (): Record<string, { slug: string; name: string; school?: string; position: string | null; hasPortrait?: boolean }> =>
+  Object.fromEntries(players.map((p) => [p.slug, { slug: p.slug, name: p.name, school: p.school, position: p.position, hasPortrait: p.hasPortrait }]));
