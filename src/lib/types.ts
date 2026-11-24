@@ -77,6 +77,8 @@ export type TierPatch = {
   patch: { id: string; name: string; date: string; region: string };
   draft?: boolean;
   positions: Partial<Record<TierPos, Partial<Record<TierKey, TierPlacement[]>>>>;
+  /** Tier list globale (tous postes confondus), optionnelle : établie à la main, jamais déduite des postes. */
+  global?: Partial<Record<TierKey, TierPlacement[]>>;
   notes?: Loc;
 };
 
