@@ -7,7 +7,8 @@ import type { Forecast, ForecastItem, GameEvent } from "@/lib/types";
 import { StatusBadge, typeKeys, useEventLabels } from "./eventUi";
 import EventsCalendar from "./EventsCalendar";
 import Roadmap from "./Roadmap";
-import { useUrlParams } from "./calendarUi";
+import { useToday, useUrlParams } from "./calendarUi";
+import { groupEvents, type GroupKey } from "@/lib/eventGroups";
 
 export default function EventsView({ events, collectedAt, limits, portraitSlugs, forecast }: { events: GameEvent[]; collectedAt: string | null; limits: string[]; portraitSlugs: string[]; forecast: Forecast }) {
   const t = useT();
@@ -15,7 +16,6 @@ export default function EventsView({ events, collectedAt, limits, portraitSlugs,
   const L = useEventLabels();
   const [type, setType] = useState("");
   const [status, setStatus] = useState<"" | GameEvent["status"]>("");
-  const [desc, setDesc] = useState(true);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const types = useMemo(() => typeKeys(events), [events]);
   const portraits = useMemo(() => new Set(portraitSlugs), [portraitSlugs]);
@@ -37,16 +37,9 @@ export default function EventsView({ events, collectedAt, limits, portraitSlugs,
     </div>
   );
 
-  const groups = useMemo(() => {
-    const list = filtered;
-    const m = new Map<string, GameEvent[]>();
-    for (const e of list) m.set(e.start?.slice(0, 7) ?? "", [...(m.get(e.start?.slice(0, 7) ?? "") ?? []), e]);
-    const dir = desc ? -1 : 1;
-    const keys = [...m.keys()].filter(Boolean).sort((a, b) => a.localeCompare(b) * dir);
-    if (m.has("")) keys.push("");
-    return keys.map((k) => [k, (m.get(k) ?? []).sort((a, b) => String(a.start).localeCompare(String(b.start)) * dir)] as const);
-  }, [filtered, desc]);
-  const shown = groups.reduce((n, [, l]) => n + l.length, 0);
+  const today = useToday();
+  const groups = useMemo(() => (today ? groupEvents(filtered, today) : null), [filtered, today]);
+  const label = (k: GroupKey) => ({ done: tr("Réalisés", "Done"), ongoing: tr("En cours", "Ongoing"), upcoming: tr("À venir", "Upcoming"), theory: t("common.theory"), undated: tr("Sans date précise", "No exact date") })[k];
   const dirty = type || status;
 
   return (
@@ -70,49 +63,45 @@ export default function EventsView({ events, collectedAt, limits, portraitSlugs,
             <option value="theory">{t("common.theory")}</option>
           </select>
         </label>
-        {isList && <button type="button" className="btn2 !py-2" aria-pressed={desc} onClick={() => setDesc((d) => !d)}>{desc ? tr("Récents d'abord", "Newest first") : tr("Anciens d'abord", "Oldest first")}</button>}
         {dirty && <button type="button" className="btn2 !py-2" onClick={() => { setType(""); setStatus(""); }}>{t("common.reset")}</button>}
       </form>
-      <p role="status" aria-live="polite" className="m-0 text-sm font-bold text-muted">{(isList ? shown : filtered.length)} / {events.length}</p>
+      <p role="status" aria-live="polite" className="m-0 text-sm font-bold text-muted">{filtered.length} / {events.length}</p>
 
       {!isList ? (
         <EventsCalendar events={filtered} allEvents={events} portraits={portraits} monthParam={params.get("mois")} onMonth={(k) => setParams({ mois: k })} viewSwitch={viewSwitch} selectedId={selectedId} onSelect={setSelectedId} />
       ) : (<>
       <div className="flex flex-wrap items-center justify-end gap-3">{viewSwitch}</div>
-      {shown === 0 ? <p className="py-10 text-center font-bold text-muted">{t("common.noResult")}</p> : (
-        <div className="flex flex-col gap-2 border-l-4 border-[#b9cdf0] pl-4 sm:pl-6">
-          {groups.map(([k, list], gi) => {
-            const year = k.slice(0, 4);
-            const yearHead = k && (gi === 0 || groups[gi - 1][0].slice(0, 4) !== year) ? year : null;
-            return (
-              <section key={k || "tbd"} aria-label={k ? `${L.month(k)} ${year}` : t("common.soon")} className="relative pb-4">
-                {yearHead && <h2 className="m-0 mb-3 -ml-[22px] inline-block bg-gradient-to-r from-[#17418f] to-[#2a78f0] px-5 py-1 text-2xl font-black italic text-white sm:-ml-[34px]" style={{ clipPath: "polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%)", paddingRight: 34 }}>{yearHead}</h2>}
-                <h3 className="relative m-0 mb-2 text-lg font-black capitalize before:absolute before:-left-[26px] before:top-1.5 before:h-3 before:w-3 before:rounded-full before:border-[3px] before:border-white before:bg-blue sm:before:-left-[34px]">{k ? L.month(k) : tr("Date non communiquée", "Date not announced")}</h3>
-                <ul className="m-0 grid list-none gap-3 p-0 lg:grid-cols-2">
-                  {list.map((e) => (
-                    <li key={e.id}>
-                      <article className="panel h-full p-4">
-                        <div className="flex flex-wrap items-center gap-2">
-                          <Badge>{L.type(e.type)}</Badge>
-                          <StatusBadge status={e.status} />
-                        </div>
-                        <h4 className="m-0 mt-2 text-[17px] font-black leading-snug"><Link href={`/events/${e.id}`} className="hover:underline">{e.name}</Link></h4>
-                        <p className="m-0 mt-1 text-sm font-bold text-muted"><time>{L.range(e)}</time></p>
-                        {e.players.length > 0 && (
-                          <p className="m-0 mt-1.5 text-sm">
-                            {e.players.map((n, j) => <span key={n}>{j > 0 && ", "}{e.playerSlugs[j] ? <Link className="font-bold text-blue-deep underline" href={`/players/${e.playerSlugs[j]}`}>{n}</Link> : n}</span>)}
-                          </p>
-                        )}
-                        <p className="m-0 mt-2 text-xs font-bold">
-                          <Link href={`/events/${e.id}`} className="text-blue-deep underline">{tr("Détails et sources", "Details and sources")}{e.sources.length ? ` (${e.sources.length})` : ""}</Link>
+      {!groups ? (
+        <div aria-busy="true" aria-label={tr("Chargement de la liste", "Loading the list")} className="min-h-[60vh] rounded-2xl border-[3px] border-dashed border-[#b9cdf0] bg-white/50" />
+      ) : groups.length === 0 ? <p className="py-10 text-center font-bold text-muted">{t("common.noResult")}</p> : (
+        <div className="flex flex-col gap-6">
+          {groups.map(({ key, events: list }) => (
+            <section key={key} aria-labelledby={`liste-${key}`}>
+              <h2 id={`liste-${key}`} className="m-0 mb-3 inline-block bg-gradient-to-r from-[#17418f] to-[#2a78f0] px-5 py-1 text-2xl font-black italic text-white" style={{ clipPath: "polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%)", paddingRight: 34 }}>{label(key)} <span className="not-italic opacity-80">({list.length})</span></h2>
+              <ul className="m-0 grid list-none gap-3 p-0 lg:grid-cols-2">
+                {list.map((e) => (
+                  <li key={e.id}>
+                    <article className="panel h-full p-4">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <Badge>{L.type(e.type)}</Badge>
+                        <StatusBadge status={e.status} />
+                      </div>
+                      <h3 className="m-0 mt-2 text-[17px] font-black leading-snug"><Link href={`/events/${e.id}`} className="hover:underline">{e.name}</Link></h3>
+                      <p className="m-0 mt-1 text-sm font-bold text-muted"><time>{L.range(e)}</time></p>
+                      {e.players.length > 0 && (
+                        <p className="m-0 mt-1.5 text-sm">
+                          {e.players.map((n, j) => <span key={n}>{j > 0 && ", "}{e.playerSlugs[j] ? <Link className="font-bold text-blue-deep underline" href={`/players/${e.playerSlugs[j]}`}>{n}</Link> : n}</span>)}
                         </p>
-                      </article>
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            );
-          })}
+                      )}
+                      <p className="m-0 mt-2 text-xs font-bold">
+                        <Link href={`/events/${e.id}`} className="text-blue-deep underline">{tr("Détails et sources", "Details and sources")}{e.sources.length ? ` (${e.sources.length})` : ""}</Link>
+                      </p>
+                    </article>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
         </div>
       )}
       </>)}
