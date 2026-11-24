@@ -69,7 +69,6 @@ export function TierBoard({ tiers, players }: { tiers: TierSlugs; players: Recor
 
 /** Aperçu miniature (rangs S–D avec petits portraits) pour les cartes de la galerie. Décoratif : le nom de la carte porte le sens. */
 export function TierMini({ tiers, players, max = 7 }: { tiers: TierSlugs | null; players: Record<string, TierPlayer>; max?: number }) {
-  const tr = useTr();
   const filled = tiers ? TIERS.some((k) => tiers[k].length > 0) : false;
   return (
     <div className="relative flex flex-col gap-1 rounded-xl bg-soft p-2" aria-hidden="true">
@@ -92,11 +91,7 @@ export function TierMini({ tiers, players, max = 7 }: { tiers: TierSlugs | null;
           </div>
         );
       })}
-      {!filled && (
-        <span className="absolute inset-0 flex items-center justify-center rounded-xl bg-white/80 px-3 text-center text-sm font-black text-muted">
-          {tr("Pas encore classée", "Not ranked yet")}
-        </span>
-      )}
+      {!filled && <span className="absolute inset-0 rounded-xl bg-white/75" />}
     </div>
   );
 }
