@@ -42,8 +42,17 @@
     "bonds": [
       {
         "name": "Childish",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Atsushi Murasakibara",
+          "Taiga Kagami",
+          "Tetsuya Kuroko"
+        ],
+        "description": "Lien à 3 joueurs (Atsushi Murasakibara, Taiga Kagami, Tetsuya Kuroko). Talent — 0 % : REB+1 · 10 % : Vertical+1 · 20 % : REB+1 · 30 % : REB+1 · 50 % : Vertical+2 · 100 % : REB+2. Éveil — niv. 1 : Rebound Contest+0.5 · niv. 2 : Block Height+0.05 · niv. 3 : Rebound Contest+0.5 · niv. 4 : Block Height+0.05 · niv. 5 : Rebound Contest+0.5 · niv. 6 : Block Height+0.05.",
+        "memberSlugs": [
+          "atsushi-murasakibara",
+          "taiga-kagami",
+          "tetsuya-kuroko"
+        ]
       },
       {
         "name": "Twin Stars",
@@ -149,14 +158,28 @@
       {
         "name": "Clash of Titans",
         "progress": "1/12",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Daiki Aomine",
+          "Taiga Kagami"
+        ],
+        "description": "Lien à 2 joueurs (Daiki Aomine, Taiga Kagami). Talent — 0 % : Dunk+1 · 10 % : REB+1 · 20 % : Dunk+1 · 30 % : Dunk+1 · 50 % : REB+2 · 100 % : Dunk+2. Éveil — niv. 1 : Dunk Hit+0.75% · niv. 2 : Rebound Contest+0.5 · niv. 3 : Dunk Hit+0.75% · niv. 4 : Rebound Contest+0.5 · niv. 5 : Dunk Hit+0.75% · niv. 6 : Rebound Contest+0.5.",
+        "memberSlugs": [
+          "daiki-aomine",
+          "taiga-kagami"
+        ]
       },
       {
         "name": "Perfect Teamwork",
         "progress": "1/12",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Daiki Aomine",
+          "Tetsuya Kuroko"
+        ],
+        "description": "Lien à 2 joueurs (Daiki Aomine, Tetsuya Kuroko). Talent — 0 % : Vertical+1 · 10 % : REB+1 · 20 % : Vertical+1 · 30 % : Vertical+1 · 50 % : REB+2 · 100 % : Vertical+2. Éveil — niv. 1 : Block Height+0.05 · niv. 2 : Rebound Contest+0.5 · niv. 3 : Block Height+0.05 · niv. 4 : Rebound Contest+0.5 · niv. 5 : Block Height+0.05 · niv. 6 : Rebound Contest+0.5.",
+        "memberSlugs": [
+          "daiki-aomine",
+          "tetsuya-kuroko"
+        ]
       }
     ],
     "testAccount": {
@@ -266,14 +289,30 @@
       {
         "name": "Now's the Time!",
         "progress": "7/12",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Junpei Hyuga",
+          "Rinnosuke Mitobe"
+        ],
+        "description": "Lien à 2 joueurs (Junpei Hyuga, Rinnosuke Mitobe). Talent — 0 % : 3 Pointer+1 · 10 % : Pass+1 · 20 % : 3 Pointer+1 · 30 % : 3 Pointer+1 · 50 % : Pass+2 · 100 % : 3 Pointer+2. Éveil — niv. 1 : Open 3-Point Accuracy+0.75% · niv. 2 : Reduces Chance of Being Stolen+0.5% · niv. 3 : Open 3-Point Accuracy+0.75% · niv. 4 : Reduces Chance of Being Stolen+0.5% · niv. 5 : Open 3-Point Accuracy+0.75% · niv. 6 : Reduces Chance of Being Stolen+0.5%.",
+        "memberSlugs": [
+          "junpei-hyuga",
+          "rinnosuke-mitobe"
+        ]
       },
       {
         "name": "Senior's Approval",
         "progress": "1/72",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Junpei Hyuga",
+          "Rinnosuke Mitobe",
+          "Shun Izuki"
+        ],
+        "description": "Lien à 3 joueurs (Junpei Hyuga, Rinnosuke Mitobe, Shun Izuki). Talent — 0 % : Mid-Range Shot+1 · 10 % : Contest Resistance+1 · 20 % : Mid-Range Shot+1 · 30 % : Mid-Range Shot+1 · 50 % : Contest Resistance+2 · 100 % : Mid-Range Shot+2. Éveil — niv. 1 : Open Mid-Range Shot Accuracy+0.75% · niv. 2 : Contest Resistance Rate+0.5% · niv. 3 : Open Mid-Range Shot Accuracy+0.75% · niv. 4 : Contest Resistance Rate+0.5% · niv. 5 : Open Mid-Range Shot Accuracy+0.75% · niv. 6 : Contest Resistance Rate+0.5%.",
+        "memberSlugs": [
+          "junpei-hyuga",
+          "rinnosuke-mitobe",
+          "shun-izuki"
+        ]
       }
     ],
     "testAccount": {
@@ -379,13 +418,29 @@
     "bonds": [
       {
         "name": "Same Type",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Kazunari Takao",
+          "Tetsuya Kuroko"
+        ],
+        "description": "Lien à 2 joueurs (Kazunari Takao, Tetsuya Kuroko). Talent — 0 % : Pass+1 · 10 % : STL+1 · 20 % : Pass+1 · 30 % : Pass+1 · 50 % : STL+2 · 100 % : Pass+2. Éveil — niv. 1 : Reduces Chance of Being Stolen+0.5% · niv. 2 : Steal Rate+0.5% · niv. 3 : Reduces Chance of Being Stolen+0.5% · niv. 4 : Steal Rate+0.5% · niv. 5 : Reduces Chance of Being Stolen+0.5% · niv. 6 : Steal Rate+0.5%.",
+        "memberSlugs": [
+          "kazunari-takao",
+          "tetsuya-kuroko"
+        ]
       },
       {
         "name": "First Meeting",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Kazunari Takao",
+          "Tetsuya Kuroko",
+          "Shinji Koganei"
+        ],
+        "description": "Lien à 3 joueurs (Kazunari Takao, Tetsuya Kuroko, Shinji Koganei). Talent — 0 % : Pass+1 · 10 % : 3 Pointer+1 · 20 % : Pass+1 · 30 % : Pass+1 · 50 % : 3 Pointer+2 · 100 % : Pass+2. Éveil — niv. 1 : Reduces Chance of Being Stolen+0.5% · niv. 2 : Open 3-Point Accuracy+0.75% · niv. 3 : Reduces Chance of Being Stolen+0.5% · niv. 4 : Open 3-Point Accuracy+0.75%] · niv. 5 : Reduces Chance of Being Stolen+0.5% · niv. 6 : Open 3-Point Accuracy+0.75%.",
+        "memberSlugs": [
+          "kazunari-takao",
+          "tetsuya-kuroko",
+          "shinji-koganei"
+        ]
       }
     ],
     "testAccount": {
@@ -488,8 +543,15 @@
     "bonds": [
       {
         "name": "Vigor",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Koji Kobori",
+          "Mitsuhiro Hayakawa"
+        ],
+        "description": "Lien à 2 joueurs (Koji Kobori, Mitsuhiro Hayakawa). Talent — 0 % : BLK+1 · 10 % : Strength+1 · 20 % : BLK+1 · 30 % : BLK+1 · 50 % : Strength+2 · 100 % : BLK+2. Éveil — niv. 1 : Blocking Range+0.05 · niv. 2 : Dash Rate+1% · niv. 3 : Blocking Range+0.05 · niv. 4 : Dash Rate+1% · niv. 5 : Blocking Range+0.05 · niv. 6 : Dash Rate+1%.",
+        "memberSlugs": [
+          "koji-kobori",
+          "mitsuhiro-hayakawa"
+        ]
       },
       {
         "name": "Blue Elite",
@@ -598,8 +660,15 @@
       {
         "name": "Excellent Pass",
         "progress": "2/12",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Koki Furihata",
+          "Tetsuya Kuroko"
+        ],
+        "description": "Lien à 2 joueurs (Koki Furihata, Tetsuya Kuroko). Talent — 0 % : Pass+1 · 10 % : STL+1 · 20 % : Pass+1 · 30 % : Pass+1 · 50 % : STL+2 · 100 % : Pass+2. Éveil — niv. 1 : Reduces Chance of Being Stolen+0.5% · niv. 2 : Steal Rate+0.5% · niv. 3 : Reduces Chance of Being Stolen+0.5% · niv. 4 : Steal Rate+0.5% · niv. 5 : Reduces Chance of Being Stolen+0.5% · niv. 6 : Steal Rate+0.5%.",
+        "memberSlugs": [
+          "koki-furihata",
+          "tetsuya-kuroko"
+        ]
       }
     ],
     "testAccount": {
@@ -703,13 +772,27 @@
     "bonds": [
       {
         "name": "Dual Leaders",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Kosuke Wakamatsu",
+          "Shoichi Imayoshi"
+        ],
+        "description": "Lien à 2 joueurs (Kosuke Wakamatsu, Shoichi Imayoshi). Talent — 0 % : REB+1 · 10 % : Dunk+1 · 20 % : REB+1 · 30 % : REB+1 · 50 % : Dunk+2 · 100 % : REB+2. Éveil — niv. 1 : Rebound Contest+0.5 · niv. 2 : Dunk Hit+0.75% · niv. 3 : Rebound Contest+0.5 · niv. 4 : Dunk Hit+0.75% · niv. 5 : Rebound Contest+0.5 · niv. 6 : Dunk Hit+0.75%.",
+        "memberSlugs": [
+          "kosuke-wakamatsu",
+          "shoichi-imayoshi"
+        ]
       },
       {
         "name": "Diligence and Laziness",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Kosuke Wakamatsu",
+          "Daiki Aomine"
+        ],
+        "description": "Lien à 2 joueurs (Kosuke Wakamatsu, Daiki Aomine). Talent — 0 % : REB+1 · 10 % : Dunk+1 · 20 % : REB+1 · 30 % : REB+1 · 50 % : Dunk+2 · 100 % : REB+2. Éveil — niv. 1 : Rebound Contest+0.5 · niv. 2 : Dunk Hit+0.75% · niv. 3 : Rebound Contest+0.5 · niv. 4 : Dunk Hit+0.75% · niv. 5 : Rebound Contest+0.5 · niv. 6 : Dunk Hit+0.75%.",
+        "memberSlugs": [
+          "kosuke-wakamatsu",
+          "daiki-aomine"
+        ]
       }
     ],
     "testAccount": {
@@ -818,13 +901,27 @@
       {
         "name": "Rebound Instinct",
         "progress": "4/12",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Liu Wei",
+          "Taiga Kagami"
+        ],
+        "description": "Lien à 2 joueurs (Liu Wei, Taiga Kagami). Talent — 0 % : Mid-Range Shot+1 · 10 % : REB+1 · 20 % : Mid-Range Shot+1 · 30 % : Mid-Range Shot+1 · 50 % : REB+2 · 100 % : Mid-Range Shot+2. Éveil — niv. 1 : Open Mid-Range Shot Accuracy+0.75% · niv. 2 : Rebound Contest+0.5 · niv. 3 : Open Mid-Range Shot Accuracy+0.75% · niv. 4 : Rebound Contest+0.5 · niv. 5 : Open Mid-Range Shot Accuracy+0.75% · niv. 6 : Rebound Contest+0.5.",
+        "memberSlugs": [
+          "liu-wei",
+          "taiga-kagami"
+        ]
       },
       {
         "name": "Tall and Strong",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Liu Wei",
+          "Taisuke Otsubo"
+        ],
+        "description": "Lien à 2 joueurs (Liu Wei, Taisuke Otsubo). Talent — 0 % : Contest Resistance+1 · 10 % : Mid-Range Shot+1 · 20 % : Contest Resistance+1 · 30 % : Contest Resistance+1 · 50 % : Mid-Range Shot+2 · 100 % : Contest Resistance+2. Éveil — niv. 1 : Contest Resistance Rate+0.5% · niv. 2 : Open Mid-Range Shot Accuracy+0.75% · niv. 3 : Contest Resistance Rate+0.5% · niv. 4 : Open Mid-Range Shot Accuracy+0.75% · niv. 5 : Contest Resistance Rate+0.5% · niv. 6 : Open Mid-Range Shot Accuracy+0.75%.",
+        "memberSlugs": [
+          "liu-wei",
+          "taisuke-otsubo"
+        ]
       }
     ],
     "testAccount": {
@@ -1015,9 +1112,15 @@
       {
         "name": "Fast Recovery",
         "progress": "4/12",
-        "activated": true,
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Mitsuhiro Hayakawa",
+          "Yukio Kasamatsu"
+        ],
+        "description": "Lien à 2 joueurs (Mitsuhiro Hayakawa, Yukio Kasamatsu). Talent — 0 % : Vertical+1 · 10 % : REB+1 · 20 % : Vertical+1 · 30 % : Vertical+1 · 50 % : REB+2 · 100 % : Vertical+2. Éveil — niv. 1 : Block Height+0.05 · niv. 2 : Rebound Contest+0.5 · niv. 3 : Block Height+0.05 · niv. 4 : Rebound Contest+0.5 · niv. 5 : Block Height+0.05 · niv. 6 : Rebound Contest+0.5.",
+        "memberSlugs": [
+          "mitsuhiro-hayakawa",
+          "yukio-kasamatsu"
+        ]
       },
       {
         "name": "Blue Elite",
@@ -1148,13 +1251,33 @@
       {
         "name": "Triple Defense",
         "progress": "1/12",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Junpei Hyuga",
+          "Satoshi Tsuchida",
+          "Rinnosuke Mitobe"
+        ],
+        "description": "Lien à 3 joueurs (Junpei Hyuga, Satoshi Tsuchida, Rinnosuke Mitobe). Talent — 0 % : REB+1 · 10 % : Dunk+1 · 20 % : REB+1 · 30 % : REB+1 · 50 % : Dunk+2 · 100 % : REB+2. Éveil — niv. 1 : Rebound Contest+0.5 · niv. 2 : Dunk Hit+0.75% · niv. 3 : Rebound Contest+0.5 · niv. 4 : Dunk Hit+0.75% · niv. 5 : Rebound Contest+0.5 · niv. 6 : Dunk Hit+0.75%.",
+        "memberSlugs": [
+          "junpei-hyuga",
+          "satoshi-tsuchida",
+          "rinnosuke-mitobe"
+        ]
       },
       {
         "name": "Regroup",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Taiga Kagami",
+          "Junpei Hyuga",
+          "Rinnosuke Mitobe",
+          "Shun Izuki"
+        ],
+        "description": "Lien à 5 joueurs (Taiga Kagami, Junpei Hyuga, Rinnosuke Mitobe, Shun Izuki). Talent — 0 % : Strength+1 · 10 % : BLK+1 · 20 % : Strength+1 · 30 % : Strength+1 · 50 % : BLK+2 · 100 % : Strength+2. Éveil — niv. 1 : Dash Rate+1% · niv. 2 : Blocking Range+0.05 · niv. 3 : Dash Rate+1% · niv. 4 : Blocking Range+0.05 · niv. 5 : Dash Rate+1% · niv. 6 : Blocking Range+0.05.",
+        "memberSlugs": [
+          "taiga-kagami",
+          "junpei-hyuga",
+          "rinnosuke-mitobe",
+          "shun-izuki"
+        ]
       }
     ],
     "testAccount": {
@@ -1261,13 +1384,27 @@
     "bonds": [
       {
         "name": "Apology Mushroom",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Ryo Sakurai",
+          "Junpei Hyuga"
+        ],
+        "description": "Lien à 2 joueurs (Ryo Sakurai, Junpei Hyuga). Talent — 0 % : 3 Pointer+1 · 10 % : Contest Resistance+1 · 20 % : 3 Pointer+1 · 30 % : 3 Pointer+1 · 50 % : Contest Resistance+2 · 100 % : 3 Pointer+2. Éveil — niv. 1 : Open 3-Point Accuracy+0.75%.",
+        "memberSlugs": [
+          "ryo-sakurai",
+          "junpei-hyuga"
+        ]
       },
       {
         "name": "Perfect Bond",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Ryo Sakurai",
+          "Daiki Aomine"
+        ],
+        "description": "Lien à 2 joueurs (Ryo Sakurai, Daiki Aomine). Talent — 0 % : 3 Pointer+1 · 10 % : Pass+1 · 20 % : 3 Pointer+1 · 30 % : 3 Pointer+1 · 50 % : Pass+2 · 100 % : 3 Pointer+2. Éveil — niv. 1 : Open 3-Point Accuracy+0.75% · niv. 2 : Reduces Chance of Being Stolen+0.5% · niv. 3 : Open 3-Point Accuracy+0.75% · niv. 4 : Reduces Chance of Being Stolen+0.5% · niv. 5 : Open 3-Point Accuracy+0.75% · niv. 6 : Reduces Chance of Being Stolen+0.5%.",
+        "memberSlugs": [
+          "ryo-sakurai",
+          "daiki-aomine"
+        ]
       }
     ],
     "testAccount": {
@@ -1370,8 +1507,15 @@
     "bonds": [
       {
         "name": "Leader's Beatdown",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Ryota Kise",
+          "Yukio Kasamatsu"
+        ],
+        "description": "Lien à 2 joueurs (Ryota Kise, Yukio Kasamatsu). Talent — 0 % : Mid-Range Shot+1 · 10 % : Pass+1 · 20 % : Mid-Range Shot+1 · 30 % : Mid-Range Shot+1 · 50 % : Pass+2 · 100 % : Mid-Range Shot+2. Éveil — niv. 1 : Open Mid-Range Shot Accuracy+0.75% · niv. 2 : Reduces Chance of Being Stolen+0.5% · niv. 3 : Open Mid-Range Shot Accuracy+0.75% · niv. 4 : Reduces Chance of Being Stolen+0.5% · niv. 5 : Open Mid-Range Shot Accuracy+0.75% · niv. 6 : Reduces Chance of Being Stolen+0.5%.",
+        "memberSlugs": [
+          "ryota-kise",
+          "yukio-kasamatsu"
+        ]
       },
       {
         "name": "Blue Elite",
@@ -1485,13 +1629,31 @@
       {
         "name": "Pre-Game Rally",
         "progress": "4/12",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Shinji Koganei",
+          "Satoshi Tsuchida"
+        ],
+        "description": "Lien à 2 joueurs (Shinji Koganei, Satoshi Tsuchida). Talent — 0 % : Vertical+1 · 10 % : BLK+1 · 20 % : Vertical+1 · 30 % : Vertical+1 · 50 % : BLK+2 · 100 % : Vertical+2. Éveil — niv. 1 : Block Height+0.05 · niv. 2 : Blocking Range+0.05 · niv. 3 : Block Height+0.05 · niv. 4 : Blocking Range+0.05 · niv. 5 : Block Height+0.05 · niv. 6 : Blocking Range+0.05.",
+        "memberSlugs": [
+          "shinji-koganei",
+          "satoshi-tsuchida"
+        ]
       },
       {
         "name": "Second Year",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Junpei Hyuga",
+          "Rinnosuke Mitobe",
+          "Shinji Koganei",
+          "Satoshi Tsuchida"
+        ],
+        "description": "Lien à 5 joueurs (Junpei Hyuga, Rinnosuke Mitobe, Shinji Koganei, Satoshi Tsuchida). Talent — 0 % : REB+1 · 10 % : Dunk+1 · 20 % : REB+1 · 30 % : REB+1 · 50 % : Dunk+2 · 100 % : REB+2. Éveil — niv. 1 : Rebound Contest+0.5 · niv. 2 : Dunk Hit+0.75% · niv. 3 : Rebound Contest+0.5 · niv. 4 : Dunk Hit+0.75% · niv. 5 : Rebound Contest+0.5 · niv. 6 : Dunk Hit+0.75%.",
+        "memberSlugs": [
+          "junpei-hyuga",
+          "rinnosuke-mitobe",
+          "shinji-koganei",
+          "satoshi-tsuchida"
+        ]
       }
     ],
     "testAccount": {
@@ -1597,13 +1759,31 @@
     "bonds": [
       {
         "name": "Recognition",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Seijuro Akashi",
+          "Tetsuya Kuroko"
+        ],
+        "description": "Lien à 2 joueurs (Seijuro Akashi, Tetsuya Kuroko). Talent — 0 % : STL+1 · 10 % : Layup+1 · 20 % : STL+1 · 30 % : STL+1 · 50 % : Layup+2 · 100 % : STL+2. Éveil — niv. 1 : Steal Rate+0.5% · niv. 2 : Layup Hit+0.75% · niv. 3 : Steal Rate+0.5% · niv. 4 : Layup Hit+0.75% · niv. 5 : Steal Rate+0.5% · niv. 6 : Layup Hit+0.75%.",
+        "memberSlugs": [
+          "seijuro-akashi",
+          "tetsuya-kuroko"
+        ]
       },
       {
         "name": "Ultimate Leader",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Yukio Kasamatsu",
+          "Taisuke Otsubo",
+          "Shoichi Imayoshi",
+          "Seijuro Akashi"
+        ],
+        "description": "Lien à 5 joueurs (Yukio Kasamatsu, Taisuke Otsubo, Shoichi Imayoshi, Seijuro Akashi). Talent — 0 % : Contest Resistance+1 · 10 % : Mid-Range Shot+1 · 20 % : Contest Resistance+1 · 30 % : Contest Resistance+1 · 50 % : Mid-Range Shot+2 · 100 % : Contest Resistance+2. Éveil — niv. 1 : Contest Resistance Rate+0.5% · niv. 2 : Open Mid-Range Shot Accuracy+0.75% · niv. 3 : Contest Resistance Rate+0.5% · niv. 4 : Open Mid-Range Shot Accuracy+0.75% · niv. 5 : Contest Resistance Rate+0.5% · niv. 6 : Open Mid-Range Shot Accuracy+0.75%.",
+        "memberSlugs": [
+          "yukio-kasamatsu",
+          "taisuke-otsubo",
+          "shoichi-imayoshi",
+          "seijuro-akashi"
+        ]
       }
     ],
     "testAccount": {
@@ -1708,14 +1888,30 @@
       {
         "name": "Pre-Game Rally",
         "progress": "4/12",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Shinji Koganei",
+          "Satoshi Tsuchida"
+        ],
+        "description": "Lien à 2 joueurs (Shinji Koganei, Satoshi Tsuchida). Talent — 0 % : Contest Resistance+1 · 10 % : Pass+1 · 20 % : Contest Resistance+1 · 30 % : Contest Resistance+1 · 50 % : Pass+2 · 100 % : Contest Resistance+2. Éveil — niv. 1 : Contest Resistance Rate+0.5% · niv. 2 : Reduces Chance of Being Stolen+0.5% · niv. 3 : Contest Resistance Rate+0.5% · niv. 4 : Reduces Chance of Being Stolen+0.5% · niv. 5 : Contest Resistance Rate+0.5% · niv. 6 : Reduces Chance of Being Stolen+0.5%.",
+        "memberSlugs": [
+          "shinji-koganei",
+          "satoshi-tsuchida"
+        ]
       },
       {
         "name": "Torture Prep",
         "progress": "1/12",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Shinji Koganei",
+          "Shun Izuki",
+          "Rinnosuke Mitobe"
+        ],
+        "description": "Lien à 3 joueurs (Shinji Koganei, Shun Izuki, Rinnosuke Mitobe). Talent — 0 % : 3 Pointer+1 · 10 % : BLK+1 · 20 % : 3 Pointer+1 · 30 % : 3 Pointer+1 · 50 % : BLK+2 · 100 % : 3 Pointer+2. Éveil — niv. 1 : Open 3-Point Accuracy+0.75% · niv. 2 : Blocking Range+0.05 · niv. 3 : Open 3-Point Accuracy+0.75%. · niv. 4 : Blocking Range+0.05 · niv. 5 : Open 3-Point Accuracy+0.75% · niv. 6 : Blocking Range+0.05.",
+        "memberSlugs": [
+          "shinji-koganei",
+          "shun-izuki",
+          "rinnosuke-mitobe"
+        ]
       }
     ],
     "testAccount": {
@@ -1823,13 +2019,27 @@
       {
         "name": "Zodiac Advantage",
         "progress": "0/12",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Shintaro Midorima",
+          "Taiga Kagami"
+        ],
+        "description": "Lien à 2 joueurs (Shintaro Midorima, Taiga Kagami). Talent — 0 % : 3 Pointer+1 · 10 % : Contest Resistance+1 · 20 % : 3 Pointer+ 1 · 30 % : 3 Pointer+1 · 50 % : Contest Resistance+2 · 100 % : 3 Pointer+2. Éveil — niv. 1 : Open 3-Point Accuracy+0.75% · niv. 2 : Contest Resistance Rate+0.5% · niv. 3 : Open 3-Point Accuracy+0.75% · niv. 4 : Contest Resistance Rate+0.5% · niv. 5 : Open 3-Point Accuracy+0.75% · niv. 6 : Contest Resistance Rate+0.5%.",
+        "memberSlugs": [
+          "shintaro-midorima",
+          "taiga-kagami"
+        ]
       },
       {
         "name": "Farewell Teammate",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Shintaro Midorima",
+          "Ryota Kise"
+        ],
+        "description": "Lien à 2 joueurs (Shintaro Midorima, Ryota Kise). Talent — 0 % : Mid-Range Shot+1 · 10 % : Pass+1 · 20 % : Mid-Range Shot+1 · 30 % : Mid-Range Shot+1 · 50 % : Pass+2 · 100 % : Mid-Range Shot+2. Éveil — niv. 1 : Open Mid-Range Shot Accuracy+0.75% · niv. 2 : Reduces Chance of Being Stolen+0.5% · niv. 3 : Open Mid-Range Shot Accuracy+0.75% · niv. 4 : Reduces Chance of Being Stolen+0.5% · niv. 5 : Open Mid-Range Shot Accuracy+0.75% · niv. 6 : Reduces Chance of Being Stolen+0.5%.",
+        "memberSlugs": [
+          "shintaro-midorima",
+          "ryota-kise"
+        ]
       }
     ],
     "testAccount": {
@@ -1937,13 +2147,27 @@
     "bonds": [
       {
         "name": "Nasty Personality",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Shoichi Imayoshi",
+          "Yukio Kasamatsu"
+        ],
+        "description": "Lien à 2 joueurs (Shoichi Imayoshi, Yukio Kasamatsu). Talent — 0 % : Pass+1 · 10 % : STL+1 · 20 % : Pass+1 · 30 % : Pass+1 · 50 % : STL+2 · 100 % : Pass+2. Éveil — niv. 1 : Reduces Chance of Being Stolen+0.5% · niv. 2 : Steal Rate+0.5% · niv. 3 : Reduces Chance of Being Stolen+0.5% · niv. 4 : Steal Rate+0.5% · niv. 5 : Reduces Chance of Being Stolen+0.5% · niv. 6 : Steal Rate+0.5%.",
+        "memberSlugs": [
+          "shoichi-imayoshi",
+          "yukio-kasamatsu"
+        ]
       },
       {
         "name": "Scheming Glasses",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Shoichi Imayoshi",
+          "Junpei Hyuga"
+        ],
+        "description": "Lien à 2 joueurs (Shoichi Imayoshi, Junpei Hyuga). Talent — 0 % : Pass+1 · 10 % : 3 Pointer+1 · 20 % : Pass+1 · 30 % : Pass+1 · 50 % : 3 Pointer+2 · 100 % : Pass+2. Éveil — niv. 1 : Reduces Chance of Being Stolen+0.5% · niv. 2 : Open 3-Point Accuracy+0.75% · niv. 3 : Reduces Chance of Being Stolen+0.5% · niv. 4 : Open 3-Point Accuracy+0.75%] · niv. 5 : Reduces Chance of Being Stolen+0.5% · niv. 6 : Open 3-Point Accuracy+0.75%.",
+        "memberSlugs": [
+          "shoichi-imayoshi",
+          "junpei-hyuga"
+        ]
       }
     ],
     "testAccount": {
@@ -2046,14 +2270,27 @@
     "bonds": [
       {
         "name": "Pretty Cool, Right?",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Shun Izuki",
+          "Junpei Hyuga"
+        ],
+        "description": "Lien à 2 joueurs (Shun Izuki, Junpei Hyuga). Talent — 0 % : 3 Pointer+1 · 10 % : Contest Resistance+1 · 20 % : 3 Pointer+ 1 · 30 % : 3 Pointer+1 · 50 % : Contest Resistance+2 · 100 % : 3 Pointer+2. Éveil — niv. 1 : Open 3-Point Accuracy+0.75% · niv. 2 : Contest Resistance Rate+0.5% · niv. 3 : Open 3-Point Accuracy+0.75% · niv. 4 : Contest Resistance Rate+0.5% · niv. 5 : Open 3-Point Accuracy+0.75% · niv. 6 : Contest Resistance Rate+0.5%.",
+        "memberSlugs": [
+          "shun-izuki",
+          "junpei-hyuga"
+        ]
       },
       {
         "name": "Don't Mind, Rookie",
-        "progress": "13/12",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Shun Izuki",
+          "Tetsuya Kuroko"
+        ],
+        "description": "Lien à 2 joueurs (Shun Izuki, Tetsuya Kuroko). Talent — 0 % : Pass+1 · 10 % : STL+1 · 20 % : Pass+1 · 30 % : Pass+1 · 50 % : STL+2 · 100 % : Pass+2. Éveil — niv. 1 : Reduces Chance of Being Stolen+0.5% · niv. 2 : Steal Rate+0.5% · niv. 3 : Reduces Chance of Being Stolen+0.5% · niv. 4 : Steal Rate+0.5% · niv. 5 : Reduces Chance of Being Stolen+0.5% · niv. 6 : Steal Rate+0.5%.",
+        "memberSlugs": [
+          "shun-izuki",
+          "tetsuya-kuroko"
+        ]
       }
     ],
     "testAccount": {
@@ -2170,11 +2407,11 @@
       {
         "name": "Fight Together",
         "progress": "3/12",
-        "activated": true,
         "members": [
           "Tetsuya Kuroko",
           "Taiga Kagami"
         ],
+        "description": "Lien à 2 joueurs (Tetsuya Kuroko, Taiga Kagami). Talent — 0 % : Dunk+1 · 10 % : Pass+1 · 20 % : Dunk+1 · 30 % : Dunk+1 · 50 % : Pass+2 · 100 % : Dunk+2. Éveil — niv. 1 : Dunk Hit+0.75% · niv. 2 : Reduces Chance of Being Stolen+0.5% · niv. 3 : Dunk Hit+0.75% · niv. 4 : Reduces Chance of Being Stolen+0.5% · niv. 5 : Dunk Hit+0.75% · niv. 6 : Reduces Chance of Being Stolen+0.5%.",
         "memberSlugs": [
           "tetsuya-kuroko",
           "taiga-kagami"
@@ -2182,12 +2419,12 @@
       },
       {
         "name": "Coordinated Counter",
-        "activated": false,
         "members": [
           "Taiga Kagami",
           "Tetsuya Kuroko",
           "Ryota Kise"
         ],
+        "description": "Lien à 3 joueurs (Taiga Kagami, Tetsuya Kuroko, Ryota Kise). Talent — 0 % : Dunk+1 · 10 % : REB+1 · 20 % : Dunk+1 · 30 % : Dunk+1 · 50 % : REB+2 · 100 % : Dunk+2. Éveil — niv. 1 : Dunk Hit+0.75% · niv. 2 : Rebound Contest+0.5 · niv. 3 : Dunk Hit+0.75% · niv. 4 : Rebound Contest+0.5 · niv. 5 : Dunk Hit+0.75% · niv. 6 : Rebound Contest+0.5.",
         "memberSlugs": [
           "taiga-kagami",
           "tetsuya-kuroko",
@@ -2323,13 +2560,29 @@
     "bonds": [
       {
         "name": "Leader's Energy",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Taisuke Otsubo",
+          "Junpei Hyuga"
+        ],
+        "description": "Lien à 2 joueurs (Taisuke Otsubo, Junpei Hyuga). Talent — 0 % : BLK+1 · 10 % : Strength+1 · 20 % : BLK+1 · 30 % : BLK+1 · 50 % : Strength+2 · 100 % : BLK+2. Éveil — niv. 1 : Blocking Range+0.05 · niv. 2 : Dash Rate+1% · niv. 3 : Blocking Range+0.05 · niv. 4 : Dash Rate+1% · niv. 5 : Blocking Range+0.05 · niv. 6 : Dash Rate+1%.",
+        "memberSlugs": [
+          "taisuke-otsubo",
+          "junpei-hyuga"
+        ]
       },
       {
         "name": "Shutoku Core",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Taisuke Otsubo",
+          "Kazunari Takao",
+          "Shintaro Midorima"
+        ],
+        "description": "Lien à 3 joueurs (Taisuke Otsubo, Kazunari Takao, Shintaro Midorima). Talent — 0 % : REB+1 · 10 % : Dunk+1 · 20 % : REB+1 · 30 % : REB+1 · 50 % : Dunk+2 · 100 % : REB+2. Éveil — niv. 1 : Rebound Contest+0.5 · niv. 2 : Dunk Hit+0.75% · niv. 3 : Rebound Contest+0.5 · niv. 4 : Dunk Hit+0.75% · niv. 5 : Rebound Contest+0.5 · niv. 6 : Dunk Hit+0.75%.",
+        "memberSlugs": [
+          "taisuke-otsubo",
+          "kazunari-takao",
+          "shintaro-midorima"
+        ]
       }
     ],
     "testAccount": {
@@ -2432,14 +2685,27 @@
     "bonds": [
       {
         "name": "Together Toward Tomorrow",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Tatsuya Himuro",
+          "Atsushi Murasakibara"
+        ],
+        "description": "Lien à 2 joueurs (Tatsuya Himuro, Atsushi Murasakibara). Talent — 0 % : 3 Pointer+1 · 10 % : Pass+1 · 20 % : 3 Pointer+1 · 30 % : 3 Pointer+1 · 50 % : Pass+2 · 100 % : 3 Pointer+2. Éveil — niv. 1 : Open 3-Point Accuracy+0.75% · niv. 2 : Reduces Chance of Being Stolen+0.5% · niv. 3 : Open 3-Point Accuracy+0.75% · niv. 4 : Reduces Chance of Being Stolen+0.5% · niv. 5 : Open 3-Point Accuracy+0.75% · niv. 6 : Reduces Chance of Being Stolen+0.5%.",
+        "memberSlugs": [
+          "tatsuya-himuro",
+          "atsushi-murasakibara"
+        ]
       },
       {
         "name": "Brotherhood",
-        "progress": "56/12",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Tatsuya Himuro",
+          "Taiga Kagami"
+        ],
+        "description": "Lien à 2 joueurs (Tatsuya Himuro, Taiga Kagami). Talent — 0 % : 3 Pointer+1 · 10 % : Contest Resistance+1 · 20 % : 3 Pointer+1 · 30 % : 3 Pointer+1 · 50 % : Contest Resistance+2 · 100 % : 3 Pointer+2. Éveil — niv. 1 : Open 3-Point Accuracy+0.75%.",
+        "memberSlugs": [
+          "tatsuya-himuro",
+          "taiga-kagami"
+        ]
       }
     ],
     "testAccount": {
@@ -2547,8 +2813,15 @@
     "bonds": [
       {
         "name": "Inspire",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Tetsuya Kuroko",
+          "Ryota Kise"
+        ],
+        "description": "Lien à 2 joueurs (Tetsuya Kuroko, Ryota Kise). Talent — 0 % : Pass+1 · 10 % : STL+1 · 20 % : Pass+1 · 30 % : Pass+1 · 50 % : STL+2 · 100 % : Pass+2. Éveil — niv. 1 : Reduces Chance of Being Stolen+0.5% · niv. 2 : Steal Rate+0.5% · niv. 3 : Reduces Chance of Being Stolen+0.5% · niv. 4 : Steal Rate+0.5% · niv. 5 : Reduces Chance of Being Stolen+0.5% · niv. 6 : Steal Rate+0.5%.",
+        "memberSlugs": [
+          "tetsuya-kuroko",
+          "ryota-kise"
+        ]
       },
       {
         "name": "Protective",
@@ -2659,8 +2932,15 @@
       {
         "name": "Starter's Strength",
         "progress": "1/12",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "Yoshitaka Moriyama",
+          "Yukio Kasamatsu"
+        ],
+        "description": "Lien à 2 joueurs (Yoshitaka Moriyama, Yukio Kasamatsu). Talent — 0 % : 3 Pointer+1 · 10 % : Contest Resistance+1 · 20 % : 3 Pointer+ 1 · 30 % : 3 Pointer+1 · 50 % : Contest Resistance+2 · 100 % : 3 Pointer+2. Éveil — niv. 1 : Open 3-Point Accuracy+0.75% · niv. 2 : Contest Resistance Rate+0.5% · niv. 3 : Open 3-Point Accuracy+0.75% · niv. 4 : Contest Resistance Rate+0.5% · niv. 5 : Open 3-Point Accuracy+0.75% · niv. 6 : Contest Resistance Rate+0.5%.",
+        "memberSlugs": [
+          "yoshitaka-moriyama",
+          "yukio-kasamatsu"
+        ]
       },
       {
         "name": "Blue Elite",
@@ -2770,12 +3050,19 @@
     ],
     "bonds": [
       {
-        "name": "Blue Elite",
-        "members": [],
-        "memberSlugs": []
+        "name": "Leader's Beatdown",
+        "members": [
+          "Ryota Kise",
+          "Yukio Kasamatsu"
+        ],
+        "description": "Lien à 2 joueurs (Ryota Kise, Yukio Kasamatsu). Talent — 0 % : 3 Pointer+1 · 10 % : Pass+1 · 20 % : 3 Pointer+1 · 30 % : 3 Pointer+1 · 50 % : Pass+2 · 100 % : 3 Pointer+2. Éveil — niv. 1 : Open 3-Point Accuracy+0.75% · niv. 2 : Reduces Chance of Being Stolen+0.5% · niv. 3 : Open 3-Point Accuracy+0.75% · niv. 4 : Reduces Chance of Being Stolen+0.5% · niv. 5 : Open 3-Point Accuracy+0.75% · niv. 6 : Reduces Chance of Being Stolen+0.5%.",
+        "memberSlugs": [
+          "ryota-kise",
+          "yukio-kasamatsu"
+        ]
       },
       {
-        "name": "Leader's Beatdown",
+        "name": "Blue Elite",
         "members": [],
         "memberSlugs": []
       }
@@ -2891,7 +3178,32 @@
         "isUltimate": true
       }
     ],
-    "bonds": [],
+    "bonds": [
+      {
+        "name": "Cool Balance",
+        "members": [
+          "ZONE Daiki Aomine",
+          "Shoichi Imayoshi"
+        ],
+        "description": "Lien à 2 joueurs (ZONE Daiki Aomine, Shoichi Imayoshi). Talent — 0 % : Dunk+1 · 10 % : REB+1 · 20 % : Dunk+1 · 30 % : Dunk+1 · 50 % : REB+2 · 100 % : Dunk+2. Éveil — niv. 1 : Dunk Hit+0.75% · niv. 2 : Rebound Contest+0.5 · niv. 3 : Dunk Hit+0.75% · niv. 4 : Rebound Contest+0.5 · niv. 5 : Dunk Hit+0.75% · niv. 6 : Rebound Contest+0.5.",
+        "memberSlugs": [
+          "zone-daiki-aomine",
+          "shoichi-imayoshi"
+        ]
+      },
+      {
+        "name": "Foe and Friend",
+        "members": [
+          "ZONE Daiki Aomine",
+          "Ryota Kise"
+        ],
+        "description": "Lien à 2 joueurs (ZONE Daiki Aomine, Ryota Kise). Talent — 0 % : Dunk+1 · 10 % : REB+1 · 20 % : Dunk+1 · 30 % : Dunk+1 · 50 % : REB+2 · 100 % : Dunk+2. Éveil — niv. 1 : Dunk Hit+0.75% · niv. 2 : Rebound Contest+0.5 · niv. 3 : Dunk Hit+0.75% · niv. 4 : Rebound Contest+0.5 · niv. 5 : Dunk Hit+0.75% · niv. 6 : Rebound Contest+0.5.",
+        "memberSlugs": [
+          "zone-daiki-aomine",
+          "ryota-kise"
+        ]
+      }
+    ],
     "testAccount": {
       "owned": false
     },
@@ -2957,13 +3269,27 @@
     "bonds": [
       {
         "name": "Boost",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "ZONE Taiga Kagami",
+          "Tetsuya Kuroko"
+        ],
+        "description": "Lien à 2 joueurs (ZONE Taiga Kagami, Tetsuya Kuroko). Talent — 0 % : Pass+1 · 10 % : REB+1 · 20 % : Pass+1 · 30 % : Pass+1 · 50 % : REB+2 · 100 % : Pass+2. Éveil — niv. 1 : Reduces Chance of Being Stolen+0.5% · niv. 2 : Rebound Contest+0.5 · niv. 3 : Reduces Chance of Being Stolen+0.5% · niv. 4 : Rebound Contest+0.5 · niv. 5 : Reduces Chance of Being Stolen+0.5% · niv. 6 : Rebound Contest+0.5.",
+        "memberSlugs": [
+          "zone-taiga-kagami",
+          "tetsuya-kuroko"
+        ]
       },
       {
         "name": "Decisive Rematch",
-        "members": [],
-        "memberSlugs": []
+        "members": [
+          "ZONE Taiga Kagami",
+          "Ryota Kise"
+        ],
+        "description": "Lien à 2 joueurs (ZONE Taiga Kagami, Ryota Kise). Talent — 0 % : Vertical+1 · 10 % : Dunk+1 · 20 % : Vertical+1 · 30 % : Vertical+1 · 50 % : Dunk+2 · 100 % : Vertical+2. Éveil — niv. 1 : Block Height+0.05 · niv. 2 : Dunk Hit+0.75% · niv. 3 : Block Height+0.05 · niv. 4 : Dunk Hit+0.75% · niv. 5 : Block Height+0.05 · niv. 6 : Dunk Hit+0.75%.",
+        "memberSlugs": [
+          "zone-taiga-kagami",
+          "ryota-kise"
+        ]
       }
     ],
     "testAccount": {
