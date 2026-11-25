@@ -1299,18 +1299,69 @@
   {
     "slug": "zone-daiki-aomine",
     "name": "ZONE Daiki Aomine",
-    "position": null,
-    "tags": [],
-    "skills": [],
+    "position": "PF",
+    "tags": [
+      "Offense",
+      "Steal"
+    ],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Explosive Speed Shift Drive",
+        "description": "Daiki Aomine retains streetball crossover moves, briefly hesitating with an explosive dribble during ball handling before immediately accelerating to drive past opponents. When on offense with ball, tap \"Explosive Speed Shift Drive\"",
+        "talentText": "Zone: Instant Drive. In Zone, Daiki Aomine lowers his center of gravity and can drive infinitely, using more direct movements to break through to extended range.",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Instinct Steal",
+        "description": "With keen intuition and superhuman reaction speed, Daiki Aomine instantly predicts opponent movements and swats the ball away. In skill zone, tap \"Instinct Steal\"",
+        "talentText": "Zone: Fatal Flaw Strike. In Zone, Daiki Aomine has higher strip success rate. When opponents are holding the ball, he exploits their weaknesses for a fatal strike. Guaranteed strip success.",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Drive Sky Rise",
+        "description": "After driving, Daiki Aomine faces defenders and raises the ball high with one arm, slamming it into the rim with towering force. In skill zone, tap \"Drive Sky Rise\"",
+        "talentText": "Zone: Ultimate Reflexes. In Zone, Daiki Aomine possesses lightning-fast crisis response ability. After dunks are blocked, he immediately adjusts his stance upon landing to join the loose ball scramble.",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Side Hook",
+        "description": "When Daiki Aomine has the ball, tap Side Hook to turn sideways and rise for a hook shot. In skill zone, tap \"Side Hook\"",
+        "talentText": "Zone: Lateral Drift Hook. In Zone, Daiki Aomine rises and drifts to one side during hook shots, creating distance from defenders to smoothly complete the hook.",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Zone",
+        "description": "Daiki Aomine's unparalleled basketball talent and absolute focus let him easily enter Zone, improving offense accuracy and movement speed while enhancing all skills with faster execution or improved mechanics. In Zone, all additional Ultimate energy beyond natural recovery converts directly to Zone duration. Tap \"Zone\" to enhance all skills",
+        "isUltimate": true
+      }
+    ],
     "bonds": [],
-    "testAccount": {},
+    "testAccount": {
+      "owned": false
+    },
     "school": "To-oh Academy",
+    "cv": "Junichi Suwabe",
+    "title": "Generation of Miracles Ace",
     "special": true,
+    "statsBars": {
+      "physical_ability": 5,
+      "special_ability": 5,
+      "spirit": 4,
+      "stamina": 4,
+      "technique": 5
+    },
+    "statsBarsMax": 5,
     "sources": [
+      "datamine",
       "manual"
     ],
-    "hasPortrait": false,
-    "hasHero": false
+    "hasPortrait": true,
+    "hasHero": true
   },
   {
     "slug": "zone-taiga-kagami",
