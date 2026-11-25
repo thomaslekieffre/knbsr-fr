@@ -43,7 +43,7 @@ function bond(b, errs, at) {
 }
 function skin(k, errs, at) {
   if (!isStr(k.name) || !k.name.trim()) errs.push(`${at}.name : chaîne non vide obligatoire`);
-  fields(k, { name: isStr, bonus: isStr, rarity: isStr, status: isStr }, errs, at);
+  fields(k, { name: isStr, bonus: isStr, rarity: isStr, status: isStr, image: isStr }, errs, at);
 }
 function awakening(a, errs, at) {
   if (!isObj(a)) return false;

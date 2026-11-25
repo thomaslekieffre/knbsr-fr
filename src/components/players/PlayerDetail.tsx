@@ -9,7 +9,7 @@ import { Badge, Panel, Soon } from "@/components/ui";
 
 /** Découpe « 「Titre」 texte 「Titre」 texte » en entrées ; sans crochets, renvoie le texte tel quel. */
 export function splitTalents(text: string): { title?: string; text: string }[] {
-  const parts = [...text.matchAll(/「([^」]+)」\s*([^「]*)/g)];
+  const parts = [...text.matchAll(/[「【\[]([^」】\]]{3,40})[」】\]]\s*([^「【\[]*)/g)];
   if (!parts.length) return [{ text }];
   return parts.map((m) => ({ title: m[1], text: m[2].trim() }));
 }
@@ -154,7 +154,11 @@ export default function PlayerDetail({ player: p }: { player: Player }) {
           <ol className="m-0 grid list-none gap-3.5 p-4 sm:p-[22px] md:grid-cols-2 xl:grid-cols-3">
             {p.skills.map((s, i) => (
               <li key={i} id={`skill-${i + 1}`} className="flex scroll-mt-24 flex-col gap-2 rounded-[14px] border-[3px] bg-[#f4f8ff] p-4" style={{ borderColor: s.isUltimate ? "var(--amber)" : "var(--line)" }}>
-                <span className="flex h-10 w-10 items-center justify-center rounded-full text-lg font-black text-white" style={{ background: s.isUltimate ? "var(--orange)" : "var(--blue)" }} aria-hidden="true">{s.slot ?? i + 1}</span>
+                {p.hasSkillIcons ? (
+                  <Image src={`/skills/${p.slug}/${s.slot ?? i + 1}.jpg`} alt="" width={64} height={64} className="h-16 w-16 rounded-full" />
+                ) : (
+                  <span className="flex h-10 w-10 items-center justify-center rounded-full text-lg font-black text-white" style={{ background: s.isUltimate ? "var(--orange)" : "var(--blue)" }} aria-hidden="true">{s.slot ?? i + 1}</span>
+                )}
                 <h3 className="m-0 text-xl font-black leading-tight">{s.name}</h3>
                 <span className="text-xs font-extrabold uppercase" style={{ color: s.isUltimate ? "var(--orange)" : "var(--blue-deep)" }}>{s.isUltimate ? tr("Ultime", "Ultimate") : s.type ?? tr("Compétence", "Skill")}</span>
                 {s.description ? <p className="m-0 text-sm leading-relaxed text-[#33466f]">{s.description}</p> : <Soon label={`${tr("Description", "Description")} : ${t("common.soon")}`} />}
@@ -181,7 +185,11 @@ export default function PlayerDetail({ player: p }: { player: Player }) {
               const on = n.unlocked === true;
               return (
                 <li key={i} className="flex flex-col items-center gap-2.5 text-center">
-                  <span className="hex flex h-24 w-24 items-center justify-center text-3xl font-black" style={{ background: on ? "linear-gradient(#FFC15A,#FF8A1F)" : "#c9d3e6", color: on ? "#4a2600" : "#4f5c79" }} aria-hidden="true">{n.index ?? i + 1}</span>
+                  {p.hasAwakeningIcons ? (
+                    <Image src={`/awakening/${p.slug}/${i + 1}.jpg`} alt="" width={96} height={96} className="h-24 w-24 rounded-full" />
+                  ) : (
+                    <span className="hex flex h-24 w-24 items-center justify-center text-3xl font-black" style={{ background: on ? "linear-gradient(#FFC15A,#FF8A1F)" : "#c9d3e6", color: on ? "#4a2600" : "#4f5c79" }} aria-hidden="true">{n.index ?? i + 1}</span>
+                  )}
                   <span className="text-[15px] font-black leading-tight">{n.name ?? `${tr("Nœud", "Node")} ${n.index ?? i + 1}`}</span>
                   {n.effect && <span className="text-xl font-black" style={{ color: on ? "#a64b00" : "#4f5c79" }}>{n.effect}</span>}
                   {n.unlocked != null && <Badge tone={on ? "warn" : "neutral"}>{on ? tr("Débloqué", "Unlocked") : tr("Verrouillé", "Locked")}</Badge>}
@@ -218,9 +226,10 @@ export default function PlayerDetail({ player: p }: { player: Player }) {
         {p.skins && p.skins.length ? (
           <ul className="m-0 grid list-none gap-3 p-4 sm:grid-cols-2 sm:p-[22px] lg:grid-cols-3">
             {p.skins.map((k) => (
-              <li key={k.name} className="rounded-xl border-2 border-line bg-soft px-4 py-3">
-                <div className="font-extrabold">{k.name}</div>
-                <div className="mt-1 flex flex-wrap gap-2 text-sm">
+              <li key={k.name} className="overflow-hidden rounded-xl border-2 border-line bg-soft">
+                {k.image && <Image src={k.image} alt={k.name} width={290} height={262} className="h-auto w-full" />}
+                <div className="px-4 pt-3 font-extrabold">{k.name}</div>
+                <div className="mt-1 flex flex-wrap gap-2 px-4 pb-3 text-sm">
                   {k.rarity && <Badge tone="warn">{k.rarity}</Badge>}
                   {k.bonus && <span className="font-bold text-muted">{k.bonus}</span>}
                 </div>

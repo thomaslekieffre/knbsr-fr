@@ -95,12 +95,14 @@
       {
         "name": "Fleurs Volantes",
         "bonus": "Contre +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/atsushi-murasakibara/fleurs-volantes.jpg"
       },
       {
         "name": "Maillot de Yôsen",
         "bonus": "Aucun attribut",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/atsushi-murasakibara/maillot-de-yosen.jpg"
       }
     ],
     "awakening": {
@@ -141,7 +143,9 @@
       ]
     },
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "daiki-aomine",
@@ -242,17 +246,20 @@
       {
         "name": "Envol Céleste",
         "bonus": "Détente +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/daiki-aomine/envol-celeste.jpg"
       },
       {
         "name": "Uniforme de Tôô",
         "bonus": "Détente +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/daiki-aomine/uniforme-de-too.jpg"
       },
       {
         "name": "Maillot de Tôô",
         "bonus": "Aucun attribut",
-        "status": "Équipé"
+        "status": "Équipé",
+        "image": "/skins/daiki-aomine/maillot-de-too.jpg"
       }
     ],
     "awakening": {
@@ -295,7 +302,9 @@
       ]
     },
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "junpei-hyuga",
@@ -396,12 +405,14 @@
       {
         "name": "Maillot d'entraînement Seirin",
         "bonus": "Tir à 3 pts +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/junpei-hyuga/maillot-d-entrainement-seirin.jpg"
       },
       {
         "name": "Maillot de Seirin",
         "bonus": "Aucun attribut",
-        "status": "Équipé"
+        "status": "Équipé",
+        "image": "/skins/junpei-hyuga/maillot-de-seirin.jpg"
       }
     ],
     "awakening": {
@@ -442,7 +453,9 @@
       ]
     },
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "kazunari-takao",
@@ -540,17 +553,20 @@
       {
         "name": "Regard du Faucon des neiges",
         "bonus": "Contrôle du ballon +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/kazunari-takao/regard-du-faucon-des-neiges.jpg"
       },
       {
         "name": "Tenue de sport de Shûtoku",
         "bonus": "Contrôle du ballon +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/kazunari-takao/tenue-de-sport-de-shutoku.jpg"
       },
       {
         "name": "Maillot de Shûtoku",
         "bonus": "Aucun attribut",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/kazunari-takao/maillot-de-shutoku.jpg"
       }
     ],
     "awakening": {
@@ -593,7 +609,9 @@
       ]
     },
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "koji-kobori",
@@ -693,12 +711,14 @@
       {
         "name": "Uniforme de Kaijô",
         "bonus": "Rebond +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/koji-kobori/uniforme-de-kaijo.jpg"
       },
       {
         "name": "Maillot de Kaijô",
         "bonus": "Aucun attribut",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/koji-kobori/maillot-de-kaijo.jpg"
       }
     ],
     "awakening": {
@@ -742,7 +762,9 @@
       ]
     },
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "koki-furihata",
@@ -829,12 +851,14 @@
       {
         "name": "Maillot d'entraînement Seirin",
         "bonus": "Lay-up +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/koki-furihata/maillot-d-entrainement-seirin.jpg"
       },
       {
         "name": "Maillot de Seirin",
         "bonus": "Aucun attribut",
-        "status": "Équipé"
+        "status": "Équipé",
+        "image": "/skins/koki-furihata/maillot-de-seirin.jpg"
       }
     ],
     "awakening": {
@@ -877,7 +901,9 @@
       ]
     },
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "kosuke-wakamatsu",
@@ -973,12 +999,14 @@
       {
         "name": "Volonté indomptable",
         "bonus": "Rebond +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/kosuke-wakamatsu/volonte-indomptable.jpg"
       },
       {
         "name": "Maillot de Tôô",
         "bonus": "Aucun attribut",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/kosuke-wakamatsu/maillot-de-too.jpg"
       }
     ],
     "awakening": {
@@ -1021,7 +1049,9 @@
       ]
     },
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "liu-wei",
@@ -1120,17 +1150,20 @@
       {
         "name": "Feux d'artifice traditionnels",
         "bonus": "Tir à mi-distance +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/liu-wei/feux-d-artifice-traditionnels.jpg"
       },
       {
         "name": "Uniforme de Yôsen",
         "bonus": "Tir à mi-distance +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/liu-wei/uniforme-de-yosen.jpg"
       },
       {
         "name": "Maillot de Yôsen",
         "bonus": "Aucun attribut",
-        "status": "Équipé"
+        "status": "Équipé",
+        "image": "/skins/liu-wei/maillot-de-yosen.jpg"
       }
     ],
     "awakening": {
@@ -1174,7 +1207,9 @@
       ]
     },
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "miracle-tetsuya-kuroko",
@@ -1271,16 +1306,20 @@
       {
         "name": "Serment de Givre Stellaire",
         "bonus": "Contrôle du ballon +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/miracle-tetsuya-kuroko/serment-de-givre-stellaire.jpg"
       },
       {
         "name": "Maillot de Seirin",
         "bonus": "Aucun attribut",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/miracle-tetsuya-kuroko/maillot-de-seirin.jpg"
       }
     ],
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": false
   },
   {
     "slug": "mitsuhiro-hayakawa",
@@ -1385,17 +1424,20 @@
         "name": "Nouvelle étoile ardente",
         "bonus": "Détente +3",
         "rarity": "Épique",
-        "status": "Équipé"
+        "status": "Équipé",
+        "image": "/skins/mitsuhiro-hayakawa/nouvelle-etoile-ardente.jpg"
       },
       {
         "name": "Uniforme de Kaijô",
         "bonus": "Détente +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/mitsuhiro-hayakawa/uniforme-de-kaijo.jpg"
       },
       {
         "name": "Maillot de Kaijô",
         "bonus": "Aucun attribut",
-        "status": "Déjà possédé"
+        "status": "Déjà possédé",
+        "image": "/skins/mitsuhiro-hayakawa/maillot-de-kaijo.jpg"
       }
     ],
     "awakening": {
@@ -1439,7 +1481,9 @@
       ]
     },
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "rinnosuke-mitobe",
@@ -1544,12 +1588,14 @@
       {
         "name": "Maillot d'entraînement Seirin",
         "bonus": "Rebond +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/rinnosuke-mitobe/maillot-d-entrainement-seirin.jpg"
       },
       {
         "name": "Maillot de Seirin",
         "bonus": "Aucun attribut",
-        "status": "Équipé"
+        "status": "Équipé",
+        "image": "/skins/rinnosuke-mitobe/maillot-de-seirin.jpg"
       }
     ],
     "awakening": {
@@ -1593,7 +1639,9 @@
       ]
     },
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "ryo-sakurai",
@@ -1689,12 +1737,14 @@
       {
         "name": "Brise marine d'Été",
         "bonus": "Tir à 3 pts +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/ryo-sakurai/brise-marine-d-ete.jpg"
       },
       {
         "name": "Maillot de Tôô",
         "bonus": "Aucun attribut",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/ryo-sakurai/maillot-de-too.jpg"
       }
     ],
     "awakening": {
@@ -1736,7 +1786,9 @@
       ]
     },
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "ryota-kise",
@@ -1836,17 +1888,20 @@
       {
         "name": "Réveillon de Noël",
         "bonus": "Tir à mi-distance +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/ryota-kise/reveillon-de-noel.jpg"
       },
       {
         "name": "Uniforme de Kaijô",
         "bonus": "Tir à mi-distance +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/ryota-kise/uniforme-de-kaijo.jpg"
       },
       {
         "name": "Maillot de Kaijô",
         "bonus": "Aucun attribut",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/ryota-kise/maillot-de-kaijo.jpg"
       }
     ],
     "awakening": {
@@ -1888,7 +1943,9 @@
       ]
     },
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "satoshi-tsuchida",
@@ -1991,12 +2048,14 @@
       {
         "name": "Maillot d'entraînement Seirin",
         "bonus": "Rebond +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/satoshi-tsuchida/maillot-d-entrainement-seirin.jpg"
       },
       {
         "name": "Maillot de Seirin",
         "bonus": "Aucun attribut",
-        "status": "Équipé"
+        "status": "Équipé",
+        "image": "/skins/satoshi-tsuchida/maillot-de-seirin.jpg"
       }
     ],
     "awakening": {
@@ -2040,7 +2099,9 @@
       ]
     },
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "seijuro-akashi",
@@ -2140,17 +2201,20 @@
       {
         "name": "Sweat sportif",
         "bonus": "Tir à mi-distance +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/seijuro-akashi/sweat-sportif.jpg"
       },
       {
         "name": "Maillot de Rakuzan",
         "bonus": "Aucun attribut",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/seijuro-akashi/maillot-de-rakuzan.jpg"
       },
       {
         "name": "Sakura onirique",
         "bonus": "Tir à mi-distance +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/seijuro-akashi/sakura-onirique.jpg"
       }
     ],
     "awakening": {
@@ -2193,7 +2257,9 @@
       ]
     },
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "shinji-koganei",
@@ -2294,12 +2360,14 @@
       {
         "name": "Maillot d'entraînement Seirin",
         "bonus": "Tir à mi-distance +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/shinji-koganei/maillot-d-entrainement-seirin.jpg"
       },
       {
         "name": "Maillot de Seirin",
         "bonus": "Aucun attribut",
-        "status": "Équipé"
+        "status": "Équipé",
+        "image": "/skins/shinji-koganei/maillot-de-seirin.jpg"
       }
     ],
     "awakening": {
@@ -2342,7 +2410,9 @@
       ]
     },
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "shintaro-midorima",
@@ -2442,17 +2512,20 @@
       {
         "name": "Ombre de bambous au vent",
         "bonus": "Tir à 3 pts +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/shintaro-midorima/ombre-de-bambous-au-vent.jpg"
       },
       {
         "name": "Tenue de sport de Shûtoku",
         "bonus": "Tir à 3 pts +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/shintaro-midorima/tenue-de-sport-de-shutoku.jpg"
       },
       {
         "name": "Maillot de Shûtoku",
         "bonus": "Aucun attribut",
-        "status": "Équipé"
+        "status": "Équipé",
+        "image": "/skins/shintaro-midorima/maillot-de-shutoku.jpg"
       }
     ],
     "awakening": {
@@ -2495,7 +2568,9 @@
       ]
     },
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "shoichi-imayoshi",
@@ -2592,17 +2667,20 @@
         "name": "Bond rapide",
         "bonus": "Interception +3",
         "rarity": "Épique",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/shoichi-imayoshi/bond-rapide.jpg"
       },
       {
         "name": "Uniforme de Tôô",
         "bonus": "Interception +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/shoichi-imayoshi/uniforme-de-too.jpg"
       },
       {
         "name": "Maillot de Tôô",
         "bonus": "Aucun attribut",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/shoichi-imayoshi/maillot-de-too.jpg"
       }
     ],
     "awakening": {
@@ -2646,7 +2724,9 @@
       ]
     },
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "shun-izuki",
@@ -2746,17 +2826,20 @@
         "name": "Message du renne",
         "bonus": "Contrôle du ballon +3",
         "rarity": "Épique",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/shun-izuki/message-du-renne.jpg"
       },
       {
         "name": "Maillot d'entraînement Seirin",
         "bonus": "Contrôle du ballon +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/shun-izuki/maillot-d-entrainement-seirin.jpg"
       },
       {
         "name": "Maillot de Seirin",
         "bonus": "Aucun attribut",
-        "status": "Équipé"
+        "status": "Équipé",
+        "image": "/skins/shun-izuki/maillot-de-seirin.jpg"
       }
     ],
     "awakening": {
@@ -2800,7 +2883,9 @@
       ]
     },
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "taiga-kagami",
@@ -2942,32 +3027,39 @@
       {
         "name": "Vision du Nouvel An",
         "bonus": "Détente +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/taiga-kagami/vision-du-nouvel-an.jpg"
       },
       {
         "name": "Garçon fougueux",
         "bonus": "Détente +3",
         "rarity": "Épique",
-        "status": "Équipé"
+        "status": "Équipé",
+        "image": "/skins/taiga-kagami/garcon-fougueux.jpg"
       },
       {
         "name": "Maillot d'entraînement Seirin",
         "bonus": "Détente +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/taiga-kagami/maillot-d-entrainement-seirin.jpg"
       },
       {
         "name": "Étoile de feu",
         "bonus": "Détente +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/taiga-kagami/etoile-de-feu.jpg"
       },
       {
         "name": "Maillot de Seirin",
         "bonus": "Aucun attribut",
-        "status": "Déjà possédé"
+        "status": "Déjà possédé",
+        "image": "/skins/taiga-kagami/maillot-de-seirin.jpg"
       }
     ],
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "taisuke-otsubo",
@@ -3065,17 +3157,20 @@
       {
         "name": "Ombre du vent d'azur",
         "bonus": "Rebond +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/taisuke-otsubo/ombre-du-vent-d-azur.jpg"
       },
       {
         "name": "Tenue de sport de Shûtoku",
         "bonus": "Rebond +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/taisuke-otsubo/tenue-de-sport-de-shutoku.jpg"
       },
       {
         "name": "Maillot de Shûtoku",
         "bonus": "Aucun attribut",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/taisuke-otsubo/maillot-de-shutoku.jpg"
       }
     ],
     "awakening": {
@@ -3119,7 +3214,9 @@
       ]
     },
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "tatsuya-himuro",
@@ -3219,12 +3316,14 @@
       {
         "name": "Maillot de Yôsen",
         "bonus": "Aucun attribut",
-        "status": "Déjà possédé"
+        "status": "Déjà possédé",
+        "image": "/skins/tatsuya-himuro/maillot-de-yosen.jpg"
       },
       {
         "name": "Lame Sakura au Cœur de Glace",
         "bonus": "Tir à 3 pts +3",
-        "status": "Équipé"
+        "status": "Équipé",
+        "image": "/skins/tatsuya-himuro/lame-sakura-au-cur-de-glace.jpg"
       }
     ],
     "awakening": {
@@ -3268,7 +3367,9 @@
       ]
     },
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "tetsuya-kuroko",
@@ -3376,12 +3477,14 @@
         "name": "Cloche de Noël",
         "bonus": "Contrôle du ballon +3",
         "rarity": "Épique",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/tetsuya-kuroko/cloche-de-noel.jpg"
       },
       {
         "name": "Brise estivale",
         "bonus": "Contrôle du ballon +3",
-        "status": "Déjà possédé"
+        "status": "Déjà possédé",
+        "image": "/skins/tetsuya-kuroko/brise-estivale.jpg"
       },
       {
         "name": "Maillot d'entraînement Seirin",
@@ -3391,17 +3494,20 @@
       {
         "name": "Chemise Seirin",
         "bonus": "Contrôle du ballon +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/tetsuya-kuroko/chemise-seirin.jpg"
       },
       {
         "name": "Balade urbaine",
         "bonus": "Contrôle du ballon +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/tetsuya-kuroko/balade-urbaine.jpg"
       },
       {
         "name": "Maillot de Seirin",
         "bonus": "Aucun attribut",
-        "status": "Déjà possédé"
+        "status": "Déjà possédé",
+        "image": "/skins/tetsuya-kuroko/maillot-de-seirin.jpg"
       }
     ],
     "awakening": {
@@ -3444,7 +3550,9 @@
       ]
     },
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "yoshitaka-moriyama",
@@ -3547,12 +3655,14 @@
       {
         "name": "Uniforme de Kaijô",
         "bonus": "Tir à 3 pts +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/yoshitaka-moriyama/uniforme-de-kaijo.jpg"
       },
       {
         "name": "Maillot de Kaijô",
         "bonus": "Aucun attribut",
-        "status": "Équipé"
+        "status": "Équipé",
+        "image": "/skins/yoshitaka-moriyama/maillot-de-kaijo.jpg"
       }
     ],
     "awakening": {
@@ -3595,7 +3705,9 @@
       ]
     },
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "yukio-kasamatsu",
@@ -3699,17 +3811,20 @@
       {
         "name": "Étoile Cool",
         "bonus": "Contrôle du ballon +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/yukio-kasamatsu/etoile-cool.jpg"
       },
       {
         "name": "Uniforme de Kaijô",
         "bonus": "Contrôle du ballon +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/yukio-kasamatsu/uniforme-de-kaijo.jpg"
       },
       {
         "name": "Maillot de Kaijô",
         "bonus": "Aucun attribut",
-        "status": "Équipé"
+        "status": "Équipé",
+        "image": "/skins/yukio-kasamatsu/maillot-de-kaijo.jpg"
       }
     ],
     "awakening": {
@@ -3752,7 +3867,9 @@
       ]
     },
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": true
   },
   {
     "slug": "zone-daiki-aomine",
@@ -3844,24 +3961,29 @@
       {
         "name": "Ombre fulgurante",
         "bonus": "Détente +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/zone-daiki-aomine/ombre-fulgurante.jpg"
       },
       {
         "name": "Flamme d'azur et vent vif",
         "bonus": "Détente +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/zone-daiki-aomine/flamme-d-azur-et-vent-vif.jpg"
       },
       {
         "name": "Maillot de Tôô",
         "bonus": "Aucun attribut",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/zone-daiki-aomine/maillot-de-too.jpg"
       }
     ],
     "sources": [
       "datamine"
     ],
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": false
   },
   {
     "slug": "zone-taiga-kagami",
@@ -3958,20 +4080,25 @@
       {
         "name": "Flammes de marée montante",
         "bonus": "Détente +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/zone-taiga-kagami/flammes-de-maree-montante.jpg"
       },
       {
         "name": "Flamme écarlate et tonnerre",
         "bonus": "Détente +3",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/zone-taiga-kagami/flamme-ecarlate-et-tonnerre.jpg"
       },
       {
         "name": "Maillot de Seirin",
         "bonus": "Aucun attribut",
-        "status": "NEW"
+        "status": "NEW",
+        "image": "/skins/zone-taiga-kagami/maillot-de-seirin.jpg"
       }
     ],
     "hasPortrait": true,
-    "hasHero": true
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasAwakeningIcons": false
   }
 ]

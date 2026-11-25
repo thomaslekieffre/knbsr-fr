@@ -24,7 +24,7 @@ export type Talent = { name?: string; description?: string };
 /** Relevé du compte de test : valeurs propres à CE compte, pas des stats intrinsèques du joueur. */
 export type TestAccount = { owned?: boolean; rank?: string; level?: number; levelMax?: boolean; score?: number; talentPct?: number };
 
-export type PlayerSkin = { name: string; bonus?: string; rarity?: string; status?: string };
+export type PlayerSkin = { name: string; bonus?: string; rarity?: string; status?: string; image?: string };
 
 export type Player = {
   slug: string;
@@ -37,6 +37,8 @@ export type Player = {
   title?: string;
   hasPortrait?: boolean; // public/portraits/<slug>.jpg présent
   hasHero?: boolean; // public/heroes/<slug>.jpg présent
+  hasSkillIcons?: boolean; // public/skills/<slug>/<1-5>.jpg présents
+  hasAwakeningIcons?: boolean; // public/awakening/<slug>/<1-6>.jpg présents
   image?: string; // optionnel : URL/chemin d'un portrait que TU as le droit d'utiliser
   statsBars?: Record<string, number>;
   statsBarsMax?: number;
