@@ -202,7 +202,9 @@ const forecast = fs.existsSync(forecastFile) ? readJson(forecastFile) : null;
 if (forecast) {
   const errs = validateForecast(forecast);
   if (errs.length) { console.error("[build-data] prévision invalide (data/roadmap-forecast.json) :"); errs.forEach((m) => console.error(`  - ${m}`)); process.exit(1); }
-  for (const e of forecastEvents(forecast)) addEvent(e);
+  // Une entrée manuelle (data/events.json) de même id remplace l'événement de prévision : c'est ainsi qu'une bannière sortie passe de « théorie » à « confirmé ».
+  const manualIds = new Set(manual.map((m) => m.id).filter(Boolean));
+  for (const e of forecastEvents(forecast)) if (!manualIds.has(e.id)) addEvent(e);
 }
 const evOut = [...events.values()].sort((a, b) => String(a.start ?? "9999").localeCompare(String(b.start ?? "9999")) || a.name.localeCompare(b.name));
 const usedIds = new Set();

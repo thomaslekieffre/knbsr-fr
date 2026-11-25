@@ -1297,6 +1297,22 @@
     "hasHero": false
   },
   {
+    "slug": "zone-daiki-aomine",
+    "name": "ZONE Daiki Aomine",
+    "position": null,
+    "tags": [],
+    "skills": [],
+    "bonds": [],
+    "testAccount": {},
+    "school": "To-oh Academy",
+    "special": true,
+    "sources": [
+      "manual"
+    ],
+    "hasPortrait": false,
+    "hasHero": false
+  },
+  {
     "slug": "zone-taiga-kagami",
     "name": "ZONE Taiga Kagami",
     "position": "PF",

@@ -149,21 +149,20 @@
   },
   {
     "id": "prevision-banniere-01-daiki-aomine-zone",
-    "name": "Bannière n°1 : Aomine ZONE (prévision)",
+    "name": "Bannière ZONE Daiki Aomine",
     "type": "gacha",
     "start": "2026-11-25",
     "end": null,
     "players": [
-      "Daiki Aomine (ZONE)"
+      "zone-daiki-aomine"
     ],
-    "status": "theory",
+    "status": "confirmed",
     "sources": [
-      "Prévision communautaire « Les 12 prochaines bannières »"
+      "Sortie signalée par l'utilisateur du site le 2026-11-25 (date de fin non relevée)"
     ],
-    "note": "Date indicative : changement de bannière à la fin du portail précédent, puis intervalles de la prévision (non officielle, version NA à confirmer en Europe).",
-    "indicative": true,
+    "note": "Date de fin non relevée dans le jeu.",
     "playerSlugs": [
-      "daiki-aomine"
+      null
     ]
   },
   {

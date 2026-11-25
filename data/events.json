@@ -142,5 +142,21 @@
       "https://x.com/KBSR_EU/status/2120457225655505147"
     ],
     "note": "Annonce postérieure à l'annonce « 7 jours avant » (2026-11-05) et antérieure au lancement ; date exacte inconnue."
+  },
+  {
+    "id": "prevision-banniere-01-daiki-aomine-zone",
+    "name": "Bannière ZONE Daiki Aomine",
+    "type": "gacha",
+    "start": "2026-11-25",
+    "end": null,
+    "players": [
+      "zone-daiki-aomine"
+    ],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "Sortie signalée par l'utilisateur du site le 2026-11-25 (date de fin non relevée)"
+    ],
+    "note": "Date de fin non relevée dans le jeu."
   }
 ]
