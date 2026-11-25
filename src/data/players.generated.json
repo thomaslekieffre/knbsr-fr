@@ -3,7 +3,10 @@
     "slug": "atsushi-murasakibara",
     "name": "Atsushi Murasakibara",
     "position": "C",
-    "tags": [],
+    "tags": [
+      "Block",
+      "Rebound"
+    ],
     "skills": [
       {
         "slot": 1,
@@ -36,17 +39,76 @@
         "isUltimate": true
       }
     ],
-    "bonds": [],
+    "bonds": [
+      {
+        "name": "Childish",
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "Twin Stars",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
-      "owned": false
+      "owned": false,
+      "talentPct": 0
     },
     "sources": [
       "seed",
       "datamine",
       "manual"
     ],
+    "school": "Yosen High School",
+    "cv": "Kenichi Suzumura",
+    "title": "Generation of Miracles Center",
+    "statsBars": {
+      "physical_ability": 5,
+      "special_ability": 5,
+      "spirit": 4,
+      "stamina": 5,
+      "technique": 5
+    },
+    "statsBarsMax": 5,
+    "awakening": {
+      "nodes": [
+        {
+          "index": "I",
+          "name": "Divine Offering",
+          "description": "For each successful block or dunk by Atsushi Murasakibara, the Shield of Aegis or Thor's Hammer ultimate cap drops by 2. Stacks up"
+        },
+        {
+          "index": "II",
+          "name": "Divine Strength",
+          "description": "When Atsushi Murasakibara uses Thor's Hammer to knock back opponents and score, all dunk skills gain Thunder God's Power. Greater"
+        },
+        {
+          "index": "III",
+          "name": "Divine Reflexes",
+          "description": "Atsushi Murasakibara's superhuman reflexes let him use the Shield of Aegis directly during recovery of any blocking skill."
+        },
+        {
+          "index": "IV",
+          "name": "Divine Sight",
+          "effect": "Strength+5",
+          "description": "When Atsushi Murasakibara uses the Shield of Aegis or Crush Block to stop opponent dunks, absolute power dominance can knock"
+        },
+        {
+          "index": "V",
+          "name": "Zeus Domain",
+          "description": "When Atsushi Murasakibara successfully blocks with the Shield of Aegis, he forms interference domain during ultra-wide"
+        },
+        {
+          "index": "VI",
+          "name": "Divine Tip-Off",
+          "effect": "REB+5",
+          "description": "Atsushi Murasakibara's superhuman long arms give him absolute dominance in tip-off battles."
+        }
+      ]
+    },
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   },
   {
     "slug": "daiki-aomine",
@@ -83,18 +145,31 @@
         "isUltimate": true
       }
     ],
-    "bonds": [],
+    "bonds": [
+      {
+        "name": "Clash of Titans",
+        "progress": "1/12",
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "Perfect Teamwork",
+        "progress": "1/12",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
       "rank": "S",
       "level": 50,
-      "score": 1614,
+      "score": 1074,
       "levelMax": true,
-      "talentPct": 61,
+      "talentPct": 0,
       "owned": true
     },
     "school": "To-oh Academy",
     "cv": "Junichi Suwabe",
-    "title": "Generation of Miracles Ace",
+    "title": "Generation of Miracles Ace GAK UEL",
     "statsBars": {
       "physical_ability": 5,
       "special_ability": 5,
@@ -109,14 +184,57 @@
       "datamine",
       "manual"
     ],
+    "awakening": {
+      "nodes": [
+        {
+          "index": "I",
+          "name": "First Glimpse",
+          "effect": "Mid-Range Shot+5",
+          "description": "When Daiki Aomine uses Zone skills, they become guaranteed makes. Scoring with Formless skills grants 4 extra energy. Scoring with"
+        },
+        {
+          "index": "II",
+          "name": "Lightning Reception",
+          "effect": "BLK+5",
+          "description": "Hold Lightning Reception for Daiki Aomine to rapidly hop step back and catch teammate passes, then drive past opponents"
+        },
+        {
+          "index": "III",
+          "name": "Sonic Arc",
+          "effect": "Contest Resistance+5",
+          "description": "Daiki Aomine's swing-shot trajectories move faster. Harder for opponents to block."
+        },
+        {
+          "index": "IV",
+          "name": "Backboard Extremes",
+          "effect": "Layup+5",
+          "description": "During center Glide Dunk facing basket, activate Ultimate and tap Formless: Backboard Extremes for Daiki Aomine to pull back"
+        },
+        {
+          "index": "V",
+          "name": "Quick Release",
+          "effect": "Pass+5",
+          "description": "Daiki Aomine's ultra-fast rhythm changes during drives expand ankle breaker judgment range by 20%."
+        },
+        {
+          "index": "VI",
+          "name": "Heaven Eye Putback",
+          "effect": "REB+5",
+          "description": "In Rebound, activate Ultimate and tap Formless: Heaven Eye Putback for Daiki Aomine to leap with one arm, secure the rebound without"
+        }
+      ]
+    },
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   },
   {
     "slug": "junpei-hyuga",
     "name": "Junpei Hyuga",
     "position": "SG",
-    "tags": [],
+    "tags": [
+      "Steal",
+      "3-Pointer"
+    ],
     "skills": [
       {
         "slot": 1,
@@ -144,12 +262,26 @@
         "isUltimate": true
       }
     ],
-    "bonds": [],
+    "bonds": [
+      {
+        "name": "Now's the Time!",
+        "progress": "7/12",
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "Senior's Approval",
+        "progress": "1/72",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
       "owned": true,
       "rank": "D",
       "level": 1,
-      "talentPct": 0
+      "talentPct": 0,
+      "score": 264
     },
     "school": "Seirin High School",
     "sources": [
@@ -157,14 +289,66 @@
       "datamine",
       "manual"
     ],
+    "cv": "Yoshimasa Hosoya",
+    "title": "Reliable Leader with Persona Disorder",
+    "statsBars": {
+      "physical_ability": 3,
+      "special_ability": 3,
+      "spirit": 4,
+      "stamina": 4,
+      "technique": 3
+    },
+    "statsBarsMax": 5,
+    "awakening": {
+      "nodes": [
+        {
+          "index": "I",
+          "name": "Dual Allocation",
+          "effect": "Contest Resistance+5",
+          "description": "In normal persona, Junpei Hyuga's energy recovery +30%. In Corruption persona, energy recovery -20%."
+        },
+        {
+          "index": "II",
+          "name": "Desperate Push",
+          "effect": "STL+5",
+          "description": "When Junpei Hyuga successfully triggers Desperate Steal twice, Desperate Intercept can trigger without acceleration."
+        },
+        {
+          "index": "III",
+          "name": "Corrupted Range",
+          "effect": "3 Pointer+5",
+          "description": "In Corruption, Junpei Hyuga gains enhanced shooting accuracy and range. 3-Pointer accuracy +5% and 3-Pointer decay distance +2."
+        },
+        {
+          "index": "IV",
+          "name": "Low Step-Back",
+          "effect": "Run+5",
+          "description": "All step back shots triggered during Junpei Hyuga's Forward Burst and Corruption Speed Boost use acceleration for greater step back"
+        },
+        {
+          "index": "V",
+          "name": "Total Counter",
+          "effect": "Pass+5",
+          "description": "Junpei Hyuga's Fastbreak Shot duration +1s. If Corruption Counter scores successfully, Corruption duration +4s."
+        },
+        {
+          "index": "VI",
+          "name": "Corrupted Drive Shot",
+          "description": "During drives accelerated by Corruption Speed, tap Corrupted Drive Shot for Junpei Hyuga to interrupt and rise immediately for"
+        }
+      ]
+    },
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   },
   {
     "slug": "kazunari-takao",
     "name": "Kazunari Takao",
     "position": "PG",
-    "tags": [],
+    "tags": [
+      "Steal",
+      "Pass"
+    ],
     "skills": [
       {
         "slot": 1,
@@ -192,23 +376,88 @@
         "isUltimate": true
       }
     ],
-    "bonds": [],
+    "bonds": [
+      {
+        "name": "Same Type",
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "First Meeting",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
-      "owned": false
+      "owned": false,
+      "talentPct": 0
     },
     "sources": [
       "seed",
       "datamine",
       "manual"
     ],
+    "school": "Shutoku High School",
+    "cv": "Tatsuhisa Suzukil",
+    "title": "Hawk Eye That Sees All",
+    "statsBars": {
+      "physical_ability": 4,
+      "special_ability": 4,
+      "spirit": 4,
+      "stamina": 3,
+      "technique": 3
+    },
+    "statsBarsMax": 5,
+    "awakening": {
+      "nodes": [
+        {
+          "index": "I",
+          "name": "Hawk Eye Craving",
+          "effect": "Dribble+5",
+          "description": "Kazunari Takao fully commits to enter Hawk Eye sooner. Ultimate cap decreases by 20 points. Any highlight grants extra 2 energy."
+        },
+        {
+          "index": "II",
+          "name": "Hawk Swoop Flash",
+          "effect": "STL+5",
+          "description": "During dive steps, tap Hawk Swoop Strike for Kazunari Takao to leap and steal the moment he lands. Guaranteed possession if steal"
+        },
+        {
+          "index": "III",
+          "name": "Hawk Rules All",
+          "effect": "Pass+5",
+          "description": "In Hawk Eye, Kazunari Takao quickly locates teammates in perfect position (no opponents within 2 meters), delivering higher"
+        },
+        {
+          "index": "IV",
+          "name": "Falcon Layup",
+          "description": "In Hawk Eye, Kazunari Takao pre-locates rim position. His Falcon Strike Layup skills gain faster release."
+        },
+        {
+          "index": "V",
+          "name": "Hawk Snatches Swallow",
+          "effect": "Run+5",
+          "description": "During dive steps, Kazunari Takao can instantly change motion mid-air to steal passes. Each success increases Steal Rate by +2%"
+        },
+        {
+          "index": "VI",
+          "name": "Dive Falcon Strike",
+          "effect": "Contest Resistance+5",
+          "description": "During dive steps, hold Dive Falcon Strike for Kazunari Takao to instantly rise for faster layup the moment he catches and lands."
+        }
+      ]
+    },
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   },
   {
     "slug": "koji-kobori",
     "name": "Koji Kobori",
     "position": "C",
-    "tags": [],
+    "tags": [
+      "Rebound",
+      "Box-Out"
+    ],
     "skills": [
       {
         "slot": 1,
@@ -236,23 +485,88 @@
         "isUltimate": false
       }
     ],
-    "bonds": [],
+    "bonds": [
+      {
+        "name": "Vigor",
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "Blue Elite",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
-      "owned": false
+      "owned": false,
+      "talentPct": 0
     },
     "sources": [
       "seed",
       "datamine",
       "manual"
     ],
+    "school": "Kaijo High School",
+    "cv": "Yoshihito Sasaki",
+    "title": "Solid Defense",
+    "statsBars": {
+      "physical_ability": 4,
+      "special_ability": 4,
+      "spirit": 4,
+      "stamina": 5,
+      "technique": 4
+    },
+    "statsBarsMax": 5,
+    "awakening": {
+      "nodes": [
+        {
+          "index": "I",
+          "name": "Heaven Rewards",
+          "effect": "REB+5",
+          "description": "If Koji Kobori is in disadvantageous box-out position and gets pushed without triggering Leverage Spin Box-Out, he accumulates"
+        },
+        {
+          "index": "II",
+          "name": "Charge Quick Shot",
+          "effect": "Close-Range Shot+5",
+          "description": "Koji Kobori's Catch & Shoot and Landing Quick Shot use charging crouch motions. Faster jump speed and quicker release."
+        },
+        {
+          "index": "III",
+          "name": "Immovable",
+          "effect": "Strength+5",
+          "description": "If Koji Kobori uses Spot Box-Out to position opponents behind, he can also trigger Vertical Twin Grab."
+        },
+        {
+          "index": "IV",
+          "name": "ZONE Expansion",
+          "effect": "STL+5",
+          "description": "Paint Pass Swat response area expands to within the 3-pointer line. If passer grabbed rebound within 2s, gain +5% steal chance."
+        },
+        {
+          "index": "V",
+          "name": "Board Destiny",
+          "description": "Each successful Vertical Twin Grab by Koji Kobori grants +0.2 rebound range and +1 box-out contest attribute. Stacks up to 5 times per"
+        },
+        {
+          "index": "VI",
+          "name": "Paint Quick Shot",
+          "effect": "Contest Resistance+5",
+          "description": "Koji Kobori unlocks individual post-up ability. In paint area, tap Paint Quick Shot to rise rapidly and shoot."
+        }
+      ]
+    },
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   },
   {
     "slug": "koki-furihata",
     "name": "Koki Furihata",
     "position": "PG",
-    "tags": [],
+    "tags": [
+      "Steal",
+      "Pass"
+    ],
     "skills": [
       {
         "slot": 1,
@@ -280,12 +594,20 @@
         "isUltimate": true
       }
     ],
-    "bonds": [],
+    "bonds": [
+      {
+        "name": "Excellent Pass",
+        "progress": "2/12",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
       "owned": true,
       "rank": "D",
       "level": 1,
-      "talentPct": 8
+      "talentPct": 8,
+      "score": 307
     },
     "school": "Seirin High School",
     "sources": [
@@ -293,14 +615,64 @@
       "datamine",
       "manual"
     ],
+    "cv": "Naoki Mizutani",
+    "title": "First-Year Mediator",
+    "statsBars": {
+      "physical_ability": 2,
+      "special_ability": 2,
+      "spirit": 1,
+      "stamina": 2,
+      "technique": 3
+    },
+    "statsBarsMax": 5,
+    "awakening": {
+      "nodes": [
+        {
+          "index": "I",
+          "name": "Adept",
+          "description": "Each successful steal by Koki Furihata this game increases Steal Rate by 1% and Steal Success by 1%. Stacks up to 5 times."
+        },
+        {
+          "index": "II",
+          "name": "Fastbreak Layup",
+          "description": "After Koki Furihata successfully steals outside the 3-pointer line, tap Fastbreak Layup to immediately use faster layup."
+        },
+        {
+          "index": "III",
+          "name": "Careful Guard",
+          "description": "For 3s after successful steals, Koki Furihata's cautious passing increases safe pass distance and reduces steal risk."
+        },
+        {
+          "index": "IV",
+          "name": "Lightning Spin",
+          "effect": "Run+5",
+          "description": "Koki Furihata leverages speed advantage to turn even faster during maximum acceleration."
+        },
+        {
+          "index": "V",
+          "name": "Slow Pace",
+          "effect": "Dribble+5",
+          "description": "Koki Furihata slows ball-handling rhythm to calm teammates. When teammates receive passes, Mid-Range accuracy and 3-Pointer"
+        },
+        {
+          "index": "VI",
+          "name": "Ultimate Flash Steal",
+          "effect": "STL+5",
+          "description": "In Extreme Acceleration, tap Ultimate Flash Steal for Koki Furihata to steal at higher speed."
+        }
+      ]
+    },
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   },
   {
     "slug": "kosuke-wakamatsu",
     "name": "Kosuke Wakamatsu",
     "position": "C",
-    "tags": [],
+    "tags": [
+      "Block",
+      "Rebound"
+    ],
     "skills": [
       {
         "slot": 1,
@@ -328,55 +700,271 @@
         "isUltimate": true
       }
     ],
-    "bonds": [],
+    "bonds": [
+      {
+        "name": "Dual Leaders",
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "Diligence and Laziness",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
-      "owned": false
+      "owned": false,
+      "talentPct": 0
     },
     "sources": [
       "seed",
       "datamine",
       "manual"
     ],
+    "school": "To-oh Academy",
+    "cv": "Kosuke Toriumi",
+    "title": "Hotblooded Powerhouse",
+    "statsBars": {
+      "physical_ability": 5,
+      "special_ability": 3,
+      "spirit": 4,
+      "stamina": 5,
+      "technique": 3
+    },
+    "statsBarsMax": 5,
+    "awakening": {
+      "nodes": [
+        {
+          "index": "I",
+          "name": "Short Fuse",
+          "effect": "Contest Resistance+5",
+          "description": "Kosuke Wakamatsu's impulsive personality makes him more easily angered and ready for Burst. Ultimate energy cap decreases, and"
+        },
+        {
+          "index": "II",
+          "name": "Pursuit Block",
+          "description": "When facing layups or dunks that have already broken through to his front, Kosuke Wakamatsu instantly flies up and blocks from the"
+        },
+        {
+          "index": "III",
+          "name": "Eternal Fury",
+          "effect": "Mid-Range Shot+5",
+          "description": "[Attributes Up] Mid-Range Shot+5 [Explanation) During Ultimate duration, using any Burst skill motion for highlight performances extends Ultimate duration by 3s."
+        },
+        {
+          "index": "IV",
+          "name": "Catch Stride Tomahawk",
+          "effect": "Run+5",
+          "description": "In Burst, hold Catch Stride Tomahawk for Kosuke Wakamatsu to stride forward and rise upon receiving the pass for a tomahawk"
+        },
+        {
+          "index": "V",
+          "name": "Indomitable Spirit",
+          "effect": "Vertical+5",
+          "description": "Kosuke Wakamatsu refuses to hand over victory. If Rage Ignition is activated while his team is trailing, ultimate duration extends by an"
+        },
+        {
+          "index": "VI",
+          "name": "Two-Handed Putback",
+          "effect": "REB+5",
+          "description": "Eager to help his team break through, when competing for offensive rebounds in Burst, tap Two-Handed Putback for Kosuke"
+        }
+      ]
+    },
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   },
   {
     "slug": "liu-wei",
     "name": "Liu Wei",
     "position": "SF",
-    "tags": [],
-    "skills": [],
-    "bonds": [],
+    "tags": [
+      "Block",
+      "Rebound"
+    ],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Volleyball Block",
+        "description": "When facing opponent front shots, tap Volleyball Block to have Liu Wei leap high like a volleyball blocker with single arm raised for the block. When opponent shoots, tap \"Volleyball Block\"",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Defensive Rebound",
+        "description": "Liu Wei leaps with full effort for defensive rebounds in front of him, raising both hands high to secure the ball. When going for defensive rebound, tap \"Defensive Rebound\"",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Low Stance Defense",
+        "description": "When guarding, Liu Wei lowers his center of gravity as much as possible for quicker lateral movement. Makes breakthroughs and shots difficult for opponents. When an opponent has possession, hold \"Low Stance Defense\"",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Catch & Floater",
+        "description": "When a teammate has possession, hold Catch & Floater for Liu Wei to prepare to score. He catches and rises immediately for the floater. When a teammate has possession, hold \"Catch & Floater\"",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Swift as Wind",
+        "description": "Without the ball, Liu Wei can quickly lower his stance and dash out like a gale. Classified as boost skill. Without ball, tap \"Swift as Wind\"",
+        "isUltimate": true
+      }
+    ],
+    "bonds": [
+      {
+        "name": "Rebound Instinct",
+        "progress": "4/12",
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "Tall and Strong",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
       "owned": true,
       "rank": "C",
       "level": 20,
-      "talentPct": 4
+      "talentPct": 4,
+      "score": 456
     },
     "sources": [
       "seed",
       "datamine"
     ],
+    "school": "Yosen High School",
+    "cv": "Shigeyuki Susaki",
+    "title": "Tall Inside Force",
+    "statsBars": {
+      "physical_ability": 5,
+      "special_ability": 3,
+      "spirit": 4,
+      "stamina": 4,
+      "technique": 5
+    },
+    "statsBarsMax": 5,
+    "awakening": {
+      "nodes": [
+        {
+          "index": "I",
+          "name": "Swift as Wind",
+          "effect": "REB+5",
+          "description": "Each time Liu Wei attempts blocks or rebounds (offensive and defensive), if he doesn't get knocked back, he can adjust mid-air and use"
+        },
+        {
+          "index": "II",
+          "name": "Swift as Lightning",
+          "effect": "BLK+5",
+          "description": "Liu Wei leans forward more aggressively. When using Swift as Wind, he charges forward like lightning over greater distance."
+        },
+        {
+          "index": "III",
+          "name": "Immovable Mountain",
+          "effect": "Contest+5",
+          "description": "When facing opponent dunks and layups, Liu Wei's tall frame guards the paint like a mountain. Reduces his knockback chance by 10%."
+        },
+        {
+          "index": "IV",
+          "name": "Aggressive Fire",
+          "effect": "Vertical+5",
+          "description": "When Liu Wei is staggered after being blocked (shots, layups, dunks), tap Swift as Wind to adjust his form like blazing fire and"
+        },
+        {
+          "index": "V",
+          "name": "Steady as Forest",
+          "description": "Liu Wei's calm and steady personality leads him to analyze Swift as Wind usage carefully. Enables faster Ultimate use (energy"
+        },
+        {
+          "index": "VI",
+          "name": "Mysterious Shadow",
+          "effect": "Mid-Range Shot+5",
+          "description": "Liu Wei slightly lowers his center of gravity in scoring preparation and uses catch momentum to improve release speed for"
+        }
+      ]
+    },
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   },
   {
     "slug": "miracle-tetsuya-kuroko",
     "name": "Miracle Tetsuya Kuroko",
     "position": null,
-    "tags": [],
-    "skills": [],
-    "bonds": [],
+    "tags": [
+      "Offense",
+      "Pass"
+    ],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Vanishing Dribble",
+        "description": "Tetsuya Kuroko weakens his presence and lowers his center of gravity, quickly breaking through from the defenders' line of sight. When on offense with ball, tap \"Vanishing Dribble\"",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Phantom Shot",
+        "description": "Under Daiki Aomine's guidance, Tetsuya Kuroko combines his passing technique with shooting form, creating a unique shooting style that's difficult to block. In skill zone, tap \"Phantom Shot\"",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Ignite Pass: Spin",
+        "description": "When teammates have the ball, hold Ignite Pass: Spin for Tetsuya Kuroko to quickly redirect teammates' passes using spinning ball-striking technique. When a teammate has possession, hold \"Ignite Pass: Spin\"",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Fearless Dive",
+        "description": "Tetsuya Kuroko dives with full effort for loose balls to secure possession. When competing for loose ball, tap \"Fearless Dive\" to activate",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Misdirection Overflow Drive",
+        "description": "When a teammate is in drive and Tetsuya Kuroko is within 4 meters of the ball-handler, he works hard to enhance his presence and attract defensive attention. The ball-handler disappears for a moment to complete the breakthrough. When teammate drives with ball, tap \"Misdirection Overflow Drive\"",
+        "isUltimate": true
+      }
+    ],
+    "bonds": [
+      {
+        "name": "Light and Shadow",
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "Light of the Past",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
-      "owned": false
+      "owned": false,
+      "talentPct": 0
     },
     "special": true,
     "sources": [
       "seed",
       "datamine"
     ],
+    "school": "Teiko Middle School",
+    "cv": "Kensho Ono",
+    "title": "Phantom Sixth Player",
+    "statsBars": {
+      "physical_ability": 2,
+      "special_ability": 5,
+      "spirit": 4,
+      "stamina": 2,
+      "technique": 3
+    },
+    "statsBarsMax": 5,
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   },
   {
     "slug": "mitsuhiro-hayakawa",
@@ -525,7 +1113,10 @@
     "slug": "rinnosuke-mitobe",
     "name": "Rinnosuke Mitobe",
     "position": "C",
-    "tags": [],
+    "tags": [
+      "Guarding",
+      "Screen"
+    ],
     "skills": [
       {
         "slot": 1,
@@ -553,12 +1144,25 @@
         "isUltimate": true
       }
     ],
-    "bonds": [],
+    "bonds": [
+      {
+        "name": "Triple Defense",
+        "progress": "1/12",
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "Regroup",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
       "owned": true,
       "rank": "B",
       "level": 25,
-      "talentPct": 0
+      "talentPct": 0,
+      "score": 451
     },
     "school": "Seirin High School",
     "sources": [
@@ -566,14 +1170,67 @@
       "datamine",
       "manual"
     ],
+    "cv": "Go Inoue",
+    "title": "Silent Master Supporting the Paint",
+    "statsBars": {
+      "physical_ability": 3,
+      "special_ability": 2,
+      "spirit": 3,
+      "stamina": 4,
+      "technique": 3
+    },
+    "statsBarsMax": 5,
+    "awakening": {
+      "nodes": [
+        {
+          "index": "I",
+          "name": "Screen Tactics",
+          "effect": "Run+5",
+          "description": "Rinnosuke Mitobe considers screening his mission. Each successful pick gains 2 energy."
+        },
+        {
+          "index": "II",
+          "name": "Straight-Arm Hook",
+          "effect": "Mid-Range Shot+5",
+          "description": "Rinnosuke Mitobe uses straight-arm hook technique. All hook shots gain faster release."
+        },
+        {
+          "index": "III",
+          "name": "Nip in Bud",
+          "effect": "Strength+5",
+          "description": "Rinnosuke Mitobe crushes opponent offense at ground level. Each successful charge with Textbook Guarding increases collision"
+        },
+        {
+          "index": "IV",
+          "name": "Jump Step Dunk",
+          "effect": "Dunk+5",
+          "description": "When using Cut & Dunk, Rinnosuke Mitobe employs faster jump-step dunk motions. He can trigger from deeper with +0.5m range."
+        },
+        {
+          "index": "V",
+          "name": "Rim Protection Mix",
+          "effect": "REB+5",
+          "description": "When Rinnosuke Mitobe successfully disrupts opponent offense with Two-Arm Contest, he gains +0.5 rebound range and"
+        },
+        {
+          "index": "VI",
+          "name": "Fierce Back-Turn",
+          "effect": "Pass+5",
+          "description": "Rinnosuke Mitobe uses sharp, rapid back-turn motions. During post spins, can chain into Stop Step-Back Hook."
+        }
+      ]
+    },
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   },
   {
     "slug": "ryo-sakurai",
     "name": "Ryo Sakurai",
     "position": "SG",
-    "tags": [],
+    "tags": [
+      "3-Pointer",
+      "Guarding"
+    ],
     "skills": [
       {
         "slot": 1,
@@ -601,23 +1258,88 @@
         "isUltimate": true
       }
     ],
-    "bonds": [],
+    "bonds": [
+      {
+        "name": "Apology Mushroom",
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "Perfect Bond",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
-      "owned": false
+      "owned": false,
+      "talentPct": 0
     },
     "sources": [
       "seed",
       "datamine",
       "manual"
     ],
+    "school": "To-oh Academy",
+    "cv": "Nobunaga Shimazaki",
+    "title": "Unlikely 3-Pointer Specialist",
+    "statsBars": {
+      "physical_ability": 3,
+      "special_ability": 4,
+      "spirit": 3,
+      "stamina": 3,
+      "technique": 4
+    },
+    "statsBarsMax": 5,
+    "awakening": {
+      "nodes": [
+        {
+          "index": "I",
+          "name": "Rising to the Challenge",
+          "effect": "Contest Resistance+5",
+          "description": "When Ryo Sakurai faces strong opponents, he unleashes his competitive drive and performs at higher levels. Each personal highlight"
+        },
+        {
+          "index": "II",
+          "name": "Unexpected",
+          "effect": "Pass+5",
+          "description": "While boosted, Ryo Sakurai fully utilizes his momentum. Stride Catch & Quick Shot and Giant Stride Pump Fake cover greater distances."
+        },
+        {
+          "index": "III",
+          "name": "Relentless Pressure",
+          "effect": "Contest+5",
+          "description": "Ryo Sakurai's excellent defensive awareness and technique let him enter guarding stance while boosted without reducing movement"
+        },
+        {
+          "index": "IV",
+          "name": "Assault Strike",
+          "description": "Years of accumulated training let Ryo Sakurai release Quick Shot moves with even greater speed."
+        },
+        {
+          "index": "V",
+          "name": "Victory by Surprise",
+          "effect": "Dribble+5",
+          "description": "Ryo Sakurai's exceptional basketball IQ instantly resets Assault Boost cooldown when using Drive Pump Fake Flash Pass"
+        },
+        {
+          "index": "VI",
+          "name": "Assault Captain",
+          "effect": "Mid-Range Shot+5",
+          "description": "When using Drive Pump Fake Flash Pass, tap Assault Captain to prepare for landing mid-air, then immediately boost forward upon"
+        }
+      ]
+    },
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   },
   {
     "slug": "ryota-kise",
     "name": "Ryota Kise",
     "position": "SF",
-    "tags": [],
+    "tags": [
+      "Offense",
+      "Steal"
+    ],
     "skills": [
       {
         "slot": 1,
@@ -645,66 +1367,206 @@
         "isUltimate": false
       }
     ],
-    "bonds": [],
+    "bonds": [
+      {
+        "name": "Leader's Beatdown",
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "Blue Elite",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
-      "owned": false
+      "owned": false,
+      "talentPct": 0
     },
     "sources": [
       "seed",
       "datamine",
       "manual"
     ],
+    "school": "Kaijo High School",
+    "cv": "Ryohei Kimura",
+    "title": "Evolving Genius!",
+    "statsBars": {
+      "physical_ability": 5,
+      "special_ability": 4,
+      "spirit": 4,
+      "stamina": 5,
+      "technique": 5
+    },
+    "statsBarsMax": 5,
+    "awakening": {
+      "nodes": [
+        {
+          "index": "I",
+          "name": "Versatile Mimic",
+          "effect": "Layup+5",
+          "description": "Each time Ryota Kise scores with a different Copy skill, all Copy skills gain +1% accuracy for the match. Using multiple different"
+        },
+        {
+          "index": "II",
+          "name": "Fadeaway Counter",
+          "effect": "Mid-Range Shot+5",
+          "description": "Ryota Kise's Step-Back Jumper features high-difficulty fadeaway motion. Harder for opponents to defend."
+        },
+        {
+          "index": "III",
+          "name": "Eye of the Needle",
+          "effect": "STL+5",
+          "description": "When opponents use the skill Ryota Kise is copying and execute an Offense Pass, Kise gains +8% Intercept chance and +0.5m Intercept"
+        },
+        {
+          "index": "IV",
+          "name": "Wind Stride Master",
+          "effect": "Dribble+5",
+          "description": "When Ryota Kise triggers Wind Stride 3 times, his basic dribbling is permanently replaced with Wind Stride motion for the match."
+        },
+        {
+          "index": "V",
+          "name": "Copy All",
+          "description": "If an opponent's offensive skill includes Ankle Breaker, Ryota Kise's copy also includes Ankle Breaker with success rate based on"
+        },
+        {
+          "index": "VI",
+          "name": "Instant Tomahawk",
+          "effect": "Dunk+5",
+          "description": "Hold Instant Tomahawk to have Ryota Kise step forward instantly to catch a teammate's pass and complete a tomahawk dunk."
+        }
+      ]
+    },
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   },
   {
     "slug": "satoshi-tsuchida",
     "name": "Satoshi Tsuchida",
     "position": "PF",
-    "tags": [],
+    "tags": [
+      "Offense",
+      "Rebound"
+    ],
     "skills": [
       {
         "slot": 1,
         "name": "Barrier Jumper",
+        "description": "Satoshi Tsuchida steps back, then quickly rises to shoot. While in possession on offense, tap \"Barrier Jumper\"",
         "isUltimate": false
       },
       {
         "slot": 2,
-        "name": "Nimble Spin",
+        "name": "Two-Arm Rebound",
+        "description": "Satoshi Tsuchida excels at rebounding. When facing front rebounds, he raises both arms high to increase reach and secure higher rebounds. In Rebound, tap \"Two-Arm Rebound\"",
         "isUltimate": false
       },
       {
         "slot": 3,
-        "name": "Nimble Layup",
+        "name": "Nimble Spin",
+        "description": "Satoshi Tsuchida performs agile post spin drives with faster speed and deeper penetration. While in possession on offense, tap \"Nimble Spin\"",
         "isUltimate": false
       },
       {
         "slot": 4,
+        "name": "Nimble Layup",
+        "description": "During Nimble Spin, Satoshi Tsuchida can rise instantly for a layup at the moment of driving forward. During Nimble Spin, tap \"Nimble Layup\"",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
         "name": "Tomahawk Dunk",
+        "description": "Satoshi Tsuchida uses every ounce of strength to leap and soar through the air for a tomahawk dunk. While in possession on offense, tap \"Tomahawk Dunk\"",
         "isUltimate": true
       }
     ],
-    "bonds": [],
+    "bonds": [
+      {
+        "name": "Pre-Game Rally",
+        "progress": "4/12",
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "Second Year",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
       "owned": true,
       "rank": "D",
       "level": 1,
-      "talentPct": 0
+      "talentPct": 0,
+      "score": 260
     },
-    "school": "Seirin High School",
+    "school": "High School",
     "sources": [
       "seed",
       "datamine",
       "manual"
     ],
+    "cv": "Go Inoue",
+    "title": "Unsung Hero",
+    "statsBars": {
+      "physical_ability": 3,
+      "special_ability": 2,
+      "spirit": 3,
+      "stamina": 2,
+      "technique": 2
+    },
+    "statsBarsMax": 5,
+    "awakening": {
+      "nodes": [
+        {
+          "index": "I",
+          "name": "Stand Out",
+          "description": "While accelerating, Satoshi Tsuchida gains +0.3 rebound range and +3 rebound contest value."
+        },
+        {
+          "index": "II",
+          "name": "Quick Spin",
+          "effect": "Pass+5",
+          "description": "Satoshi Tsuchida's agile footwork lets him use faster post spin drives."
+        },
+        {
+          "index": "III",
+          "name": "Practice Perfects",
+          "effect": "Mid-Range Shot+5",
+          "description": "Each time Satoshi Tsuchida scores with Barrier Jumper this game, Mid-Range accuracy increases by 1%. Stacks up to 5 times."
+        },
+        {
+          "index": "IV",
+          "name": "Quick Step-Back",
+          "effect": "Contest Resistance+5",
+          "description": "Satoshi Tsuchida's nimble footwork gives him faster step back speed when using Barrier Jumper skills."
+        },
+        {
+          "index": "V",
+          "name": "One More Time",
+          "effect": "Dunk+5",
+          "description": "When Satoshi Tsuchida's Tomahawk Dunk gets blocked, he doesn't get discouraged. Gains 20 energy for quick next"
+        },
+        {
+          "index": "VI",
+          "name": "Landing Layup",
+          "effect": "Layup+5",
+          "description": "When landing after securing rebounds, tap Landing Layup for Satoshi Tsuchida to instantly rise and complete layup."
+        }
+      ]
+    },
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   },
   {
     "slug": "seijuro-akashi",
     "name": "Seijuro Akashi",
     "position": "PG",
-    "tags": [],
+    "tags": [
+      "Offense",
+      "Steal"
+    ],
     "skills": [
       {
         "slot": 1,
@@ -732,23 +1594,89 @@
         "isUltimate": true
       }
     ],
-    "bonds": [],
+    "bonds": [
+      {
+        "name": "Recognition",
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "Ultimate Leader",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
-      "owned": false
+      "owned": false,
+      "talentPct": 0
     },
     "sources": [
       "seed",
       "datamine",
       "manual"
     ],
+    "school": "Rakuzan High School",
+    "cv": "Hiroshi Kamiya",
+    "title": "Generation of Miracles Leader",
+    "statsBars": {
+      "physical_ability": 3,
+      "special_ability": 5,
+      "spirit": 5,
+      "stamina": 4,
+      "technique": 4
+    },
+    "statsBarsMax": 5,
+    "awakening": {
+      "nodes": [
+        {
+          "index": "I",
+          "name": "Emperor's Engine",
+          "effect": "Dribble+5",
+          "description": "When Seijuro Akashi achieves highlight performance with any Emperor Eye skill, he gains 3 extra energy. Emperor Eye stack limit + 1."
+        },
+        {
+          "index": "II",
+          "name": "Crimson Emperor's Taunt",
+          "effect": "Mid-Range Shot+5",
+          "description": "After activating Crimson Emperor talent, when facing opponent strips, Seijuro Akashi can auto-activate Emperor Eye to toy with"
+        },
+        {
+          "index": "III",
+          "name": "Emperor's Fury",
+          "effect": "Pass+5",
+          "description": "Seijuro Akashi's fury expands Emperor's Ankle Breaker range. He can ankle break multiple opponents simultaneously."
+        },
+        {
+          "index": "IV",
+          "name": "Crimson Emperor's Decree",
+          "effect": "3 Pointer+5",
+          "description": "After activating Crimson Emperor talent, when facing opponent shots at close range, Seijuro Akashi can auto-activate Emperor Eye to"
+        },
+        {
+          "index": "V",
+          "name": "Divine Ascension",
+          "effect": "Contest Resistance+5",
+          "description": "As Emperor Eye skills succeed (scoring, strips, assists, etc.), Crimson Emperor level increases. Higher levels boost innate passive trigger"
+        },
+        {
+          "index": "VI",
+          "name": "Zone: Emperor's Step",
+          "effect": "Run+5",
+          "description": "After activating Crimson Emperor talent, when Seijuro Akashi uses Sovereign's Disdain Shot with opponents in Kneel, he"
+        }
+      ]
+    },
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   },
   {
     "slug": "shinji-koganei",
     "name": "Shinji Koganei",
     "position": "SF",
-    "tags": [],
+    "tags": [
+      "Block",
+      "Pickup"
+    ],
     "skills": [
       {
         "slot": 1,
@@ -776,12 +1704,26 @@
         "isUltimate": true
       }
     ],
-    "bonds": [],
+    "bonds": [
+      {
+        "name": "Pre-Game Rally",
+        "progress": "4/12",
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "Torture Prep",
+        "progress": "1/12",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
       "owned": true,
       "rank": "D",
       "level": 1,
-      "talentPct": 0
+      "talentPct": 0,
+      "score": 330
     },
     "school": "Seirin High School",
     "sources": [
@@ -789,14 +1731,67 @@
       "datamine",
       "manual"
     ],
+    "cv": "Takuya Eguchi",
+    "title": "Unfocused Mood Maker",
+    "statsBars": {
+      "physical_ability": 4,
+      "special_ability": 2,
+      "spirit": 4,
+      "stamina": 4,
+      "technique": 2
+    },
+    "statsBarsMax": 5,
+    "awakening": {
+      "nodes": [
+        {
+          "index": "I",
+          "name": "Mastery",
+          "effect": "Contest Resistance+5",
+          "description": "Koganei randomly selects Full-Court Shot or step back shooting based on court situation."
+        },
+        {
+          "index": "II",
+          "name": "Lightning Fadeaway",
+          "effect": "Vertical+5",
+          "description": "Koganei's extensively practiced techniques let his agile fadeaway skills shoot with faster form."
+        },
+        {
+          "index": "III",
+          "name": "Leave It to Me",
+          "effect": "Mid-Range Shot+5",
+          "description": "Koganei's confident mid-range shooting means misses won't discourage him. His next mid-range shot has higher accuracy."
+        },
+        {
+          "index": "IV",
+          "name": "Desperate Ball Chase",
+          "effect": "Pass+5",
+          "description": "In acceleration, Koganei's ball pickup range and height increase greatly. If passes after pickup assist scores, recover 5 Ultimate energy."
+        },
+        {
+          "index": "V",
+          "name": "Wild Trigger",
+          "effect": "BLK+5",
+          "description": "Each successful block by Koganei increases block range by 0.04 this game. Stacks up to 5 times."
+        },
+        {
+          "index": "VI",
+          "name": "Stride Block",
+          "effect": "Run+5",
+          "description": "When blocking shots during acceleration, Koganei steps forward first, then jumps to block."
+        }
+      ]
+    },
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   },
   {
     "slug": "shintaro-midorima",
     "name": "Shintaro Midorima",
     "position": "SG",
-    "tags": [],
+    "tags": [
+      "Block",
+      "3-Pointer"
+    ],
     "skills": [
       {
         "slot": 1,
@@ -824,26 +1819,94 @@
         "isUltimate": true
       }
     ],
-    "bonds": [],
+    "bonds": [
+      {
+        "name": "Zodiac Advantage",
+        "progress": "0/12",
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "Farewell Teammate",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
       "owned": true,
       "rank": "S",
       "level": 50,
-      "talentPct": 9
+      "talentPct": 9,
+      "score": 1010,
+      "levelMax": true
     },
     "sources": [
       "seed",
       "datamine",
       "manual"
     ],
+    "school": "Shutoku High School",
+    "cv": "Daisuke Ono",
+    "title": "3-Pointer Marksman",
+    "statsBars": {
+      "physical_ability": 5,
+      "special_ability": 5,
+      "spirit": 4,
+      "stamina": 4,
+      "technique": 5
+    },
+    "statsBarsMax": 5,
+    "awakening": {
+      "nodes": [
+        {
+          "index": "I",
+          "name": "Independent",
+          "effect": "3 Pointer+5",
+          "description": "Shintaro Midorima's Breakthrough and Recovery Ultimate caps increase by 30 points but no longer share consumption with Deep Three."
+        },
+        {
+          "index": "II",
+          "name": "Pendulum Axe",
+          "effect": "Mid-Range Shot+5",
+          "description": "Shintaro Midorima executes jumpers with more penetrating pendulum axe motion. Faster speed and greater distance."
+        },
+        {
+          "index": "III",
+          "name": "3-Pointer Rules",
+          "effect": "Contest Resistance+5",
+          "description": "Shintaro Midorima treats 3-pointers as gospel. Each made 3-pointer restores 5 extra energy."
+        },
+        {
+          "index": "IV",
+          "name": "Green Shadow Pursuit",
+          "effect": "BLK+5",
+          "description": "When facing dunks or layups already in front of him, Shintaro Midorima pursues like a green shadow to match position and block"
+        },
+        {
+          "index": "V",
+          "name": "Limit Expansion",
+          "effect": "Pass+5",
+          "description": "Shintaro Midorima's Boundary Expansion increases from 0.3m to 0.4m per extension. Skills at extended limits gain +5%"
+        },
+        {
+          "index": "VI",
+          "name": "Shutoku's Ace",
+          "effect": "Run+5",
+          "description": "Shintaro Midorima's restraint boost duration +1s. Catch offense skills during this period (Ready Catch 3-Pointer and Extended Range"
+        }
+      ]
+    },
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   },
   {
     "slug": "shoichi-imayoshi",
     "name": "Shoichi Imayoshi",
     "position": "PG",
-    "tags": [],
+    "tags": [
+      "Offense",
+      "Steal"
+    ],
     "skills": [
       {
         "slot": 1,
@@ -871,23 +1934,88 @@
         "isUltimate": true
       }
     ],
-    "bonds": [],
+    "bonds": [
+      {
+        "name": "Nasty Personality",
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "Scheming Glasses",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
-      "owned": false
+      "owned": false,
+      "talentPct": 0
     },
     "sources": [
       "seed",
       "datamine",
       "manual"
     ],
+    "school": "To-oh Academy",
+    "cv": "Kazuya Nakai",
+    "title": "Strategic Leader",
+    "statsBars": {
+      "physical_ability": 3,
+      "special_ability": 3,
+      "spirit": 5,
+      "stamina": 5,
+      "technique": 5
+    },
+    "statsBarsMax": 5,
+    "awakening": {
+      "nodes": [
+        {
+          "index": "I",
+          "name": "Rally Back",
+          "effect": "Mid-Range Shot+5",
+          "description": "When game time drops below 1 minute with our team behind, Shoichi Imayoshi's energy rate increases by 100%. Each scoring shot"
+        },
+        {
+          "index": "II",
+          "name": "Target Lock",
+          "description": "While moving at high speed, Shoichi Imayoshi locks rim early. His jump-step shots become faster and more stable."
+        },
+        {
+          "index": "III",
+          "name": "Plan First",
+          "effect": "Layup+5",
+          "description": "Shoichi Imayoshi anticipates opponents jumping to block. Gains +5% Layup accuracy when using reverse layups."
+        },
+        {
+          "index": "IV",
+          "name": "Low Dribble",
+          "effect": "Pass+5",
+          "description": "Shoichi Imayoshi's low-body dribbling provides faster acceleration and reduces charge risk by 5% while dribbling. Harder to stop."
+        },
+        {
+          "index": "V",
+          "name": "Zone Steal",
+          "effect": "STL+5",
+          "description": "When team-defending with teammates, Shoichi Imayoshi conceals position to surprise opponents with steals. Steal Rate increases"
+        },
+        {
+          "index": "VI",
+          "name": "Steal & Sprint",
+          "effect": "Dribble+5",
+          "description": "After successful steals, Shoichi Imayoshi immediately drives with the ball and enters rapid dribbling."
+        }
+      ]
+    },
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   },
   {
     "slug": "shun-izuki",
     "name": "Shun Izuki",
     "position": "PG",
-    "tags": [],
+    "tags": [
+      "Pass",
+      "Pickup"
+    ],
     "skills": [
       {
         "slot": 1,
@@ -915,12 +2043,25 @@
         "isUltimate": true
       }
     ],
-    "bonds": [],
+    "bonds": [
+      {
+        "name": "Pretty Cool, Right?",
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "Don't Mind, Rookie",
+        "progress": "13/12",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
       "owned": true,
       "rank": "D",
       "level": 1,
-      "talentPct": 0
+      "talentPct": 0,
+      "score": 308
     },
     "school": "Seirin High School",
     "sources": [
@@ -928,8 +2069,57 @@
       "datamine",
       "manual"
     ],
+    "cv": "Hirofumi Nojima",
+    "title": "Commander with Eagle Eye",
+    "statsBars": {
+      "physical_ability": 3,
+      "special_ability": 3,
+      "spirit": 3,
+      "stamina": 3,
+      "technique": 4
+    },
+    "statsBarsMax": 5,
+    "awakening": {
+      "nodes": [
+        {
+          "index": "I",
+          "name": "Eagle Eye Mastery",
+          "effect": "Pass+5",
+          "description": "If Shun Izuki successfully assists with Eagle Eye, his Eagle Eye pass quality improves by 0.3 pass speed and 0.3m pass safety distance"
+        },
+        {
+          "index": "II",
+          "name": "Extreme Eagle Eye",
+          "effect": "Contest Resistance+5",
+          "description": "Shun Izuki breaks through limits. He can trigger Eagle Eye passes at any drive stage. Impossible for opponents to defend."
+        },
+        {
+          "index": "III",
+          "name": "Zero Point",
+          "effect": "Layup+5",
+          "description": "Shun Izuki modifies his Extreme Reverse Layup motion. He can trigger it within a larger area."
+        },
+        {
+          "index": "IV",
+          "name": "Between-the-Legs Jumper",
+          "effect": "Mid-Range Shot+5",
+          "description": "Shun Izuki performs more pronounced between-the-legs crossovers. Tap Between-the-Legs Jumper to rise and shoot"
+        },
+        {
+          "index": "V",
+          "name": "Optimal Choice",
+          "effect": "Run+5",
+          "description": "When Shun Izuki breaks ankles with drives, he gains enhances for 2s (Layup accuracy +5%, Mid-Range accuracy +5%, Steal Risk -10%). Не"
+        },
+        {
+          "index": "VI",
+          "name": "Eagle Eye Guard",
+          "description": "When Shun Izuki has Ultimate charges, he auto-enters Eagle Eye Guard. When opponents attempt steals, he can consume one"
+        }
+      ]
+    },
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   },
   {
     "slug": "taiga-kagami",
@@ -1094,24 +2284,124 @@
     "slug": "taisuke-otsubo",
     "name": "Taisuke Otsubo",
     "position": "C",
-    "tags": [],
-    "skills": [],
-    "bonds": [],
+    "tags": [
+      "Rebound",
+      "Box-Out"
+    ],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Rock-Solid Box-Out",
+        "description": "As a tall center, Taisuke Otsubo becomes immovable like a rock when holding an advantageous box-out position. In Rebound, tap \"Rock-Solid Box-Out\"",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Roar Block",
+        "description": "Facing opponents' dunks or layups, Taisuke Otsubo roars and rises to shut down their offense directly. When defending opponent's dunk/layup, tap \"Roar Block\"",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Two-Handed Slam",
+        "description": "Taisuke Otsubo grips the ball with both hands, leaps high, and violently slams it through the rim. While holding ball, tap \"Two-Handed Slam\"",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Catch & Spin Jumper",
+        "description": "The moment Taisuke Otsubo catches the ball, he spins instantly to create distance from defenders and rises to shoot. When on offense without ball, hold \"Catch & Spin Jumper\"",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Clutch Rebound",
+        "description": "Taisuke Otsubo locks his eyes on the ball and grabs the game-deciding rebound with everything he has. In Rebound, tap \"Clutch Rebound\"",
+        "isUltimate": true
+      }
+    ],
+    "bonds": [
+      {
+        "name": "Leader's Energy",
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "Shutoku Core",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
-      "owned": false
+      "owned": false,
+      "talentPct": 0
     },
     "sources": [
       "seed",
       "datamine"
     ],
+    "school": "Shutoku High School",
+    "cv": "Kensuke Sato",
+    "title": "Tall Center the Offensive Core!",
+    "statsBars": {
+      "physical_ability": 5,
+      "special_ability": 2,
+      "spirit": 4,
+      "stamina": 4,
+      "technique": 4
+    },
+    "statsBarsMax": 5,
+    "awakening": {
+      "nodes": [
+        {
+          "index": "I",
+          "name": "Rebound Control",
+          "effect": "REB+5",
+          "description": "Taisuke Otsubo's Clutch Rebound energy requirement decreases by 10 points. When rebound attempts fail, he quickly recovers 30"
+        },
+        {
+          "index": "II",
+          "name": "Fierce Slam",
+          "effect": "Dunk+5",
+          "description": "Taisuke Otsubo's stable two-handed ball control makes his two-handed dunk skills rise faster."
+        },
+        {
+          "index": "III",
+          "name": "Momentum Rise",
+          "effect": "Strength+5",
+          "description": "When boxing out, Taisuke Otsubo gains superior positioning angles and increases rebound contest value by 5 points when in"
+        },
+        {
+          "index": "IV",
+          "name": "Quick Spin",
+          "effect": "Close-Range Shot+5",
+          "description": "Taisuke Otsubo's nimble footwork gives him faster speed and deeper range during Catch & Spin Jumper."
+        },
+        {
+          "index": "V",
+          "name": "Pass to Win",
+          "effect": "Pass+5",
+          "description": "When Taisuke Otsubo successfully triggers Clutch Pass, pass safety distance increases by 3 meters. Receiving teammates gain 5%"
+        },
+        {
+          "index": "VI",
+          "name": "Chain Spin Jumper",
+          "effect": "Contest Resistance+5",
+          "description": "During Catch & Spin Jumper, tap Chain Spin Jumper for Taisuke Otsubo to spin again and shoot from the opposite side. Chain Spin"
+        }
+      ]
+    },
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   },
   {
     "slug": "tatsuya-himuro",
     "name": "Tatsuya Himuro",
     "position": "SG",
-    "tags": [],
+    "tags": [
+      "Offense",
+      "Pass"
+    ],
     "skills": [
       {
         "slot": 1,
@@ -1139,26 +2429,94 @@
         "isUltimate": true
       }
     ],
-    "bonds": [],
+    "bonds": [
+      {
+        "name": "Together Toward Tomorrow",
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "Brotherhood",
+        "progress": "56/12",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
       "owned": true,
-      "rank": "B",
-      "level": 27,
-      "talentPct": 25
+      "rank": "S",
+      "level": 50,
+      "talentPct": 100,
+      "score": 1834,
+      "levelMax": true
     },
     "sources": [
       "seed",
       "datamine",
       "manual"
     ],
+    "school": "Yosen High School",
+    "cv": "Kisho Taniyama",
+    "title": "Beautiful Shooter",
+    "statsBars": {
+      "physical_ability": 4,
+      "special_ability": 4,
+      "spirit": 4,
+      "stamina": 4,
+      "technique": 5
+    },
+    "statsBarsMax": 5,
+    "awakening": {
+      "nodes": [
+        {
+          "index": "I",
+          "name": "True Bloodline",
+          "effect": "Dribble+5",
+          "description": "Tatsuya Himuro's ultra-orthodox shooting form becomes uncontestable once he enters his jump phase."
+        },
+        {
+          "index": "II",
+          "name": "Beyond Orthodox",
+          "effect": "Mid-Range Shot+5",
+          "description": "Tatsuya Himuro executes all Beyond Orthodox shots with faster motion."
+        },
+        {
+          "index": "III",
+          "name": "Overreach Drive",
+          "effect": "Pass+5",
+          "description": "Tatsuya Himuro's high-quality explosive step-back jumper and stop-and-go behind-the-back moves can ankle break"
+        },
+        {
+          "index": "IV",
+          "name": "Classic 3-Pointer",
+          "effect": "3 Pointer+5",
+          "description": "At the 3-Pointer Line, Tatsuya Himuro can use Ultra Orthodox Jumper to replace his basic shot."
+        },
+        {
+          "index": "V",
+          "name": "Fake-Out King",
+          "effect": "Contest Resistance+5",
+          "description": "When Tatsuya Himuro ankle breaks or pump fakes opponents on any drive, he gains a 3-second buff with +2% Mid-Range and 3-Pointer"
+        },
+        {
+          "index": "VI",
+          "name": "Ice Flash Catch",
+          "effect": "Run+5",
+          "description": "During Ice Step Burst, Tatsuya Himuro charges forward like an ice flash and catches with his off-hand. During Ice Flash catch, he"
+        }
+      ]
+    },
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   },
   {
     "slug": "tetsuya-kuroko",
     "name": "Tetsuya Kuroko",
     "position": null,
-    "tags": [],
+    "tags": [
+      "Pass",
+      "Pickup"
+    ],
     "skills": [
       {
         "slot": 1,
@@ -1186,12 +2544,24 @@
         "isUltimate": true
       }
     ],
-    "bonds": [],
+    "bonds": [
+      {
+        "name": "Inspire",
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "Protective",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
       "owned": true,
       "rank": "C",
       "level": 20,
-      "talentPct": 16
+      "talentPct": 16,
+      "score": 662
     },
     "school": "Seirin High School",
     "sources": [
@@ -1199,14 +2569,65 @@
       "datamine",
       "manual"
     ],
+    "cv": "Kensho Ono",
+    "title": "Sixth Player",
+    "statsBars": {
+      "physical_ability": 2,
+      "special_ability": 5,
+      "spirit": 4,
+      "stamina": 2,
+      "technique": 3
+    },
+    "statsBarsMax": 5,
+    "awakening": {
+      "nodes": [
+        {
+          "index": "I",
+          "name": "Sole Weapon",
+          "description": "As Tetsuya Kuroko's sole weapon, assists gain +3 pass speed and +5 safe pass distance when passing to teammates in Catch and Shoot."
+        },
+        {
+          "index": "II",
+          "name": "Advanced Misdirection",
+          "effect": "STL+5",
+          "description": "When Tetsuya Kuroko uses Misdirection, he matches his current state (moving/standing, defending, guarding, screening)"
+        },
+        {
+          "index": "III",
+          "name": "Constant Dripping",
+          "description": "Tetsuya Kuroko secretly observes each shot that doesn't trigger Shot Denial. Adds +10% trigger rate for next attempt until that shot is"
+        },
+        {
+          "index": "IV",
+          "name": "Mist-Piercing Guarding",
+          "effect": "Contest+5",
+          "description": "When Tetsuya Kuroko uses guarding while emerging from Misdirection, this guard gains +1 collision volume and + 10% charge"
+        },
+        {
+          "index": "V",
+          "name": "Phantom Pickup",
+          "effect": "Run+5",
+          "description": "In Misdirection, each successful loose ball recovery by Tetsuya Kuroko grants +0.3 loose ball range. Stacks up to 5 times."
+        },
+        {
+          "index": "VI",
+          "name": "Long-Range Shot",
+          "effect": "Mid-Range Shot+5",
+          "description": "Though Tetsuya Kuroko lacks outstanding shooting ability, his persistent, calm nature lets him shoot with high accuracy given"
+        }
+      ]
+    },
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   },
   {
     "slug": "yoshitaka-moriyama",
     "name": "Yoshitaka Moriyama",
     "position": "SG",
-    "tags": [],
+    "tags": [
+      "Block",
+      "3-Pointer"
+    ],
     "skills": [
       {
         "slot": 1,
@@ -1234,26 +2655,92 @@
         "isUltimate": false
       }
     ],
-    "bonds": [],
+    "bonds": [
+      {
+        "name": "Starter's Strength",
+        "progress": "1/12",
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "Blue Elite",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
       "owned": true,
       "rank": "D",
       "level": 1,
-      "talentPct": 0
+      "talentPct": 0,
+      "score": 189
     },
     "sources": [
       "seed",
       "datamine",
       "manual"
     ],
+    "school": "Kaijo High School",
+    "cv": "Tomoyuki Higuchi",
+    "title": "SG Who Falls in Love Easily",
+    "statsBars": {
+      "physical_ability": 3,
+      "special_ability": 3,
+      "spirit": 3,
+      "stamina": 3,
+      "technique": 3
+    },
+    "statsBarsMax": 5,
+    "awakening": {
+      "nodes": [
+        {
+          "index": "I",
+          "name": "Unrestrained",
+          "effect": "Contest Resistance+5",
+          "description": "When Yoshitaka Moriyama's unique unorthodox shots miss with opponents in block animation within 2m, his unorthodox 3-Pointer"
+        },
+        {
+          "index": "II",
+          "name": "Sprint-Back Spin",
+          "effect": "Pass+5",
+          "description": "During Sprint Fake Cut, hold No-Spin Shot for Yoshitaka Moriyama to create distance while using No-Spin Shot instantly upon"
+        },
+        {
+          "index": "III",
+          "name": "Threading Needle",
+          "effect": "Dribble+5",
+          "description": "When using Sprint Fake Cut, Yoshitaka Moriyama adopts one-handed catching stance. Smoothly transitions into dribbling"
+        },
+        {
+          "index": "IV",
+          "name": "Layup Contest",
+          "effect": "BLK+5",
+          "description": "Against opponent layups, Yoshitaka Moriyama can also use One-Handed Contest with greater range."
+        },
+        {
+          "index": "V",
+          "name": "Spinning Adapt",
+          "effect": "3 Pointer+5",
+          "description": "Outside the 3-pointer line, all Yoshitaka Moriyama's Irregular Shots use higher, faster no-spin trajectories while reducing blockable"
+        },
+        {
+          "index": "VI",
+          "name": "Midair Swallow Dragon",
+          "description": "When using Sprint-Back Floater, Yoshitaka Moriyama nimbly leaps to catch before using lob. His more composed shooting lets him"
+        }
+      ]
+    },
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   },
   {
     "slug": "yukio-kasamatsu",
     "name": "Yukio Kasamatsu",
     "position": "PG",
-    "tags": [],
+    "tags": [
+      "Steal",
+      "Pass"
+    ],
     "skills": [
       {
         "slot": 1,
@@ -1281,20 +2768,84 @@
         "isUltimate": false
       }
     ],
-    "bonds": [],
+    "bonds": [
+      {
+        "name": "Blue Elite",
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "Leader's Beatdown",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
       "owned": true,
       "rank": "S",
       "level": 50,
-      "talentPct": 19
+      "talentPct": 54,
+      "score": 1022,
+      "levelMax": true
     },
     "sources": [
       "seed",
       "datamine",
       "manual"
     ],
+    "school": "Kaijo High School",
+    "cv": "Soichiro Hoshi",
+    "title": "Leader of Kaijo",
+    "statsBars": {
+      "physical_ability": 4,
+      "special_ability": 2,
+      "spirit": 4,
+      "stamina": 4,
+      "technique": 4
+    },
+    "statsBarsMax": 5,
+    "awakening": {
+      "nodes": [
+        {
+          "index": "I",
+          "name": "Lightning Speed",
+          "effect": "STL+5",
+          "description": "When Yukio Kasamatsu's teammates charge an opponent within 3 meters, he can trigger Flash Steal in a split second."
+        },
+        {
+          "index": "II",
+          "name": "Mission Accomplished",
+          "effect": "Run+5",
+          "description": "When Yukio Kasamatsu uses Flash Steal skills and fails but engages in strip interaction, his recovery time decreases."
+        },
+        {
+          "index": "III",
+          "name": "Lightning Transition",
+          "effect": "Contest Resistance+5",
+          "description": "After successful strips, Yukio Kasamatsu gains +5 Layup, Mid-Range, and 3-Pointer accuracy for 2s."
+        },
+        {
+          "index": "IV",
+          "name": "Deep Post Spin",
+          "effect": "3 Pointer+5",
+          "description": "All Yukio Kasamatsu's turnaround jumpers feature deeper backward rotation for greater separation. At extreme corner positions, he"
+        },
+        {
+          "index": "V",
+          "name": "King of Daylight",
+          "effect": "Dribble+5",
+          "description": "While in Ultimate, each successful strip or assist extends Yukio Kasamatsu's Ultimate duration by 4s."
+        },
+        {
+          "index": "VI",
+          "name": "Reverse Step Layup",
+          "effect": "Layup+5",
+          "description": "During step-back drives, tap Reverse Step Layup to adjust with a reverse step and quickly drive forward for the layup."
+        }
+      ]
+    },
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   },
   {
     "slug": "zone-daiki-aomine",
@@ -1367,18 +2918,75 @@
     "slug": "zone-taiga-kagami",
     "name": "ZONE Taiga Kagami",
     "position": "PF",
-    "tags": [],
-    "skills": [],
-    "bonds": [],
+    "tags": [
+      "Offense",
+      "Block"
+    ],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Flame Step Slam",
+        "description": "In non-double dribble, Taiga Kagami holds the ball and steps forward from the free throw line to glide through the air for the dunk. Skill zone, tap \"Flame Step Slam\"",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Spark Drive",
+        "description": "Taiga Kagami's lightning drive instantly creates distance from opponents. While in possession on offense, tap \"Spark Drive\" to activate",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Blazing Lockdown",
+        "description": "Taiga Kagami rises fiercely like blazing flames to block opponent shots mid-air. When opponent shoots, tap \"Blazing Lockdown\"",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Lightning Drive Quick Shot",
+        "description": "During Spark Drive, Taiga Kagami can instantly stop and quickly release for the shot. In Spark Drive, tap \"Lightning Drive Quick Shot\"",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Zone",
+        "description": "Through long-term development, Taiga Kagami enters Zone with 100% commitment. All basic skills receive one boost. Offensive skills gain improved accuracy, defensive skills gain expanded range, drive skills gain extended distance. When energy is sufficient, tap \"Zone\"",
+        "isUltimate": true
+      }
+    ],
+    "bonds": [
+      {
+        "name": "Boost",
+        "members": [],
+        "memberSlugs": []
+      },
+      {
+        "name": "Decisive Rematch",
+        "members": [],
+        "memberSlugs": []
+      }
+    ],
     "testAccount": {
-      "owned": false
+      "owned": false,
+      "talentPct": 0
     },
     "special": true,
     "sources": [
       "seed",
       "datamine"
     ],
+    "school": "Seirin High School",
+    "cv": "Yuki Ono",
+    "title": "The Light with Hidden Infinite Talent",
+    "statsBars": {
+      "physical_ability": 5,
+      "special_ability": 5,
+      "spirit": 5,
+      "stamina": 4,
+      "technique": 3
+    },
+    "statsBarsMax": 5,
     "hasPortrait": true,
-    "hasHero": false
+    "hasHero": true
   }
 ]
