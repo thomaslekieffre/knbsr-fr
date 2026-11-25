@@ -188,6 +188,38 @@
     "note": "Bannière « New Players Available » dans l'Event Hall ; entraînements dédiés (cotes B/S, matchs, talent à 20 % et 40 %) du 18/11 06:00 au 02/12 05:59 UTC."
   },
   {
+    "id": "2026-11-18-eu-gacha-azure-shadow",
+    "name": "Azure Shadow (tirage de skin Taisuke Otsubo)",
+    "type": "gacha",
+    "start": "2026-11-18",
+    "end": "2026-12-02",
+    "players": [
+      "taisuke-otsubo"
+    ],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "Jeu, version EU 101.109.21 (écran Gacha de skin), relevé le 2026-11-25 ; heures en UTC"
+    ],
+    "note": "Tirage de skin à pool sans remise : « Taisuke Otsubo – Azure Shadow » (0,01 % au départ, garanti au plus tard au 90e tirage), cartes d'entraînement, manuels, or et matériaux ; 110 tirages au total. Fin déduite du compte à rebours affiché (6 j 9 h le 25/11) ; la date de début est celle de l'événement d'entraînement associé."
+  },
+  {
+    "id": "2026-11-18-eu-gacha-traditional-fireworks",
+    "name": "Traditional Fireworks (tirage de skin Liu Wei)",
+    "type": "gacha",
+    "start": "2026-11-18",
+    "end": "2026-12-02",
+    "players": [
+      "liu-wei"
+    ],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "Jeu, version EU 101.109.21 (écran Gacha de skin), relevé le 2026-11-25 ; heures en UTC"
+    ],
+    "note": "Tirage de skin : « Liu Wei – Traditional Fireworks » (cartes d'entraînement, manuels, or, matériaux). Fin déduite du compte à rebours affiché (6 j 9 h le 25/11) ; la date de début est celle de l'événement d'entraînement associé."
+  },
+  {
     "id": "2026-11-25-eu-event-azure-gale",
     "name": "Azure Gale (tirage de skin ZONE Daiki Aomine)",
     "type": "gacha",
@@ -201,7 +233,7 @@
     "sources": [
       "Jeu, version EU 101.109.21 (Event Hall / Gacha / Patch Notes), relevé le 2026-11-25 ; heures en UTC"
     ],
-    "note": "Skin exclusif « ZONE Daiki Aomine – Azure Gale ». Autres tirages de skin visibles : Azure Shadow et Traditional Fireworks."
+    "note": "Tirage de skin « ZONE Daiki Aomine – Azure Gale » (13 j 9 h restants le 25/11, soit jusqu'au 09/12). Autres tirages de skin en cours : Azure Shadow (Taisuke Otsubo) et Traditional Fireworks (Liu Wei)."
   },
   {
     "id": "2026-11-25-eu-event-formless-ace",
