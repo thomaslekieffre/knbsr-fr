@@ -17,6 +17,7 @@ const FICHE = {
   skills: (v, e, at) => arrayOf(v, e, at, skill),
   bonds: (v, e, at) => arrayOf(v, e, at, bond),
   awakening: (v, e, at) => awakening(v, e, at),
+  skins: (v, e, at) => arrayOf(v, e, at, skin),
 };
 
 function arrayOf(v, errs, at, fn) {
@@ -39,6 +40,10 @@ function bond(b, errs, at) {
   if (!isStr(b.name) || !b.name.trim()) errs.push(`${at}.name : chaîne non vide obligatoire`);
   if (b.members != null && !isStrArr(b.members)) errs.push(`${at}.members : tableau de chaînes ou null (membres illisibles)`);
   fields(b, { name: isStr, progress: isStr, activated: isBool, members: isStrArr, description: isStr }, errs, at);
+}
+function skin(k, errs, at) {
+  if (!isStr(k.name) || !k.name.trim()) errs.push(`${at}.name : chaîne non vide obligatoire`);
+  fields(k, { name: isStr, bonus: isStr, rarity: isStr, status: isStr }, errs, at);
 }
 function awakening(a, errs, at) {
   if (!isObj(a)) return false;

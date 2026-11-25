@@ -120,7 +120,7 @@ export default function PlayerDetail({ player: p }: { player: Player }) {
       </section>
 
       <nav aria-label={tr("Sections de la fiche", "Profile sections")} className="flex flex-wrap gap-3">
-        {([["#infos", tr("Détails", "Details")], ["#competences", tr("Compétences", "Skills")], ["#eveil", tr("Éveil", "Awakening")], ["#bonds", "Bonds"]] as const).map(([h, l]) => (
+        {([["#infos", tr("Détails", "Details")], ["#competences", tr("Compétences", "Skills")], ["#eveil", tr("Éveil", "Awakening")], ["#bonds", tr("Liens", "Bonds")], ["#skins", "Skins"]] as const).map(([h, l]) => (
           <a key={h} href={h} className="btn2 !rounded-xl !px-6 !py-2.5 !text-[17px] !not-italic">{l}</a>
         ))}
       </nav>
@@ -184,7 +184,7 @@ export default function PlayerDetail({ player: p }: { player: Player }) {
                   <span className="hex flex h-24 w-24 items-center justify-center text-3xl font-black" style={{ background: on ? "linear-gradient(#FFC15A,#FF8A1F)" : "#c9d3e6", color: on ? "#4a2600" : "#4f5c79" }} aria-hidden="true">{n.index ?? i + 1}</span>
                   <span className="text-[15px] font-black leading-tight">{n.name ?? `${tr("Nœud", "Node")} ${n.index ?? i + 1}`}</span>
                   {n.effect && <span className="text-xl font-black" style={{ color: on ? "#a64b00" : "#4f5c79" }}>{n.effect}</span>}
-                  <Badge tone={on ? "warn" : "neutral"}>{on ? tr("Débloqué", "Unlocked") : n.unlocked === false ? tr("Verrouillé", "Locked") : tr("État inconnu", "Unknown state")}</Badge>
+                  {n.unlocked != null && <Badge tone={on ? "warn" : "neutral"}>{on ? tr("Débloqué", "Unlocked") : tr("Verrouillé", "Locked")}</Badge>}
                   {n.description && <span className="text-xs leading-snug text-muted">{n.description}</span>}
                 </li>
               );
@@ -193,7 +193,7 @@ export default function PlayerDetail({ player: p }: { player: Player }) {
         ) : <p className="m-0 p-5"><Soon label={t("common.soon")} /></p>}
       </Panel>
 
-      <Panel id="bonds" title="Bonds">
+      <Panel id="bonds" title={tr("Liens", "Bonds")}>
         {p.bonds.length ? (
           <ul className="m-0 flex list-none flex-col gap-3 p-4 sm:p-[22px]">
             {p.bonds.map((b) => (
@@ -212,7 +212,22 @@ export default function PlayerDetail({ player: p }: { player: Player }) {
             ))}
           </ul>
         ) : <p className="m-0 p-5"><Soon label={t("common.soon")} /></p>}
-        <p className="m-0 border-t-2 border-line px-5 py-3 text-xs text-muted sm:px-[22px]">{tr("Les valeurs des bonus de bond ne sont pas encore relevées.", "Bond bonus values are not collected yet.")}</p>
+      </Panel>
+
+      <Panel id="skins" title="Skins">
+        {p.skins && p.skins.length ? (
+          <ul className="m-0 grid list-none gap-3 p-4 sm:grid-cols-2 sm:p-[22px] lg:grid-cols-3">
+            {p.skins.map((k) => (
+              <li key={k.name} className="rounded-xl border-2 border-line bg-soft px-4 py-3">
+                <div className="font-extrabold">{k.name}</div>
+                <div className="mt-1 flex flex-wrap gap-2 text-sm">
+                  {k.rarity && <Badge tone="warn">{k.rarity}</Badge>}
+                  {k.bonus && <span className="font-bold text-muted">{k.bonus}</span>}
+                </div>
+              </li>
+            ))}
+          </ul>
+        ) : <p className="m-0 p-5"><Soon label={t("common.soon")} /></p>}
       </Panel>
 
       {p.unreadable && p.unreadable.length > 0 && (

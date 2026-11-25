@@ -83,7 +83,7 @@ function upsert(raw, kind) {
   const slug = raw.slug || slugify(raw.name);
   const p = players.get(slug) || { slug, name: raw.name, position: null, tags: [], skills: [], bonds: [], testAccount: {} };
   if (raw.position !== undefined) p.position = POS.has(raw.position) ? raw.position : p.position; // "?" => null
-  for (const k of ["school", "cv", "title", "image", "special", "talent", "stats_bars", "stats_bars_max", "skill_slots"]) {
+  for (const k of ["school", "cv", "title", "image", "special", "talent", "stats_bars", "stats_bars_max", "skill_slots", "skins"]) {
     if (raw[k] !== undefined && raw[k] !== null) p[k === "stats_bars" ? "statsBars" : k === "stats_bars_max" ? "statsBarsMax" : k === "skill_slots" ? "skillSlots" : k] = raw[k];
   }
   // Garde anti-écrasement : une fiche partielle (moins d'éléments) ne remplace jamais une fiche plus complète.
