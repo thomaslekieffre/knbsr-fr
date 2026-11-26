@@ -116,6 +116,20 @@
     ]
   },
   {
+    "id": "2026-11-12-eu-gacha-skin-souhaite",
+    "name": "Gacha de skin souhaité",
+    "type": "gacha",
+    "start": "2026-11-12",
+    "end": null,
+    "players": [],
+    "status": "confirmed",
+    "sources": [
+      "Jeu en français, version EU 101.109.21 (écran Gacha, règles), relevé le 2026-11-26 ; heures en UTC"
+    ],
+    "note": "Permanent. Il faut définir un skin souhaité avant de tirer. 1 point de chance par tirage, garanti à 90 points ; une petite chance d'obtenir directement un skin au choix (les points ne sont pas réinitialisés si ce n'est pas le skin souhaité). Limite de 9 999 tirages par jour ; les récompenses de progression sont réinitialisées chaque lundi à 12 h, pas les points de chance.",
+    "playerSlugs": []
+  },
+  {
     "id": "2026-11-12-eu-gacha-voeu",
     "name": "Gacha de vœu",
     "type": "gacha",
@@ -124,9 +138,9 @@
     "players": [],
     "status": "confirmed",
     "sources": [
-      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
+      "Jeu en français, version EU 101.109.21 (écran Gacha, règles), relevé le 2026-11-26 ; heures en UTC"
     ],
-    "note": "Ouvert en permanence : plusieurs nouveaux joueurs et des titulaires ; le joueur souhaité est garanti en 50 tirages maximum.",
+    "note": "Permanent. Un tirage consomme des diamants ou un ticket Gacha de vœu (1 ou 10 tirages) ; un tirage gratuit par jour. Tous les 50 tirages, une carte de joueur aléatoire est garantie (le 50e après 49 tirages sans joueur) ; avec un joueur souhaité, c'est ce joueur. Certains joueurs non possédés ne peuvent ni être choisis ni obtenus.",
     "playerSlugs": []
   },
   {
@@ -302,9 +316,9 @@
     ],
     "status": "confirmed",
     "sources": [
-      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
+      "Jeu en français, version EU 101.109.21 (écran Gacha, règles), relevé le 2026-11-26 ; heures en UTC"
     ],
-    "note": "Portail permanent (patch notes de lancement). Joueur « souhait » à choisir avant de tirer ; garanti à 120 points de chance ; taux initial 0,30 % (1,11 % avec la garantie) ; limite de 9 999 tirages par jour ; les doublons donnent 2 cartes d'éveil.",
+    "note": "Portail permanent. Il faut définir un joueur souhaité avant de tirer : tout joueur tiré est remplacé par ce joueur. 1 point de chance par tirage, garanti à 120 points (probabilité initiale 0,30 %, 1,11 % avec la garantie). Garantie d'un joueur toutes les 20 tirages parmi une liste. Les doublons donnent 2 cartes d'éveil. Limite de 9 999 tirages par jour ; récompenses de progression réinitialisées une fois récupérées. Joueurs phares : Akashi, Aomine, Murasakibara, Midorima, Kise.",
     "playerSlugs": [
       null,
       null,
@@ -372,9 +386,9 @@
     ],
     "status": "confirmed",
     "sources": [
-      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
+      "Jeu en français, version EU 101.109.21 (écran Gacha, règles), relevé le 2026-11-26 ; heures en UTC"
     ],
-    "note": "Tirage de skin : « Liu Wei – Traditional Fireworks » (cartes d'entraînement, manuels, or, matériaux). Fin déduite du compte à rebours affiché (6 j 9 h le 25/11) ; la date de début est celle de l'événement d'entraînement associé.",
+    "note": "Tirage de skin à pool sans remise (110 tirages) : jeton de gacha « Feux d'artifice traditionnels ». Grand prix 1 : « Carte d'entraînement Liu Wei ×5 » garantie au plus tard au 30e tirage ; grand prix 2 : skin « Liu Wei – Feux d'artifice traditionnels ». Fin déduite du compte à rebours affiché (5 j 7 h le 26/11).",
     "playerSlugs": [
       null
     ]
@@ -390,9 +404,9 @@
     ],
     "status": "confirmed",
     "sources": [
-      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
+      "Jeu en français, version EU 101.109.21 (écran Gacha, règles), relevé le 2026-11-26 ; heures en UTC"
     ],
-    "note": "Tirage de skin à pool sans remise : « Taisuke Otsubo – Azure Shadow » (0,01 % au départ, garanti au plus tard au 90e tirage), cartes d'entraînement, manuels, or et matériaux ; 110 tirages au total. Fin déduite du compte à rebours affiché (6 j 9 h le 25/11) ; la date de début est celle de l'événement d'entraînement associé.",
+    "note": "Tirage de skin à pool sans remise (110 tirages) : jeton de gacha « Ombre du vent d'azur », 1 ou 10 tirages. Grand prix 1 : « Carte d'entraînement Taisuke Ôtsubo ×5 » garantie au plus tard au 30e tirage. Grand prix 2 : skin « Taisuke Ôtsubo – Ombre du vent d'azur » (0,01 % au départ), garanti au plus tard au 90e tirage. Fin déduite du compte à rebours affiché (6 j 9 h le 25/11).",
     "playerSlugs": [
       null
     ]
@@ -411,24 +425,6 @@
       "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
     ],
     "note": "Avantages de connexion (manuel d'entraînement avancé), profil du joueur (carte et manuel d'entraînement ZONE Daiki Aomine), boutique exclusive.",
-    "playerSlugs": [
-      null
-    ]
-  },
-  {
-    "id": "prevision-banniere-01-daiki-aomine-zone",
-    "name": "Bannière ZONE Daiki Aomine (joueur à durée limitée)",
-    "type": "gacha",
-    "start": "2026-11-25",
-    "end": "2026-12-09",
-    "players": [
-      "zone-daiki-aomine"
-    ],
-    "status": "confirmed",
-    "sources": [
-      "Jeu, version EU 101.109.21 (Event Hall / Gacha / Patch Notes), relevé le 2026-11-25 ; heures en UTC"
-    ],
-    "note": "Du 25/11 06:00 au 09/12 05:59:59 UTC. Taux initial 0,30 % (1,11 % avec la garantie) ; 1 point de chance par tirage, garanti à 120 ; un joueur garanti tous les 20 tirages parmi une liste ; doublon = 2 cartes d'éveil. Les points de chance et les coupons se reportent sur la bannière suivante, pas les récompenses de paliers.",
     "playerSlugs": [
       null
     ]
@@ -462,9 +458,27 @@
     ],
     "status": "confirmed",
     "sources": [
-      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
+      "Jeu en français, version EU 101.109.21 (écran Gacha, règles), relevé le 2026-11-26 ; heures en UTC"
     ],
-    "note": "Skin limité « ZONE Daiki Aomine – Flamme d'azur et vent vif » (13 j 9 h restants le 25/11, soit jusqu'au 9/12). Autres tirages de skin en cours : Ombre du vent d'azur (Taisuke Ôtsubo) et Feux d'artifice traditionnels (Liu Wei).",
+    "note": "Skin limité « ZONE Daiki Aomine – Flamme d'azur et vent vif ». Grand prix 1 : « Cadre d'avatar ZONE Aomine » garanti au plus tard au 30e tirage. Compte à rebours affiché : 12 j 7 h le 26/11 (fin le 9/12).",
+    "playerSlugs": [
+      null
+    ]
+  },
+  {
+    "id": "prevision-banniere-01-daiki-aomine-zone",
+    "name": "Gacha de joueur limité : ZONE Daiki Aomine",
+    "type": "gacha",
+    "start": "2026-11-25",
+    "end": "2026-12-09",
+    "players": [
+      "zone-daiki-aomine"
+    ],
+    "status": "confirmed",
+    "sources": [
+      "Jeu en français, version EU 101.109.21 (écran Gacha, règles), relevé le 2026-11-26 ; heures en UTC"
+    ],
+    "note": "Du 25/11 06:00 au 09/12 05:59:59 UTC. Chaque tirage consomme un ticket de trésor de joueur (1 ou 10 tirages). 1 point de chance par tirage : à 120 points la carte ZONE Daiki Aomine est garantie. Probabilité initiale 0,3 %, qui augmente avec les tirages ; probabilité totale 1,11 % (garantie incluse). Tous les 20 tirages, une carte de joueur aléatoire est garantie parmi une liste (Hayakawa, Kobori, Moriyama, Kagami, Kuroko, Izuki, Mitobe à 5,5 % chacun ; Furihata 21,2 % ; Tsuchida et Koganei 20 %). Une carte en double donne 2 cartes d'éveil. Limite de 9 999 tirages par jour. Les tickets et les points de chance se reportent sur le joueur limité suivant, pas les récompenses de progression.",
     "playerSlugs": [
       null
     ]
