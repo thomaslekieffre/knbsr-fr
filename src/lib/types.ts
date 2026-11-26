@@ -35,8 +35,8 @@ export type Player = {
   tags: string[];
   cv?: string;
   title?: string;
-  hasPortrait?: boolean; // public/portraits/<slug>.jpg présent
-  hasHero?: boolean; // public/heroes/<slug>.jpg présent
+  hasPortrait?: boolean; // public/portraits/<slug>.png présent
+  hasHero?: boolean; // public/heroes/<slug>.png présent
   hasSkillIcons?: boolean; // public/skills/<slug>/<1-5>.jpg présents
   hasSkillVideos?: boolean; // public/videos/<slug>/<1-5>.mp4 présents
   hasAwakeningIcons?: boolean; // public/awakening/<slug>/<1-6>.jpg présents

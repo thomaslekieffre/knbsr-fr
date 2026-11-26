@@ -7,7 +7,7 @@ import { toCard } from "@/lib/cards";
 export const metadata: Metadata = {
   title: "Joueurs",
   description: `Catalogue des ${players.length} joueurs de Kuroko's Basketball: Street Rivals : filtres par poste, école et rang, recherche.`,
-  openGraph: { title: "Joueurs · Kuroko's Global Guide", images: ["/portraits/taiga-kagami.jpg"] },
+  openGraph: { title: "Joueurs · Kuroko's Global Guide", images: ["/portraits/taiga-kagami.png"] },
   alternates: { canonical: "/players" },
 };
 

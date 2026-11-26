@@ -61,9 +61,9 @@ export default function PlayerDetail({ player: p }: { player: Player }) {
           </div>
           <div className="relative mt-4 min-h-[300px] flex-1 overflow-hidden md:absolute md:inset-y-0 md:right-0 md:mt-0 md:w-[58%] md:min-h-0" style={{ background: bg }}>
             {p.hasHero ? (
-              <Image src={`/heroes/${p.slug}.jpg`} alt="" fill priority sizes="(max-width:768px) 100vw, 420px" className="object-cover object-[60%_20%]" />
+              <Image src={`/heroes/${p.slug}.png`} alt="" fill priority sizes="(max-width:768px) 100vw, 420px" className="origin-bottom scale-[1.2] object-contain object-bottom" />
             ) : p.hasPortrait ? (
-              <Image src={`/portraits/${p.slug}.jpg`} alt="" fill priority sizes="(max-width:768px) 100vw, 420px" className="object-cover object-top" />
+              <Image src={`/portraits/${p.slug}.png`} alt="" fill priority sizes="(max-width:768px) 100vw, 420px" className="origin-bottom scale-[1.2] object-contain object-bottom" />
             ) : (
               <span className="flex h-full items-center justify-center text-7xl font-black text-white/70" aria-hidden="true">{initials(p.name)}</span>
             )}

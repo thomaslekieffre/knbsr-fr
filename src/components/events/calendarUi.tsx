@@ -52,7 +52,7 @@ export function PortraitCard({ name, portrait, href, width = 84, tag }: { name: 
   const inner = (
     <>
       {portrait ? (
-        <Image src={`/portraits/${portrait}.jpg`} alt="" width={288} height={340} sizes={`${width}px`} className="block aspect-[288/340] w-full object-cover" />
+        <Image src={`/portraits/${portrait}.png`} alt="" width={288} height={340} sizes={`${width}px`} className="block aspect-[288/340] w-full bg-gradient-to-b from-[#d6e6fb] to-[#9fc2ee] object-contain object-bottom" />
       ) : (
         <span className="flex aspect-[288/340] w-full items-center justify-center bg-[#2a2f45] text-2xl font-black text-[#b7c6e6]" aria-hidden="true">
           {name.split(/\s+/).map((w) => w[0]).filter(Boolean).slice(0, 2).join("").toUpperCase()}

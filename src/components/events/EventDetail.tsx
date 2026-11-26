@@ -32,7 +32,7 @@ export default function EventDetail({ event: e }: { event: GameEvent }) {
                 <li key={n}>
                   {p ? (
                     <Link href={`/players/${p.slug}`} className="card flex items-center gap-3 rounded-xl border-2 border-line bg-soft p-2 pr-4">
-                      {p.hasPortrait && <Image src={`/portraits/${p.slug}.jpg`} alt="" width={48} height={62} className="h-[62px] w-12 rounded-lg object-cover" />}
+                      {p.hasPortrait && <Image src={`/portraits/${p.slug}.png`} alt="" width={48} height={62} className="h-[62px] w-12 rounded-lg bg-[#b9d3f3] object-contain object-bottom" />}
                       <span className="font-black">{p.name}</span>
                     </Link>
                   ) : <span className="rounded-xl border-2 border-line bg-soft px-4 py-3 font-black">{n}</span>}

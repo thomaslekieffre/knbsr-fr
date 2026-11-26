@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   applicationName: SITE_NAME,
   icons: { icon: [{ url: "/favicon.svg", type: "image/svg+xml" }] },
-  openGraph: { type: "website", siteName: SITE_NAME, title: SITE_NAME, description: DESCRIPTION, locale: "fr_FR", alternateLocale: ["en_GB"], images: ["/portraits/taiga-kagami.jpg"] },
+  openGraph: { type: "website", siteName: SITE_NAME, title: SITE_NAME, description: DESCRIPTION, locale: "fr_FR", alternateLocale: ["en_GB"], images: ["/portraits/taiga-kagami.png"] },
   twitter: { card: "summary", title: SITE_NAME, description: DESCRIPTION },
 };
 export const viewport: Viewport = { themeColor: "#12203c", width: "device-width", initialScale: 1 };

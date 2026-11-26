@@ -59,7 +59,7 @@ export async function renderTierlistPng(tiers: TierSlugs, players: Record<string
   const font = (w: number, s: number, italic = false) => `${italic ? "italic " : ""}${w} ${s}px system-ui, -apple-system, "Segoe UI", sans-serif`;
 
   const imgs = new Map<string, HTMLImageElement | null>();
-  await Promise.all(TIERS.flatMap((k) => tiers[k]).filter((s) => players[s]?.hasPortrait).map(async (s) => { imgs.set(s, await loadImage(`/portraits/${s}.jpg`)); }));
+  await Promise.all(TIERS.flatMap((k) => tiers[k]).filter((s) => players[s]?.hasPortrait).map(async (s) => { imgs.set(s, await loadImage(`/portraits/${s}.png`)); }));
 
   c.fillStyle = "#e6eefa";
   c.fillRect(0, 0, IMG.width, layout.height);
@@ -119,10 +119,15 @@ export async function renderTierlistPng(tiers: TierSlugs, players: Record<string
       c.fillRect(x, y, IMG.tileW, IMG.tileH);
       const im = imgs.get(slug);
       if (im) {
-        // recadrage « cover »
-        const sr = im.width / im.height, tr = IMG.tileW / IMG.tileH;
-        const sw = sr > tr ? im.height * tr : im.width, sh = sr > tr ? im.height : im.width / tr;
-        c.drawImage(im, (im.width - sw) / 2, 0, sw, sh, x, y, IMG.tileW, IMG.tileH);
+        // fond de tuile (le portrait est détouré), puis le joueur calé en bas (« contain »)
+        const bg = c.createLinearGradient(0, y, 0, y + IMG.tileH);
+        bg.addColorStop(0, "#d6e6fb");
+        bg.addColorStop(1, "#9fc2ee");
+        c.fillStyle = bg;
+        c.fillRect(x, y, IMG.tileW, IMG.tileH);
+        const k = Math.min(IMG.tileW / im.width, IMG.tileH / im.height);
+        const dw = im.width * k, dh = im.height * k;
+        c.drawImage(im, x + (IMG.tileW - dw) / 2, y + IMG.tileH - dh, dw, dh);
       }
       const shade = c.createLinearGradient(0, y + IMG.tileH - 34, 0, y + IMG.tileH);
       shade.addColorStop(0, "rgba(10,16,36,0)");

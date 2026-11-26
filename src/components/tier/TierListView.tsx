@@ -122,7 +122,7 @@ export default function TierListView({ players, scope, initialPatchId }: { playe
                 {selected ? (
                   <>
                     <div className="flex items-center gap-3.5">
-                      {selected.hasPortrait && <Image src={`/portraits/${selected.slug}.jpg`} alt={selected.name} width={92} height={118} className="h-auto w-[92px] rounded-[10px] border-[3px] border-white shadow-[0_3px_8px_rgba(20,50,110,.3)]" />}
+                      {selected.hasPortrait && <Image src={`/portraits/${selected.slug}.png`} alt={selected.name} width={92} height={118} className="h-auto w-[92px] rounded-[10px] border-[3px] border-white bg-[#b9d3f3] shadow-[0_3px_8px_rgba(20,50,110,.3)]" />}
                       <div className="flex flex-col gap-0.5">
                         <span className="text-[22px] font-black leading-tight">{selected.name}</span>
                         <span className="text-sm font-extrabold text-muted">{[selected.school, selected.position].filter(Boolean).join(" · ")}</span>

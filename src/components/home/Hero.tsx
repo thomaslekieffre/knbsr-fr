@@ -16,14 +16,14 @@ const writeLast = (slug: string) => { try { sessionStorage.setItem(LAST_KEY, slu
 function HeroImage({ player, priority, className, onLoad }: { player: HeroPlayer; priority?: boolean; className: string; onLoad?: () => void }) {
   return (
     <Image
-      src={`/heroes/${player.slug}.jpg`}
+      src={`/heroes/${player.slug}.png`}
       alt={player.name}
-      width={860}
-      height={890}
+      width={900}
+      height={715}
       priority={priority}
       onLoad={onLoad}
-      sizes="(min-width: 1024px) 400px, 340px"
-      className={`absolute bottom-0 left-1/2 h-[104%] w-auto max-w-none -translate-x-1/2 lg:left-auto lg:right-[-10px] lg:h-[112%] lg:translate-x-0 lg:[-webkit-mask-image:linear-gradient(to_right,transparent_0,#000_20%)] lg:[mask-image:linear-gradient(to_right,transparent_0,#000_20%)] ${className}`}
+      sizes="(min-width: 1024px) 520px, 420px"
+      className={`absolute inset-0 h-full w-full max-w-none object-contain object-bottom lg:object-right-bottom ${className}`}
     />
   );
 }

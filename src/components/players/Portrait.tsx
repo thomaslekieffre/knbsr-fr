@@ -8,7 +8,7 @@ type P = Pick<Player, "slug" | "name" | "school" | "hasPortrait">;
 export default function Portrait({ player, sizes, priority }: { player: P; sizes: string; priority?: boolean }) {
   if (player.hasPortrait) {
     return (
-      <Image src={`/portraits/${player.slug}.jpg`} alt={player.name} width={288} height={370} sizes={sizes} priority={priority} className="block h-full w-full object-cover" />
+      <Image src={`/portraits/${player.slug}.png`} alt={player.name} width={288} height={370} sizes={sizes} priority={priority} className="block h-full w-full bg-gradient-to-b from-[#d6e6fb] to-[#9fc2ee] object-contain object-bottom" />
     );
   }
   return (

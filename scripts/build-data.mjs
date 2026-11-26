@@ -130,10 +130,10 @@ for (const p of players.values()) {
   p.bonds = p.bonds.map((b) => ({ ...b, memberSlugs: (b.members || []).map((m) => byName.get(m) || slugify(m)) }));
 }
 
-// Visuels présents dans public/ (portraits/<slug>.jpg, heroes/<slug>.jpg) : indicateurs pour l'affichage.
+// Visuels présents dans public/ (portraits/<slug>.png, heroes/<slug>.png) : indicateurs pour l'affichage.
 for (const p of players.values()) {
-  p.hasPortrait = fs.existsSync(path.join(root, "public/portraits", `${p.slug}.jpg`));
-  p.hasHero = fs.existsSync(path.join(root, "public/heroes", `${p.slug}.jpg`));
+  p.hasPortrait = fs.existsSync(path.join(root, "public/portraits", `${p.slug}.png`));
+  p.hasHero = fs.existsSync(path.join(root, "public/heroes", `${p.slug}.png`));
   p.hasSkillIcons = fs.existsSync(path.join(root, "public/skills", p.slug, "1.jpg"));
   p.hasSkillVideos = fs.existsSync(path.join(root, "public/videos", p.slug, "1.mp4"));
   p.hasAwakeningIcons = fs.existsSync(path.join(root, "public/awakening", p.slug, "1.jpg"));

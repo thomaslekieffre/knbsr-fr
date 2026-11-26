@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const p = getPlayer(slug);
   if (!p) return { title: "Joueur" };
   const desc = [p.position, p.school, p.title].filter(Boolean).join(" · ");
-  const img = p.hasHero ? `/heroes/${p.slug}.jpg` : p.hasPortrait ? `/portraits/${p.slug}.jpg` : undefined;
+  const img = p.hasHero ? `/heroes/${p.slug}.png` : p.hasPortrait ? `/portraits/${p.slug}.png` : undefined;
   return {
     title: p.name,
     description: `${p.name}${desc ? ` (${desc})` : ""} : stats, compétences, talents, éveil et bonds dans Kuroko's Basketball: Street Rivals.`,

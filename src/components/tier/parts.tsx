@@ -22,7 +22,7 @@ export function PlayerTile({ player, selected, onClick, draggable, onDragStart, 
   const style = { borderColor: selected ? "var(--orange-bright)" : "#fff", outline: selected ? "2px solid var(--orange)" : undefined };
   const inner: ReactNode = (
     <>
-      {player.hasPortrait ? <Image src={`/portraits/${player.slug}.jpg`} alt="" width={288} height={370} sizes="96px" draggable={false} className="block aspect-[288/340] w-full object-cover" /> : <span className="block aspect-[288/340]" />}
+      {player.hasPortrait ? <Image src={`/portraits/${player.slug}.png`} alt="" width={288} height={370} sizes="96px" draggable={false} className="block aspect-[288/340] w-full bg-gradient-to-b from-[#d6e6fb] to-[#9fc2ee] object-contain object-bottom" /> : <span className="block aspect-[288/340]" />}
       <PosTag pos={player.position} size="sm" />
       <span className="absolute inset-x-0 bottom-0 bg-gradient-to-b from-transparent to-[rgba(10,16,36,.95)] px-[3px] pb-[3px] pt-3 text-center text-[11px] font-extrabold leading-[1.1] text-white">{shortName(player.name)}</span>
     </>
@@ -83,7 +83,7 @@ export function TierMini({ tiers, players, max = 7 }: { tiers: TierSlugs | null;
                 const p = players[slug];
                 if (!p) return null;
                 return p.hasPortrait
-                  ? <Image key={slug} src={`/portraits/${slug}.jpg`} alt="" width={96} height={123} sizes="24px" className="h-[28px] w-[24px] shrink-0 rounded-[5px] object-cover" />
+                  ? <Image key={slug} src={`/portraits/${slug}.png`} alt="" width={96} height={123} sizes="24px" className="h-[28px] w-[24px] shrink-0 rounded-[5px] bg-[#b9d3f3] object-contain object-bottom" />
                   : <span key={slug} className="h-[28px] w-[24px] shrink-0 rounded-[5px] bg-slate" />;
               })}
               {list.length > shown.length && <span className="shrink-0 text-[11px] font-black text-muted">+{list.length - shown.length}</span>}

@@ -60,7 +60,7 @@ export function recentGuides(guides: Guide[], n = 3): Guide[] {
 
 export type HeroCandidate = { slug: string; name: string };
 
-/** Joueurs ayant un grand visuel (public/heroes/<slug>.jpg, champ hasHero), dans l'ordre des données : la liste se déduit des données, jamais en dur. */
+/** Joueurs ayant un grand visuel (public/heroes/<slug>.png, champ hasHero), dans l'ordre des données : la liste se déduit des données, jamais en dur. */
 export function heroPool(players: Pick<Player, "slug" | "name" | "hasHero">[]): HeroCandidate[] {
   return players.filter((p) => p.hasHero).map((p) => ({ slug: p.slug, name: p.name }));
 }
