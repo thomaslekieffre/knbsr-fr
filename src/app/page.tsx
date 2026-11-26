@@ -1,21 +1,17 @@
 import HomeContent, { type HomeData } from "@/components/HomeContent";
 import { events, getPlayer, guides, players } from "@/lib/data";
-import { defaultHero, heroPool, homeStats, playerStrip, recentEvents, recentGuides, shortName, tierPicks } from "@/lib/home";
+import { heroPool, homeStats, playerStrip, recentEvents, recentGuides, shortName, tierPicks } from "@/lib/home";
 import { latestPatch } from "@/lib/tierlists";
 
 const portrait = (p: { slug: string; name: string; school?: string; hasPortrait?: boolean }) => ({ slug: p.slug, name: p.name, school: p.school, hasPortrait: p.hasPortrait });
 
-const HERO_SLUG = "taiga-kagami";
-
 export default function Home() {
   const patch = latestPatch();
   const picks = tierPicks(patch);
-  // Page statique : le serveur rend le joueur par défaut (Kagami, choix éditorial, sinon le premier avec grand visuel) ;
-  // le client tire ensuite au hasard parmi tous les joueurs ayant un grand visuel.
+  // Page statique : aucun joueur par défaut (sinon il clignote avant le vrai tirage) ; le client tire au hasard
+  // parmi tous les joueurs ayant un grand visuel, charge l'image, puis la fait entrer.
   const pool = heroPool(players);
-  const hero = defaultHero(pool, HERO_SLUG);
   const data: HomeData = {
-    hero: hero ?? null,
     heroPool: pool,
     stats: homeStats(players, events.filter((e) => !e.indicative)),
     events: recentEvents(events).map(({ id, name, start, status }) => ({ id, name, start, status })),

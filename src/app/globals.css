@@ -125,3 +125,22 @@ a { color: inherit; text-decoration: none; }
 /* Héros de l'accueil : mobile = texte sur fond clair puis visuel sur fond rouge ; desktop = grande diagonale rouge à droite. */
 .hero-bg { background: linear-gradient(180deg, #f4f7fd 0 52%, #b4505a 52% 100%); }
 @media (min-width: 1024px) { .hero-bg { background: linear-gradient(115deg, #f4f7fd 0 54%, #b4505a 54% 100%); } }
+
+/* Animations de l'accueil (coupées par la règle prefers-reduced-motion ci-dessus) */
+@keyframes hero-in { 0% { opacity: 0; transform: translateX(56px) scale(0.94); filter: blur(8px); } 55% { filter: blur(0); } 100% { opacity: 1; transform: none; filter: none; } }
+.hero-in { animation: hero-in 0.75s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@keyframes hero-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+.hero-float { animation: hero-float 5.5s ease-in-out 1.1s infinite; }
+@keyframes hero-shine { from { transform: translateX(-130%) skewX(-18deg); } to { transform: translateX(130%) skewX(-18deg); } }
+.hero-shine::after { content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none; background: linear-gradient(100deg, transparent 38%, rgba(255, 255, 255, 0.5) 50%, transparent 62%); transform: translateX(-130%) skewX(-18deg); animation: hero-shine 1.1s ease-out 0.45s both; }
+@keyframes chip-pop { 0% { opacity: 0; transform: translateY(12px) scale(0.85); } 70% { transform: translateY(-2px) scale(1.04); } 100% { opacity: 1; transform: none; } }
+.chip-pop { animation: chip-pop 0.5s cubic-bezier(0.3, 1.4, 0.5, 1) 0.55s both; }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) both; animation-delay: var(--d, 0ms); }
+.reveal-pre { opacity: 0; transform: translateY(26px); }
+.reveal-in { opacity: 1; transform: none; transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1); transition-delay: var(--d, 0ms); }
+@keyframes pop-in { from { opacity: 0; transform: translateY(14px) scale(0.92); } to { opacity: 1; transform: none; } }
+.pop-in { animation: pop-in 0.5s cubic-bezier(0.3, 1.3, 0.5, 1) both; animation-delay: var(--d, 0ms); }
+.btn, .btn2 { transition: transform 0.15s, box-shadow 0.15s; }
+.btn:hover, .btn2:hover { transform: translateY(-2px); }
+.btn:active, .btn2:active { transform: translateY(0) scale(0.98); }
