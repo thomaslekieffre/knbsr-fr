@@ -145,6 +145,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -304,6 +305,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -455,6 +457,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -611,6 +614,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -764,6 +768,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -903,6 +908,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -1051,6 +1057,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -1209,6 +1216,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -1319,6 +1327,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": false
   },
   {
@@ -1483,6 +1492,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -1641,6 +1651,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -1788,6 +1799,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -1945,6 +1957,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -2101,6 +2114,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -2259,6 +2273,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -2412,6 +2427,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -2570,6 +2586,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -2726,6 +2743,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -2885,6 +2903,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -3059,6 +3078,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -3216,6 +3236,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -3369,6 +3390,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -3552,6 +3574,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -3707,6 +3730,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -3869,6 +3893,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": true
   },
   {
@@ -3983,6 +4008,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": false
   },
   {
@@ -4099,6 +4125,7 @@
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
+    "hasSkillVideos": true,
     "hasAwakeningIcons": false
   }
 ]

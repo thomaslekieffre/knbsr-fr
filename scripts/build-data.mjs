@@ -135,6 +135,7 @@ for (const p of players.values()) {
   p.hasPortrait = fs.existsSync(path.join(root, "public/portraits", `${p.slug}.jpg`));
   p.hasHero = fs.existsSync(path.join(root, "public/heroes", `${p.slug}.jpg`));
   p.hasSkillIcons = fs.existsSync(path.join(root, "public/skills", p.slug, "1.jpg"));
+  p.hasSkillVideos = fs.existsSync(path.join(root, "public/videos", p.slug, "1.mp4"));
   p.hasAwakeningIcons = fs.existsSync(path.join(root, "public/awakening", p.slug, "1.jpg"));
 }
 const out = [...players.values()].sort((a, b) => a.name.localeCompare(b.name));

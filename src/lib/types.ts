@@ -38,6 +38,7 @@ export type Player = {
   hasPortrait?: boolean; // public/portraits/<slug>.jpg présent
   hasHero?: boolean; // public/heroes/<slug>.jpg présent
   hasSkillIcons?: boolean; // public/skills/<slug>/<1-5>.jpg présents
+  hasSkillVideos?: boolean; // public/videos/<slug>/<1-5>.mp4 présents
   hasAwakeningIcons?: boolean; // public/awakening/<slug>/<1-6>.jpg présents
   image?: string; // optionnel : URL/chemin d'un portrait que TU as le droit d'utiliser
   statsBars?: Record<string, number>;

@@ -6,6 +6,7 @@ import { getPlayer, hueOf, initials } from "@/lib/data";
 import { rankColor } from "@/lib/ranks";
 import type { Player } from "@/lib/types";
 import { Badge, Panel, Soon } from "@/components/ui";
+import SkillVideo from "./SkillVideo";
 
 /** Découpe « 「Titre」 texte 「Titre」 texte » en entrées ; sans crochets, renvoie le texte tel quel. */
 export function splitTalents(text: string): { title?: string; text: string }[] {
@@ -160,6 +161,7 @@ export default function PlayerDetail({ player: p }: { player: Player }) {
                   <span className="flex h-10 w-10 items-center justify-center rounded-full text-lg font-black text-white" style={{ background: s.isUltimate ? "var(--orange)" : "var(--blue)" }} aria-hidden="true">{s.slot ?? i + 1}</span>
                 )}
                 <h3 className="m-0 text-xl font-black leading-tight">{s.name}</h3>
+                {p.hasSkillVideos && <SkillVideo src={`/videos/${p.slug}/${s.slot ?? i + 1}.mp4`} label={`${tr("Démonstration", "Demo")} : ${s.name}`} />}
                 <span className="text-xs font-extrabold uppercase" style={{ color: s.isUltimate ? "var(--orange)" : "var(--blue-deep)" }}>{s.isUltimate ? tr("Ultime", "Ultimate") : s.type ?? tr("Compétence", "Skill")}</span>
                 {s.description ? <p className="m-0 text-sm leading-relaxed text-[#33466f]">{s.description}</p> : <Soon label={`${tr("Description", "Description")} : ${t("common.soon")}`} />}
                 {s.talentText && (
