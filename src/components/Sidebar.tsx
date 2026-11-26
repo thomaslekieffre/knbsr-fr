@@ -61,7 +61,7 @@ export default function Sidebar() {
   });
 
   return (
-    <aside className="dark-surface z-40 shrink-0 text-white lg:sticky lg:top-0 lg:flex lg:h-screen lg:w-[232px] lg:flex-col" style={{ background: "linear-gradient(#12203C,#0C1730)" }}>
+    <header className="dark-surface z-40 shrink-0 text-white lg:sticky lg:top-0 lg:flex lg:h-screen lg:w-[232px] lg:flex-col" style={{ background: "linear-gradient(#12203C,#0C1730)" }}>
       <div className="flex items-center justify-between gap-3 px-4 py-3 lg:block lg:px-6 lg:pb-5 lg:pt-6">
         <Link href="/" className="flex items-center gap-2.5" aria-label={`${t("site.name")} – ${t("nav.home")}`}>
           <Logo />
@@ -83,6 +83,6 @@ export default function Sidebar() {
       <div className="hidden px-6 py-5 text-xs leading-normal lg:block" style={{ color: "#9db0d6" }}>
         {t("site.fan")}<br />{t("site.version")}
       </div>
-    </aside>
+    </header>
   );
 }

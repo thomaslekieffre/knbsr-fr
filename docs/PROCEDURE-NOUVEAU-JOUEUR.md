@@ -154,6 +154,7 @@ Mettre à jour aussi les **événements existants** qui changent (ex. liste des 
 - [ ] Notes des bannières existantes mises à jour (listes de garantie)
 - [ ] validate · typecheck · eslint · tests · build
 - [ ] Contrôle visuel (6 pages)
+- [ ] Accessibilité : vidéos avec bouton Pause, images décoratives/`alt`, un seul h1, contrastes (voir `docs/ACCESSIBILITE.md`, passe rapide sur la fiche du nouveau joueur)
 - [ ] Rien lié à un compte
 - [ ] Commits faits, pas de push
 - [ ] Ce document + scripts copiés + mémoire mis à jour

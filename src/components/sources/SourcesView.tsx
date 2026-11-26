@@ -53,11 +53,11 @@ export default function SourcesView({ events }: { events: GameEvent[] }) {
           <p className="m-0 text-muted">{tr(
             "Version EU uniquement. Faits publics (noms, dates, types), textes reformulés. La liste est incomplète : le détail des limites figure sur la page Événements. Source de chaque entrée :",
             "EU version only. Public facts (names, dates, types), texts rephrased. The list is incomplete: the limits are detailed on the Events page. Source of each entry:")}</p>
-          <ul className="m-0 grid list-none gap-1.5 p-0 text-sm">
+          <ul className="m-0 grid min-w-0 list-none gap-1.5 p-0 text-sm [&>li]:min-w-0">
             {withSrc.map((e) => (
-              <li key={e.id} className="break-words">
+              <li key={e.id} className="min-w-0 break-words">
                 <span className="font-extrabold">{e.name}</span> <span className="text-muted">{e.start ? `(${e.start})` : ""}</span>{" "}
-                {e.sources.filter((s) => /^https?:\/\//.test(s)).map((s, i) => <a key={s} className="mr-2 font-bold text-blue-deep underline" href={s} target="_blank" rel="noopener noreferrer">{i ? `[${i + 1}]` : s.replace(/^https?:\/\//, "").slice(0, 60)}</a>)}
+                {e.sources.filter((s) => /^https?:\/\//.test(s)).map((s, i) => <a key={s} className="mr-2 break-all font-bold text-blue-deep underline" href={s} target="_blank" rel="noopener noreferrer">{i ? `[${i + 1}]` : s.replace(/^https?:\/\//, "").slice(0, 60)}<span className="sr-only"> ({tr("nouvel onglet", "new tab")})</span></a>)}
               </li>
             ))}
           </ul>
@@ -81,7 +81,7 @@ export default function SourcesView({ events }: { events: GameEvent[] }) {
       <Panel title={tr("Sources externes de référence", "External reference sources")}>
         <Block>
           <p className="m-0">
-            <a className="font-extrabold text-blue-deep underline" href={FAN_SITE} target="_blank" rel="noopener noreferrer">Street Rivals FR</a>{" "}
+            <a className="font-extrabold text-blue-deep underline" href={FAN_SITE} target="_blank" rel="noopener noreferrer">Street Rivals FR<span className="sr-only"> ({tr("nouvel onglet", "new tab")})</span></a>{" "}
             {tr("(site de fans) : cité comme référence pour la tier list communautaire. Aucun contenu de ce site n'est repris ici.", "(fan site): cited as a reference for the community tier list. None of its content is reused here.")}
           </p>
         </Block>

@@ -46,7 +46,7 @@ export default function EventDetail({ event: e }: { event: GameEvent }) {
       <Panel title={t("common.sources")}>
         {e.sources.length ? (
           <ul className="m-0 flex list-none flex-col gap-2 p-5">
-            {e.sources.map((s) => <li key={s} className="break-words">{/^https?:\/\//.test(s) ? <a className="font-bold text-blue-deep underline" href={s} target="_blank" rel="noopener noreferrer">{s.replace(/^https?:\/\//, "")}</a> : s}</li>)}
+            {e.sources.map((s) => <li key={s} className="break-words">{/^https?:\/\//.test(s) ? <a className="font-bold text-blue-deep underline" href={s} target="_blank" rel="noopener noreferrer">{s.replace(/^https?:\/\//, "")}<span className="sr-only"> ({tr("nouvel onglet", "new tab")})</span></a> : s}</li>)}
           </ul>
         ) : <p className="m-0 p-5"><Soon label={t("common.soon")} /></p>}
       </Panel>

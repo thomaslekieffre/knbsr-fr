@@ -5,7 +5,7 @@ import BallIcon from "./icons/BallIcon";
 import LangToggle from "./LangToggle";
 
 /** Barre de titre de page : pastille ronde + bandeau incliné (+ bascule FR/EN). h1 = titre. */
-export default function TitleBar({ kicker, title, backHref }: { kicker: string; title: string; backHref?: string }) {
+export default function TitleBar({ kicker, title, backHref, heading = true }: { kicker: string; title: string; backHref?: string; heading?: boolean }) {
   const t = useT();
   const circle = "z-[1] flex h-[58px] w-[58px] shrink-0 items-center justify-center rounded-full border-4 border-blue bg-white";
   return (
@@ -22,7 +22,7 @@ export default function TitleBar({ kicker, title, backHref }: { kicker: string; 
         )}
         <div className="titlebar min-w-0">
           <span className="text-[15px] font-black uppercase tracking-[.06em]">{kicker}</span>
-          <h1 className="m-0 text-xl font-extrabold italic sm:text-[23px]">{title}</h1>
+          {heading ? <h1 className="m-0 text-xl font-extrabold italic sm:text-[23px]">{title}</h1> : <p className="m-0 text-xl font-extrabold italic sm:text-[23px]">{title}</p>}
         </div>
       </div>
       <LangToggle />
@@ -31,7 +31,7 @@ export default function TitleBar({ kicker, title, backHref }: { kicker: string; 
 }
 
 /** Variante bilingue : kicker et title sont des paires [fr, en]. */
-export function TrTitleBar({ kicker, title, backHref }: { kicker: [string, string]; title: [string, string]; backHref?: string }) {
+export function TrTitleBar({ kicker, title, backHref, heading = true }: { kicker: [string, string]; title: [string, string]; backHref?: string; heading?: boolean }) {
   const tr = useTr();
-  return <TitleBar kicker={tr(...kicker)} title={tr(...title)} backHref={backHref} />;
+  return <TitleBar kicker={tr(...kicker)} title={tr(...title)} backHref={backHref} heading={heading} />;
 }

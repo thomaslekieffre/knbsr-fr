@@ -44,7 +44,7 @@ export default function CodesView({ codes }: { codes: GiftCode[] }) {
                   <p className={`m-0 font-mono text-xl font-black tracking-wide ${expired ? "text-muted line-through" : "text-ink"}`}>{c.code}</p>
                   <p className="m-0 mt-1 text-sm text-muted">
                     {c.reward ?? tr("Récompense inconnue", "Reward unknown")} ·{" "}
-                    <a href={c.source} rel="noopener noreferrer" target="_blank">{tr("source", "source")}</a>
+                    <a href={c.source} rel="noopener noreferrer" target="_blank">{tr("source", "source")}<span className="sr-only"> ({tr("nouvel onglet", "new tab")})</span></a>
                   </p>
                 </div>
                 <div className="grid justify-items-start gap-1 sm:justify-items-end">

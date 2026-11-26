@@ -4,6 +4,7 @@ import "./globals.css";
 import { LangProvider } from "@/i18n";
 import Sidebar from "@/components/Sidebar";
 import Footer from "@/components/Footer";
+import SkipLink from "@/components/SkipLink";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 const nunito = Nunito({ variable: "--font-nunito", subsets: ["latin"], weight: ["400", "700", "800", "900"], style: ["normal", "italic"], display: "swap" });
@@ -27,9 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="fr" className={nunito.variable}>
       <body>
         <LangProvider>
-          <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:font-extrabold">
-            Aller au contenu / Skip to content
-          </a>
+          <SkipLink />
           <div className="flex min-h-screen flex-col lg:flex-row">
             <Sidebar />
             <div className="flex min-w-0 flex-1 flex-col">

@@ -133,7 +133,7 @@ export default function TierListView({ players, scope, initialPatchId }: { playe
                       <span className="text-xs font-black uppercase tracking-wider text-blue-deep">{tr("Pourquoi ce rang", "Why this tier")}</span>
                       <span className="text-sm leading-relaxed text-[#33466f]">{reason ?? tr("Justification : à venir. Chaque placement citera sa source.", "Reason: coming soon. Each placement will cite its source.")}</span>
                       {selPlacement?.source && (
-                        <span className="break-words text-xs font-bold text-muted">{t("common.source")} : {/^https?:\/\//.test(selPlacement.source) ? <a className="text-blue-deep underline" href={selPlacement.source} target="_blank" rel="noopener noreferrer">{selPlacement.source.replace(/^https?:\/\//, "")}</a> : selPlacement.source}</span>
+                        <span className="break-words text-xs font-bold text-muted">{t("common.source")} : {/^https?:\/\//.test(selPlacement.source) ? <a className="text-blue-deep underline" href={selPlacement.source} target="_blank" rel="noopener noreferrer">{selPlacement.source.replace(/^https?:\/\//, "")}<span className="sr-only"> ({lang === "fr" ? "nouvel onglet" : "new tab"})</span></a> : selPlacement.source}</span>
                       )}
                     </div>
                     <Link href={`/players/${selected.slug}`} className="btn self-start !py-2 !text-[15px]">{tr("Fiche complète", "Full profile")}</Link>

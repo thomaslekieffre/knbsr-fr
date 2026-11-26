@@ -58,8 +58,8 @@ export function PortraitCard({ name, portrait, href, width = 84, tag }: { name: 
           {name.split(/\s+/).map((w) => w[0]).filter(Boolean).slice(0, 2).join("").toUpperCase()}
         </span>
       )}
-      <span className="block bg-navy px-1 py-[5px] text-center text-[11px] font-extrabold leading-tight text-white">{name}</span>
-      {tag && <span className="block px-1 py-[3px] text-center text-[11px] font-black text-white" style={{ background: tag.bg }}>{tag.label}</span>}
+      <span className="block bg-navy px-1 py-[5px] text-center text-xs font-extrabold leading-tight text-white">{name}</span>
+      {tag && <span className="block px-1 py-[3px] text-center text-xs font-black text-white" style={{ background: tag.bg }}>{tag.label}</span>}
     </>
   );
   const cls = "block overflow-hidden rounded-xl border-[3px] border-white bg-[#2a2f45] shadow-[0_3px_8px_rgba(20,50,110,.3)]";

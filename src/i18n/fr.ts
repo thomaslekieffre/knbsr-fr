@@ -7,6 +7,9 @@ const fr = {
   "footer.visuals":
     "Les visuels sont des captures du jeu, utilisées à titre de site de fans ; ils seront retirés sur demande des ayants droit.",
   "footer.sources": "Sources & crédits",
+  "footer.sitemap": "Plan du site",
+  "footer.a11y": "Accessibilité : partiellement conforme (RGAA)",
+  "footer.nav": "Pied de page",
   "nav.home": "Accueil",
   "nav.players": "Joueurs",
   "nav.tier": "Tier list",

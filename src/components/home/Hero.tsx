@@ -47,7 +47,7 @@ export default function Hero({ pool }: { pool: HeroPlayer[] }) {
       <div className="relative min-h-[300px] overflow-hidden sm:min-h-[330px]">
         {picked && (
           <div key={picked.slug} className={`absolute inset-0 ${ready ? "hero-in hero-shine" : "opacity-0"}`}>
-            <div className="hero-float absolute inset-0">
+            <div className="absolute inset-0">
               <Image
                 src={`/heroes/${picked.slug}.png`}
                 alt={picked.name}

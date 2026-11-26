@@ -116,7 +116,7 @@ export default function Gallery({ players, official, history, community }: { pla
                       </h3>
                       <p className="m-0 text-sm font-bold text-muted">{tr("par", "by")} {c.author} · {fmt(c.date)}</p>
                       <div className="flex flex-wrap gap-1.5"><Badge tone="info">{scopeName(c.scope)}</Badge></div>
-                      {c.contact && <a href={c.contact} target="_blank" rel="noopener noreferrer" className="relative z-[1] w-fit text-sm font-bold text-blue-deep underline">{tr("Contacter l'auteur", "Contact the author")}</a>}
+                      {c.contact && <a href={c.contact} target="_blank" rel="noopener noreferrer" className="relative z-[1] w-fit text-sm font-bold text-blue-deep underline">{tr("Contacter l'auteur", "Contact the author")}<span className="sr-only"> ({tr("nouvel onglet", "new tab")})</span></a>}
                     </div>
                   </li>
                 ))}

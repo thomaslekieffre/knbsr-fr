@@ -5,7 +5,7 @@ import { SCOPES, scopeSlug } from "@/lib/tierScope";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
-  const fixed = ["", "/players", "/tier-list", ...SCOPES.map((s) => `/tier-list/${scopeSlug(s)}`), "/tier-list/creer", "/events", "/guides", "/codes", "/sources"].map((p) => ({ url: `${SITE_URL}${p}`, lastModified: now }));
+  const fixed = ["", "/players", "/tier-list", ...SCOPES.map((s) => `/tier-list/${scopeSlug(s)}`), "/tier-list/creer", "/events", "/guides", "/codes", "/sources", "/plan-du-site", "/accessibilite"].map((p) => ({ url: `${SITE_URL}${p}`, lastModified: now }));
   return [
     ...fixed,
     ...players.map((p) => ({ url: `${SITE_URL}/players/${p.slug}`, lastModified: now })),

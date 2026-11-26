@@ -47,7 +47,7 @@ export default function PlayerDetail({ player: p }: { player: Player }) {
               {p.school ?? t("common.soon")}
             </span>
             <h1 className="m-0 text-[44px] font-black leading-[.95] text-ink sm:text-[56px] lg:text-[64px]">
-              {l1}{l2 && <><br />{l2}</>}
+              {l1}{l2 && <>{" "}<br />{l2}</>}
             </h1>
             <div className="mt-1.5 flex flex-wrap gap-2">
               {p.tags.map((tag) => <span key={tag} className="rounded-md px-3.5 py-1 text-sm font-black text-white" style={{ background: TAG_BG[tag] ?? "var(--navy)" }}>{tag}</span>)}
@@ -91,7 +91,7 @@ export default function PlayerDetail({ player: p }: { player: Player }) {
             <ol className="m-0 flex list-none gap-2.5 p-0" aria-label={tr("Compétences", "Skills")}>
               {p.skills.map((s, i) => (
                 <li key={i} className="flex-1">
-                  <a href={`#skill-${i + 1}`} title={s.name} aria-label={s.name} className="flex aspect-square items-center justify-center rounded-full border-4 text-[22px] font-black text-white" style={{ borderColor: s.isUltimate ? "#ffc53d" : "#27b7ff", background: s.isUltimate ? "#c25a00" : "#3a4160" }}>{s.slot ?? i + 1}</a>
+                  <a href={`#skill-${i + 1}`} title={s.name} aria-label={s.name} className="flex aspect-square items-center justify-center rounded-full border-4 text-[22px] font-black text-white" style={{ borderColor: s.isUltimate ? "#ffc53d" : "#27b7ff", background: s.isUltimate ? "#a94d00" : "#3a4160" }}>{s.slot ?? i + 1}</a>
                 </li>
               ))}
             </ol>
@@ -139,9 +139,9 @@ export default function PlayerDetail({ player: p }: { player: Player }) {
                   <span className="flex h-10 w-10 items-center justify-center rounded-full text-lg font-black text-white" style={{ background: s.isUltimate ? "var(--orange)" : "var(--blue)" }} aria-hidden="true">{s.slot ?? i + 1}</span>
                 )}
                 <h3 className="m-0 text-xl font-black leading-tight">{s.name}</h3>
-                {p.hasSkillVideos && <SkillVideo src={`/videos/${p.slug}/${s.slot ?? i + 1}.mp4`} label={`${tr("Démonstration", "Demo")} : ${s.name}`} />}
+                {p.hasSkillVideos && <SkillVideo src={`/videos/${p.slug}/${s.slot ?? i + 1}.mp4`} label={`${tr("Démonstration", "Demo")} : ${s.name}`} describedBy={s.description ? `skill-desc-${i + 1}` : undefined} />}
                 <span className="text-xs font-extrabold uppercase" style={{ color: s.isUltimate ? "var(--orange)" : "var(--blue-deep)" }}>{s.isUltimate ? tr("Ultime", "Ultimate") : s.type ?? tr("Compétence", "Skill")}</span>
-                {s.description ? <p className="m-0 text-sm leading-relaxed text-[#33466f]">{s.description}</p> : <Soon label={`${tr("Description", "Description")} : ${t("common.soon")}`} />}
+                {s.description ? <p id={`skill-desc-${i + 1}`} className="m-0 text-sm leading-relaxed text-[#33466f]">{s.description}</p> : <Soon label={`${tr("Description", "Description")} : ${t("common.soon")}`} />}
                 {s.talentText && (
                   <div className="mt-1 border-t-2 border-line pt-2">
                     <p className="m-0 text-xs font-black uppercase tracking-wide text-muted">{tr("Textes de talent", "Talent texts")}</p>

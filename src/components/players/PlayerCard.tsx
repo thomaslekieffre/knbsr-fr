@@ -18,9 +18,9 @@ export default function PlayerCard({ p, priority }: { p: CardPlayer; priority?: 
       style={{ border: "4px solid #fff" }}
     >
       <div className="relative aspect-[288/340] overflow-hidden bg-slate">
-        <Portrait player={p} sizes="(max-width:640px) 45vw, (max-width:1024px) 22vw, 170px" priority={priority} />
+        <Portrait player={p} decorative sizes="(max-width:640px) 45vw, (max-width:1024px) 22vw, 170px" priority={priority} />
         <PosTag pos={p.position} />
-        {p.special && <span className="absolute right-[7px] top-[7px] rounded-full bg-amber px-2.5 py-[3px] text-[11px] font-black text-[#4a3000]">{tr("SPÉCIAL", "SPECIAL")}</span>}
+        {p.special && <span className="absolute right-[7px] top-[7px] rounded-full bg-amber px-2.5 py-[3px] text-xs font-black text-[#4a3000]">{tr("SPÉCIAL", "SPECIAL")}</span>}
       </div>
       <div className="flex flex-col gap-0.5 bg-white px-2.5 pb-2.5 pt-2">
         <span className="text-[15px] font-black leading-tight">{p.name}</span>

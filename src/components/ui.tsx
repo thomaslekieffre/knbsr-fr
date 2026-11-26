@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 export function PosTag({ pos, size = "md" }: { pos: string | null; size?: "sm" | "md" }) {
   return (
     <span
-      className={`slant-tag absolute left-0 top-0 bg-navy font-black text-white ${size === "sm" ? "py-px pl-[5px] pr-2 text-[11px]" : "py-[3px] pl-[9px] pr-[14px] text-sm"}`}
+      className={`slant-tag absolute left-0 top-0 bg-navy font-black text-white ${size === "sm" ? "py-px pl-[5px] pr-2 text-xs" : "py-[3px] pl-[9px] pr-[14px] text-sm"}`}
       aria-label={`Position ${pos ?? "?"}`}
     >
       {pos ?? "?"}

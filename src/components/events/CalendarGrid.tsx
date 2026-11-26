@@ -73,7 +73,7 @@ export default function CalendarGrid({ month, events, selectedId, onSelect, toda
                   dateTime={d.iso}
                   aria-current={isToday ? "date" : undefined}
                   className="inline-flex h-[26px] min-w-[26px] items-center justify-center rounded-full px-1 text-sm font-black"
-                  style={{ background: isToday ? "#c25a00" : "transparent", color: isToday ? "#fff" : d.inMonth ? "var(--ink)" : "#667391" }}
+                  style={{ background: isToday ? "#a94d00" : "transparent", color: isToday ? "#fff" : d.inMonth ? "var(--ink)" : "#5a6783" }}
                 >
                   {d.day}
                 </time>
