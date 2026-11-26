@@ -3,7 +3,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { useT, useTr } from "@/i18n";
 import { getPlayer, hueOf, initials } from "@/lib/data";
-import { rankColor } from "@/lib/ranks";
 import type { Player } from "@/lib/types";
 import { Badge, Panel, Soon } from "@/components/ui";
 import SkillVideo from "./SkillVideo";
@@ -32,13 +31,11 @@ function nameLines(name: string): [string, string] {
 export default function PlayerDetail({ player: p }: { player: Player }) {
   const t = useT();
   const tr = useTr();
-  const ta = p.testAccount;
   const nodes = p.awakening?.nodes ?? [];
   const bg = `hsl(${hueOf(p)} 45% 36%)`;
   const [l1, l2] = nameLines(p.name);
   const bars = p.statsBars ? Object.entries(p.statsBars) : [];
   const max = p.statsBarsMax ?? 5;
-  const hasTest = !!(ta.rank || ta.level != null || ta.score != null);
 
   return (
     <article className="flex flex-col gap-6">
@@ -72,21 +69,7 @@ export default function PlayerDetail({ player: p }: { player: Player }) {
         </div>
 
         <div className="dark-surface flex shrink-0 flex-col gap-4 p-5 text-white sm:p-7 md:w-[380px]" style={{ background: "linear-gradient(#323649,#262A3A)" }}>
-          {hasTest ? (
-            <div className="flex items-stretch">
-              {ta.rank && (
-                <span className="slant-tag flex w-[84px] shrink-0 items-center justify-center bg-[#1b1e2b] text-[64px] font-black italic" style={{ color: rankColor(ta.rank) === "var(--slate)" ? "#fff" : "#ffaa33" }} aria-label={`${tr("Rang", "Rank")} ${ta.rank}`}>{ta.rank}</span>
-              )}
-              <div className="-ml-2 flex flex-1 flex-col justify-center bg-white px-4 py-2 leading-none text-ink">
-                <span className="text-[40px] font-black">{ta.level != null ? `${tr("Niv.", "Lv.")}${ta.level}` : "–"}</span>
-                {ta.levelMax && <span className="text-[15px] font-extrabold">{tr("Niveau max atteint", "Max level reached")}</span>}
-              </div>
-            </div>
-          ) : (
-            <p className="m-0 rounded-xl bg-[#14172a] p-3 text-sm font-bold text-[#d4dbf0]">{ta.owned === false ? tr("Non possédé sur le compte de test.", "Not owned on the test account.") : t("common.soon")}</p>
-          )}
-          <div className="flex items-center justify-between">
-            {ta.score != null ? <span className="bg-[#14172a] px-[18px] py-1.5 text-xl font-black">Score {ta.score}</span> : <span />}
+          <div className="flex items-center justify-end">
             <span className="bg-[#1d63d6] px-4 py-1.5 text-lg font-black" aria-label={`${tr("Poste", "Position")} ${p.position ?? "?"}`}>{p.position ?? "?"}</span>
           </div>
           {bars.length ? (
@@ -115,7 +98,7 @@ export default function PlayerDetail({ player: p }: { player: Player }) {
           )}
           <div className="mt-auto flex gap-3 pt-1">
             {nodes.length > 0 && <a className="btn2 flex-1" href="#eveil">{tr("Éveil", "Awakening")}</a>}
-            {ta.talentPct != null && <a className="btn flex-1" href="#competences">Talent {ta.talentPct}%</a>}
+            <a className="btn flex-1" href="#competences">{tr("Compétences", "Skills")}</a>
           </div>
         </div>
       </section>
@@ -133,10 +116,6 @@ export default function PlayerDetail({ player: p }: { player: Player }) {
             [tr("Poste", "Position"), p.position],
             ["CV", p.cv],
             [tr("Emplacements de compétence", "Skill slots"), p.skillSlots],
-            [tr("Rang (compte de test)", "Rank (test account)"), ta.rank],
-            [tr("Niveau (compte de test)", "Level (test account)"), ta.level],
-            ["Score", ta.score],
-            [tr("Talent (compte de test)", "Talent (test account)"), ta.talentPct != null ? `${ta.talentPct}%` : undefined],
           ] as [string, string | number | undefined | null][]).map(([k, v]) => (
             <div key={k}><dt className="text-[13px] font-extrabold text-muted">{k}</dt><dd className="m-0 font-black">{v ?? <Soon label={t("common.soon")} />}</dd></div>
           ))}
@@ -147,7 +126,6 @@ export default function PlayerDetail({ player: p }: { player: Player }) {
             {p.talent.description && <p className="m-0 mt-1 text-sm leading-relaxed text-muted">{p.talent.description}</p>}
           </div>
         )}
-        <p className="m-0 border-t-2 border-line px-5 py-3 text-xs text-muted sm:px-[22px]">{tr("Rang, niveau, score et talent % viennent d'un compte de test, pas de caractéristiques intrinsèques.", "Rank, level, score and talent % come from a test account, not intrinsic traits.")}</p>
       </Panel>
 
       <Panel id="competences" title={tr("Compétences", "Skills")} aside={p.skillSlots != null ? `${p.skills.length}/${p.skillSlots}` : undefined}>

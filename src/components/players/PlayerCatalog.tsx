@@ -2,11 +2,10 @@
 import { useMemo, useState } from "react";
 import { useT, useTr } from "@/i18n";
 import { norm } from "@/lib/data";
-import { RANK_ORDER, rankIdx } from "@/lib/ranks";
 import { POSITIONS, type Position } from "@/lib/types";
 import PlayerCard, { type CardPlayer } from "./PlayerCard";
 
-type Sort = "name" | "position" | "rank" | "level" | "score";
+type Sort = "name" | "position";
 
 export default function PlayerCatalog({ players, schools }: { players: CardPlayer[]; schools: string[] }) {
   const t = useT();
@@ -14,8 +13,6 @@ export default function PlayerCatalog({ players, schools }: { players: CardPlaye
   const [q, setQ] = useState("");
   const [pos, setPos] = useState<Position | "">("");
   const [school, setSchool] = useState("");
-  const [rank, setRank] = useState("");
-  const [owned, setOwned] = useState<"" | "yes" | "no">("");
   const [sort, setSort] = useState<Sort>("name");
 
   const list = useMemo(() => {
@@ -24,25 +21,18 @@ export default function PlayerCatalog({ players, schools }: { players: CardPlaye
       if (nq && !norm(`${p.name} ${p.school ?? ""} ${p.title ?? ""} ${p.tags.join(" ")}`).includes(nq)) return false;
       if (pos && p.position !== pos) return false;
       if (school && p.school !== school) return false;
-      if (rank && p.rank !== rank) return false;
-      if (owned === "yes" && !p.owned) return false;
-      if (owned === "no" && p.owned) return false;
       return true;
     });
     const byName = (a: CardPlayer, b: CardPlayer) => a.name.localeCompare(b.name);
     const cmp: Record<Sort, (a: CardPlayer, b: CardPlayer) => number> = {
       name: byName,
       position: (a, b) => POSITIONS.indexOf(a.position ?? ("Z" as Position)) - POSITIONS.indexOf(b.position ?? ("Z" as Position)) || byName(a, b),
-      rank: (a, b) => rankIdx(a.rank) - rankIdx(b.rank) || byName(a, b),
-      level: (a, b) => (b.level ?? -1) - (a.level ?? -1) || byName(a, b),
-      score: (a, b) => (b.score ?? -1) - (a.score ?? -1) || byName(a, b),
     };
     return [...r].sort(cmp[sort]);
-  }, [players, q, pos, school, rank, owned, sort]);
+  }, [players, q, pos, school, sort]);
 
-  const reset = () => { setQ(""); setPos(""); setSchool(""); setRank(""); setOwned(""); setSort("name"); };
-  const ranks = RANK_ORDER.filter((r) => players.some((p) => p.rank === r));
-  const dirty = q || pos || school || rank || owned || sort !== "name";
+  const reset = () => { setQ(""); setPos(""); setSchool(""); setSort("name"); };
+  const dirty = q || pos || school || sort !== "name";
 
   return (
     <>
@@ -65,26 +55,10 @@ export default function PlayerCatalog({ players, schools }: { players: CardPlaye
               {schools.map((s) => <option key={s}>{s}</option>)}
             </select>
           </label>
-          <label className="field">{tr("Rang (compte de test)", "Rank (test account)")}
-            <select className="input" value={rank} onChange={(e) => setRank(e.target.value)}>
-              <option value="">{t("common.all")}</option>
-              {ranks.map((r) => <option key={r}>{r}</option>)}
-            </select>
-          </label>
-          <label className="field">{tr("Possédé", "Owned")}
-            <select className="input" value={owned} onChange={(e) => setOwned(e.target.value as "" | "yes" | "no")}>
-              <option value="">{t("common.all")}</option>
-              <option value="yes">{tr("Possédés", "Owned")}</option>
-              <option value="no">{tr("Non possédés", "Not owned")}</option>
-            </select>
-          </label>
           <label className="field">{tr("Tri", "Sort")}
             <select className="input" value={sort} onChange={(e) => setSort(e.target.value as Sort)}>
               <option value="name">{tr("Nom", "Name")}</option>
               <option value="position">{tr("Poste", "Position")}</option>
-              <option value="rank">{tr("Rang", "Rank")}</option>
-              <option value="level">{tr("Niveau", "Level")}</option>
-              <option value="score">Score</option>
             </select>
           </label>
         </div>
@@ -99,12 +73,6 @@ export default function PlayerCatalog({ players, schools }: { players: CardPlaye
           {list.map((p, i) => <li key={p.slug}><PlayerCard p={p} priority={i < 4} /></li>)}
         </ul>
       )}
-      <p className="m-0 text-[13px] text-muted">
-        {tr(
-          "Rang, niveau et talent viennent d'un compte de test : ce ne sont pas des stats intrinsèques. Bordure verte : non possédé sur ce compte.",
-          "Rank, level and talent come from a test account: they are not intrinsic stats. Green border: not owned on this account.",
-        )}
-      </p>
     </>
   );
 }

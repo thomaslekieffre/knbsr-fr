@@ -32,11 +32,11 @@ export default function SourcesView({ events }: { events: GameEvent[] }) {
       <Panel title={tr("Données des joueurs", "Player data")}>
         <Block>
           <p className="m-0">{tr(
-            "Les fiches viennent de captures d'écran du jeu, version EU (101.109.21), relevées sur un compte de test. Roster et statut « possédé » : relevé du 2026-11-22. Pour 20 joueurs, seuls les noms et l'ordre des compétences viennent du site communautaire Street Rivals FR (faits uniquement) : les descriptions seront relevées en jeu. Les textes de compétences, talents, nœuds d'éveil et bonds sont recopiés tels qu'affichés à l'écran (en anglais).",
-            "Profiles come from screenshots of the EU version of the game (101.109.21), taken on a test account. Roster and “owned” status: collected on 2026-11-22. For 20 players, only skill names and order come from the Street Rivals FR community site (facts only); descriptions will be collected in game. Skill, talent, awakening node and bond texts are copied as displayed on screen (in English).")}</p>
+            "Les fiches viennent de captures d'écran du jeu, version EU (101.109.21), relevées en jeu avec le client en français. Les textes de compétences, de talents, d'éveil, de liens et de skins sont recopiés tels qu'affichés à l'écran ; les vidéos de compétences sont des enregistrements de la démonstration du jeu.",
+            "Profiles come from screenshots of the EU version of the game (101.109.21), collected in game with the French client. Skill, talent, awakening, bond and skin texts are copied as displayed on screen; the skill videos are recordings of the game's own demo.")}</p>
           <p className="m-0 text-muted">{tr(
-            "Rang, niveau, score et pourcentage de talent sont ceux du compte de test, pas des caractéristiques intrinsèques. Certains textes sont tronqués par le jeu : chaque fiche liste ces limites dans « Notes de relevé ». Aucune donnée n'est inventée ; ce qui manque est affiché « à venir ».",
-            "Rank, level, score and talent percentage are the test account's, not intrinsic traits. Some texts are truncated by the game: each profile lists these limits under “Collection notes”. Nothing is invented; missing data shows as “coming soon”.")}</p>
+            "Les valeurs propres à un compte (rang, niveau, score, pourcentage de talent, joueur possédé) ne sont jamais publiées. Certains textes sont tronqués par le jeu : chaque fiche liste ces limites dans « Notes de relevé ». Aucune donnée n'est inventée ; ce qui manque est affiché « à venir ».",
+            "Account-specific values (rank, level, score, talent percentage, owned status) are never published. Some texts are truncated by the game: each profile lists these limits under “Collection notes”. Nothing is invented; missing data shows as “coming soon”.")}</p>
         </Block>
       </Panel>
 

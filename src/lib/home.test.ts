@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { homeStats, playerStrip, recentEvents, shortName, tierPicks, recentGuides, heroPool, defaultHero, pickHero } from "./home.ts";
 import type { GameEvent, Guide, Player, TierPatch } from "./types.ts";
 
-const pl = (slug: string, o: Partial<Player> = {}) => ({ slug, name: slug, skills: [], testAccount: {}, ...o }) as unknown as Player;
+const pl = (slug: string, o: Partial<Player> = {}) => ({ slug, name: slug, skills: [], ...o }) as unknown as Player;
 const full = (slug: string, skills = 5, nodes = 6, extra: Partial<Player> = {}) =>
   pl(slug, { skills: Array.from({ length: skills }, (_, i) => ({ name: `s${i}` })), awakening: { nodes: Array.from({ length: nodes }, () => ({})) }, ...extra });
 
@@ -18,9 +18,9 @@ test("homeStats dérive compétences et nœuds des fiches complètes", () => {
   assert.deepEqual(homeStats([pl("a")], []), { players: 1, events: 0, skills: null, nodes: null });
 });
 
-test("playerStrip : complètes, possédées, reste ; ordre stable", () => {
-  const ps = [pl("r1"), pl("o1", { testAccount: { owned: true } }), full("f1"), pl("r2"), full("f2")];
-  assert.deepEqual(playerStrip(ps, 4).map((p) => p.slug), ["f1", "f2", "o1", "r1"]);
+test("playerStrip : complètes d'abord, puis le reste ; ordre stable", () => {
+  const ps = [pl("r1"), pl("o1"), full("f1"), pl("r2"), full("f2")];
+  assert.deepEqual(playerStrip(ps, 4).map((p) => p.slug), ["f1", "f2", "r1", "o1"]);
 });
 
 test("recentEvents : datés seulement, récents d'abord, confirmés d'abord à égalité", () => {

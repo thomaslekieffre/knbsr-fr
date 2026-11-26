@@ -138,6 +138,7 @@ for (const p of players.values()) {
   p.hasSkillVideos = fs.existsSync(path.join(root, "public/videos", p.slug, "1.mp4"));
   p.hasAwakeningIcons = fs.existsSync(path.join(root, "public/awakening", p.slug, "1.jpg"));
 }
+for (const p of players.values()) delete p.testAccount; // valeurs propres à un compte (rang, niveau, score, talent %, possédé) : jamais publiées
 const out = [...players.values()].sort((a, b) => a.name.localeCompare(b.name));
 const dataDir = path.join(root, "src/data");
 fs.mkdirSync(dataDir, { recursive: true });

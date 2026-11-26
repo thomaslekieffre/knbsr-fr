@@ -1,5 +1,4 @@
 import type { ReactNode } from "react";
-import { rankColor } from "@/lib/ranks";
 
 /** Étiquette de poste inclinée (en coin de carte). */
 export function PosTag({ pos, size = "md" }: { pos: string | null; size?: "sm" | "md" }) {
@@ -9,19 +8,6 @@ export function PosTag({ pos, size = "md" }: { pos: string | null; size?: "sm" |
       aria-label={`Position ${pos ?? "?"}`}
     >
       {pos ?? "?"}
-    </span>
-  );
-}
-
-/** Badge de rang rond (rang du compte de test). */
-export function RankBadge({ rank, className = "h-8 w-8 text-lg" }: { rank: string; className?: string }) {
-  return (
-    <span
-      className={`flex items-center justify-center rounded-full border-2 border-white font-black text-white ${className}`}
-      style={{ background: rankColor(rank) }}
-      aria-label={`Rang ${rank}`}
-    >
-      {rank}
     </span>
   );
 }

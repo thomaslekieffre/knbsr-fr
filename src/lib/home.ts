@@ -25,9 +25,9 @@ export function homeStats(players: Player[], events: Pick<GameEvent, "id">[]): H
   };
 }
 
-/** Bande de joueurs : fiches complètes d'abord, puis joueurs possédés, puis le reste (ordre des données conservé). */
-export function playerStrip<T extends Pick<Player, "skills" | "awakening" | "testAccount">>(players: T[], n = 8): T[] {
-  const rank = (p: T) => (isFullSheet(p) ? 0 : p.testAccount.owned ? 1 : 2);
+/** Bande de joueurs : fiches complètes d'abord, puis le reste (ordre des données conservé). */
+export function playerStrip<T extends Pick<Player, "skills" | "awakening">>(players: T[], n = 8): T[] {
+  const rank = (p: T) => (isFullSheet(p) ? 0 : 1);
   return players.map((p, i) => ({ p, i })).sort((a, b) => rank(a.p) - rank(b.p) || a.i - b.i).slice(0, n).map((x) => x.p);
 }
 

@@ -72,10 +72,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": false,
-      "talentPct": 0
-    },
     "sources": [
       "seed",
       "datamine"
@@ -219,14 +215,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "rank": "S",
-      "level": 50,
-      "score": 1074,
-      "levelMax": true,
-      "talentPct": 0,
-      "owned": true
-    },
     "school": "Tôô Gakuen",
     "cv": "Junichi Suwabe",
     "title": "L'As ultime de la « Génération Miracle »",
@@ -381,13 +369,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": true,
-      "rank": "D",
-      "level": 1,
-      "talentPct": 0,
-      "score": 264
-    },
     "school": "Lycée Seirin",
     "sources": [
       "seed",
@@ -533,10 +514,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": false,
-      "talentPct": 0
-    },
     "sources": [
       "seed",
       "datamine"
@@ -692,10 +669,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": false,
-      "talentPct": 0
-    },
     "sources": [
       "seed",
       "datamine"
@@ -830,13 +803,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": true,
-      "rank": "D",
-      "level": 1,
-      "talentPct": 8,
-      "score": 307
-    },
     "school": "Lycée Seirin",
     "sources": [
       "seed",
@@ -982,10 +948,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": false,
-      "talentPct": 0
-    },
     "sources": [
       "seed",
       "datamine"
@@ -1131,13 +1093,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": true,
-      "rank": "C",
-      "level": 20,
-      "talentPct": 4,
-      "score": 456
-    },
     "sources": [
       "seed",
       "datamine"
@@ -1290,10 +1245,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": false,
-      "talentPct": 0
-    },
     "special": true,
     "sources": [
       "seed",
@@ -1405,14 +1356,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": true,
-      "rank": "S",
-      "level": 50,
-      "talentPct": 100,
-      "score": 1325,
-      "levelMax": true
-    },
     "sources": [
       "seed",
       "datamine"
@@ -1572,13 +1515,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": true,
-      "rank": "B",
-      "level": 25,
-      "talentPct": 0,
-      "score": 451
-    },
     "school": "Lycée Seirin",
     "sources": [
       "seed",
@@ -1725,10 +1661,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": false,
-      "talentPct": 0
-    },
     "sources": [
       "seed",
       "datamine"
@@ -1877,10 +1809,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": false,
-      "talentPct": 0
-    },
     "sources": [
       "seed",
       "datamine"
@@ -2035,13 +1963,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": true,
-      "rank": "D",
-      "level": 1,
-      "talentPct": 0,
-      "score": 260
-    },
     "school": "Lycée Seirin",
     "sources": [
       "seed",
@@ -2192,10 +2113,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": false,
-      "talentPct": 0
-    },
     "sources": [
       "seed",
       "datamine"
@@ -2349,13 +2266,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": true,
-      "rank": "D",
-      "level": 1,
-      "talentPct": 0,
-      "score": 330
-    },
     "school": "Lycée Seirin",
     "sources": [
       "seed",
@@ -2501,14 +2411,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": true,
-      "rank": "S",
-      "level": 50,
-      "talentPct": 9,
-      "score": 1010,
-      "levelMax": true
-    },
     "sources": [
       "seed",
       "datamine"
@@ -2660,10 +2562,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": false,
-      "talentPct": 0
-    },
     "sources": [
       "seed",
       "datamine"
@@ -2817,13 +2715,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": true,
-      "rank": "D",
-      "level": 1,
-      "talentPct": 0,
-      "score": 308
-    },
     "school": "Lycée Seirin",
     "sources": [
       "seed",
@@ -2979,14 +2870,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "rank": "S",
-      "level": 50,
-      "score": 1675,
-      "talentPct": 100,
-      "owned": true,
-      "levelMax": true
-    },
     "school": "Lycée Seirin",
     "cv": "Yûki Ono",
     "title": "La « Lumière » au talent infini",
@@ -3154,10 +3037,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": false,
-      "talentPct": 0
-    },
     "sources": [
       "seed",
       "datamine"
@@ -3310,14 +3189,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": true,
-      "rank": "B",
-      "level": 50,
-      "talentPct": 100,
-      "score": 1834,
-      "levelMax": true
-    },
     "sources": [
       "seed",
       "datamine"
@@ -3466,13 +3337,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": true,
-      "rank": "C",
-      "level": 20,
-      "talentPct": 16,
-      "score": 662
-    },
     "school": "Lycée Seirin",
     "sources": [
       "seed",
@@ -3652,13 +3516,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": true,
-      "rank": "D",
-      "level": 1,
-      "talentPct": 0,
-      "score": 189
-    },
     "sources": [
       "seed",
       "datamine"
@@ -3808,14 +3665,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": true,
-      "rank": "S",
-      "level": 50,
-      "talentPct": 54,
-      "score": 1022,
-      "levelMax": true
-    },
     "sources": [
       "seed",
       "datamine"
@@ -3967,9 +3816,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": false
-    },
     "school": "Tôô Gakuen",
     "cv": "Junichi Suwabe",
     "title": "L'As ultime de la «Génération Miracle »",
@@ -4082,10 +3928,6 @@
         ]
       }
     ],
-    "testAccount": {
-      "owned": false,
-      "talentPct": 0
-    },
     "special": true,
     "sources": [
       "seed",
