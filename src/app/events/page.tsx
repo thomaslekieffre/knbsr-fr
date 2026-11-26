@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <TrTitleBar kicker={["ÉVÉNEMENTS", "EVENTS"]} title={[`${events.length} événements · calendrier`, `${events.length} events · calendar`]} />
+      <TrTitleBar kicker={["ÉVÉNEMENTS", "EVENTS"]} title={[`${events.length} événements · frise chronologique`, `${events.length} events · timeline`]} />
       <EventsView events={events} portraitSlugs={players.filter((p) => p.hasPortrait).map((p) => p.slug)} />
     </>
   );

@@ -80,9 +80,6 @@ export default function Sidebar() {
       <nav id="main-nav" aria-label={t("nav.main")} className={`${open ? "block" : "hidden"} px-3.5 pb-4 lg:block lg:flex-1`}>
         <ul className="m-0 flex list-none flex-col gap-1.5 p-0">{links}</ul>
       </nav>
-      <div className="hidden px-6 py-5 text-xs leading-normal lg:block" style={{ color: "#9db0d6" }}>
-        {t("site.fan")}<br />{t("site.version")}
-      </div>
     </header>
   );
 }

@@ -6,6 +6,7 @@ import { Badge } from "@/components/ui";
 import type { GameEvent } from "@/lib/types";
 import { StatusBadge, typeKeys, useEventLabels } from "./eventUi";
 import EventsCalendar from "./EventsCalendar";
+import EventsTimeline from "./EventsTimeline";
 import { useToday, useUrlParams } from "./calendarUi";
 import { groupEvents, type GroupKey } from "@/lib/eventGroups";
 
@@ -19,11 +20,14 @@ export default function EventsView({ events, portraitSlugs }: { events: GameEven
   const types = useMemo(() => typeKeys(events), [events]);
   const portraits = useMemo(() => new Set(portraitSlugs), [portraitSlugs]);
   const [params, setParams] = useUrlParams();
-  const isList = params.get("vue") === "liste";
+  const vue = params.get("vue");
+  const isList = vue === "liste";
+  const isCal = vue === "calendrier";
   const filtered = useMemo(() => events.filter((e) => (!type || e.type === type) && (!status || e.status === status)), [events, type, status]);
   const viewSwitch = (
     <div role="group" aria-label={tr("Affichage", "View")} className="flex flex-wrap gap-2">
-      <button type="button" className="pill !min-h-11" aria-pressed={!isList} onClick={() => setParams({ vue: null })}>{tr("Calendrier", "Calendar")}</button>
+      <button type="button" className="pill !min-h-11" aria-pressed={!isList && !isCal} onClick={() => setParams({ vue: null })}>{tr("Frise", "Timeline")}</button>
+      <button type="button" className="pill !min-h-11" aria-pressed={isCal} onClick={() => setParams({ vue: "calendrier" })}>{tr("Calendrier", "Calendar")}</button>
       <button type="button" className="pill !min-h-11" aria-pressed={isList} onClick={() => setParams({ vue: "liste" })}>{tr("Liste", "List")}</button>
     </div>
   );
@@ -58,7 +62,9 @@ export default function EventsView({ events, portraitSlugs }: { events: GameEven
       </form>
       <p role="status" aria-live="polite" className="m-0 text-sm font-bold text-muted">{filtered.length} / {events.length}</p>
 
-      {!isList ? (
+      {!isList && !isCal ? (
+        <EventsTimeline events={filtered} viewSwitch={viewSwitch} />
+      ) : isCal ? (
         <EventsCalendar events={filtered} allEvents={events} portraits={portraits} monthParam={params.get("mois")} onMonth={(k) => setParams({ mois: k })} viewSwitch={viewSwitch} selectedId={selectedId} onSelect={setSelectedId} />
       ) : (<>
       <div className="flex flex-wrap items-center justify-end gap-3">{viewSwitch}</div>

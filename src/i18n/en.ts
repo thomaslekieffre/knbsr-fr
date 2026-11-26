@@ -3,13 +3,15 @@ import type { Dict } from "./fr";
 const en: Dict = {
   "site.name": "Kuroko's Global Guide",
   "site.tagline": "Community reference for Kuroko's Basketball: Street Rivals: players, tier list, events, guides.",
-  "site.version": "EU version 101.109.21",
   "site.fan": "Unofficial fan site.",
   "footer.visuals":
     "Visuals are game screenshots, used as a fan site; they will be removed at the rights holders' request.",
   "footer.sources": "Sources & credits",
   "footer.sitemap": "Site map",
   "footer.legal": "Legal notice",
+  "footer.madeWith": "Made with",
+  "footer.madeBy": "by",
+  "footer.heart": "heart",
   "footer.a11y": "Accessibility: partially compliant (RGAA)",
   "footer.nav": "Footer",
   "nav.home": "Home",
