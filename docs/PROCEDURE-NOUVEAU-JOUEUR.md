@@ -1,0 +1,196 @@
+# Procédure : ajouter un nouveau joueur (et ne rien oublier)
+
+> **À lire EN ENTIER avant chaque passe, même si tu crois la connaître.**
+> Document **additif** : on ajoute (sections « Journal des passes », « Pièges appris », « Idées »), on corrige quand une étape change, on ne supprime jamais une leçon. Chaque passe se termine par une mise à jour de ce fichier.
+> Public visé : Claude (ou toi) qui reprend le travail sans le contexte de la conversation d'origine.
+
+Contexte : site **Kuroko's Global Guide**, **version EU uniquement**, tout en **français** (client du jeu en français), vocabulaire **« joueurs »** (jamais « persos/personnages »), site **global** : **aucune donnée liée à un compte** (rang S/A/B/C/D du compte, niveau, score, talent %, « possédé »). Les lettres S/A/B/C/D de la **tier list** sont autre chose (paliers de classement) et restent.
+
+---
+
+## 0. Règles de sécurité (non négociables)
+
+1. **Lecture seule dans le jeu.** Ne **jamais** appuyer sur : Entraînement, Talent, Entraîner, Équiper, Changer d'attribut, Obtenir, « + » (achats), « Aller / Go / Accepter / Réclamer », tirages (« 1 tirage », « 10 tirages »), boutiques, modes de jeu (Match Classé/Normal, Histoire, Épreuve…), échange de code cadeau, le bouton ⇄ (changer de joueur/skin souhaité), « Agree/Accepter » d'une invitation d'équipe.
+2. **Ne jamais taper à l'aveugle depuis le menu principal** : un tap au mauvais endroit peut lancer une partie. Toujours une capture d'écran + vérification avant de naviguer ; les scripts s'arrêtent si le jeu n'est plus au premier plan (`guard()`), et reconnaissent le menu principal (`is_main()`).
+3. **Ne rien pousser sur GitHub/Vercel** : on commit en local, l'utilisateur pousse.
+4. **Ne pas lancer l'émulateur sans que l'utilisateur le demande**, et l'éteindre (`adb emu kill`) quand on a fini. **Le jeu repasse en anglais à chaque redémarrage de l'émulateur** : l'utilisateur remet le français lui-même (c'est un réglage de compte : on n'y touche pas). Vérifier par capture que l'écran est en français avant de capturer.
+5. Garder le Mac éveillé pendant les captures : `caffeinate -dims` (l'utilisateur veut l'ordinateur allumé).
+6. Texte du jeu = faits, recopiés tels qu'affichés ; ne pas copier les textes/vidéos d'un site de fans. Les vidéos de compétences sont **nos** enregistrements de la démonstration du jeu.
+7. Ne rien inventer : champ manquant = absent (le site affiche « à venir »). Une date déduite est signalée comme telle dans la note de l'événement.
+
+---
+
+## 1. Ce qu'il faut récupérer pour UN joueur (liste complète)
+
+| # | Donnée | Où dans le jeu | Où ça atterrit |
+|---|---|---|---|
+| 1 | Nom exact, poste (PF/SG/SF/PG/C ou « ? »), école, voix (CV), titre, 2 tags, 5 barres de stats (Capacité physique, Capacité spéciale, Force mentale, Énergie, Technique) | Fiche → onglet **Détails** | `extracted/players/<slug>.json` |
+| 2 | **5 compétences** : nom, description, **texte de talent complet** (fenêtre à faire défiler) | Détails → icône de compétence (fenêtre d'info) | idem (`skills[]`) |
+| 3 | **Vidéo** de chaque compétence (démo ~6 s) | même fenêtre | `public/videos/<slug>/1-5.mp4` |
+| 4 | **Icône** de chaque compétence | Détails | `public/skills/<slug>/1-5.jpg` |
+| 5 | **6 nœuds d'éveil** : nom, effet, explication + icônes | onglet **Éveil** (taper chaque nœud) | `awakening.nodes[]` + `public/awakening/<slug>/1-6.jpg`. Les joueurs « spéciaux » (ZONE, Miracle) n'ont **pas** d'éveil : normal. |
+| 6 | **2 liens** : nom, membres, bonus de talent (0/10/20/30/50/100 %) et d'éveil (niv. 1-6) | onglet **Lien** → carte du lien → onglets « Lien de talent » / « Lien d'éveil » | `bonds[]` |
+| 7 | **Skins** : nom, bonus d'attribut, rareté, statut + vignette | onglet **Skin** (la bande se fait défiler) | `skins[]` + `public/skins/<slug>/*.jpg` |
+| 8 | **Grand visuel détouré** (accueil + fiche) | onglet Skin (aucun texte posé sur l'art) | `public/heroes/<slug>.png` |
+| 9 | **Portrait détouré** (grilles, calendrier, tier list) | carte du roster (liste « Joueur ») | `public/portraits/<slug>.png` |
+| 10 | **Événements liés** (bannière, skin, entraînement spécial, dates) | Hall des événements + Actualités + Gacha | `data/events.json` |
+| 11 | **Règles du gacha** de la bannière (garantie, taux, liste des garantis) | Gacha → « ? » | note de l'événement |
+
+**Aussi, à chaque nouveau joueur (souvent oublié) :**
+- Il apparaît dans les **liens d'autres joueurs** : refaire la capture des liens (et des fiches si besoin) des joueurs dont il est **membre** (la liste des membres change, ex. « L'élite bleue »). Voir §5.
+- Il peut apparaître dans la **liste de garantie / probabilités** d'une bannière existante (notes d'événement à mettre à jour).
+- Le **tier list** : il n'a pas de rang tant que l'utilisateur ne le place pas dans l'admin → penser à le signaler.
+- Les **statistiques de l'accueil** (« 27 joueurs ») et le **tirage du héros** se mettent à jour tout seuls (déduits des données et de la présence de `public/heroes/<slug>.png`).
+
+---
+
+## 2. Préparation
+
+```
+# 1) émulateur (AVD Android Studio « kuroko », Android 14 arm64), uniquement si l'utilisateur le demande
+cd ~ && (nohup ~/Library/Android/sdk/emulator/emulator -avd kuroko -no-snapshot-save > /tmp/emu.log 2>&1 &)
+sleep 55
+A=~/Library/Android/sdk/platform-tools/adb
+$A shell monkey -p com.quickmagic.kuroko.eu 1      # lance le jeu
+sleep 40; $A shell input tap 1200 775              # « Tap to Start » (écran de connexion SR-1)
+# 2) l'utilisateur met le jeu en FRANÇAIS ; fermer les fenêtres d'annonce avec leur croix (1933,90), parfois deux fois,
+#    UNE PAR UNE, avec une capture entre chaque (ne pas toucher « Appuyez pour accéder »)
+# 3) garder le Mac éveillé
+(nohup caffeinate -dims > /dev/null 2>&1 &)
+```
+
+Écran 2400×1080 paysage. Capture : `adb exec-out screencap -p > fichier.png`. Outils : `~/Desktop/kuroko-datamine/tools/` (copie versionnée de référence : `tools/game-capture/` dans le dépôt — **recopier** après toute modification d'un script : `cp ~/Desktop/kuroko-datamine/tools/*.py tools/game-capture/` etc.). Binaires Swift à (re)compiler si absents :
+```
+cd ~/Desktop/kuroko-datamine/tools
+swiftc -O ocr/ocr.swift -o ocr/ocr            # OCR Vision local (fr-FR + en-US)
+swiftc -O cutout/cutout2.swift -o cutout/cutout2   # détourage Vision local
+```
+Dépendances : `ffmpeg` (vidéos), `sips` (recadrage), Python 3 sans Pillow (les scripts lisent les pixels via `sips -s format bmp`).
+
+**Référence du menu principal** (pour `is_main()`) : `~/Desktop/kuroko-datamine/captures/ref_main_fr.png` = capture de l'écran d'accueil du jeu en français. À refaire si l'interface change.
+
+---
+
+## 3. Capture d'un nouveau joueur (étape par étape)
+
+### 3.1 Trouver sa place dans le roster
+Menu principal → onglet **Joueur** (1638,1015). Les filtres de poste (colonne de droite) : Tous (2060,246), C (2060,352), PF (2060,457), SF (2060,561), SG (2060,666), PG (2060,771). Une liste filtrée tient en 2 rangées de 5 : cartes aux colonnes x = 435, 766, 1098, 1430, 1762 et lignes y = 410 (1re) / 850 (2e). Le nouveau joueur est dans la liste de **son poste** (ou, sans poste « ? », dans « Tous » après défilement).
+1. Ouvrir la liste du poste, **capturer** l'écran (`list_<poste>.png`) → repérer l'index (0-9) du nouveau joueur.
+2. Ajouter dans **`scrape_fr.py`** (`PLAN`) l'entrée `("<POSTE>", <index>)` (et `scrape_videos.py`/`parse_fr.py`/`make_cutouts.py`/`crop_assets.py` via leurs dictionnaires `KEYS`) : clé `<POSTE>_<index>` → nom exact. ⚠ Les index d'un poste **changent** quand un joueur s'ajoute (tri du jeu) : après un ajout, **recapturer l'ordre** et corriger les clés de tout le poste, sinon un joueur reçoit les données d'un autre (le nom OCR de `01_details.png` doit toujours correspondre au nom de la clé : **le vérifier**).
+
+### 3.2 Capture automatique de la fiche
+```
+cd ~/Desktop/kuroko-datamine/tools
+python3 scrape_fr.py <POSTE>_<index>        # ex. PF_6 ; sans argument = tous les joueurs du PLAN
+```
+Pour chaque joueur, dans `~/Desktop/kuroko-datamine/captures/fr/<clé>/` : `01_details.png`, `skill1_0..n.png` (… 5 compétences, la fenêtre est **défilée** par pas de 200 px jusqu'à ce que l'image ne bouge plus), `skin_0..2.png`, `bond.png`, `c0_talent/c0_awak/c1_talent/c1_awak.png`, `awaken_0..6.png`, `meta.json` (présent = joueur terminé ; le script saute les dossiers déjà faits : **supprimer le dossier** pour refaire).
+Coordonnées utiles (si un script doit être adapté) : onglets de fiche Détails (315,990) / Skin (602,990) / Lien (889,990) / Éveil (1178,990) ; icônes de compétence (1626+158·k, 820) ; fenêtre d'info : repère « ouverte » = pixel (296,162) bleu ; défilement du texte `swipe 1770,760→560` ; fermeture = touche BACK uniquement si la fenêtre est ouverte ; liens : cartes (1835,240) et (2190,240), onglet « Lien d'éveil » (375,360), fermeture en tapant une zone vide (60,540) ; nœuds d'éveil (1775,520) (1865,447) (1963,525) (2055,447) (2150,520) (2245,445) ; flèche retour (225,83).
+
+### 3.3 Conversion (OCR → fiche)
+```
+python3 parse_fr.py <clé>        # écrit ~/Desktop/kuroko-datamine/extracted/players/<slug>.json.fr
+```
+**Relire le résultat** (nom, école, tags, 5 compétences, éveils, liens, skins), corriger les fautes d'OCR **à la main dans le JSON** (accents, `[Titre]` mal lus, noms de membres), puis renommer `.json.fr` → `.json`. Ne pas écraser un fichier relu sans le vouloir. Champs inconnus du schéma = rejet par `npm run validate:data` (schéma : `scripts/player-schema.mjs`).
+Contrôles : stats = 5 barres de 1 à 5 ; `position` ∈ PG/SG/SF/PF/C ; noms de membres de liens = noms canoniques des 27+ joueurs ; pas de rang/niveau/score/talent %/possédé dans ce qui est publié (ils sont ignorés à la construction des données, mais ne pas les ajouter à la main).
+
+### 3.4 Images
+- **Icônes de compétences, d'éveil, vignettes de skins** : `python3 crop_assets.py` (recadre depuis `captures/fr/<clé>/` vers `public/skills|awakening|skins/<slug>/`, renseigne `skins[].image` dans le JSON). Les positions des icônes diffèrent entre fiche « possédée » (centres y=780) et « non possédée » (y=820) : le script lit `owned` dans le JSON ; vérifier visuellement 2-3 icônes.
+- **Grand visuel détouré** : `python3 make_cutouts.py` (ou `ONLY=<clé> python3 make_cutouts.py`) → `/tmp/cut/<slug>_hero.png`, source = `skin_0.png` (aucun texte posé sur l'art), choisit parmi `skin_0/1/2` une capture **sans bandeau d'annonce défilant**. Zones effacées d'office : bande de skins (1440,600,500,200) et aperçu vidéo (1530,0,500,715). Éclaboussures/éléments de décor accrochés à un joueur : ajouter une entrée dans le dictionnaire `post` de `make_cutouts.py` (rectangles dans le repère de l'image rognée). **Toujours regarder le résultat** sur fond bleu (`ffmpeg … overlay`) : main/ballon coupés, fragments de texte, décor. Puis copier : `cp /tmp/cut/<slug>_hero.png public/heroes/<slug>.png`.
+- **Portrait détouré** : à partir de la **carte du roster** (capture de la liste du poste) : recadrer la carte (288 px de large, hauteur 370 depuis le haut de la carte ; colonnes x = 290/622/955/1288/1620 ; haut de carte y = 188 (1re ligne) / 676 (2e ligne)) → `public/portraits/<slug>.jpg` temporaire ; puis `cutout2 <carte>.jpg out.png /tmp/x.png 0 0 288 322` (retire la bande « Talent / Niv. » en bas) → `public/portraits/<slug>.png`. (Les portraits existants ont été faits ainsi.) Résolution limitée (288 px) : recapturer plus grand si possible.
+- Si un joueur n'a **pas** de grand visuel/portrait/icônes, le site affiche des initiales ou le numéro de compétence (pas d'erreur) : les indicateurs `hasHero`, `hasPortrait`, `hasSkillIcons`, `hasAwakeningIcons`, `hasSkillVideos` sont calculés à `npm run data` d'après les fichiers.
+
+### 3.5 Vidéos des compétences
+```
+python3 scrape_videos.py <clé>     # screenrecord 6 s par compétence → ffmpeg (recadrage 1118×642 à (262,237), 640 px, 24 fps, crf 32, sans audio)
+```
+→ `public/videos/<slug>/1-5.mp4` (~100 Ko chacune). Vérifier une image : `ffmpeg -ss 2 -i 3.mp4 -frames:v 1 /tmp/vf.png`.
+
+---
+
+## 4. Événements, gacha, annonces (à chaque sortie)
+
+Menu principal → **Hall des événements** (215,790) : onglets de gauche « Événement limité » (215,215), « Événements de bonus » (217,370), « Actualités » (214,524), « Suivre ». Liste centrale (x≈470) à faire défiler.
+```
+python3 scrape_events_fr.py         # tout le Hall en lecture seule → ~/Desktop/kuroko-datamine/captures/events_fr/<onglet>/NN_*.png + index.json
+```
+(⚠ la page « Winter Cup » a un bouton « Go Now » : le script ne fait que défiler, jamais taper.) Lire l'OCR de chaque page (titre, **période de l'événement**, tâches/paliers) et surtout **Actualités → Annonce de mise à jour** (liste officielle des nouveautés avec dates UTC).
+**Gacha** (menu principal → Gacha (218,490)) : onglets « Limité » / « Permanent » (330,990) ; pour chaque bannière, capturer l'écran + le **« ? »** ((700,80) joueur, (708,88) tenue) ; faire défiler le texte ; fermer par la croix ((1736,232) joueur ; (1552,333) tenue). **Jamais** les boutons de tirage. Récupérer : date de retrait, points de chance (garantie à 120 ?), taux initial/total, garantie toutes les N tirages et **liste des joueurs garantis avec leurs taux**, report des tickets.
+Écrire dans `data/events.json` (ids `YYYY-MM-DD-eu-<type>-<slug>`, champs `name`, `type` gacha|event|annonce, `start`, `end`, `players` (**slugs**), `region:"EU"`, `status` confirmed|theory, `sources`, `note`) : noms **tels qu'affichés en français**, heures en **UTC**. Une fin déduite d'un compte à rebours (ex. « 6 j 9 h ») est **signalée** dans la note. Un événement de bannière peut **remplacer** une prévision de même id (`prevision-banniere-NN-…`) : l'entrée manuelle gagne.
+
+Mettre à jour aussi les **événements existants** qui changent (ex. liste des joueurs garantis, fin de bannière).
+
+---
+
+## 5. Passe d'intégration (À FAIRE À CHAQUE FOIS, dans cet ordre)
+
+1. **Fiches des autres joueurs impactés** : relancer `scrape_fr.py` sur les joueurs dont les **liens** contiennent le nouveau joueur (supprimer leur dossier `captures/fr/<clé>` avant), puis `parse_fr.py` ; relire. Vérifier que « L'élite bleue »-type (liens à 5 membres) liste bien le nouveau joueur.
+2. **Index du roster** : si l'ordre d'un poste a changé, **recontrôler** que chaque clé `<POSTE>_<index>` pointe encore vers le bon nom (OCR de `01_details.png`).
+3. `cd ~/Desktop/kuroba-builder && npm run data` puis, **dans cet ordre** :
+   `npm run validate:data` · `npm run typecheck` · `npx eslint src scripts` · `npm test` · `NEXT_DIST_DIR=.next-check npm run build ; rm -rf .next-check ; git checkout tsconfig.json` (le build avec `NEXT_DIST_DIR` réécrit `tsconfig.json` : toujours le restaurer).
+4. **Contrôle visuel** (navigateur, serveur `npm run dev` sur :3000) pour le nouveau joueur et un joueur voisin :
+   - `/players` : carte (portrait détouré, poste, école), compteur « 27 → N ».
+   - `/players/<slug>` : grand visuel, stats, **5 compétences** (icône, **vidéo qui se lance**, description, textes de talent), **éveil** (6 nœuds + icônes), **liens** (membres cliquables), **skins** (vignettes), onglets de navigation.
+   - `/` : le héros peut tomber sur le nouveau joueur ; stats « joueurs de la version EU » à jour ; pas de joueur par défaut qui clignote.
+   - `/events` : bannière/événements du joueur, noms français, dates, notes de gacha.
+   - `/tier-list` : rien à faire, mais **signaler** à l'utilisateur qu'il peut classer le joueur dans l'admin.
+   - `/sources` : le texte reste exact.
+5. **Rien d'un compte** : `grep -rn "testAccount\|compte de test" src` ne doit rien renvoyer ; pas de « Niv. », « Score », « Possédé », lettre de rang de compte sur les cartes ou les fiches.
+6. **Commits** (un par fonctionnalité, jamais de push) : données joueur ; images ; vidéos ; calendrier/gacha ; docs. Message en français, factuel.
+7. **Mettre à jour CE document** : « Journal des passes » (date, joueur, ce qui a été fait, ce qui manque), « Pièges appris » (tout ce qui a surpris), corriger toute étape devenue fausse. Recopier les scripts modifiés dans `tools/game-capture/`. Mettre à jour la mémoire de Claude (`kuroko-site-etat-…`) si un fait durable change.
+8. Éteindre l'émulateur (`adb emu kill`), vérifier qu'aucun script ne tourne (`pgrep -fl scrape_`), laisser `caffeinate` si l'utilisateur veut le Mac éveillé.
+
+### Check-list « rien oublié » (cocher dans le journal de la passe)
+- [ ] Nom/poste/école/CV/titre/tags/stats relevés (§3.2-3.3)
+- [ ] 5 compétences : description + **texte de talent complet**
+- [ ] 6 éveils (ou « pas d'éveil » pour un joueur spécial)
+- [ ] 2 liens : membres + bonus talent + bonus éveil
+- [ ] Skins : noms, bonus, rareté, vignettes
+- [ ] Icônes compétences (5) et éveil (6)
+- [ ] 5 vidéos
+- [ ] Grand visuel détouré vérifié sur fond bleu
+- [ ] Portrait détouré
+- [ ] Événements + gacha (dates UTC, garanties, taux, liste des garantis) en français
+- [ ] Autres joueurs dont les liens citent le nouveau joueur recapturés
+- [ ] Notes des bannières existantes mises à jour (listes de garantie)
+- [ ] validate · typecheck · eslint · tests · build
+- [ ] Contrôle visuel (6 pages)
+- [ ] Rien lié à un compte
+- [ ] Commits faits, pas de push
+- [ ] Ce document + scripts copiés + mémoire mis à jour
+
+---
+
+## 6. Pièges appris (additif : ajouter, ne jamais supprimer)
+
+- **Langue** : le jeu repasse en anglais à chaque redémarrage ; l'OCR français a besoin de `recognitionLanguages = ["fr-FR","en-US"]` (déjà dans `ocr.swift`).
+- **Fenêtres d'annonce au lancement** : deux fenêtres successives ; croix en (1933,90) ; un tap en trop peut ouvrir le Hall des événements ou le **profil** (la flèche retour (225,83) du menu principal ouvre le profil !) → toujours vérifier par capture.
+- **Crash natif** du jeu déjà observé : le script s'arrête (garde de premier plan) ; relancer le jeu, refermer les annonces, supprimer le dossier partiel, reprendre.
+- **Index de roster** : voir §3.1 (ils bougent).
+- **Bandeau d'annonce défilant** (« Félicitations à … pour avoir amélioré … ») sur les captures : il pollue l'OCR (titre de lien, nom de compétence) et le détourage ; le script de détourage choisit une capture sans bandeau ; pour les liens, le nom vient de `bond.png` (étiquettes des cartes), pas de l'en-tête de la fenêtre.
+- **Textes de talent** : en deux colonnes visuelles ; fusion par similarité de lignes ; il reste des fautes (`[Titre]` lu `[TitreJ`) → relire. Format site : `[Titre] texte` ou `「Titre」 texte`.
+- **Détourage** : Vision détoure bien le joueur mais embarque ce qui le touche (texte d'interface, éclaboussures de couleur d'école, coin de la bande de skins, aperçu vidéo). Solutions : onglet Skin comme source, rectangles à effacer, ouverture morphologique, composantes connexes. Les mains/ballons peuvent être coupés par le bord de l'écran.
+- **Portraits** : cartes du roster en 288 px : un peu flous si agrandis.
+- **`npm run lint` global** remonte des erreurs dans `.next-prod/` (ancien build) : lancer `npx eslint src scripts`.
+- **`NEXT_DIST_DIR`** réécrit `tsconfig.json` : `git checkout tsconfig.json` après chaque build.
+- **Schéma de validation** : tout champ inconnu d'une fiche est refusé ; ajouter un champ = modifier `scripts/player-schema.mjs` + `scripts/build-data.mjs` (copie du champ) + `src/lib/types.ts` + l'affichage.
+- **Fichiers `data/players/*.json`** (saisies manuelles) sont fusionnés **en dernier** et peuvent écraser une fiche capturée si leurs compétences sont aussi nombreuses : ne pas y mettre de compétences.
+- **Heures** : le jeu affiche des heures UTC dans les actualités ; le Hall affiche les mêmes heures (vérifié sur « 6h00 » = 06:00 UTC).
+- **Skins** : la bande affiche 2-7 cartes ; faire défiler 2 fois ; une carte coupée par le bord de l'écran est ignorée (vérifier qu'aucune ne manque).
+
+---
+
+## 7. Journal des passes (additif)
+
+| Date | Joueur(s) / sujet | Fait | Reste / à surveiller |
+|---|---|---|---|
+| 2026-11-25 → 27 | Les 27 joueurs du lancement EU (+ ZONE Daiki Aomine du 25/11) | Détails, compétences (texte de talent complet), éveils, liens, skins, icônes, vignettes, vidéos (135), grands visuels et portraits détourés, Hall des événements et gacha en français, calendrier | Winter Cup sans date ; boutiques non relevées ; textes de talent avec quelques fautes d'OCR ; portraits en 288 px |
+
+---
+
+## 8. Idées / améliorations possibles (additif)
+
+- Capturer les cartes du roster à plus haute résolution (portraits plus nets).
+- Automatiser la détection de l'ordre du roster (OCR des noms sur la liste filtrée) pour éviter les clés `<POSTE>_<index>` à la main.
+- Vérifier automatiquement (OCR de `01_details.png`) que le nom correspond à la clé.
+- Bannières d'événements en image (déjà capturées dans `captures/events_fr/limite/01_0.png`) à afficher dans le calendrier.
+- Boutiques (cartes de membre, boutique à durée limitée, Trésor Miracle) : à relever si l'utilisateur le demande.
