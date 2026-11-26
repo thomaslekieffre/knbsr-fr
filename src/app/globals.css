@@ -142,3 +142,11 @@ a { color: inherit; text-decoration: none; }
 .btn, .btn2 { transition: transform 0.15s, box-shadow 0.15s; }
 .btn:hover, .btn2:hover { transform: translateY(-2px); }
 .btn:active, .btn2:active { transform: translateY(0) scale(0.98); }
+
+/* Modale « voir en grand » des compétences : le site reste visible derrière, figé et flouté */
+.skill-dialog { border: 0; padding: 0; margin: 0; background: transparent; max-width: none; max-height: none; width: 100%; height: 100%; overflow: hidden; color: var(--ink); }
+.skill-dialog[open] { display: grid; place-items: center; animation: dlg-in 0.22s ease both; }
+.skill-dialog::backdrop { background: rgba(12, 23, 48, 0.5); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.skill-card { animation: card-in 0.32s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@keyframes dlg-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes card-in { from { opacity: 0; transform: translateY(18px) scale(0.96); } to { opacity: 1; transform: none; } }

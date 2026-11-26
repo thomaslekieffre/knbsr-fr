@@ -94,7 +94,7 @@ python3 parse_fr.py <clé>        # écrit ~/Desktop/kuroko-datamine/extracted/p
 Contrôles : stats = 5 barres de 1 à 5 ; `position` ∈ PG/SG/SF/PF/C ; noms de membres de liens = noms canoniques des 27+ joueurs ; pas de rang/niveau/score/talent %/possédé dans ce qui est publié (ils sont ignorés à la construction des données, mais ne pas les ajouter à la main).
 
 ### 3.4 Images
-- **Icônes de compétences, d'éveil, vignettes de skins** : `python3 crop_assets.py` (recadre depuis `captures/fr/<clé>/` vers `public/skills|awakening|skins/<slug>/`, renseigne `skins[].image` dans le JSON). Les positions des icônes diffèrent entre fiche « possédée » (centres y=780) et « non possédée » (y=820) : le script lit `owned` dans le JSON ; vérifier visuellement 2-3 icônes.
+- **Icônes de compétences, d'éveil, vignettes de skins** : `python3 crop_assets.py` (recadre depuis `captures/fr/<clé>/` vers `public/skills|awakening|skins/<slug>/`, renseigne `skins[].image` dans le JSON). La rangée d'icônes est à (1653+158·k, 780) pour **toutes** les fiches normales (possédées ou non) et à (1626+158·k, 820) pour les fiches **spéciales** (ZONE, Miracle) : le script lit `special` dans le JSON (ancienne règle fausse : `owned`, qui décentrait les icônes). **Vérifier visuellement les 5 icônes de chaque nouveau joueur** (aucune ne doit être décentrée) ; le site les rogne en rond.
 - **Grand visuel détouré** : `python3 make_cutouts.py` (ou `ONLY=<clé> python3 make_cutouts.py`) → `/tmp/cut/<slug>_hero.png`, source = `skin_0.png` (aucun texte posé sur l'art), choisit parmi `skin_0/1/2` une capture **sans bandeau d'annonce défilant**. Zones effacées d'office : bande de skins (1440,600,500,200) et aperçu vidéo (1530,0,500,715). Éclaboussures/éléments de décor accrochés à un joueur : ajouter une entrée dans le dictionnaire `post` de `make_cutouts.py` (rectangles dans le repère de l'image rognée). **Toujours regarder le résultat** sur fond bleu (`ffmpeg … overlay`) : main/ballon coupés, fragments de texte, décor. Puis copier : `cp /tmp/cut/<slug>_hero.png public/heroes/<slug>.png`.
 - **Portrait détouré** : à partir de la **carte du roster** (capture de la liste du poste) : recadrer la carte (288 px de large, hauteur 370 depuis le haut de la carte ; colonnes x = 290/622/955/1288/1620 ; haut de carte y = 188 (1re ligne) / 676 (2e ligne)) → `public/portraits/<slug>.jpg` temporaire ; puis `cutout2 <carte>.jpg out.png /tmp/x.png 0 0 288 322` (retire la bande « Talent / Niv. » en bas) → `public/portraits/<slug>.png`. (Les portraits existants ont été faits ainsi.) Résolution limitée (288 px) : recapturer plus grand si possible.
 - Si un joueur n'a **pas** de grand visuel/portrait/icônes, le site affiche des initiales ou le numéro de compétence (pas d'erreur) : les indicateurs `hasHero`, `hasPortrait`, `hasSkillIcons`, `hasAwakeningIcons`, `hasSkillVideos` sont calculés à `npm run data` d'après les fichiers.
@@ -177,6 +177,10 @@ Mettre à jour aussi les **événements existants** qui changent (ex. liste des 
 - **Fichiers `data/players/*.json`** (saisies manuelles) sont fusionnés **en dernier** et peuvent écraser une fiche capturée si leurs compétences sont aussi nombreuses : ne pas y mettre de compétences.
 - **Heures** : le jeu affiche des heures UTC dans les actualités ; le Hall affiche les mêmes heures (vérifié sur « 6h00 » = 06:00 UTC).
 - **Skins** : la bande affiche 2-7 cartes ; faire défiler 2 fois ; une carte coupée par le bord de l'écran est ignorée (vérifier qu'aucune ne manque).
+
+---
+
+- **Icônes de compétences décentrées** (2026-11-27) : la rangée d'icônes dépend du type de fiche (normale / spéciale), pas de la possession du joueur ; toujours contrôler les 5 icônes.
 
 ---
 

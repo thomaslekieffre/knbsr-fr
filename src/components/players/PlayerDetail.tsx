@@ -6,6 +6,7 @@ import { getPlayer, hueOf, initials } from "@/lib/data";
 import type { Player } from "@/lib/types";
 import { Badge, Panel, Soon } from "@/components/ui";
 import SkillVideo from "./SkillVideo";
+import SkillIcon from "./SkillIcon";
 
 /** Découpe « 「Titre」 texte 「Titre」 texte » en entrées ; sans crochets, renvoie le texte tel quel. */
 export function splitTalents(text: string): { title?: string; text: string }[] {
@@ -91,7 +92,13 @@ export default function PlayerDetail({ player: p }: { player: Player }) {
             <ol className="m-0 flex list-none gap-2.5 p-0" aria-label={tr("Compétences", "Skills")}>
               {p.skills.map((s, i) => (
                 <li key={i} className="flex-1">
-                  <a href={`#skill-${i + 1}`} title={s.name} aria-label={s.name} className="flex aspect-square items-center justify-center rounded-full border-4 text-[22px] font-black text-white" style={{ borderColor: s.isUltimate ? "#ffc53d" : "#27b7ff", background: s.isUltimate ? "#a94d00" : "#3a4160" }}>{s.slot ?? i + 1}</a>
+                  {p.hasSkillIcons ? (
+                    <a href={`#skill-${i + 1}`} title={s.name} aria-label={s.name} className="block rounded-full transition-transform hover:-translate-y-0.5 hover:scale-105">
+                      <SkillIcon slug={p.slug} slot={s.slot ?? i + 1} className="aspect-square h-auto w-full" ring={s.isUltimate ? "#ffc53d" : "#27b7ff"} />
+                    </a>
+                  ) : (
+                    <a href={`#skill-${i + 1}`} title={s.name} aria-label={s.name} className="flex aspect-square items-center justify-center rounded-full border-4 text-[22px] font-black text-white" style={{ borderColor: s.isUltimate ? "#ffc53d" : "#27b7ff", background: s.isUltimate ? "#a94d00" : "#3a4160" }}>{s.slot ?? i + 1}</a>
+                  )}
                 </li>
               ))}
             </ol>
@@ -134,12 +141,12 @@ export default function PlayerDetail({ player: p }: { player: Player }) {
             {p.skills.map((s, i) => (
               <li key={i} id={`skill-${i + 1}`} className="flex scroll-mt-24 flex-col gap-2 rounded-[14px] border-[3px] bg-[#f4f8ff] p-4" style={{ borderColor: s.isUltimate ? "var(--amber)" : "var(--line)" }}>
                 {p.hasSkillIcons ? (
-                  <Image src={`/skills/${p.slug}/${s.slot ?? i + 1}.jpg`} alt="" width={64} height={64} className="h-16 w-16 rounded-full" />
+                  <SkillIcon slug={p.slug} slot={s.slot ?? i + 1} className="h-16 w-16" ring={s.isUltimate ? "#ffc53d" : "#27b7ff"} />
                 ) : (
                   <span className="flex h-10 w-10 items-center justify-center rounded-full text-lg font-black text-white" style={{ background: s.isUltimate ? "var(--orange)" : "var(--blue)" }} aria-hidden="true">{s.slot ?? i + 1}</span>
                 )}
                 <h3 className="m-0 text-xl font-black leading-tight">{s.name}</h3>
-                {p.hasSkillVideos && <SkillVideo src={`/videos/${p.slug}/${s.slot ?? i + 1}.mp4`} label={`${tr("Démonstration", "Demo")} : ${s.name}`} describedBy={s.description ? `skill-desc-${i + 1}` : undefined} />}
+                {p.hasSkillVideos && <SkillVideo src={`/videos/${p.slug}/${s.slot ?? i + 1}.mp4`} label={`${tr("Démonstration", "Demo")} : ${s.name}`} describedBy={s.description ? `skill-desc-${i + 1}` : undefined} name={s.name} description={s.description} icon={p.hasSkillIcons ? { slug: p.slug, slot: s.slot ?? i + 1, ultimate: !!s.isUltimate } : undefined} />}
                 <span className="text-xs font-extrabold uppercase" style={{ color: s.isUltimate ? "var(--orange)" : "var(--blue-deep)" }}>{s.isUltimate ? tr("Ultime", "Ultimate") : s.type ?? tr("Compétence", "Skill")}</span>
                 {s.description ? <p id={`skill-desc-${i + 1}`} className="m-0 text-sm leading-relaxed text-[#33466f]">{s.description}</p> : <Soon label={`${tr("Description", "Description")} : ${t("common.soon")}`} />}
                 {s.talentText && (

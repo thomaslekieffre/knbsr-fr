@@ -24,6 +24,7 @@
 - **Liens** : intitulé explicite ; lien qui s'ouvre dans un nouvel onglet = `rel="noopener noreferrer"` + texte « (nouvel onglet) » en `sr-only`. URL longues : `break-all` (reflow).
 - **Formulaires** : chaque champ a une étiquette (`label` englobant ou `aria-label`) ; régions de résultat en `aria-live="polite"`.
 - **Texte** : pas de texte sous 12 px ; ne jamais mettre du texte dans une image ; langue : `<html lang>` suit le bouton FR/EN ; les passages en langue différente devraient porter `lang` (limite connue).
+- **Modale « voir en grand »** (`SkillVideo`) : `<dialog>` natif (`showModal`) → focus piégé, Échap ferme, contenu derrière inerte ; focus d'arrivée sur « Fermer », retour du focus sur le bouton d'origine ; titre (`aria-labelledby`) et description (`aria-describedby`) ; défilement de la page bloqué, fond flouté ; bouton Pause/Lecture dans la modale.
 - **Alternatives** : la tier list se fait au clavier (sélection puis placement) ; les vidéos de compétences ont pour alternative la description de la compétence (`aria-describedby`).
 
 ## Contrôles manuels (non couverts par le script)

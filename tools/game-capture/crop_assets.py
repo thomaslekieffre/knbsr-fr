@@ -18,8 +18,8 @@ NODES = [(1775, 525), (1865, 447), (1963, 525), (2055, 447), (2150, 520), (2245,
 for key, name in P.KEYS.items():
     d = f"{P.FR}/{key}"; slug = B.slugify(name)
     if not os.path.isdir(d): continue
-    fp = f"{B.OUTD}/{slug}.json"; pl = json.load(open(fp)); owned = bool(pl.get("owned"))
-    for k, (cx, cy) in enumerate(OWNED_ICONS if owned else OTHER_ICONS, 1):
+    fp = f"{B.OUTD}/{slug}.json"; pl = json.load(open(fp)); special = bool(pl.get("special"))   # fiches « spéciales » (ZONE, Miracle) : rangée d'icônes plus basse ; toutes les autres (possédées ou non) : même rangée
+    for k, (cx, cy) in enumerate(OTHER_ICONS if special else OWNED_ICONS, 1):
         crop(f"{d}/01_details.png", f"{PUB}/skills/{slug}/{k}.jpg", cx - 78, cy - 78, 156, 156)
     if not name.startswith(("ZONE", "Miracle")):
         for k, (cx, cy) in enumerate(NODES, 1):
