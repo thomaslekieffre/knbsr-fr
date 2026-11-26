@@ -10,6 +10,7 @@ export default function Footer() {
       <nav aria-label={t("footer.nav")} className="mt-2">
         <ul className="m-0 flex list-none flex-wrap gap-x-5 gap-y-1 p-0">
           <li><Link href="/sources" className="font-extrabold text-blue-deep underline">{t("footer.sources")}</Link></li>
+          <li><Link href="/mentions-legales" className="font-extrabold text-blue-deep underline">{t("footer.legal")}</Link></li>
           <li><Link href="/plan-du-site" className="font-extrabold text-blue-deep underline">{t("footer.sitemap")}</Link></li>
           <li><Link href="/accessibilite" className="font-extrabold text-blue-deep underline">{t("footer.a11y")}</Link></li>
         </ul>

@@ -3,7 +3,6 @@ import { useTr } from "@/i18n";
 import { Notice, Panel } from "@/components/ui";
 import type { GameEvent } from "@/lib/types";
 
-const FAN_SITE = "https://kurokonobasket.streetrivals.workers.dev/fr/";
 
 function Block({ children }: { children: React.ReactNode }) {
   return <div className="grid gap-2 p-5 text-[15px] leading-relaxed">{children}</div>;
@@ -23,8 +22,8 @@ export default function SourcesView({ events }: { events: GameEvent[] }) {
       <Panel title={tr("Visuels : captures du jeu", "Visuals: game screenshots")} id="visuels">
         <Block>
           <p className="m-0">{tr(
-            "Les portraits et grands visuels affichés sur ce site sont des captures d'écran du jeu (version EU 101.109.21), utilisées à titre de site de fans. Ils seront retirés sur simple demande des ayants droit : écris-nous et ils disparaîtront.",
-            "Portraits and large visuals shown on this site are screenshots of the game (EU version 101.109.21), used as a fan site. They will be removed on the rights holders' request: just ask and they will be taken down.")}</p>
+            "Les portraits et grands visuels affichés sur ce site sont des captures d'écran du jeu (version EU 101.109.21), utilisées à titre de site de fans. Ils seront retirés sur simple demande des ayants droit (voir les mentions légales pour contacter l'éditeur).",
+            "Portraits and large visuals shown on this site are screenshots of the game (EU version 101.109.21), used as a fan site. They will be removed on the rights holders' request (see the legal notice to contact the publisher).")}</p>
           <p className="m-0 text-muted">{tr("Kuroko no Basket © Tadatoshi Fujimaki / Shueisha ; le jeu appartient à ses éditeurs et ayants droit.", "Kuroko no Basket © Tadatoshi Fujimaki / Shueisha; the game belongs to its publishers and rights holders.")}</p>
         </Block>
       </Panel>
@@ -73,19 +72,11 @@ export default function SourcesView({ events }: { events: GameEvent[] }) {
             "Prévision, pas de dates officielles. Version NA, à confirmer en Europe · hors pass saisonnier et invocations tickets roses. Les dates affichées sont indicatives : n°1 = fin du portail Trial of Shadow & Light (25 nov. 2026, confirmé), puis début de la bannière précédente + intervalle. Elles sont toujours marquées « théorie ».",
             "Forecast, no official dates. NA version, to be confirmed in Europe · excludes the seasonal pass and pink-ticket summons. Displayed dates are indicative: no. 1 = end of the Trial of Shadow & Light portal (25 Nov 2026, confirmed), then previous banner start + interval. They are always marked “theory”.")}</p>
           <p className="m-0 text-muted">{tr(
-            "Crédit : Palmmrs (@palmmrsxo, TikTok) pour la prévision ; Limulu TV pour le visuel. Cette prévision remplace l'ancienne théorie d'ordre de sortie d'un site de fans, moins précise.",
-            "Credit: Palmmrs (@palmmrsxo, TikTok) for the forecast; Limulu TV for the visual. It replaces the earlier, less precise release-order theory from a fan site.")}</p>
+            "Crédit : Palmmrs (@palmmrsxo, TikTok) pour la prévision ; Limulu TV pour le visuel.",
+            "Credit: Palmmrs (@palmmrsxo, TikTok) for the forecast; Limulu TV for the visual.")}</p>
         </Block>
       </Panel>
 
-      <Panel title={tr("Sources externes de référence", "External reference sources")}>
-        <Block>
-          <p className="m-0">
-            <a className="font-extrabold text-blue-deep underline" href={FAN_SITE} target="_blank" rel="noopener noreferrer">Street Rivals FR<span className="sr-only"> ({tr("nouvel onglet", "new tab")})</span></a>{" "}
-            {tr("(site de fans) : cité comme référence pour la tier list communautaire. Aucun contenu de ce site n'est repris ici.", "(fan site): cited as a reference for the community tier list. None of its content is reused here.")}
-          </p>
-        </Block>
-      </Panel>
     </>
   );
 }

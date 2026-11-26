@@ -5,3 +5,13 @@ export const GAME_VERSION = "101.109.21";
 export const A11Y_CONTACT: string = "";
 /** Date de l'audit interne cité par la page Accessibilité. */
 export const A11Y_AUDIT_DATE = "2026-11-27";
+/**
+ * Mentions légales : identité de l'éditeur. VIDE tant que l'éditeur ne l'a pas renseignée : la page l'indique alors
+ * honnêtement (« à renseigner »). Ne jamais inventer d'identité, d'adresse ou de contact.
+ * Une personne qui édite à titre non professionnel peut rester anonyme si elle communique l'identité de l'hébergeur ;
+ * dans ce cas, renseigner seulement LEGAL_CONTACT (adresse ou lien de contact) et laisser LEGAL_PUBLISHER vide.
+ */
+export const LEGAL_PUBLISHER: string = "";
+export const LEGAL_CONTACT: string = "";
+/** Hébergeur annoncé (déploiement prévu sur Vercel). À confirmer au déploiement. */
+export const LEGAL_HOST = "Vercel Inc. (vercel.com)";

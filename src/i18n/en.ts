@@ -9,6 +9,7 @@ const en: Dict = {
     "Visuals are game screenshots, used as a fan site; they will be removed at the rights holders' request.",
   "footer.sources": "Sources & credits",
   "footer.sitemap": "Site map",
+  "footer.legal": "Legal notice",
   "footer.a11y": "Accessibility: partially compliant (RGAA)",
   "footer.nav": "Footer",
   "nav.home": "Home",

@@ -150,3 +150,7 @@ a { color: inherit; text-decoration: none; }
 .skill-card { animation: card-in 0.32s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
 @keyframes dlg-in { from { opacity: 0; } to { opacity: 1; } }
 @keyframes card-in { from { opacity: 0; transform: translateY(18px) scale(0.96); } to { opacity: 1; transform: none; } }
+
+/* Curseur main sur tout ce qui est cliquable (boutons, résumés, listes déroulantes, cases) ; interdit sur les contrôles désactivés */
+button, [role="button"], summary, select, label[for], input[type="checkbox"], input[type="radio"], input[type="range"], a[href] { cursor: pointer; }
+button:disabled, [aria-disabled="true"], input:disabled, select:disabled { cursor: not-allowed; }

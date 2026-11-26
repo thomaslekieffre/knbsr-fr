@@ -37,6 +37,7 @@ export default function SitemapView({ players, guides, scopes }: { players: Item
         <li><Link href="/codes" className={link}>{tr("Codes cadeau", "Gift codes")}</Link></li>
         <li><Link href="/sources" className={link}>{tr("Sources & crédits", "Sources & credits")}</Link></li>
         <li><Link href="/accessibilite" className={link}>{tr("Accessibilité", "Accessibility")}</Link></li>
+        <li><Link href="/mentions-legales" className={link}>{tr("Mentions légales", "Legal notice")}</Link></li>
       </ul>
     </div>
   );
