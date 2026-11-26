@@ -32,6 +32,34 @@
     "note": "Sous-activités : récompenses de connexion, boutique d'échange (School Festival Exchange Coin), Medal Collection, Goldfish Scooping, Lucky Flip (grand prix : ZONE Kagami Crimson Flame Thunder) ; fin à 05:59 UTC."
   },
   {
+    "id": "2026-11-12-eu-event-bonus-week-end-momoi",
+    "name": "Bonus du week-end de Satsuki Momoi",
+    "type": "event",
+    "start": "2026-11-12",
+    "end": null,
+    "players": [],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
+    ],
+    "note": "Permanent. Première victoire en match classé ou normal le samedi, le dimanche et le lundi : récompenses."
+  },
+  {
+    "id": "2026-11-12-eu-event-connexion-programmee",
+    "name": "Connexion programmée",
+    "type": "event",
+    "start": "2026-11-12",
+    "end": null,
+    "players": [],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
+    ],
+    "note": "Permanent. Connexion Midi (12:00–24:00) et connexion en soirée (18:00–24:00) : récompenses (« Riko t'appelle pour jouer au basket »)."
+  },
+  {
     "id": "2026-11-12-eu-event-free-level-5-ability",
     "name": "Free Level 5 Ability",
     "type": "event",
@@ -47,7 +75,7 @@
   },
   {
     "id": "2026-11-12-eu-event-generation-of-miracles-treasure",
-    "name": "Generation of Miracles Treasure (portail permanent EU)",
+    "name": "Trésor Miracle (portail permanent)",
     "type": "gacha",
     "start": "2026-11-12",
     "end": null,
@@ -61,7 +89,7 @@
     "region": "EU",
     "status": "confirmed",
     "sources": [
-      "Jeu, version EU 101.109.21 (Event Hall / Gacha / Patch Notes), relevé le 2026-11-25 ; heures en UTC"
+      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
     ],
     "note": "Portail permanent (patch notes de lancement). Joueur « souhait » à choisir avant de tirer ; garanti à 120 points de chance ; taux initial 0,30 % (1,11 % avec la garantie) ; limite de 9 999 tirages par jour ; les doublons donnent 2 cartes d'éveil."
   },
@@ -96,6 +124,20 @@
     "note": "17:00 UTC+9 ; vu via un extrait de recherche ; pré-téléchargement ouvert avant."
   },
   {
+    "id": "2026-11-12-eu-event-pack-quotidien",
+    "name": "Pack quotidien",
+    "type": "event",
+    "start": "2026-11-12",
+    "end": null,
+    "players": [],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
+    ],
+    "note": "Permanent. Coffret surprise limité à 1 par jour ; achat groupé des 7 coffrets quotidiens possible."
+  },
+  {
     "id": "2026-11-12-eu-event-player-level-rewards",
     "name": "Player Level Rewards (récompenses de niveau)",
     "type": "event",
@@ -111,7 +153,7 @@
   },
   {
     "id": "2026-11-12-eu-event-pre-registration-login-bonus",
-    "name": "Bonus de connexion de pré-enregistrement",
+    "name": "Récompenses de connexion après préinscription",
     "type": "event",
     "start": "2026-11-12",
     "end": "2027-11-11",
@@ -119,9 +161,9 @@
     "region": "EU",
     "status": "confirmed",
     "sources": [
-      "Jeu, version EU 101.109.21 (Event Hall / Gacha / Patch Notes), relevé le 2026-11-25 ; heures en UTC"
+      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
     ],
-    "note": "Récompenses de paliers de pré-enregistrement (100 000, 200 000, 300 000), titre, cadre d'avatar, Tetsuya Kuroko – Midnight Blues, etc."
+    "note": "Du 12/11 au 11/11/2027 23:59 UTC. Paliers de préinscription (100 000 à 1 000 000), titre et cadre d'avatar de préinscription, « Tetsuya Kuroko – Ombre nocturne Blues », « Terrain fruité », récompense bonus quand tous les paliers sont atteints."
   },
   {
     "id": "2026-11-12-eu-event-rookie-training",
@@ -154,8 +196,22 @@
     "note": "Début au lancement ; fin non indiquée ; récompense Hayakawa « Burning Rookie » aux points d'activité."
   },
   {
+    "id": "2026-11-12-eu-event-tirage-quotidien",
+    "name": "Tirage quotidien",
+    "type": "event",
+    "start": "2026-11-12",
+    "end": null,
+    "players": [],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
+    ],
+    "note": "Permanent. Tirages chanceux quotidiens ; achat du lot de 7 jours de coffrets quotidiens."
+  },
+  {
     "id": "2026-11-12-eu-event-trial-of-shadow-and-light",
-    "name": "Trial of Shadow & Light (lancement EU)",
+    "name": "Gacha de lancement : ZONE Taiga Kagami et Miracle Tetsuya Kuroko",
     "type": "gacha",
     "start": "2026-11-12",
     "end": "2026-11-25",
@@ -166,13 +222,90 @@
     "region": "EU",
     "status": "confirmed",
     "sources": [
-      "Jeu, version EU 101.109.21 (Event Hall / Gacha / Patch Notes), relevé le 2026-11-25 ; heures en UTC"
+      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
     ],
     "note": "Bannière de lancement : ZONE Taiga Kagami et Miracle Tetsuya Kuroko, jusqu'au 25/11 à 05:59 UTC (patch notes de lancement)."
   },
   {
+    "id": "2026-11-12-eu-event-winter-cup",
+    "name": "Winter Cup – Rassemblement",
+    "type": "event",
+    "start": "2026-11-12",
+    "end": null,
+    "players": [],
+    "region": "EU",
+    "status": "theory",
+    "sources": [
+      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
+    ],
+    "note": "Terminer les tâches de rassemblement pour obtenir beaucoup de matériaux de développement. Dates non affichées dans le jeu."
+  },
+  {
+    "id": "2026-11-12-eu-gacha-debutant",
+    "name": "Gacha débutant",
+    "type": "gacha",
+    "start": "2026-11-12",
+    "end": null,
+    "players": [
+      "taiga-kagami",
+      "tetsuya-kuroko"
+    ],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
+    ],
+    "note": "Se termine après 100 tirages ; des tickets de gacha débutant s'obtiennent via l'événement « Entraînement des recrues » (recruter des joueurs comme Taiga Kagami et Tetsuya Kuroko)."
+  },
+  {
+    "id": "2026-11-12-eu-gacha-flammes-de-maree-montante",
+    "name": "Flammes de marée montante (tirage de skin ZONE Taiga Kagami)",
+    "type": "gacha",
+    "start": "2026-11-12",
+    "end": "2026-11-25",
+    "players": [
+      "zone-taiga-kagami"
+    ],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
+    ],
+    "note": "Skin limité « ZONE Taiga Kagami – Flammes de marée montante », garanti au plus tard au 120e tirage ; cadre d'avatar garanti au 30e tirage (notes de lancement)."
+  },
+  {
+    "id": "2026-11-12-eu-gacha-serment-de-givre-stellaire",
+    "name": "Serment de Givre Stellaire (tirage de skin Miracle Tetsuya Kuroko)",
+    "type": "gacha",
+    "start": "2026-11-12",
+    "end": "2026-11-25",
+    "players": [
+      "miracle-tetsuya-kuroko"
+    ],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
+    ],
+    "note": "Skin limité « Miracle Tetsuya Kuroko – Serment de Givre Stellaire » (notes de lancement)."
+  },
+  {
+    "id": "2026-11-12-eu-gacha-voeu",
+    "name": "Gacha de vœu",
+    "type": "gacha",
+    "start": "2026-11-12",
+    "end": null,
+    "players": [],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
+    ],
+    "note": "Ouvert en permanence : plusieurs nouveaux joueurs et des titulaires ; le joueur souhaité est garanti en 50 tirages maximum."
+  },
+  {
     "id": "2026-11-18-eu-event-otsubo-et-liu-wei",
-    "name": "Arrivée de Taisuke Otsubo et Liu Wei",
+    "name": "Arrivée de Taisuke Ôtsubo et Liu Wei",
     "type": "event",
     "start": "2026-11-18",
     "end": "2026-12-02",
@@ -183,13 +316,13 @@
     "region": "EU",
     "status": "confirmed",
     "sources": [
-      "Jeu, version EU 101.109.21 (Event Hall / Gacha / Patch Notes), relevé le 2026-11-25 ; heures en UTC"
+      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
     ],
-    "note": "Bannière « New Players Available » dans l'Event Hall ; entraînements dédiés (cotes B/S, matchs, talent à 20 % et 40 %) du 18/11 06:00 au 02/12 05:59 UTC."
+    "note": "Bannière « Nouveau joueur disponible ! » ; entraînements spéciaux (rang B / S, 3-5-10 matchs avec le joueur, talent à 20 / 40 / 60 / 80 %) du 18/11 06:00 au 2/12 05:59 UTC."
   },
   {
     "id": "2026-11-18-eu-gacha-azure-shadow",
-    "name": "Azure Shadow (tirage de skin Taisuke Otsubo)",
+    "name": "Ombre du vent d'azur (tirage de skin Taisuke Ôtsubo)",
     "type": "gacha",
     "start": "2026-11-18",
     "end": "2026-12-02",
@@ -199,13 +332,13 @@
     "region": "EU",
     "status": "confirmed",
     "sources": [
-      "Jeu, version EU 101.109.21 (écran Gacha de skin), relevé le 2026-11-25 ; heures en UTC"
+      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
     ],
     "note": "Tirage de skin à pool sans remise : « Taisuke Otsubo – Azure Shadow » (0,01 % au départ, garanti au plus tard au 90e tirage), cartes d'entraînement, manuels, or et matériaux ; 110 tirages au total. Fin déduite du compte à rebours affiché (6 j 9 h le 25/11) ; la date de début est celle de l'événement d'entraînement associé."
   },
   {
     "id": "2026-11-18-eu-gacha-traditional-fireworks",
-    "name": "Traditional Fireworks (tirage de skin Liu Wei)",
+    "name": "Feux d'artifice traditionnels (tirage de skin Liu Wei)",
     "type": "gacha",
     "start": "2026-11-18",
     "end": "2026-12-02",
@@ -215,13 +348,13 @@
     "region": "EU",
     "status": "confirmed",
     "sources": [
-      "Jeu, version EU 101.109.21 (écran Gacha de skin), relevé le 2026-11-25 ; heures en UTC"
+      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
     ],
     "note": "Tirage de skin : « Liu Wei – Traditional Fireworks » (cartes d'entraînement, manuels, or, matériaux). Fin déduite du compte à rebours affiché (6 j 9 h le 25/11) ; la date de début est celle de l'événement d'entraînement associé."
   },
   {
     "id": "2026-11-25-eu-event-azure-gale",
-    "name": "Azure Gale (tirage de skin ZONE Daiki Aomine)",
+    "name": "Flamme d'azur et vent vif (tirage de skin ZONE Daiki Aomine)",
     "type": "gacha",
     "start": "2026-11-25",
     "end": "2026-12-09",
@@ -231,13 +364,13 @@
     "region": "EU",
     "status": "confirmed",
     "sources": [
-      "Jeu, version EU 101.109.21 (Event Hall / Gacha / Patch Notes), relevé le 2026-11-25 ; heures en UTC"
+      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
     ],
-    "note": "Tirage de skin « ZONE Daiki Aomine – Azure Gale » (13 j 9 h restants le 25/11, soit jusqu'au 09/12). Autres tirages de skin en cours : Azure Shadow (Taisuke Otsubo) et Traditional Fireworks (Liu Wei)."
+    "note": "Skin limité « ZONE Daiki Aomine – Flamme d'azur et vent vif » (13 j 9 h restants le 25/11, soit jusqu'au 9/12). Autres tirages de skin en cours : Ombre du vent d'azur (Taisuke Ôtsubo) et Feux d'artifice traditionnels (Liu Wei)."
   },
   {
     "id": "2026-11-25-eu-event-formless-ace",
-    "name": "Formless Ace",
+    "name": "As Sans forme",
     "type": "event",
     "start": "2026-11-25",
     "end": "2026-12-09",
@@ -247,13 +380,13 @@
     "region": "EU",
     "status": "confirmed",
     "sources": [
-      "Jeu, version EU 101.109.21 (Event Hall / Gacha / Patch Notes), relevé le 2026-11-25 ; heures en UTC"
+      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
     ],
-    "note": "Connexion, profil du joueur (carte et manuel d'entraînement ZONE Daiki Aomine), boutique exclusive."
+    "note": "Avantages de connexion (manuel d'entraînement avancé), profil du joueur (carte et manuel d'entraînement ZONE Daiki Aomine), boutique exclusive."
   },
   {
     "id": "2026-11-25-eu-event-fun-festival",
-    "name": "Fun Festival",
+    "name": "Fête amusante",
     "type": "event",
     "start": "2026-11-25",
     "end": "2026-12-09",
@@ -263,13 +396,13 @@
     "region": "EU",
     "status": "confirmed",
     "sources": [
-      "Jeu, version EU 101.109.21 (Event Hall / Gacha / Patch Notes), relevé le 2026-11-25 ; heures en UTC"
+      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
     ],
-    "note": "Connexions (coupons Lucky Flip, coupons trésor), missions d'activité, boutique d'échange (pièces Fun Festival), dépenses cumulées, collection de cartes de vœux, Lucky Flip (Super Grand Pool : skin « ZONE Daiki Aomine – Fast as Light »)."
+    "note": "Avantages de connexion (tickets Memory Chanceux et trésor de joueur), tâches d'activité, boutique d'échange (jetons Fête amusante), collecte de cartes de vœux, Memory Chanceux (Super Cagnotte : skin « ZONE Daiki Aomine – Ombre fulgurante », disponible à partir du 5e tour). Tâches d'échange : connexions cumulées (3, 5, 7, 10, 14 jours) et victoires en match classé / match de pointe."
   },
   {
     "id": "2026-11-25-eu-event-match-tasks",
-    "name": "Match Tasks (tâches de matchs)",
+    "name": "Tâches de match",
     "type": "event",
     "start": "2026-11-25",
     "end": "2026-12-01",
@@ -277,13 +410,13 @@
     "region": "EU",
     "status": "confirmed",
     "sources": [
-      "Jeu, version EU 101.109.21 (Event Hall / Gacha / Patch Notes), relevé le 2026-11-25 ; heures en UTC"
+      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
     ],
-    "note": "Jouer des matchs classés (3, 20, 30 matchs), missions quotidiennes (1 match, 20 points, 2 MVP)."
+    "note": "Du 25/11 00:00 au 1/12 23:59 : 3 matchs classés en équipe, 10 / 20 / 30 matchs classés ; quotidien : 1 match classé, 2 MVP."
   },
   {
     "id": "2026-11-25-eu-event-total-purchase",
-    "name": "Total Purchase (achats cumulés)",
+    "name": "Recharges cumulées",
     "type": "event",
     "start": "2026-11-25",
     "end": "2026-12-09",
@@ -291,13 +424,13 @@
     "region": "EU",
     "status": "confirmed",
     "sources": [
-      "Jeu, version EU 101.109.21 (Event Hall / Gacha / Patch Notes), relevé le 2026-11-25 ; heures en UTC"
+      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
     ],
-    "note": "Paliers de bons achetés : 70, 350, 1 400, 3 500, 7 000, 14 000, 28 000."
+    "note": "Paliers de points de recharge cumulés : 70, 350, 1 400, 3 500, 7 000, 14 000, 28 000, 49 000, 70 000, 98 000."
   },
   {
     "id": "2026-11-25-eu-event-zone-aomine-draw-rewards",
-    "name": "ZONE Aomine : récompenses de tirage cumulé (boîtes Collection Basketball)",
+    "name": "Récompenses de tirages cumulés – Ballon de collection ZONE Aomine",
     "type": "event",
     "start": "2026-11-25",
     "end": "2026-12-09",
@@ -307,9 +440,9 @@
     "region": "EU",
     "status": "confirmed",
     "sources": [
-      "Jeu, version EU 101.109.21 (Event Hall / Gacha / Patch Notes), relevé le 2026-11-25 ; heures en UTC"
+      "Jeu en français, version EU 101.109.21 (Hall des événements et Actualités), relevé le 2026-11-26 ; heures en UTC"
     ],
-    "note": "Ouvrir des boîtes de collection ZONE Aomine donne des paliers (5, 10, 20, 35, 50, 70, 100 boîtes) avec bons de compétence et pièces d'argent."
+    "note": "Ouvrir des coffres de basket de collection ZONE Aomine donne des paliers (5, 10, 20, 35, 50, 70, 100, 150 coffres) : coupons de tirage de potentiel, jetons Balle d'argent, etc."
   },
   {
     "id": "prevision-banniere-01-daiki-aomine-zone",
