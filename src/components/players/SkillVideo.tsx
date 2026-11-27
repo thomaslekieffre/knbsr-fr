@@ -46,14 +46,14 @@ function SkillModal({ src, name, description, icon, reduced, onClose }: { src: s
   useEffect(() => {
     const d = dlg.current;
     if (!d) return;
-    d.showModal();
+    if (!d.open) d.showModal();
     closeBtn.current?.focus();      // le focus arrive sur « Fermer » (premier élément, sortie évidente)
     const html = document.documentElement;
     const prevOverflow = html.style.overflow, prevPad = document.body.style.paddingRight;
     const sb = window.innerWidth - html.clientWidth;               // évite le saut de mise en page quand la barre de défilement disparaît
     html.style.overflow = "hidden";
     if (sb > 0) document.body.style.paddingRight = `${sb}px`;
-    return () => { html.style.overflow = prevOverflow; document.body.style.paddingRight = prevPad; if (d.open) d.close(); };
+    return () => { html.style.overflow = prevOverflow; document.body.style.paddingRight = prevPad; };
   }, []);
 
   return (
