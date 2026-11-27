@@ -18,7 +18,7 @@ export const LEGAL_CONTACT: string = "thomas.lekieffredev@gmail.com";
 /** Hébergeur annoncé (déploiement prévu sur Vercel). À confirmer au déploiement. */
 export const LEGAL_HOST = "Vercel Inc. (vercel.com)";
 
-/** Coût d'un tirage de gacha, en gemmes (calculateur de pity). */
-export const PULL_COST_GEMS = 150;
+/** Gacha de vœu (joueur) : 10 tirages = 600 gemmes, soit 60 gemmes par tirage (relevé en jeu). Les autres bannières utilisent des tickets. */
+export const PULL_COST_GEMS = 60;
 /** Gemmes gratuites minimum par semaine avec toutes les tâches (voir le guide « Gemmes gratuites »). */
 export const WEEKLY_FREE_GEMS = 470;

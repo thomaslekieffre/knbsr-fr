@@ -9,6 +9,10 @@ players:
 ---
 Les tirages sont le principal poste de dépense : mieux vaut connaître les règles avant de tirer.
 
+## À quoi servent les gemmes
+
+Seul le **gacha de vœu** (joueur) accepte les gemmes : **600 gemmes les 10 tirages**, soit 60 par tirage, avec un tirage gratuit par jour. Les bannières de joueur limité, le Trésor Miracle et les tirages de skin utilisent des **tickets** (1 ticket par tirage), obtenus dans les événements ou achetés dans la boutique.
+
 ## Choisir son joueur ou son skin avant de tirer
 
 - Dans le **gacha de vœu** (portail permanent), définis d'abord un joueur souhaité : tout joueur tiré est remplacé par celui-ci.
@@ -16,7 +20,7 @@ Les tirages sont le principal poste de dépense : mieux vaut connaître les règ
 
 ## La garantie
 
-- Chaque tirage rapporte **1 point de chance** ; à **120 points**, le joueur vedette est garanti.
+- Chaque tirage rapporte **1 point de chance** ; dans le gacha de vœu, un joueur est aussi garanti **tous les 50 tirages** ; à **120 points**, le joueur vedette est garanti.
 - Probabilité de départ : **0,30 %**, qui monte avec les tirages ; probabilité totale avec la garantie : **1,11 %**.
 - **Tous les 20 tirages**, un joueur est garanti dans une liste.
 - Une carte en double donne **2 cartes d'éveil** : un doublon n'est pas perdu.

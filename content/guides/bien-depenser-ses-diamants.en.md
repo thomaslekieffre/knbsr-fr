@@ -9,6 +9,10 @@ players:
 ---
 Pulls are the main place to spend: know the rules before you pull.
 
+## What gems are for
+
+Only the **wish gacha** (player) accepts gems: **600 gems for 10 pulls**, i.e. 60 per pull, with one free pull per day. Limited-player banners, the Miracle treasure and skin draws use **tickets** (1 ticket per pull), earned in events or bought in the shop.
+
 ## Pick your player or skin first
 
 - In the **wish gacha** (permanent portal), set a wished player first: any player you pull is replaced by that one.
@@ -16,7 +20,7 @@ Pulls are the main place to spend: know the rules before you pull.
 
 ## The guarantee
 
-- Each pull gives **1 luck point**; at **120 points** the featured player is guaranteed.
+- Each pull gives **1 luck point**; in the wish gacha a player is also guaranteed **every 50 pulls**; at **120 points** the featured player is guaranteed.
 - Starting probability: **0.30%**, rising with pulls; total probability with the guarantee: **1.11%**.
 - **Every 20 pulls**, a player from a list is guaranteed.
 - A duplicate card gives **2 awakening cards**: a duplicate is not wasted.
