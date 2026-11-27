@@ -21,6 +21,10 @@ Les tirages sont le principal poste de dépense : mieux vaut connaître les règ
 - **Tous les 20 tirages**, un joueur est garanti dans une liste.
 - Une carte en double donne **2 cartes d'éveil** : un doublon n'est pas perdu.
 
+## La pity se garde d'un événement à l'autre
+
+Les **points de chance** (la pity) et les **tickets** accumulés sur une bannière de joueur limité **passent à la suivante** : tirer un peu sur chaque bannière fait donc avancer la garantie du prochain joueur limité. Seules les récompenses de progression sont réinitialisées. Dans les gachas permanents (vœu et skin souhaité), les points restent aussi : ils ne sont pas remis à zéro si le joueur ou le skin obtenu n'est pas celui souhaité.
+
 ## Les bannières de joueur limité
 
 - Chaque tirage consomme un ticket de trésor de joueur (1 ou 10 tirages).

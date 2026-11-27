@@ -21,6 +21,10 @@ Pulls are the main place to spend: know the rules before you pull.
 - **Every 20 pulls**, a player from a list is guaranteed.
 - A duplicate card gives **2 awakening cards**: a duplicate is not wasted.
 
+## Pity carries over from one event to the next
+
+**Luck points** (the pity) and **tickets** gathered on a limited-player banner **move to the next one**: pulling a little on each banner therefore advances the guarantee of the next limited player. Only progress rewards are reset. In the permanent gachas (wish and wished skin), points also stay: they are not reset if the player or skin obtained is not the wished one.
+
 ## Limited-player banners
 
 - Each pull uses a player treasure ticket (1 or 10 pulls).
