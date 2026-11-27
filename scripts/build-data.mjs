@@ -225,8 +225,8 @@ for (const e of evOut) {
 }
 // La région n'est plus exposée : tout événement affiché est EU (voir INCLUDED_REGIONS).
 for (const e of evOut) delete e.region;
-// Affichage : uniquement les événements confirmés, avec dates de début et de fin (ni théories, ni prévisions, ni entrées permanentes).
-const evShown = evOut.filter((e) => e.status === "confirmed" && e.start && e.end);
+// Affichage : événements confirmés datés (début et fin) + prévisions de bannières ; ni autres théories, ni entrées permanentes.
+const evShown = evOut.filter((e) => e.indicative || (e.status === "confirmed" && e.start && e.end));
 fs.writeFileSync(path.join(dataDir, "events.generated.json"), JSON.stringify(evShown, null, 2) + "\n");
 // Prévision pour l'interface : items avec date de début indicative et id d'événement (n°0 = événement d'ancre confirmé).
 if (forecast) {
