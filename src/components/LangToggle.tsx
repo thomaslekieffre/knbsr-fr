@@ -1,5 +1,6 @@
 "use client";
 import { useLang, useT } from "@/i18n";
+import ThemeToggle from "./ThemeToggle";
 
 export default function LangToggle() {
   const { lang, setLang } = useLang();
@@ -11,6 +12,7 @@ export default function LangToggle() {
           {l.toUpperCase()}
         </button>
       ))}
+      <ThemeToggle />
     </div>
   );
 }

@@ -28,7 +28,7 @@ export default function GuideDetail({ guide: g }: { guide: Guide }) {
           {g.status === "draft" && <Badge tone="warn">{t("common.draft")}</Badge>}
         </div>
         <h2 className="m-0 text-3xl font-black leading-tight sm:text-4xl">{x.title}</h2>
-        <p className="m-0 max-w-3xl text-lg font-bold text-[#33466f]">{x.summary}</p>
+        <p className="m-0 max-w-3xl text-lg font-bold text-ink2">{x.summary}</p>
       </header>
       <div className="flex flex-wrap items-start gap-5">
         <div className="panel min-w-0 flex-[3_1_520px] p-5 sm:p-8"><Markdown blocks={blocks} /></div>

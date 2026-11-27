@@ -35,6 +35,14 @@ export default function SitemapView({ players, guides, scopes }: { players: Item
           </ul>
         </li>
         <li><Link href="/codes" className={link}>{tr("Codes cadeau", "Gift codes")}</Link></li>
+        <li>
+          <Link href="/outils" className={link}>{tr("Outils", "Tools")}</Link>
+          <ul className="m-0 mt-2 flex list-none flex-wrap gap-x-6 gap-y-1 p-0 pl-4">
+            <li><Link href="/outils/comparateur" className={link}>{tr("Comparateur de joueurs", "Player comparison")}</Link></li>
+            <li><Link href="/outils/pity" className={link}>{tr("Calculateur de pity", "Pity calculator")}</Link></li>
+          </ul>
+        </li>
+        <li><Link href="/recherche" className={link}>{tr("Recherche", "Search")}</Link></li>
         <li><Link href="/sources" className={link}>{tr("Sources & crédits", "Sources & credits")}</Link></li>
         <li><Link href="/accessibilite" className={link}>{tr("Accessibilité", "Accessibility")}</Link></li>
         <li><Link href="/mentions-legales" className={link}>{tr("Mentions légales", "Legal notice")}</Link></li>

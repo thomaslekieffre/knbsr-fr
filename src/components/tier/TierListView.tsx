@@ -59,7 +59,7 @@ export default function TierListView({ players, scope, initialPatchId }: { playe
         {cur.draft && <span className="rounded-full bg-[#9a4a00] px-3 py-1 text-xs font-black uppercase tracking-wide text-white">{tr("Brouillon · à valider", "Draft · to be validated")}</span>}
         <span className="text-sm font-bold text-muted">{cur.patch.region} · {fmt(cur.patch.date)}{!isLatest && ` · ${tr("version précédente", "older version")}`}</span>
       </div>
-      {notes && <p className="m-0 max-w-3xl text-[15px] font-bold leading-relaxed text-[#33466f]">{notes}</p>}
+      {notes && <p className="m-0 max-w-3xl text-[15px] font-bold leading-relaxed text-ink2">{notes}</p>}
 
       <div role="group" aria-label={tr("Vue", "View")} className="flex flex-wrap gap-2">
         <button type="button" className="btn2 !py-2" aria-pressed={view === "tiers"} onClick={() => setView("tiers")}>{tr("Classement", "Tiers")}</button>
@@ -90,7 +90,7 @@ export default function TierListView({ players, scope, initialPatchId }: { playe
           <div className="flex min-w-0 flex-[2_1_560px] flex-col gap-3">
             {globalMissing
               ? <Notice tone="info" title={tr("Pas encore établie", "Not established yet")}><p className="m-0">{tr("La tier list globale (tous postes confondus) n'est pas encore établie pour ce patch : elle est publiée à la main, jamais déduite des classements par poste.", "The global tier list (all positions) has not been established for this patch yet: it is published by hand, never derived from the per-position rankings.")}</p></Notice>
-              : !rankedHere && <p className="m-0 rounded-xl bg-white/70 p-3 text-sm font-bold text-muted">{isGlobal ? tr("Aucun joueur classé dans la globale pour ce patch.", "No ranked player in the global list for this patch.") : tr("Aucun joueur classé à ce poste dans ce patch.", "No ranked player at this position in this patch.")}</p>}
+              : !rankedHere && <p className="m-0 rounded-xl bg-panel/70 p-3 text-sm font-bold text-muted">{isGlobal ? tr("Aucun joueur classé dans la globale pour ce patch.", "No ranked player in the global list for this patch.") : tr("Aucun joueur classé à ce poste dans ce patch.", "No ranked player at this position in this patch.")}</p>}
             {!globalMissing && rows.map((k) => {
               const list = entriesOf(cur, scope, k);
               if (k === "unranked" && list.length === 0) return null;
@@ -117,7 +117,7 @@ export default function TierListView({ players, scope, initialPatchId }: { playe
                 {selected ? (
                   <>
                     <div className="flex items-center gap-3.5">
-                      {selected.hasPortrait && <Image src={`/portraits/${selected.slug}.png`} alt={selected.name} width={92} height={118} className="h-auto w-[92px] rounded-[10px] border-[3px] border-white bg-[#b9d3f3] shadow-[0_3px_8px_rgba(20,50,110,.3)]" />}
+                      {selected.hasPortrait && <Image src={`/portraits/${selected.slug}.png`} alt={selected.name} width={92} height={118} className="h-auto w-[92px] rounded-[10px] border-[3px] border-card bg-[#b9d3f3] shadow-[0_3px_8px_rgba(20,50,110,.3)]" />}
                       <div className="flex flex-col gap-0.5">
                         <span className="text-[22px] font-black leading-tight">{selected.name}</span>
                         <span className="text-sm font-extrabold text-muted">{[selected.school, selected.position].filter(Boolean).join(" · ")}</span>
@@ -126,7 +126,7 @@ export default function TierListView({ players, scope, initialPatchId }: { playe
                     </div>
                     <div className="flex flex-col gap-1.5 rounded-xl border-2 border-line bg-soft p-3.5">
                       <span className="text-xs font-black uppercase tracking-wider text-blue-deep">{tr("Pourquoi ce rang", "Why this tier")}</span>
-                      <span className="text-sm leading-relaxed text-[#33466f]">{reason ?? tr("Justification : à venir. Chaque placement citera sa source.", "Reason: coming soon. Each placement will cite its source.")}</span>
+                      <span className="text-sm leading-relaxed text-ink2">{reason ?? tr("Justification : à venir. Chaque placement citera sa source.", "Reason: coming soon. Each placement will cite its source.")}</span>
                       {selPlacement?.source && (
                         <span className="break-words text-xs font-bold text-muted">{t("common.source")} : {/^https?:\/\//.test(selPlacement.source) ? <a className="text-blue-deep underline" href={selPlacement.source} target="_blank" rel="noopener noreferrer">{selPlacement.source.replace(/^https?:\/\//, "")}<span className="sr-only"> ({lang === "fr" ? "nouvel onglet" : "new tab"})</span></a> : selPlacement.source}</span>
                       )}

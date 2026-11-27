@@ -72,7 +72,7 @@ function Loaded({ players }: { players: Record<string, TierPlayer> }) {
 
   return (
     <div className="flex flex-col gap-5">
-      <section className="flex flex-col gap-2 rounded-2xl border-[3px] border-white bg-white p-5 shadow-[0_4px_14px_rgba(20,50,110,.15)]">
+      <section className="flex flex-col gap-2 rounded-2xl border-[3px] border-card bg-panel p-5 shadow-[0_4px_14px_rgba(20,50,110,.15)]">
         <div className="flex flex-wrap items-center gap-3">
           <h2 className="m-0 break-words text-2xl font-black italic">{list.title}</h2>
           <Badge tone="info">{list.scope === "global" ? tr("Globale", "Global") : list.scope}</Badge>

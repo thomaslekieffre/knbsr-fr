@@ -24,7 +24,7 @@ export default function TierCard({ tier }: { tier: HomeTier | null }) {
           <ul className="m-0 grid list-none grid-cols-6 gap-2 p-0">
             {tier.players.map((p) => (
               <li key={p.slug}>
-                <Link href={`/players/${p.slug}`} className="card block aspect-[288/340] overflow-hidden rounded-lg border-2 border-white bg-slate">
+                <Link href={`/players/${p.slug}`} className="card block aspect-[288/340] overflow-hidden rounded-lg border-2 border-card bg-slate">
                   <Portrait player={p} sizes="(min-width: 1024px) 70px, 15vw" />
                 </Link>
               </li>

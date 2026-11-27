@@ -18,14 +18,17 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   applicationName: SITE_NAME,
   icons: { icon: [{ url: "/favicon.svg", type: "image/svg+xml" }] },
-  openGraph: { type: "website", siteName: SITE_NAME, title: SITE_NAME, description: DESCRIPTION, locale: "fr_FR", alternateLocale: ["en_GB"], images: ["/portraits/taiga-kagami.png"] },
-  twitter: { card: "summary", title: SITE_NAME, description: DESCRIPTION },
+  openGraph: { type: "website", siteName: SITE_NAME, title: SITE_NAME, description: DESCRIPTION, locale: "fr_FR", alternateLocale: ["en_GB"] },
+  twitter: { card: "summary_large_image", title: SITE_NAME, description: DESCRIPTION },
 };
 export const viewport: Viewport = { themeColor: "#12203c", width: "device-width", initialScale: 1 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="fr" className={nunito.variable}>
+    <html lang="fr" className={nunito.variable} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: `try{var t=localStorage.getItem("theme");if(!t&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t==="dark")document.documentElement.dataset.theme="dark"}catch(e){}` }} />
+      </head>
       <body>
         <LangProvider>
           <SkipLink />

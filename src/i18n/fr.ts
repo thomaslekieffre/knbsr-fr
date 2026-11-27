@@ -19,6 +19,8 @@ const fr = {
   "nav.events": "Événements",
   "nav.guides": "Guides",
   "nav.codes": "Codes",
+  "nav.tools": "Outils",
+  "nav.search": "Recherche",
   "nav.sources": "Sources",
   "nav.menu": "Menu",
   "nav.close": "Fermer le menu",

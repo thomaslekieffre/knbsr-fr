@@ -15,7 +15,7 @@ export default function AgendaView({ month, events, selectedId, onSelect, portra
   const aria = useEventAria();
   const days = useMemo(() => buildAgenda(month, events), [month, events]);
   const fmt = useMemo(() => new Intl.DateTimeFormat(L.locale, { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" }), [L.locale]);
-  if (!days.length) return <p className="m-0 rounded-2xl bg-white p-5 text-center text-sm font-bold text-muted">{tr("Aucun événement ce mois-ci.", "No events this month.")}</p>;
+  if (!days.length) return <p className="m-0 rounded-2xl bg-panel p-5 text-center text-sm font-bold text-muted">{tr("Aucun événement ce mois-ci.", "No events this month.")}</p>;
   return (
     <ol className="m-0 flex list-none flex-col gap-3 p-0">
       {days.map((d) => (
@@ -31,7 +31,7 @@ export default function AgendaView({ month, events, selectedId, onSelect, portra
                     aria-pressed={sel}
                     aria-label={aria(e)}
                     onClick={() => onSelect(sel ? null : e.id)}
-                    className="flex min-h-[44px] w-full flex-col items-start gap-1 rounded-xl border-2 bg-white py-2 pl-3 pr-3 text-left"
+                    className="flex min-h-[44px] w-full flex-col items-start gap-1 rounded-xl border-2 bg-panel py-2 pl-3 pr-3 text-left"
                     style={{ borderColor: sel ? "var(--ink)" : "var(--line)", borderLeft: `6px solid ${colorsOf(e.type).solid}`, borderStyle: e.status === "confirmed" ? "solid" : "dashed" }}
                   >
                     <span className="text-[15px] font-black leading-snug">{e.name}</span>

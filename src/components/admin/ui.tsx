@@ -16,7 +16,7 @@ export function ConfirmDialog({ open, title, children, confirmLabel = "Confirmer
   }, [open]);
   return (
     <dialog ref={ref} aria-labelledby={`${id}-t`} aria-describedby={`${id}-d`} onCancel={(e) => { e.preventDefault(); onCancel(); }} onClose={() => { if (open) onCancel(); }}
-      className="m-auto w-[min(92vw,460px)] rounded-2xl border-4 border-white bg-white p-0 shadow-[0_12px_40px_rgba(10,20,50,.45)] backdrop:bg-[rgba(10,20,50,.55)]">
+      className="m-auto w-[min(92vw,460px)] rounded-2xl border-4 border-card bg-panel p-0 shadow-[0_12px_40px_rgba(10,20,50,.45)] backdrop:bg-[rgba(10,20,50,.55)]">
       <div className="flex flex-col gap-4 p-6">
         <h2 id={`${id}-t`} className="m-0 text-xl font-black">{title}</h2>
         <div id={`${id}-d`} className="text-sm font-bold leading-relaxed text-ink">{children}</div>

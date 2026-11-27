@@ -7,6 +7,8 @@
   --muted: #4f5c79;
   --panel: #ffffff;
   --soft: #f1f6ff;
+  --ink2: #33466f;
+  --card-border: #ffffff;
   --line: #d5e2f7;
   --navy: #12203c;
   --navy-2: #0c1730;
@@ -31,7 +33,28 @@
   color-scheme: light;
 }
 
+/* Thème sombre : mêmes jetons, valeurs foncées (contrastes AA). */
+:root[data-theme="dark"] {
+  --bg: #0d1526;
+  --ink: #e8eefc;
+  --ink2: #c3d0ee;
+  --muted: #a9b8d9;
+  --panel: #16223b;
+  --soft: #1b2a47;
+  --line: #2f4268;
+  --card-border: #16223b;
+  --blue: #4d8eff;
+  --blue-deep: #1f5fd0;
+  --blue-dark: #a9c9ff;
+  --orange: #ffa24d;
+  --green: #4ade80;
+  --red: #ff8b80;
+  color-scheme: dark;
+}
+
 @theme inline {
+  --color-ink2: var(--ink2);
+  --color-card: var(--card-border);
   --color-bg: var(--bg);
   --color-ink: var(--ink);
   --color-muted: var(--muted);
@@ -79,29 +102,29 @@ a { color: inherit; text-decoration: none; }
 /* Boutons pastille */
 .btn, .btn2 {
   display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-  padding: 10px 22px; border-radius: 999px; border: 3px solid #fff;
+  padding: 10px 22px; border-radius: 999px; border: 3px solid var(--card-border);
   font-weight: 900; font-style: italic; font-size: 16px; cursor: pointer; min-height: 44px;
   transition: transform 0.12s;
 }
 .btn { background: linear-gradient(var(--blue), var(--blue-deep)); color: #fff; box-shadow: 0 3px 0 #0f3f94, 0 6px 14px rgba(30, 90, 220, 0.3); }
-.btn2 { background: linear-gradient(#fff, #dce8fa); color: var(--blue-dark); box-shadow: 0 3px 0 #a9bee0; }
+.btn2 { background: linear-gradient(var(--panel), var(--soft)); color: var(--blue-dark); box-shadow: 0 3px 0 #a9bee0; }
 .btn:hover, .btn2:hover { transform: translateY(-1px); }
 .btn[aria-pressed="true"], .btn2[aria-pressed="true"], .btn2[aria-current="true"] { background: linear-gradient(var(--blue), var(--blue-deep)); color: #fff; box-shadow: 0 3px 0 #0f3f94; }
 
 /* Pastille de filtre */
 .pill {
   padding: 8px 18px; min-height: 40px; border-radius: 999px; font-weight: 900; font-size: 14px;
-  border: 3px solid var(--line); background: #fff; color: var(--blue-dark); cursor: pointer;
+  border: 3px solid var(--line); background: var(--panel); color: var(--blue-dark); cursor: pointer;
 }
 .pill[aria-pressed="true"], .pill[aria-current="true"] { background: var(--blue); border-color: var(--blue); color: #fff; }
 .pill:hover:not([aria-pressed="true"]) { border-color: var(--blue); }
 
 /* Panneau à en-tête dégradé */
-.panel { background: #fff; border-radius: 18px; border: 3px solid #fff; box-shadow: 0 4px 14px rgba(20, 50, 110, 0.15); overflow: hidden; }
-.panel-head { padding: 8px 22px; background: linear-gradient(90deg, var(--blue-dark), #2a78f0); color: #fff; font-weight: 900; font-style: italic; font-size: 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.panel { background: var(--panel); border-radius: 18px; border: 3px solid var(--card-border); box-shadow: 0 4px 14px rgba(20, 50, 110, 0.15); overflow: hidden; }
+.panel-head { padding: 8px 22px; background: linear-gradient(90deg, #17418f, #2a78f0); color: #fff; font-weight: 900; font-style: italic; font-size: 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
 
 .field { display: flex; flex-direction: column; gap: 6px; font-weight: 800; font-size: 13px; color: var(--muted); }
-.input { padding: 10px 14px; min-height: 44px; border-radius: 12px; border: 3px solid var(--line); font: inherit; font-size: 15px; font-weight: 700; color: var(--ink); background: #f7faff; }
+.input { padding: 10px 14px; min-height: 44px; border-radius: 12px; border: 3px solid var(--line); font: inherit; font-size: 15px; font-weight: 700; color: var(--ink); background: var(--soft); }
 .input:focus-visible { border-color: var(--blue); }
 
 .card { transition: transform 0.12s; }
@@ -123,7 +146,7 @@ a { color: inherit; text-decoration: none; }
 }
 
 /* Héros de l'accueil : mobile = texte sur fond clair puis visuel sur fond rouge ; desktop = grande diagonale rouge à droite. */
-.hero-bg { background: linear-gradient(180deg, #f4f7fd 0 52%, #b4505a 52% 100%); }
+.hero-bg { --ink: #1b2a4a; --ink2: #33466f; --muted: #4f5c79; --blue-dark: #17418f; --blue: #236fe6; --soft: #f1f6ff; --line: #d5e2f7; color: #1b2a4a; background: linear-gradient(180deg, #f4f7fd 0 52%, #b4505a 52% 100%); }
 @media (min-width: 1024px) { .hero-bg { background: linear-gradient(115deg, #f4f7fd 0 54%, #b4505a 54% 100%); } }
 
 /* Animations de l'accueil (coupées par la règle prefers-reduced-motion ci-dessus) */

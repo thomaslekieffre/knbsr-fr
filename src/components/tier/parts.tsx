@@ -47,7 +47,7 @@ export function TierLabel({ k }: { k: string }) {
   );
 }
 
-export const ROW_CLS = "flex min-h-[136px] overflow-hidden rounded-2xl border-4 border-white bg-white shadow-[0_5px_14px_rgba(20,50,110,.18)]";
+export const ROW_CLS = "flex min-h-[136px] overflow-hidden rounded-2xl border-4 border-card bg-panel shadow-[0_5px_14px_rgba(20,50,110,.18)]";
 
 /** Tier list en lecture seule (rendu identique à la vue par poste), pour la page de partage. */
 export function TierBoard({ tiers, players }: { tiers: TierSlugs; players: Record<string, TierPlayer> }) {
@@ -76,7 +76,7 @@ export function TierMini({ tiers, players, max = 7 }: { tiers: TierSlugs | null;
         const list = tiers?.[k] ?? [];
         const shown = list.slice(0, max);
         return (
-          <div key={k} className="flex h-[34px] items-center gap-1 overflow-hidden rounded-md bg-white">
+          <div key={k} className="flex h-[34px] items-center gap-1 overflow-hidden rounded-md bg-panel">
             <span className="flex h-full w-8 shrink-0 items-center justify-center text-lg font-black italic text-white" style={{ background: TIER_BG[k] }}>{k}</span>
             <span className="flex min-w-0 flex-1 items-center gap-1 overflow-hidden pr-1">
               {shown.map((slug) => {
@@ -91,7 +91,7 @@ export function TierMini({ tiers, players, max = 7 }: { tiers: TierSlugs | null;
           </div>
         );
       })}
-      {!filled && <span className="absolute inset-0 rounded-xl bg-white/75" />}
+      {!filled && <span className="absolute inset-0 rounded-xl bg-panel/75" />}
     </div>
   );
 }

@@ -65,7 +65,7 @@ function SkillModal({ src, name, description, icon, reduced, onClose }: { src: s
       onClick={(e) => { if (e.target === dlg.current) dlg.current?.close(); }}
       className="skill-dialog"
     >
-      <div className="skill-card relative flex w-[min(1040px,94vw)] max-h-[92vh] flex-col gap-4 overflow-y-auto rounded-[22px] border-[5px] border-white bg-[#f4f8ff] p-4 shadow-[0_24px_70px_rgba(8,16,40,.55)] sm:p-6">
+      <div className="skill-card relative flex w-[min(1040px,94vw)] max-h-[92vh] flex-col gap-4 overflow-y-auto rounded-[22px] border-[5px] border-card bg-soft p-4 shadow-[0_24px_70px_rgba(8,16,40,.55)] sm:p-6">
         <button
           type="button"
           ref={closeBtn}
@@ -93,7 +93,7 @@ function SkillModal({ src, name, description, icon, reduced, onClose }: { src: s
           />
           <PlayPause video={vid} className={`absolute bottom-3 right-3 ${BTN}`} />
         </div>
-        {description && <p id={`${id}-d`} className="m-0 text-base leading-relaxed text-[#33466f]">{description}</p>}
+        {description && <p id={`${id}-d`} className="m-0 text-base leading-relaxed text-ink2">{description}</p>}
       </div>
     </dialog>
   );

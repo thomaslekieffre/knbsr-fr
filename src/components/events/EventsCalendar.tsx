@@ -10,7 +10,7 @@ import NoDatePanel from "./NoDatePanel";
 import { useEventLabels } from "./eventUi";
 import { useToday } from "./calendarUi";
 
-const circle = "inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-[3px] border-line bg-white text-xl font-black text-blue-dark aria-disabled:cursor-not-allowed aria-disabled:opacity-40 enabled:hover:border-blue";
+const circle = "inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-[3px] border-line bg-panel text-xl font-black text-blue-dark aria-disabled:cursor-not-allowed aria-disabled:opacity-40 enabled:hover:border-blue";
 
 function Legend() {
   const tr = useTr();
@@ -21,7 +21,7 @@ function Legend() {
       {items.map(([k, label]) => (
         <li key={k} className="flex items-center gap-1.5"><span className="h-4 w-4 rounded" style={{ background: colorsOf(k).solid }} aria-hidden="true" />{label}</li>
       ))}
-      <li className="flex items-center gap-1.5"><span className="h-4 w-[26px] rounded border-2 border-dashed border-[#55627f] bg-[#f4f7fd]" aria-hidden="true" />{tr("Théorie / à confirmer", "Theory / to be confirmed")}</li>
+      <li className="flex items-center gap-1.5"><span className="h-4 w-[26px] rounded border-2 border-dashed border-[#55627f] bg-soft" aria-hidden="true" />{tr("Théorie / à confirmer", "Theory / to be confirmed")}</li>
     </ul>
   );
 }
@@ -46,8 +46,8 @@ export default function EventsCalendar({ events, allEvents, portraits, monthPara
   if (!range) {
     return (
       <>
-        <div className="flex flex-wrap items-center justify-end gap-3 rounded-2xl border-[3px] border-white bg-white p-4 shadow-[0_4px_14px_rgba(20,50,110,.15)]">{viewSwitch}</div>
-        <p className="m-0 rounded-2xl border-[3px] border-dashed border-[#b9cdf0] bg-white/60 px-4 py-6 text-center font-bold text-muted">
+        <div className="flex flex-wrap items-center justify-end gap-3 rounded-2xl border-[3px] border-card bg-panel p-4 shadow-[0_4px_14px_rgba(20,50,110,.15)]">{viewSwitch}</div>
+        <p className="m-0 rounded-2xl border-[3px] border-dashed border-[#b9cdf0] bg-panel/60 px-4 py-6 text-center font-bold text-muted">
           {tr("Aucun événement daté pour le moment : le calendrier s'affichera dès qu'une date sera confirmée.", "No dated event yet: the calendar will appear as soon as a date is confirmed.")}
         </p>
         <NoDatePanel events={undated} />
@@ -66,7 +66,7 @@ export default function EventsCalendar({ events, allEvents, portraits, monthPara
 
   return (
     <>
-      <div className="flex flex-wrap items-center justify-between gap-3.5 rounded-2xl border-[3px] border-white bg-white px-4 py-3.5 shadow-[0_4px_14px_rgba(20,50,110,.15)] sm:px-[18px]">
+      <div className="flex flex-wrap items-center justify-between gap-3.5 rounded-2xl border-[3px] border-card bg-panel px-4 py-3.5 shadow-[0_4px_14px_rgba(20,50,110,.15)] sm:px-[18px]">
         <div className="flex flex-wrap items-center gap-3">
           <button type="button" className={circle} aria-label={tr("Mois précédent", "Previous month")} aria-disabled={atFirst} onClick={() => !atFirst && onMonth(addMonths(month, -1))}><span aria-hidden="true">‹</span></button>
           <h2 className="m-0 min-w-[170px] text-center text-2xl font-black italic capitalize sm:min-w-[200px] sm:text-[28px]" aria-live="polite">{title}</h2>
@@ -78,7 +78,7 @@ export default function EventsCalendar({ events, allEvents, portraits, monthPara
       </div>
 
       {inMonth.length === 0 && (
-        <p role="status" className="m-0 rounded-2xl border-[3px] border-dashed border-[#b9cdf0] bg-white/60 px-4 py-3 text-center text-sm font-bold text-muted">
+        <p role="status" className="m-0 rounded-2xl border-[3px] border-dashed border-[#b9cdf0] bg-panel/60 px-4 py-3 text-center text-sm font-bold text-muted">
           {tr("Aucun événement daté ce mois-ci avec ces filtres.", "No dated event this month with these filters.")}
         </p>
       )}

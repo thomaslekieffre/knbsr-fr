@@ -19,7 +19,7 @@ export default function EventDetail({ event: e }: { event: GameEvent }) {
           <Badge>{L.type(e.type)}</Badge><StatusBadge status={e.status} />
         </div>
         <h2 className="m-0 text-3xl font-black leading-tight sm:text-4xl">{e.name}</h2>
-        <p className="m-0 text-lg font-extrabold text-[#33466f]"><time>{L.range(e)}</time></p>
+        <p className="m-0 text-lg font-extrabold text-ink2"><time>{L.range(e)}</time></p>
       </header>
       {e.players.length > 0 && (
         <Panel title={tr("Joueurs concernés", "Players involved")}>

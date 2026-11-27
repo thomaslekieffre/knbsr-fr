@@ -39,7 +39,7 @@ export default function EventsView({ events, portraitSlugs }: { events: GameEven
 
   return (
     <>
-      <form onSubmit={(e) => e.preventDefault()} className="flex flex-wrap items-end gap-3.5 rounded-2xl border-[3px] border-white bg-white p-4 shadow-[0_4px_14px_rgba(20,50,110,.15)] sm:px-5" aria-label={tr("Filtres", "Filters")} id="filtres-evenements">
+      <form onSubmit={(e) => e.preventDefault()} className="flex flex-wrap items-end gap-3.5 rounded-2xl border-[3px] border-card bg-panel p-4 shadow-[0_4px_14px_rgba(20,50,110,.15)] sm:px-5" aria-label={tr("Filtres", "Filters")} id="filtres-evenements">
         <label className="field">Type
           <select className="input" value={type} onChange={(e) => setType(e.target.value)}>
             <option value="">{t("common.all")}</option>
@@ -57,7 +57,7 @@ export default function EventsView({ events, portraitSlugs }: { events: GameEven
       ) : (<>
       <div className="flex flex-wrap items-center justify-end gap-3">{viewSwitch}</div>
       {!groups ? (
-        <div aria-busy="true" aria-label={tr("Chargement de la liste", "Loading the list")} className="min-h-[60vh] rounded-2xl border-[3px] border-dashed border-[#b9cdf0] bg-white/50" />
+        <div aria-busy="true" aria-label={tr("Chargement de la liste", "Loading the list")} className="min-h-[60vh] rounded-2xl border-[3px] border-dashed border-[#b9cdf0] bg-panel/50" />
       ) : groups.length === 0 ? <p className="py-10 text-center font-bold text-muted">{t("common.noResult")}</p> : (
         <div className="flex flex-col gap-6">
           {groups.map(({ key, events: list }) => (

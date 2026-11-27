@@ -36,7 +36,7 @@ export default function PlayerCatalog({ players, schools }: { players: CardPlaye
 
   return (
     <>
-      <form role="search" onSubmit={(e) => e.preventDefault()} className="flex flex-wrap items-end gap-3.5 rounded-2xl border-[3px] border-white bg-white p-4 shadow-[0_4px_14px_rgba(20,50,110,.15)] sm:px-5">
+      <form role="search" onSubmit={(e) => e.preventDefault()} className="flex flex-wrap items-end gap-3.5 rounded-2xl border-[3px] border-card bg-panel p-4 shadow-[0_4px_14px_rgba(20,50,110,.15)] sm:px-5">
         <label className="field min-w-[220px] flex-[1_1_240px]">
           {t("common.search")}
           <input type="search" className="input" value={q} onChange={(e) => setQ(e.target.value)} placeholder={tr("Nom, école, tag…", "Name, school, tag…")} />

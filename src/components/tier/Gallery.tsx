@@ -29,8 +29,8 @@ export default function Gallery({ players, official, history, community }: { pla
 
   return (
     <>
-      <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border-[3px] border-white bg-white/80 p-4 shadow-[0_4px_14px_rgba(20,50,110,.12)]">
-        <p className="m-0 max-w-2xl text-[15px] font-bold leading-relaxed text-[#33466f]">
+      <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border-[3px] border-card bg-panel/80 p-4 shadow-[0_4px_14px_rgba(20,50,110,.12)]">
+        <p className="m-0 max-w-2xl text-[15px] font-bold leading-relaxed text-ink2">
           {tr("Une tier list globale et une par poste, mises à jour à chaque patch. Tu peux aussi composer la tienne et la partager avec un simple lien : tout reste dans ton navigateur.", "One global tier list and one per position, updated at every patch. You can also build your own and share it with a plain link: everything stays in your browser.")}
         </p>
         <Link href="/tier-list/creer" className="btn !px-8 !py-3.5 !text-lg">{tr("Créer ma tier list", "Create my tier list")}</Link>
@@ -52,7 +52,7 @@ export default function Gallery({ players, official, history, community }: { pla
             {off.length === 0 ? <p className="m-0 font-bold text-muted">{tr("Aucune tier list officielle ne correspond à ce filtre.", "No official tier list matches this filter.")}</p> : (
               <ul className="m-0 grid list-none gap-5 p-0 [grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))]">
                 {off.map((c) => (
-                  <li key={c.scope} className="card relative flex flex-col gap-3 rounded-2xl border-[3px] border-line bg-white p-3">
+                  <li key={c.scope} className="card relative flex flex-col gap-3 rounded-2xl border-[3px] border-line bg-panel p-3">
                     <TierMini tiers={c.tiers} players={players} />
                     <div className="flex flex-col gap-1">
                       <h3 className="m-0 text-lg font-black leading-tight">
@@ -108,7 +108,7 @@ export default function Gallery({ players, official, history, community }: { pla
             ) : com.length === 0 ? <p className="m-0 font-bold text-muted">{tr("Aucune tier list de la communauté ne correspond à ce filtre.", "No community tier list matches this filter.")}</p> : (
               <ul className="m-0 grid list-none gap-5 p-0 [grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))]">
                 {com.map((c) => (
-                  <li key={c.id} className="card relative flex flex-col gap-3 rounded-2xl border-[3px] border-line bg-white p-3">
+                  <li key={c.id} className="card relative flex flex-col gap-3 rounded-2xl border-[3px] border-line bg-panel p-3">
                     <TierMini tiers={c.tiers} players={players} />
                     <div className="flex flex-col gap-1">
                       <h3 className="m-0 text-lg font-black leading-tight">

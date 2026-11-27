@@ -39,8 +39,8 @@ export default function EventsTimeline({ events, viewSwitch }: { events: GameEve
   if (base === null) {
     return (
       <>
-        <div className="flex flex-wrap items-center justify-end gap-3 rounded-2xl border-[3px] border-white bg-white p-4 shadow-[0_4px_14px_rgba(20,50,110,.15)]">{viewSwitch}</div>
-        <p className="m-0 rounded-2xl border-[3px] border-dashed border-[#b9cdf0] bg-white/60 px-4 py-6 text-center font-bold text-muted">{tr("Aucun événement daté pour le moment.", "No dated event yet.")}</p>
+        <div className="flex flex-wrap items-center justify-end gap-3 rounded-2xl border-[3px] border-card bg-panel p-4 shadow-[0_4px_14px_rgba(20,50,110,.15)]">{viewSwitch}</div>
+        <p className="m-0 rounded-2xl border-[3px] border-dashed border-[#b9cdf0] bg-panel/60 px-4 py-6 text-center font-bold text-muted">{tr("Aucun événement daté pour le moment.", "No dated event yet.")}</p>
         <NoDatePanel events={undated} />
       </>
     );
@@ -60,7 +60,7 @@ export default function EventsTimeline({ events, viewSwitch }: { events: GameEve
 
   return (
     <>
-      <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border-[3px] border-white bg-white p-4 shadow-[0_4px_14px_rgba(20,50,110,.15)]">
+      <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border-[3px] border-card bg-panel p-4 shadow-[0_4px_14px_rgba(20,50,110,.15)]">
         <div className="flex flex-wrap items-center gap-2">
           <button type="button" className="btn2 !min-h-11 !px-4 !py-2" onClick={() => setShift((s) => s - SHIFT)}>← {tr("Avant", "Earlier")}</button>
           <button type="button" className="btn2 !min-h-11 !px-4 !py-2" onClick={() => setShift(0)} aria-label={tr("Revenir à aujourd'hui", "Back to today")}>{tr("Aujourd'hui", "Today")}</button>
@@ -73,13 +73,13 @@ export default function EventsTimeline({ events, viewSwitch }: { events: GameEve
       </div>
 
       {rows.length === 0 ? (
-        <p className="m-0 rounded-2xl border-[3px] border-dashed border-[#b9cdf0] bg-white/60 px-4 py-6 text-center font-bold text-muted">{tr("Rien sur cette période : utilise « Avant » ou « Après ».", "Nothing in this period: use “Earlier” or “Later”.")}</p>
+        <p className="m-0 rounded-2xl border-[3px] border-dashed border-[#b9cdf0] bg-panel/60 px-4 py-6 text-center font-bold text-muted">{tr("Rien sur cette période : utilise « Avant » ou « Après ».", "Nothing in this period: use “Earlier” or “Later”.")}</p>
       ) : (
         <div className="panel overflow-x-auto" tabIndex={0} role="region" aria-label={tr("Frise des événements (défilement horizontal)", "Events timeline (horizontal scroll)")}>
           <div style={{ minWidth: LABEL_W + trackW }}>
             {/* en-tête : semaines */}
-            <div className="flex border-b-[3px] border-line bg-[#eef3fc]" style={{ height: 46 }}>
-              <div className="sticky left-0 z-20 flex shrink-0 items-center bg-[#eef3fc] px-4 text-sm font-black text-muted" style={{ width: LABEL_W }}>{tr("Semaine du", "Week of")}</div>
+            <div className="flex border-b-[3px] border-line bg-soft" style={{ height: 46 }}>
+              <div className="sticky left-0 z-20 flex shrink-0 items-center bg-soft px-4 text-sm font-black text-muted" style={{ width: LABEL_W }}>{tr("Semaine du", "Week of")}</div>
               <div className="relative" style={{ width: trackW }} aria-hidden="true">
                 {weeks.map((w) => <span key={w} className="absolute top-0 flex h-full items-center border-l border-line pl-1.5 text-[13px] font-extrabold text-[#3f4d70]" style={{ left: (w - start) * DAY_W }}>{dayNum(isoOfIndex(w), locale)}</span>)}
                 {todayX !== null && <span className="absolute bottom-0 -translate-x-1/2 rounded-t-md bg-[#1d63d6] px-2 py-0.5 text-xs font-black text-white" style={{ left: todayX }}>{tr("Aujourd'hui", "Today")}</span>}
@@ -90,7 +90,7 @@ export default function EventsTimeline({ events, viewSwitch }: { events: GameEve
               const col = colorsOf(type);
               return (
                 <section key={type} aria-label={L.type(type)}>
-                  <h2 className="sticky left-0 m-0 flex items-center gap-2 border-b-2 border-line bg-white px-4 py-1.5 text-sm font-black uppercase tracking-wide" style={{ color: col.ink }}>
+                  <h2 className="sticky left-0 m-0 flex items-center gap-2 border-b-2 border-line bg-panel px-4 py-1.5 text-sm font-black uppercase tracking-wide" style={{ color: col.ink }}>
                     <span aria-hidden="true" className="inline-block h-3 w-3 rounded-sm" style={{ background: col.solid }} />
                     {L.type(type)} <span className="font-bold text-muted">({list.length})</span>
                   </h2>
@@ -102,8 +102,8 @@ export default function EventsTimeline({ events, viewSwitch }: { events: GameEve
                       const theory = e.status === "theory";
                       return (
                         <li key={e.id} className="border-b border-[#e6eefb] last:border-b-0">
-                          <Link href={`/events/${e.id}`} aria-label={ariaOf(e)} className="group flex items-stretch hover:bg-[#f2f7ff]" style={{ height: ROW_H }}>
-                            <span className="sticky left-0 z-10 flex shrink-0 flex-col justify-center gap-0.5 bg-white px-4 group-hover:bg-[#f2f7ff]" style={{ width: LABEL_W }}>
+                          <Link href={`/events/${e.id}`} aria-label={ariaOf(e)} className="group flex items-stretch hover:bg-soft" style={{ height: ROW_H }}>
+                            <span className="sticky left-0 z-10 flex shrink-0 flex-col justify-center gap-0.5 bg-panel px-4 group-hover:bg-soft" style={{ width: LABEL_W }}>
                               <span className="line-clamp-2 text-[15px] font-black leading-tight text-ink">{e.name}</span>
                               <span className="flex items-center gap-1.5 text-xs font-bold text-muted"><StatusBadge status={e.status} /></span>
                             </span>

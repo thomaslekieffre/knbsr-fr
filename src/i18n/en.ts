@@ -20,6 +20,8 @@ const en: Dict = {
   "nav.events": "Events",
   "nav.guides": "Guides",
   "nav.codes": "Codes",
+  "nav.tools": "Tools",
+  "nav.search": "Search",
   "nav.sources": "Sources",
   "nav.menu": "Menu",
   "nav.close": "Close menu",

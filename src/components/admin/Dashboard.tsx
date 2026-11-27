@@ -96,7 +96,7 @@ export default function Dashboard() {
                     <div className="rounded-2xl border-[3px] border-line bg-soft p-4">
                       <p className="m-0 mb-2 text-sm font-black">Pour mettre en ligne, lance toi-même dans un terminal :</p>
                       <div className="flex flex-wrap items-center gap-3">
-                        <code className="rounded-lg bg-white px-3 py-2 font-bold">{g.pushCommand}</code>
+                        <code className="rounded-lg bg-panel px-3 py-2 font-bold">{g.pushCommand}</code>
                         <button type="button" className="btn2 !min-h-[44px] !py-1.5" onClick={async () => { setCopied(await copyText(g.pushCommand!)); }}>{copied ? "Copié" : "Copier"}</button>
                       </div>
                     </div>

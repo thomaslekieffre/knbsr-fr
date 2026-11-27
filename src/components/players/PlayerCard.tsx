@@ -14,7 +14,7 @@ export default function PlayerCard({ p, priority }: { p: CardPlayer; priority?: 
   return (
     <Link
       href={`/players/${p.slug}`}
-      className="card flex flex-col overflow-hidden rounded-[14px] bg-white shadow-[0_6px_14px_rgba(20,50,110,.2)]"
+      className="card flex flex-col overflow-hidden rounded-[14px] bg-panel shadow-[0_6px_14px_rgba(20,50,110,.2)]"
       style={{ border: "4px solid #fff" }}
     >
       <div className="relative aspect-[288/340] overflow-hidden bg-slate">
@@ -22,7 +22,7 @@ export default function PlayerCard({ p, priority }: { p: CardPlayer; priority?: 
         <PosTag pos={p.position} />
         {p.special && <span className="absolute right-[7px] top-[7px] rounded-full bg-amber px-2.5 py-[3px] text-xs font-black text-[#4a3000]">{tr("SPÉCIAL", "SPECIAL")}</span>}
       </div>
-      <div className="flex flex-col gap-0.5 bg-white px-2.5 pb-2.5 pt-2">
+      <div className="flex flex-col gap-0.5 bg-panel px-2.5 pb-2.5 pt-2">
         <span className="text-[15px] font-black leading-tight">{p.name}</span>
         <span className="text-xs font-bold text-muted">{sub}</span>
       </div>

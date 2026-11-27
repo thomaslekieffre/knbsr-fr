@@ -17,3 +17,8 @@ export const LEGAL_PUBLISHER: string = "LTECH Development";
 export const LEGAL_CONTACT: string = "thomas.lekieffredev@gmail.com";
 /** Hébergeur annoncé (déploiement prévu sur Vercel). À confirmer au déploiement. */
 export const LEGAL_HOST = "Vercel Inc. (vercel.com)";
+
+/** Coût d'un tirage de gacha, en gemmes (calculateur de pity). */
+export const PULL_COST_GEMS = 150;
+/** Gemmes gratuites minimum par semaine avec toutes les tâches (voir le guide « Gemmes gratuites »). */
+export const WEEKLY_FREE_GEMS = 470;

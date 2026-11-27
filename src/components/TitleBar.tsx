@@ -7,7 +7,7 @@ import LangToggle from "./LangToggle";
 /** Barre de titre de page : pastille ronde + bandeau incliné (+ bascule FR/EN). h1 = titre. */
 export default function TitleBar({ kicker, title, backHref, heading = true }: { kicker: string; title: string; backHref?: string; heading?: boolean }) {
   const t = useT();
-  const circle = "z-[1] flex h-[58px] w-[58px] shrink-0 items-center justify-center rounded-full border-4 border-blue bg-white";
+  const circle = "z-[1] flex h-[58px] w-[58px] shrink-0 items-center justify-center rounded-full border-4 border-blue bg-panel";
   return (
     <div className="flex flex-wrap items-center justify-between gap-4">
       <div className="flex min-w-0 items-center">

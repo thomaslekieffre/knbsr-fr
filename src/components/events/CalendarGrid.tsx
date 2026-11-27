@@ -53,7 +53,7 @@ export default function CalendarGrid({ month, events, selectedId, onSelect, toda
   const dows = useMemo(() => weekdayLabels(locale), [locale]);
   const longDows = useMemo(() => weekdayLabels(locale, "long"), [locale]);
   return (
-    <div role="grid" aria-label={label} aria-rowcount={weeks.length + 1} aria-colcount={7} className="overflow-hidden rounded-[18px] border-[3px] border-white bg-white shadow-[0_6px_18px_rgba(20,50,110,.2)]">
+    <div role="grid" aria-label={label} aria-rowcount={weeks.length + 1} aria-colcount={7} className="overflow-hidden rounded-[18px] border-[3px] border-card bg-panel shadow-[0_6px_18px_rgba(20,50,110,.2)]">
       <div role="row" aria-rowindex={1} className="grid grid-cols-7 text-center text-sm font-black text-white" style={{ background: "linear-gradient(90deg, var(--blue-dark), #2a78f0)" }}>
         {dows.map((d, i) => <span key={d} role="columnheader" aria-label={longDows[i]} className="py-2">{d}</span>)}
       </div>

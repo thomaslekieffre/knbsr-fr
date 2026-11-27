@@ -62,7 +62,7 @@ export function PortraitCard({ name, portrait, href, width = 84, tag }: { name: 
       {tag && <span className="block px-1 py-[3px] text-center text-xs font-black text-white" style={{ background: tag.bg }}>{tag.label}</span>}
     </>
   );
-  const cls = "block overflow-hidden rounded-xl border-[3px] border-white bg-[#2a2f45] shadow-[0_3px_8px_rgba(20,50,110,.3)]";
+  const cls = "block overflow-hidden rounded-xl border-[3px] border-card bg-[#2a2f45] shadow-[0_3px_8px_rgba(20,50,110,.3)]";
   return href ? <Link href={href} className={`${cls} card`} style={{ width }}>{inner}</Link> : <div className={cls} style={{ width }}>{inner}</div>;
 }
 

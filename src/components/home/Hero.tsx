@@ -35,7 +35,7 @@ export default function Hero({ pool }: { pool: HeroPlayer[] }) {
   }, [pool]);
 
   return (
-    <section aria-labelledby="home-hero-h" className="hero-bg grid overflow-hidden rounded-[22px] border-[5px] border-white shadow-[0_8px_24px_rgba(20,50,110,.25)] lg:grid-cols-[1.15fr_1fr]">
+    <section aria-labelledby="home-hero-h" className="hero-bg grid overflow-hidden rounded-[22px] border-[5px] border-card shadow-[0_8px_24px_rgba(20,50,110,.25)] lg:grid-cols-[1.15fr_1fr]">
       <div className="relative z-[2] flex flex-col justify-center gap-3.5 px-6 py-8 sm:px-[38px] sm:py-[34px]">
         <h2 id="home-hero-h" className="rise m-0 text-[34px] font-black leading-[.98] text-ink sm:text-5xl lg:text-[54px]">{t("home.hero.title")}</h2>
         <p className="rise m-0 max-w-[460px] text-base leading-normal text-[#3a4e7a] sm:text-[17px]" style={{ "--d": "120ms" } as React.CSSProperties}>{t("home.hero.lead")}</p>

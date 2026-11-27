@@ -13,6 +13,8 @@ export const NAV: { href: string; key: keyof Dict; icon: NavIconName }[] = [
   { href: "/events", key: "nav.events", icon: "events" },
   { href: "/guides", key: "nav.guides", icon: "guides" },
   { href: "/codes", key: "nav.codes", icon: "codes" },
+  { href: "/outils", key: "nav.tools", icon: "tools" },
+  { href: "/recherche", key: "nav.search", icon: "search" },
   { href: "/sources", key: "nav.sources", icon: "sources" },
 ];
 

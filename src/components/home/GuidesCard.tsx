@@ -17,7 +17,7 @@ export default function GuidesCard({ guides }: { guides: HomeGuide[] }) {
       <ul className="m-0 grid list-none gap-4 p-4 sm:px-[22px] sm:py-5 md:grid-cols-3">
         {guides.map((g) => (
           <li key={g.slug}>
-            <Link href={`/guides/${g.slug}`} className="card flex h-full flex-col gap-2 rounded-[14px] border-[3px] border-line bg-[#f4f8ff] p-[18px]">
+            <Link href={`/guides/${g.slug}`} className="card flex h-full flex-col gap-2 rounded-[14px] border-[3px] border-line bg-soft p-[18px]">
               <span className="text-xs font-black uppercase tracking-[.06em] text-blue-deep">{cat(g.category)}</span>
               <span className="text-[19px] font-black leading-tight">{g[lang].title}</span>
               <span className="text-[13px] leading-snug text-muted">{g[lang].summary}</span>

@@ -6,7 +6,7 @@ import { MADE_BY } from "@/lib/site";
 export default function Footer() {
   const t = useT();
   return (
-    <footer className="mt-auto border-t-[3px] border-white bg-white/60 px-4 py-6 text-[13px] leading-relaxed text-muted sm:px-8">
+    <footer className="mt-auto border-t-[3px] border-card bg-panel/60 px-4 py-6 text-[13px] leading-relaxed text-muted sm:px-8">
       <p className="m-0 max-w-3xl">{t("site.fan")} {t("footer.visuals")}</p>
       <p className="mb-0 mt-2 font-extrabold text-ink">
         {t("footer.madeWith")} <span role="img" aria-label={t("footer.heart")} className="text-[#d6336c]">♥</span> {t("footer.madeBy")} {MADE_BY}
