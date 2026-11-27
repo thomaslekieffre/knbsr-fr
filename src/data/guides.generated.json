@@ -354,6 +354,25 @@
     "players": []
   },
   {
+    "slug": "gemmes-gratuites-par-semaine",
+    "en": {
+      "title": "Free gems: what the tasks give",
+      "summary": "Daily and weekly activity packs, and pity that carries over for pulls.",
+      "source": "collected in game, EU version 101.109.21",
+      "body": "Gems (diamonds) are used for pulls. Here is what the **tasks** give (Assistant menu → Task).\n\n## Daily activity\n\nEach completed task gives activity points, reset every day at 6:00. Packs unlock at 30, 60, 90, 120 and 150 points:\n\n- pack 30: 100 gold coins and 3 strategy notebooks;\n- packs 60, 90 and 120: gold coins and training tokens;\n- **pack 150: 50 gems** and 5 notebooks.\n\nReaching 150 points every day is therefore **50 gems per day, or 350 per week**.\n\n## Weekly activity\n\nWeekly points reset every Monday at 6:00. The **1,000-point pack gives 120 gems**, plus 2 tickets of two kinds.\n\n## In total\n\nWith every task done: **at least 470 gems per week** (350 daily + 120 weekly), not counting logins, events and gift codes.\n\n## Keep them for the right moment\n\nPity (luck points) and tickets carry over from one limited banner to the next: see \"Spending your diamonds wisely\"."
+    },
+    "fr": {
+      "title": "Gemmes gratuites : ce que rapportent les tâches",
+      "summary": "Les paquets d'activité quotidiens et hebdomadaires, et la pity qui se garde pour les tirages.",
+      "source": "relevé en jeu, version EU 101.109.21",
+      "body": "Les gemmes (diamants) servent aux tirages. Voici ce que donnent les **tâches** (menu Assistant → Tâche).\n\n## Activité quotidienne\n\nChaque tâche faite rapporte des points d'activité, remis à zéro tous les jours à 6 h. Des paquets se débloquent à 30, 60, 90, 120 et 150 points :\n\n- paquet 30 : 100 pièces d'or et 3 cahiers de stratégie ;\n- paquets 60, 90 et 120 : pièces d'or et jetons d'entraînement ;\n- **paquet 150 : 50 gemmes** et 5 carnets.\n\nAtteindre 150 points chaque jour représente donc **50 gemmes par jour, soit 350 par semaine**.\n\n## Activité hebdomadaire\n\nLes points hebdomadaires sont remis à zéro chaque lundi à 6 h. Le **paquet des 1 000 points donne 120 gemmes**, plus 2 tickets de deux sortes.\n\n## Au total\n\nAvec toutes les tâches faites : **au moins 470 gemmes par semaine** (350 quotidiennes + 120 hebdomadaires), sans compter les connexions, les événements et les codes cadeaux.\n\n## Les garder pour le bon moment\n\nLa pity (points de chance) et les tickets se gardent d'une bannière limitée à la suivante : voir « Bien dépenser ses diamants »."
+    },
+    "category": "progression",
+    "status": "validated",
+    "updated": "2026-11-27",
+    "players": []
+  },
+  {
     "slug": "hayakawa-hot-blooded",
     "en": {
       "title": "Hayakawa: the Hot-Blooded system",
