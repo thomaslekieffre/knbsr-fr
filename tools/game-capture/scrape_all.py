@@ -8,7 +8,7 @@ Usage : python3 scrape_all.py [filtres...]   (défaut : PF SG SF C PG ALL4)
 import os, struct, subprocess, sys, time, json
 
 ADB = os.path.expanduser("~/Library/Android/sdk/platform-tools/adb")
-OUT = os.path.expanduser("~/Desktop/kuroko-datamine/captures/all_players")
+OUT = os.path.expanduser("~/Desktop/kuroko-game-captures/captures/all_players")
 COLS = [435, 766, 1098, 1430, 1762]
 ROW_Y = [410, 850]
 BACK_ARROW = (225, 83)
@@ -65,7 +65,7 @@ def pixels(path, pts):
     return out
 
 
-TMP = os.path.expanduser("~/Desktop/kuroko-datamine/captures/_tmp_all.png")
+TMP = os.path.expanduser("~/Desktop/kuroko-game-captures/captures/_tmp_all.png")
 
 
 def state():
@@ -79,7 +79,7 @@ def state():
     return "sheet"
 
 
-REF_MAIN = os.path.expanduser("~/Desktop/kuroko-datamine/captures/ref_main_fr.png")
+REF_MAIN = os.path.expanduser("~/Desktop/kuroko-game-captures/captures/ref_main_fr.png")
 _MAIN_PTS = [(x, y) for x in range(80, 2340, 90) for y in (1000, 1040)]
 
 

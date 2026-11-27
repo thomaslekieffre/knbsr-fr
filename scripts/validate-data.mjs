@@ -13,7 +13,7 @@ import { loadGuides } from "./guides-schema.mjs";
 import { validateFiche } from "./player-schema.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const dm = process.env.KUROKO_DATAMINE_DIR || path.join(os.homedir(), "Desktop", "kuroko-datamine");
+const dm = process.env.KUROKO_CAPTURES_DIR || path.join(os.homedir(), "Desktop", "kuroko-game-captures");
 
 const list = (dir, ok = () => true) =>
   fs.existsSync(dir) ? fs.readdirSync(dir).filter((n) => n.endsWith(".json") && ok(n)).sort().map((n) => path.join(dir, n)) : [];

@@ -3,8 +3,8 @@
 import os, subprocess, sys, time
 import scrape_all as s
 import scrape_fr as F
-PUB = os.path.expanduser("~/Desktop/kuroba-builder/public/videos")
-RAW = os.path.expanduser("~/Desktop/kuroko-datamine/captures/videos_raw")
+PUB = os.path.expanduser("~/Desktop/kuroko-global-guide/public/videos")
+RAW = os.path.expanduser("~/Desktop/kuroko-game-captures/captures/videos_raw")
 KEYS = {"PF_0":"mitsuhiro-hayakawa","PF_1":"taiga-kagami","PF_2":"daiki-aomine","PF_3":"satoshi-tsuchida","PF_4":"zone-taiga-kagami","PF_5":"zone-daiki-aomine",
  "PG_0":"yukio-kasamatsu","PG_1":"koki-furihata","PG_2":"shun-izuki","PG_3":"kazunari-takao","PG_4":"shoichi-imayoshi","PG_5":"seijuro-akashi",
  "SF_0":"liu-wei","SF_1":"shinji-koganei","SF_2":"ryota-kise","SG_0":"tatsuya-himuro","SG_1":"shintaro-midorima","SG_2":"junpei-hyuga","SG_3":"yoshitaka-moriyama","SG_4":"ryo-sakurai",

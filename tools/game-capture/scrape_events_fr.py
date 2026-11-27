@@ -3,10 +3,10 @@
 JAMAIS : Aller / Go, Accepter, Réclamer, Obtenir, achats."""
 import json, os, re, subprocess, sys, time
 import scrape_all as s
-OUT = os.path.expanduser("~/Desktop/kuroko-datamine/captures/events_fr")
+OUT = os.path.expanduser("~/Desktop/kuroko-game-captures/captures/events_fr")
 TABS = {"limite": (215, 215), "bonus": (217, 370), "actualites": (214, 524)}
 def ocr(files):
-    r = subprocess.run([os.path.expanduser("~/Desktop/kuroko-datamine/tools/ocr/ocr"), *files], capture_output=True, text=True, check=True)
+    r = subprocess.run([os.path.expanduser("~/Desktop/kuroko-game-captures/tools/ocr/ocr"), *files], capture_output=True, text=True, check=True)
     return json.loads(r.stdout)
 def entries(path):
     it = ocr([path])[path]

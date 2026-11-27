@@ -5,7 +5,7 @@
 //   1. data/seed/*            (copie versionnée du roster + exemples, repli hors-ligne)
 //   2. <datamine>/extracted/roster_eu_*.json, *.sample.json, players/*.json (si présents)
 //   3. data/players/*.json    (saisies manuelles versionnées dans le dépôt)
-// Le dossier datamine est lu en LECTURE SEULE (jamais modifié). Variable : KUROKO_DATAMINE_DIR.
+// Le dossier datamine est lu en LECTURE SEULE (jamais modifié). Variable : KUROKO_CAPTURES_DIR.
 import fs from "node:fs";
 import path from "node:path";
 import os from "node:os";
@@ -17,7 +17,7 @@ import { validateForecast, computeForecast, forecastEvents, bannerLabel } from "
 import { cleanTalentText } from "./talent-clean.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const dm = process.env.KUROKO_DATAMINE_DIR || path.join(os.homedir(), "Desktop", "kuroko-datamine");
+const dm = process.env.KUROKO_CAPTURES_DIR || path.join(os.homedir(), "Desktop", "kuroko-game-captures");
 const dmExtracted = path.join(dm, "extracted");
 
 const readJson = (f) => {

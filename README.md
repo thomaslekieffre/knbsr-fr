@@ -38,7 +38,7 @@ scripts/                build-data, validate-data, tier-new (+ schémas)
 src/data/*.generated.json  JSON générés (à committer)
 src/components, src/lib, src/i18n
 docs/                   DATA.md, TIERLIST.md, GUIDES.md, ACCESSIBILITE.md (passe RGAA), PROCEDURE-NOUVEAU-JOUEUR.md (à lire en entier avant d'ajouter un joueur)
-tools/game-capture/     scripts de capture/OCR/détourage (copie versionnée ; copie de travail dans ~/Desktop/kuroko-datamine/tools)
+tools/game-capture/     scripts de capture/OCR/détourage (copie versionnée ; copie de travail dans ~/Desktop/kuroko-game-captures/tools)
 ```
 
 ## Accueil
@@ -51,7 +51,7 @@ tools/game-capture/     scripts de capture/OCR/détourage (copie versionnée ; c
 
 ## Données et fusion
 
-`npm run data` (avant `build` et `dev`) fusionne, du moins au plus prioritaire : `data/seed/*` ; `~/Desktop/kuroko-datamine/extracted/` (`roster_eu_*.json`, `*.sample.json`, `players/<slug>.json`, `events.json`, `events_global.json`) en **lecture seule** (autre chemin : `KUROKO_DATAMINE_DIR`) ; `data/players/*.json` et `data/events.json`. Sans datamine (ex. Vercel), les `.generated.json` committés servent : **committer les `.generated.json` après `npm run data`**. Une fiche partielle n'écrase jamais une fiche plus complète ; `extracted/_vides/` est ignoré. **Région affichée : EU uniquement** pour les événements (liste d'inclusion `INCLUDED_REGIONS` dans `scripts/build-data.mjs` ; les autres régions sont ignorées, jamais supprimées des sources ; pour étendre plus tard, modifier cette liste). Détails : `docs/DATA.md`.
+`npm run data` (avant `build` et `dev`) fusionne, du moins au plus prioritaire : `data/seed/*` ; `~/Desktop/kuroko-game-captures/extracted/` (`roster_eu_*.json`, `*.sample.json`, `players/<slug>.json`, `events.json`, `events_global.json`) en **lecture seule** (autre chemin : `KUROKO_CAPTURES_DIR`) ; `data/players/*.json` et `data/events.json`. Sans datamine (ex. Vercel), les `.generated.json` committés servent : **committer les `.generated.json` après `npm run data`**. Une fiche partielle n'écrase jamais une fiche plus complète ; `extracted/_vides/` est ignoré. **Région affichée : EU uniquement** pour les événements (liste d'inclusion `INCLUDED_REGIONS` dans `scripts/build-data.mjs` ; les autres régions sont ignorées, jamais supprimées des sources ; pour étendre plus tard, modifier cette liste). Détails : `docs/DATA.md`.
 
 ## Règles
 

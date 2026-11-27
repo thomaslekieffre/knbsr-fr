@@ -59,15 +59,15 @@ sleep 40; $A shell input tap 1200 775              # « Tap to Start » (écran 
 (nohup caffeinate -dims > /dev/null 2>&1 &)
 ```
 
-Écran 2400×1080 paysage. Capture : `adb exec-out screencap -p > fichier.png`. Outils : `~/Desktop/kuroko-datamine/tools/` (copie versionnée de référence : `tools/game-capture/` dans le dépôt — **recopier** après toute modification d'un script : `cp ~/Desktop/kuroko-datamine/tools/*.py tools/game-capture/` etc.). Binaires Swift à (re)compiler si absents :
+Écran 2400×1080 paysage. Capture : `adb exec-out screencap -p > fichier.png`. Outils : `~/Desktop/kuroko-game-captures/tools/` (copie versionnée de référence : `tools/game-capture/` dans le dépôt — **recopier** après toute modification d'un script : `cp ~/Desktop/kuroko-game-captures/tools/*.py tools/game-capture/` etc.). Binaires Swift à (re)compiler si absents :
 ```
-cd ~/Desktop/kuroko-datamine/tools
+cd ~/Desktop/kuroko-game-captures/tools
 swiftc -O ocr/ocr.swift -o ocr/ocr            # OCR Vision local (fr-FR + en-US)
 swiftc -O cutout/cutout2.swift -o cutout/cutout2   # détourage Vision local
 ```
 Dépendances : `ffmpeg` (vidéos), `sips` (recadrage), Python 3 sans Pillow (les scripts lisent les pixels via `sips -s format bmp`).
 
-**Référence du menu principal** (pour `is_main()`) : `~/Desktop/kuroko-datamine/captures/ref_main_fr.png` = capture de l'écran d'accueil du jeu en français. À refaire si l'interface change.
+**Référence du menu principal** (pour `is_main()`) : `~/Desktop/kuroko-game-captures/captures/ref_main_fr.png` = capture de l'écran d'accueil du jeu en français. À refaire si l'interface change.
 
 ---
 
@@ -80,15 +80,15 @@ Menu principal → onglet **Joueur** (1638,1015). Les filtres de poste (colonne 
 
 ### 3.2 Capture automatique de la fiche
 ```
-cd ~/Desktop/kuroko-datamine/tools
+cd ~/Desktop/kuroko-game-captures/tools
 python3 scrape_fr.py <POSTE>_<index>        # ex. PF_6 ; sans argument = tous les joueurs du PLAN
 ```
-Pour chaque joueur, dans `~/Desktop/kuroko-datamine/captures/fr/<clé>/` : `01_details.png`, `skill1_0..n.png` (… 5 compétences, la fenêtre est **défilée** par pas de 200 px jusqu'à ce que l'image ne bouge plus), `skin_0..2.png`, `bond.png`, `c0_talent/c0_awak/c1_talent/c1_awak.png`, `awaken_0..6.png`, `meta.json` (présent = joueur terminé ; le script saute les dossiers déjà faits : **supprimer le dossier** pour refaire).
+Pour chaque joueur, dans `~/Desktop/kuroko-game-captures/captures/fr/<clé>/` : `01_details.png`, `skill1_0..n.png` (… 5 compétences, la fenêtre est **défilée** par pas de 200 px jusqu'à ce que l'image ne bouge plus), `skin_0..2.png`, `bond.png`, `c0_talent/c0_awak/c1_talent/c1_awak.png`, `awaken_0..6.png`, `meta.json` (présent = joueur terminé ; le script saute les dossiers déjà faits : **supprimer le dossier** pour refaire).
 Coordonnées utiles (si un script doit être adapté) : onglets de fiche Détails (315,990) / Skin (602,990) / Lien (889,990) / Éveil (1178,990) ; icônes de compétence (1626+158·k, 820) ; fenêtre d'info : repère « ouverte » = pixel (296,162) bleu ; défilement du texte `swipe 1770,760→560` ; fermeture = touche BACK uniquement si la fenêtre est ouverte ; liens : cartes (1835,240) et (2190,240), onglet « Lien d'éveil » (375,360), fermeture en tapant une zone vide (60,540) ; nœuds d'éveil (1775,520) (1865,447) (1963,525) (2055,447) (2150,520) (2245,445) ; flèche retour (225,83).
 
 ### 3.3 Conversion (OCR → fiche)
 ```
-python3 parse_fr.py <clé>        # écrit ~/Desktop/kuroko-datamine/extracted/players/<slug>.json.fr
+python3 parse_fr.py <clé>        # écrit ~/Desktop/kuroko-game-captures/extracted/players/<slug>.json.fr
 ```
 **Relire le résultat** (nom, école, tags, 5 compétences, éveils, liens, skins), corriger les fautes d'OCR **à la main dans le JSON** (accents, `[Titre]` mal lus, noms de membres), puis renommer `.json.fr` → `.json`. Ne pas écraser un fichier relu sans le vouloir. Champs inconnus du schéma = rejet par `npm run validate:data` (schéma : `scripts/player-schema.mjs`).
 Contrôles : stats = 5 barres de 1 à 5 ; `position` ∈ PG/SG/SF/PF/C ; noms de membres de liens = noms canoniques des 27+ joueurs ; pas de rang/niveau/score/talent %/possédé dans ce qui est publié (ils sont ignorés à la construction des données, mais ne pas les ajouter à la main).
@@ -111,7 +111,7 @@ python3 scrape_videos.py <clé>     # screenrecord 6 s par compétence → ffmpe
 
 Menu principal → **Hall des événements** (215,790) : onglets de gauche « Événement limité » (215,215), « Événements de bonus » (217,370), « Actualités » (214,524), « Suivre ». Liste centrale (x≈470) à faire défiler.
 ```
-python3 scrape_events_fr.py         # tout le Hall en lecture seule → ~/Desktop/kuroko-datamine/captures/events_fr/<onglet>/NN_*.png + index.json
+python3 scrape_events_fr.py         # tout le Hall en lecture seule → ~/Desktop/kuroko-game-captures/captures/events_fr/<onglet>/NN_*.png + index.json
 ```
 (⚠ la page « Winter Cup » a un bouton « Go Now » : le script ne fait que défiler, jamais taper.) Lire l'OCR de chaque page (titre, **période de l'événement**, tâches/paliers) et surtout **Actualités → Annonce de mise à jour** (liste officielle des nouveautés avec dates UTC).
 **Gacha** (menu principal → Gacha (218,490)) : onglets « Limité » / « Permanent » (330,990) ; pour chaque bannière, capturer l'écran + le **« ? »** ((700,80) joueur, (708,88) tenue) ; faire défiler le texte ; fermer par la croix ((1736,232) joueur ; (1552,333) tenue). **Jamais** les boutons de tirage. Récupérer : date de retrait, points de chance (garantie à 120 ?), taux initial/total, garantie toutes les N tirages et **liste des joueurs garantis avec leurs taux**, report des tickets.
@@ -125,7 +125,7 @@ Mettre à jour aussi les **événements existants** qui changent (ex. liste des 
 
 1. **Fiches des autres joueurs impactés** : relancer `scrape_fr.py` sur les joueurs dont les **liens** contiennent le nouveau joueur (supprimer leur dossier `captures/fr/<clé>` avant), puis `parse_fr.py` ; relire. Vérifier que « L'élite bleue »-type (liens à 5 membres) liste bien le nouveau joueur.
 2. **Index du roster** : si l'ordre d'un poste a changé, **recontrôler** que chaque clé `<POSTE>_<index>` pointe encore vers le bon nom (OCR de `01_details.png`).
-3. `cd ~/Desktop/kuroba-builder && npm run data` puis, **dans cet ordre** :
+3. `cd ~/Desktop/kuroko-global-guide && npm run data` puis, **dans cet ordre** :
    `npm run validate:data` · `npm run typecheck` · `npx eslint src scripts` · `npm test` · `NEXT_DIST_DIR=.next-check npm run build ; rm -rf .next-check ; git checkout tsconfig.json` (le build avec `NEXT_DIST_DIR` réécrit `tsconfig.json` : toujours le restaurer).
 4. **Contrôle visuel** (navigateur, serveur `npm run dev` sur :3000) pour le nouveau joueur et un joueur voisin :
    - `/players` : carte (portrait détouré, poste, école), compteur « 27 → N ».

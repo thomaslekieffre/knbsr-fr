@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Convertit captures/all_players/* (OCR Vision local) en extracted/players/<slug>.json."""
 import json, os, re, subprocess, sys
-ROOT = os.path.expanduser("~/Desktop/kuroko-datamine")
+ROOT = os.path.expanduser("~/Desktop/kuroko-game-captures")
 CAP = f"{ROOT}/captures/all_players"
 OUTD = f"{ROOT}/extracted/players"
 OCR = f"{ROOT}/tools/ocr/ocr"

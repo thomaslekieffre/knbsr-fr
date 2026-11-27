@@ -3,7 +3,7 @@
 JAMAIS : Entraînement, Talent, Entraîner, Équiper, Changer d'attribut, Obtenir, +, gacha, boutique, modes de jeu."""
 import os, sys, json, time
 import scrape_all as s
-OUT = os.path.expanduser("~/Desktop/kuroko-datamine/captures/fr")
+OUT = os.path.expanduser("~/Desktop/kuroko-game-captures/captures/fr")
 PLAN = [("PF",i) for i in range(6)]+[("SG",i) for i in range(5)]+[("SF",i) for i in range(3)]+[("C",i) for i in range(5)]+[("PG",i) for i in range(6)]+[("ALL",4),("ALL",11)]
 SIGPTS = [(x,y) for x in range(1460,2120,60) for y in range(270,800,50)]
 CARDS = [(1835,240),(2190,240)]

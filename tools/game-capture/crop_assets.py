@@ -3,7 +3,7 @@
 import json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(__file__))
 import build_players as B, parse_fr as P
-PUB = os.path.expanduser("~/Desktop/kuroba-builder/public")
+PUB = os.path.expanduser("~/Desktop/kuroko-global-guide/public")
 def crop(src, out, x, y, w, h):
     os.makedirs(os.path.dirname(out), exist_ok=True)
     tmp = out + ".tmp.png"

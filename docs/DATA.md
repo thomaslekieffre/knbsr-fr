@@ -2,7 +2,7 @@
 
 Tous les JSON sont en UTF-8. Les clés commençant par `_` sont des commentaires ignorés. Toute donnée absente = champ omis (affiché « à venir »).
 
-## Fiche joueur (entrée : `data/players/<slug>.json` ou `kuroko-datamine/extracted/players/<slug>.json`)
+## Fiche joueur (entrée : `data/players/<slug>.json` ou `kuroko-game-captures/extracted/players/<slug>.json`)
 
 Même format que `aomine.sample.json` / `kagami.sample.json`. Champs reconnus :
 
