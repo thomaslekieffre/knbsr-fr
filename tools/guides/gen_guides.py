@@ -110,3 +110,24 @@ def ev(lang):
 write('eveils-effets-chiffres','progression',[],
   ("Les effets chiffrés des éveils","Les nœuds d'éveil qui donnent un bonus chiffré, joueur par joueur.","Chaque nœud d'éveil (I à VI) a un nom et une description ; certains donnent en plus un bonus chiffré. Voici ces bonus.\n\n"+ev('fr')),
   ("Numbered awakening effects","Awakening nodes that give a numbered bonus, player by player.","Each awakening node (I to VI) has a name and a description; some also give a numbered bonus. Here are those bonuses.\n\n"+ev('en')))
+
+# --- Builds par poste : skins, liens, éveils ---
+def build(lang):
+    out=[]
+    for pos,(fr_n,en_n) in POS.items():
+        ps=[p for p in D if p.get('position')==pos]
+        lines=[]
+        for p in sorted(ps,key=lambda p:p['name']):
+            sk=', '.join(f"{x['name']} ({x['bonus']})" for x in (p.get('skins') or []) if x.get('bonus') and 'Aucun' not in x['bonus'])
+            bd=', '.join(b['name'] for b in p.get('bonds',[]))
+            ev=', '.join(f"{x['name']} ({x['effect']})" for x in (p.get('awakening') or {}).get('nodes',[]) if x.get('effect'))
+            parts=[]
+            if sk: parts.append(('Skins : ' if lang=='fr' else 'Skins: ')+sk)
+            if bd: parts.append(('Liens : ' if lang=='fr' else 'Bonds: ')+bd)
+            if ev: parts.append(('Éveil : ' if lang=='fr' else 'Awakening: ')+ev)
+            if parts: lines.append(f"- **{p['name']}** : "+' — '.join(parts))
+        out.append(f"## {fr_n if lang=='fr' else en_n}\n\n"+'\n'.join(lines))
+    return '\n\n'.join(out)
+write('builds-par-poste','progression',[],
+  ("Builds par poste : skins, liens et éveils","Pour chaque poste, ce qui renforce chaque joueur : bonus de skin, liens et éveils chiffrés.","Pour construire un joueur, trois leviers existent : le **skin** (bonus d'attribut), les **liens** (bonus de talent et d'éveil avec d'autres joueurs) et les **nœuds d'éveil** chiffrés. Voici, poste par poste, ce que chaque joueur peut recevoir.\n\n"+build('fr')),
+  ("Builds by position: skins, bonds and awakenings","For each position, what strengthens each player: skin bonuses, bonds and numbered awakenings.","To build a player, three levers exist: the **skin** (attribute bonus), **bonds** (talent and awakening bonuses with other players) and numbered **awakening nodes**. Here, position by position, is what each player can get.\n\n"+build('en')))

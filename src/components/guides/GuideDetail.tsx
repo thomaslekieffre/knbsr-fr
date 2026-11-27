@@ -44,7 +44,6 @@ export default function GuideDetail({ guide: g }: { guide: Guide }) {
           )}
           <Panel title={t("common.source")}>
             <div className="flex flex-col gap-2 p-4 text-sm">
-              <p className="m-0 font-bold">{x.source}</p>
               <p className="m-0 text-muted">{tr("Mis à jour le", "Updated on")} {date}</p>
               <Link href="/sources" className="font-bold text-blue-deep underline">{tr("Sources & crédits", "Sources & credits")}</Link>
             </div>
