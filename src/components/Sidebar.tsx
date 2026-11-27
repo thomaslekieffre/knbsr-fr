@@ -46,6 +46,24 @@ export default function Sidebar() {
   const links = NAV.map((n) => {
     const active = n.href === "/" ? path === "/" : path === n.href || path.startsWith(n.href + "/");
     const NavIcon = NAV_ICONS[n.icon];
+    if (n.href === "/recherche") {
+      return (
+        <li key={n.href}>
+          <button
+            type="button"
+            onClick={() => { setOpen(false); window.dispatchEvent(new Event("open-search")); }}
+            aria-haspopup="dialog"
+            aria-keyshortcuts="Control+K Meta+K"
+            className="flex min-h-12 w-full items-center gap-3 rounded-xl px-4 text-left text-base font-extrabold hover:bg-[#1e3563]"
+            style={{ color: "var(--navy-text)" }}
+          >
+            <NavIcon className="shrink-0" />
+            <span className="flex-1">{t(n.key)}</span>
+            <kbd className="hidden rounded-md border border-[#3a5088] px-1.5 py-0.5 text-[11px] font-bold lg:inline" aria-hidden="true">⌘K</kbd>
+          </button>
+        </li>
+      );
+    }
     return (
       <li key={n.href}>
         <Link

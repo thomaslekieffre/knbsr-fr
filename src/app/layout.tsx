@@ -5,6 +5,8 @@ import { LangProvider } from "@/i18n";
 import Sidebar from "@/components/Sidebar";
 import Footer from "@/components/Footer";
 import SkipLink from "@/components/SkipLink";
+import SearchModal from "@/components/search/SearchModal";
+import { buildSearchItems } from "@/lib/searchItems";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 const nunito = Nunito({ variable: "--font-nunito", subsets: ["latin"], weight: ["400", "700", "800", "900"], style: ["normal", "italic"], display: "swap" });
@@ -32,6 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <LangProvider>
           <SkipLink />
+          <SearchModal items={buildSearchItems()} />
           <div className="flex min-h-screen flex-col lg:flex-row">
             <Sidebar />
             <div className="flex min-w-0 flex-1 flex-col">

@@ -3,8 +3,8 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useLang, useTr } from "@/i18n";
 import { norm } from "@/lib/data";
+import type { SearchItem as Item } from "@/lib/searchItems";
 
-type Item = { kind: "player" | "guide" | "event"; href: string; fr: string; en: string; sub: string; hay: string };
 
 export default function SearchView({ items }: { items: Item[] }) {
   const tr = useTr();

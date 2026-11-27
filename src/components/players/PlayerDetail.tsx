@@ -51,7 +51,7 @@ export default function PlayerDetail({ player: p }: { player: Player }) {
     <article className="flex flex-col gap-6">
       <section aria-label={p.name} className="flex flex-col overflow-hidden rounded-[22px] border-[5px] border-card bg-soft shadow-[0_8px_24px_rgba(20,50,110,.25)] md:flex-row">
         <div className="relative flex min-h-[560px] min-w-0 flex-1 flex-col md:min-h-[620px]" style={{ background: `linear-gradient(115deg,#F4F7FD 0 44%,transparent 44% 100%), ${stage}` }}>
-          <div className="relative z-[2] flex flex-col gap-1.5 p-5 pb-0 sm:p-8 sm:pb-0 md:w-[52%]">
+          <div className="light-scope relative z-[2] flex flex-col gap-1.5 p-5 pb-0 sm:p-8 sm:pb-0 md:w-[52%]">
             <span className="flex items-center gap-2.5 text-lg font-extrabold text-[#2b3f6b]">
               <span className="flex h-[34px] w-[34px] items-center justify-center rounded-full text-[15px] font-black text-white" style={{ background: bg }} aria-hidden="true">{(p.school ?? "?")[0]}</span>
               {p.school ?? t("common.soon")}
