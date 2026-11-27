@@ -199,3 +199,9 @@ Mettre à jour aussi les **événements existants** qui changent (ex. liste des 
 - Vérifier automatiquement (OCR de `01_details.png`) que le nom correspond à la clé.
 - Bannières d'événements en image (déjà capturées dans `captures/events_fr/limite/01_0.png`) à afficher dans le calendrier.
 - Boutiques (cartes de membre, boutique à durée limitée, Trésor Miracle) : à relever si l'utilisateur le demande.
+
+
+## Rappels de fin de passe (ajout 2026-11-27)
+
+- **Textes de talent** : l'OCR confond souvent les crochets `[ ]` des titres (lus `T`, `I`, `!`, `l`, `j`, `i`…). `scripts/talent-clean.mjs` corrige les cas réguliers à la génération (testé : `npm test`). Après une nouvelle passe, relire les `talentText` qui ne commencent pas par `[` et ajouter une règle si une erreur revient.
+- **Poids du site** : budget indicatif 40 Mo pour `public/` (aujourd'hui ≈ 28 Mo : vidéos 13, héros 7,5, portraits 2,5). Un héros PNG dépasse rarement 600 Ko ; vidéos ≈ 100 Ko chacune. Au-delà de 40 Mo, passer les héros en WebP.

@@ -14,6 +14,7 @@ import { validateTierPatch } from "./tierlist-schema.mjs";
 import { validateCommunityList } from "./community-schema.mjs";
 import { loadGuides } from "./guides-schema.mjs";
 import { validateForecast, computeForecast, forecastEvents, bannerLabel } from "./forecast-schema.mjs";
+import { cleanTalentText } from "./talent-clean.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dm = process.env.KUROKO_DATAMINE_DIR || path.join(os.homedir(), "Desktop", "kuroko-datamine");
@@ -47,7 +48,7 @@ function normSkills(list) {
       slot: typeof s.slot === "number" ? s.slot : undefined,
       name: s.name,
       description: str(s.description),
-      talentText: str(s.talent_text),
+      talentText: cleanTalentText(str(s.talent_text)),
       isUltimate: typeof s.is_ultimate === "boolean" ? s.is_ultimate : undefined,
       type: str(s.type),
     }));

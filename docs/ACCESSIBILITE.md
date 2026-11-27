@@ -44,3 +44,10 @@ Ordre de lecture/tabulation logique · focus jamais piégé · fonctions au clav
 - Règle : un **fond** bleu garde sa valeur claire (texte blanc dessus, ≥ 4,5:1) ; le **texte** bleu (liens, dates, étiquettes) est éclairci sous sombre (`.text-blue`, `.text-blue-deep` → #8fb8ff). Les zones qui restent claires dans les deux thèmes (héros d'accueil, texte du héros de la fiche) utilisent `.light-scope` / `.hero-bg`, qui remettent les jetons clairs.
 - Éviter les couleurs en dur dans les composants (`#…` en `style`) : utiliser un jeton ou une variable CSS.
 - Passe du 2026-11-27 : 20 pages auditées avec `tools/a11y/audit.js` en thème sombre, 0 défaut de contraste détecté après correction (liens bleus, étiquettes « Compétence », effets d'éveil, titres de groupes de la frise, pastilles actives). Non fait : mesure sur les dégradés et images (le script ne les évalue pas), test lecteur d'écran.
+
+## Passe finale avant mise en ligne (2026-11-27)
+
+- Audit `tools/a11y/audit.js` sur le build de production, **thème clair et sombre**, 20 pages : 0 défaut de contraste (les 6 alertes « Voir en grand / Lire la démonstration » sont du texte masqué `sr-only`, faux positifs).
+- Reflow : 15 pages testées à 360 px en clair et en sombre, aucun défilement horizontal de la page (seules la frise et le comparateur défilent dans leur zone, au clavier).
+- Dégradés calculés à la main : en-têtes de panneau blanc sur #17418f → #236fe6 (≥ 4,68:1 ; dégradé ramené de #2a78f0 à #236fe6, qui donnait 4,16:1 pour les petits textes), boutons blanc sur #236fe6/#1558c9 (4,68 / 6,42), texte bleu clair du thème sombre #8fb8ff sur #16223b (7,89).
+- **Non fait** : test avec un lecteur d'écran réel (VoiceOver, NVDA) ; évaluation automatique des contrastes sur images (héros, vignettes) : texte toujours placé sur zone unie ou sur dégradé calculé.

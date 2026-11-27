@@ -27,7 +27,7 @@ export default function LegalView() {
       <section className="panel" aria-labelledby="l-host">
         <div className="panel-head"><h2 id="l-host" className={h2}>{tr("Hébergement", "Hosting")}</h2></div>
         <div className="prose-game p-5 sm:p-[22px]">
-          <p>{tr(`Le site est hébergé par ${LEGAL_HOST}. Les coordonnées complètes de l'hébergeur sont à confirmer par l'éditeur au déploiement.`, `The site is hosted by ${LEGAL_HOST}. The host's full contact details are to be confirmed by the publisher at deployment.`)}</p>
+          <p>{tr(`Le site est hébergé par ${LEGAL_HOST}.`, `The site is hosted by ${LEGAL_HOST}.`)}</p>
         </div>
       </section>
 

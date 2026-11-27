@@ -13,7 +13,7 @@
     "predev": "node scripts/validate-data.mjs && node scripts/build-data.mjs",
     "validate:data": "node scripts/validate-data.mjs",
     "tier:new": "node scripts/tier-new.mjs",
-    "test": "node --test src/lib/"
+    "test": "node --test src/lib/ scripts/talent-clean.test.mjs"
   },
   "dependencies": {
     "next": "16.4.6",

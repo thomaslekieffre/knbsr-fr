@@ -12,35 +12,35 @@
         "slot": 1,
         "name": "Contre écrasant",
         "description": "Face à un lay-up ou un dunk adverse, Atsushi Murasakibara déploie une détermination écrasante pour contrer directement l'adversaire. Quand l'adversaire tire, appuyez sur « Contre écrasant »",
-        "talentText": "Avantage d'envergure] L'envergure exceptionnelle d'Atsushi Murasakibara lui confère une plus grande portée de contre. [Tout écraser] Après avoir réussi à verrouiller l'attaque adverse avec Ombre démoniaque, Atsushi Murasakibara devient de plus en plus excité, écrasant toutes les attaques et obtenant de l'énergie supplémentaire.",
+        "talentText": "[Avantage d'envergure] L'envergure exceptionnelle d'Atsushi Murasakibara lui confère une plus grande portée de contre. [Tout écraser] Après avoir réussi à verrouiller l'attaque adverse avec Ombre démoniaque, Atsushi Murasakibara devient de plus en plus excité, écrasant toutes les attaques et obtenant de l'énergie supplémentaire.",
         "isUltimate": false
       },
       {
         "slot": 2,
         "name": "Rebond ultra-haut",
         "description": "En luttant pour un rebond devant lui, rebond, Atsushi Murasakibara étend ses bras maximum au moment du saut pour attraper des rebonds ultra-hauts. Sur un rebond, appuyez sur « Rebond ultra-haut»",
-        "talentText": "TAllonge maximale En contestant un avec une envergure inégalée, bénéficiant d'une plus grande portée de rebond. [Don de taille] Atsushi Murasakibara possède une taille parmi les plus grandes. Cet avantage naturel lui permet de contester des rebonds plus hauts. [Reprise maîtrisée Lorsque son équipe manque un tir, Atsushi Murasakibara fait preuve d'un sens du rebond remarquable et d'une réaction rapide pour exécuter une reprise maîtrisée au panier.",
+        "talentText": "[Allonge maximale En contestant un avec une envergure inégalée, bénéficiant d'une plus grande portée de rebond. [Don de taille] Atsushi Murasakibara possède une taille parmi les plus grandes. Cet avantage naturel lui permet de contester des rebonds plus hauts. [Reprise maîtrisée Lorsque son équipe manque un tir, Atsushi Murasakibara fait preuve d'un sens du rebond remarquable et d'une réaction rapide pour exécuter une reprise maîtrisée au panier.",
         "isUltimate": false
       },
       {
         "slot": 3,
         "name": "Dunk destructeur",
         "description": "Le ballon à deux mains, Atsushi Murasakibara s'élève haut et écrase le ballon dans le panier avec une force destructrice. Dans la zone de compétence, appuyez sur « Dunk destructeur »",
-        "talentText": "Tout détruire 1 La puissance destructrice du dunk d'Atsushi Murasakibara est si impressionnante que toute défense est vaine face à lui. [Poids de la montagne] Le dunk d'Atsushi Murasakibara est stable et net, avec un taux de réussite plus élevé. ‹Charge à l'atterrissage] Après être redescendu des airs, Atsushi Murasakibara s'accroupit pour charger. Son second saut est plus haut et plus puissant, avec plus de chances de repousser les adversaires devant lui. [Imparable Le Dunk en revers en alley-oop Lui. d'Atsushi Murasakibara est rapide et puissant. Personne ne peut rivaliser avec lui dans les airs, avec un taux de réussite extrêmement| élevé.",
+        "talentText": "[Tout détruire] La puissance destructrice du dunk d'Atsushi Murasakibara est si impressionnante que toute défense est vaine face à lui. [Poids de la montagne] Le dunk d'Atsushi Murasakibara est stable et net, avec un taux de réussite plus élevé. ‹Charge à l'atterrissage] Après être redescendu des airs, Atsushi Murasakibara s'accroupit pour charger. Son second saut est plus haut et plus puissant, avec plus de chances de repousser les adversaires devant lui. [Imparable Le Dunk en revers en alley-oop Lui. d'Atsushi Murasakibara est rapide et puissant. Personne ne peut rivaliser avec lui dans les airs, avec un taux de réussite extrêmement| élevé.",
         "isUltimate": false
       },
       {
         "slot": 4,
         "name": "Défense à portée ultra-large",
         "description": "En position de défense statique, Atsushi Murasakibara écarte ses bras, bénéficiant d'une zone de collision défensive ultra-large. En défense, appuyez sur « Défense à portée ultra-large » pour un marquage intensif.",
-        "talentText": "[Prêt au combati Atsushi Murasakibara écarte les bras en attendant l'attaque adverse. Sa posture défensive rend difficile pour l'adversaire de percer. Finébranlable La foulée stable d'Atsushi Murasakibara le rend plus solide face aux percées adverses, réduisant les chances de se faire tomber. [Domination de taille En défense, Atsushi Murasakibara lève ses bras pour couvrir la trajectoire de tir de l'adversaire et bloquer sa vision, avec un taux de contest plus élevé.",
+        "talentText": "[Prêt au combat] Atsushi Murasakibara écarte les bras en attendant l'attaque adverse. Sa posture défensive rend difficile pour l'adversaire de percer. Finébranlable La foulée stable d'Atsushi Murasakibara le rend plus solide face aux percées adverses, réduisant les chances de se faire tomber. [Domination de taille En défense, Atsushi Murasakibara lève ses bras pour couvrir la trajectoire de tir de l'adversaire et bloquer sa vision, avec un taux de contest plus élevé.",
         "isUltimate": false
       },
       {
         "slot": 5,
         "name": "Marteau de Thor",
         "description": "Atsushi Murasakibara reçoit le ballon dos au panier. Pendant sa rotation, il saute comme un marteau lancé, repoussant tous les adversaires alentour avant d'enchaîner par un dunk. (L'énergie n'est obtenue qu'en phase offensive ou par des actions offensives brillantes.) Zone de compétence, maintenez « Marteau de Thor » pour un déclenchement automatique après réception",
-        "talentText": "[Descente divine] En utilisant « Marteau de Thor », Atsushi Murasakibara exploite son avantage physique pour initier le contact, avec une zone de collision élargie. [Foudre écrasantej Grand et fort, Atsushi Murasakibara surpasse ses adversaires en puissance. Avec le Marteau briseur, il renverse facilement ses adversaires. TForce individuelle] Atsushi Murasakibara peut affronter plusieurs adversaires à lui seul. En repoussant plusieurs adversaires avec le Marteau de Thor, il obtient de l'énergie supplémentaire. [Bras en travers du ciel L'envergure d'Atsushi Murasakibara est si vaste qu'elle semble traverser l'horizon, rendant sa défense infaillible et lui permettant de contester des tirs plus hauts et plus lointains. [Aide défensive tous azimuts] Les foulées réduit instantanément la distance avec l'attaquant, se porte en aide à temps dans toutes les directions et couvre un rayon défensif plus large.",
+        "talentText": "[Descente divine] En utilisant « Marteau de Thor », Atsushi Murasakibara exploite son avantage physique pour initier le contact, avec une zone de collision élargie. [Foudre écrasante] Grand et fort, Atsushi Murasakibara surpasse ses adversaires en puissance. Avec le Marteau briseur, il renverse facilement ses adversaires. TForce individuelle] Atsushi Murasakibara peut affronter plusieurs adversaires à lui seul. En repoussant plusieurs adversaires avec le Marteau de Thor, il obtient de l'énergie supplémentaire. [Bras en travers du ciel L'envergure d'Atsushi Murasakibara est si vaste qu'elle semble traverser l'horizon, rendant sa défense infaillible et lui permettant de contester des tirs plus hauts et plus lointains. [Aide défensive tous azimuts] Les foulées réduit instantanément la distance avec l'attaquant, se porte en aide à temps dans toutes les directions et couvre un rayon défensif plus large.",
         "isUltimate": true
       }
     ],
@@ -164,7 +164,7 @@
         "slot": 2,
         "name": "Tir en retrait instantané",
         "description": "Pendant la Percée ultra-rapide, l'agilité exceptionnelle de Daiki Aomine lui permet de décélérer instantanément, puis d'effectuer un tir en retrait. Sans forme. Tir en retrait allongé : Pendant la Percée ultra-rapide, avec son contrôle corporel imbattable, Daiki Aomine prend de la distance face à l'adversaire dans une posture allongée contre-intuitive tout en réalisant un tir précis. Dans la zone de compétence, appuyez sur « Tir en retrait instantané »",
-        "talentText": "ITir arrêté à longue distance] La portée d'utiliser le Tir en retrait avec arrêt brusque depuis plus loin. Maîtrise totale] Pendant son tir, Daiki Aomine contrôle ses bras et ses poignets avec aisance, tirant souvent de derrière l'adversaire, rendant le contest difficile. [Tir en retrait équilibré] Grâce à son excellent contrôle corporel, Daiki Aomine conserve son équilibre pendant ses tirs en retrait, avec une meilleure précision. \"Avantage allongé] Daiki Aomine utilise Sans forme. Tir en retrait couché, le corps presque parallèle au sol, pour éviter le contest avec une stabilité de tir accrue. TEsquive aériennej Grâce à sa force de base exceptionnelle, Daiki Aomine peut effectuer des mouvements d'esquive acrobatiques dans les airs pour créer un espace ouvert de côté, avec une meilleure précision.",
+        "talentText": "[Tir arrêté à longue distance] La portée d'utiliser le Tir en retrait avec arrêt brusque depuis plus loin. Maîtrise totale] Pendant son tir, Daiki Aomine contrôle ses bras et ses poignets avec aisance, tirant souvent de derrière l'adversaire, rendant le contest difficile. [Tir en retrait équilibré] Grâce à son excellent contrôle corporel, Daiki Aomine conserve son équilibre pendant ses tirs en retrait, avec une meilleure précision. \"Avantage allongé] Daiki Aomine utilise Sans forme. Tir en retrait couché, le corps presque parallèle au sol, pour éviter le contest avec une stabilité de tir accrue. TEsquive aériennej Grâce à sa force de base exceptionnelle, Daiki Aomine peut effectuer des mouvements d'esquive acrobatiques dans les airs pour créer un espace ouvert de côté, avec une meilleure précision.",
         "isUltimate": false
       },
       {
@@ -185,7 +185,7 @@
         "slot": 5,
         "name": "Tir sans forme",
         "description": "Le style de jeu de Daiki Aomine, libre de toute forme fixe, lui permet de faire évoluer n'importe quelle action de base en une attaque Sans forme selon la position ou la situation. Sans forme. Tir déchaîné : En possession face au panier, Daiki Aomine tient le ballon d'une main, saute en arrière et, dans une posture contre-intuitive, projette rapidement le ballon vers le panier pour marquer sur rebond. (En possession, activez l'Ultime pour remplacer la compétence de tir.) Appuyez sur « Tir sans forme » pour renforcer chaque compétence.",
-        "talentText": "Ajustement aérien] L'excellent contrôle du corps de Daiki Aomine lui permet, même en attrapant le ballon dans les airs, d'ajuster| rapidement sa posture et sa main pour un dunk fluide. [Décontraction] Après avoir fait tomber l'adversaire avec un pas croisé, Daiki Aomine effectue un tir en vol avec Décontraction, bénéficiant d'un taux de réussite plus élevé. [Tir de précision La technique de tir en banque de Daiki Aomine rend difficile le contre adverse tout en garantissant un taux de réussite plus élevé. 'Envol en revers] En adoptant une posture en post-up plus stable et puissante, Daiki Aomine a plus de chances de repousser l'adversaire.",
+        "talentText": "[Ajustement aérien] L'excellent contrôle du corps de Daiki Aomine lui permet, même en attrapant le ballon dans les airs, d'ajuster| rapidement sa posture et sa main pour un dunk fluide. [Décontraction] Après avoir fait tomber l'adversaire avec un pas croisé, Daiki Aomine effectue un tir en vol avec Décontraction, bénéficiant d'un taux de réussite plus élevé. [Tir de précision La technique de tir en banque de Daiki Aomine rend difficile le contre adverse tout en garantissant un taux de réussite plus élevé. 'Envol en revers] En adoptant une posture en post-up plus stable et puissante, Daiki Aomine a plus de chances de repousser l'adversaire.",
         "isUltimate": true
       }
     ],
@@ -309,14 +309,14 @@
         "slot": 1,
         "name": "Réception et tir rapide",
         "description": "Junpei Hyûga utilise directement sa position de préparation au tir comme position de réception. Au moment où il reçoit la passe, il saute rapidement pour effectuer le tir. Zone de compétence, maintenez « Réception et tir rapide » pour un déclenchement automatique après réception",
-        "talentText": "[Portée étenduel Junpei Hyûga améliore la portée de tir de ses compétences de réception et peut capter le ballon de plus loin. [Instinct d'Arrière En tant que meilleur arrière tireur, Junpei Hyûga excelle à se démarquer. Lorsqu'il attrape et tire en position ouverte, sa précision à trois points est améliorée. [Démarquage puissant La précision exceptionnelle de Junpei Hyûga en état agressif oblige les adversaires à défendre son tir intensément. Ses changements de mouvement dans ces moments font tomber les défenseurs plus facilement.",
+        "talentText": "[Portée étendue] Junpei Hyûga améliore la portée de tir de ses compétences de réception et peut capter le ballon de plus loin. [Instinct d'Arrière En tant que meilleur arrière tireur, Junpei Hyûga excelle à se démarquer. Lorsqu'il attrape et tire en position ouverte, sa précision à trois points est améliorée. [Démarquage puissant La précision exceptionnelle de Junpei Hyûga en état agressif oblige les adversaires à défendre son tir intensément. Ses changements de mouvement dans ces moments font tomber les défenseurs plus facilement.",
         "isUltimate": false
       },
       {
         "slot": 2,
         "name": "Tir sauté en percée latérale",
         "description": "Junpei Hyûga effectue une percée latérale pour prendre de la distance face à son adversaire, puis saute pour effectuer un tir. En possession du ballon, appuyez sur « Tir sauté en percée latérale »",
-        "talentText": "[Double chancel Lorsque Junpei Hyûga fait tomber un défenseur pendant une percée, ill obtient une meilleure opportunité offensive et améliore sa précision de tir. [Feinte d'appell Lorsque la feinte de tir de Junpei Hyûga fait sauter ses adversaires, ill profite mieux de l'occasion et améliore son taux de réussite au tir. Ankle Breaker Le Tir sauté en percée latérale rapide de Junpei Hyûga a une chance de faire tomber les défenseurs. [Moment agressif En état agressif, les compétences de Tir sauté en percée latérale de Junpei Hyûga gagnent en puissance et| offrent un taux de réussite plus élevé [Tir à 3 points en percée latérale, La portée de tir exceptionnelle de Junpei Hyûga lui permet d'utiliser le Tir sauté en percée latérale de plus loin. [Double déplacementi Junpei Hyûga utilise deux pas de saut pour effectuer un large déplacement et créer un espace ouvert, ce qui améliore son taux de réussite aux tirs ouverts.",
+        "talentText": "[Double chance] Lorsque Junpei Hyûga fait tomber un défenseur pendant une percée, ill obtient une meilleure opportunité offensive et améliore sa précision de tir. [Feinte d'appell Lorsque la feinte de tir de Junpei Hyûga fait sauter ses adversaires, ill profite mieux de l'occasion et améliore son taux de réussite au tir. Ankle Breaker Le Tir sauté en percée latérale rapide de Junpei Hyûga a une chance de faire tomber les défenseurs. [Moment agressif En état agressif, les compétences de Tir sauté en percée latérale de Junpei Hyûga gagnent en puissance et| offrent un taux de réussite plus élevé [Tir à 3 points en percée latérale, La portée de tir exceptionnelle de Junpei Hyûga lui permet d'utiliser le Tir sauté en percée latérale de plus loin. [Double déplacement] Junpei Hyûga utilise deux pas de saut pour effectuer un large déplacement et créer un espace ouvert, ce qui améliore son taux de réussite aux tirs ouverts.",
         "isUltimate": false
       },
       {
@@ -330,7 +330,7 @@
         "slot": 4,
         "name": "Interception acharnée",
         "description": "En état de Sprint penché, face à une passe adverse, Junpei Hyûga a une certaine chance de s'envoler pour intercepter le ballon. A une chance de se déclencher pendant le Sprint penché",
-        "talentText": "TExtension acharnéel Lors des tentatives d'interception, Junpei Hyûga lève les bras aussi haut que possible pour intercepter les passes plus hautes. \"Technique d'interception] Face à une passe, Junpei Hyûga utilise sa technique pour intercepter le ballon, augmentant ainsi ses chances d'interception. [Contre-attaque instantanée] Lorsque l'adversaire passe le ballon, Junpei Hyûga réagit rapidement et profite de l'erreur de passe, puis contre-attaque alors que la défense adverse est relâchée.",
+        "talentText": "[Extension acharnée] Lors des tentatives d'interception, Junpei Hyûga lève les bras aussi haut que possible pour intercepter les passes plus hautes. \"Technique d'interception] Face à une passe, Junpei Hyûga utilise sa technique pour intercepter le ballon, augmentant ainsi ses chances d'interception. [Contre-attaque instantanée] Lorsque l'adversaire passe le ballon, Junpei Hyûga réagit rapidement et profite de l'erreur de passe, puis contre-attaque alors que la défense adverse est relâchée.",
         "isUltimate": false
       },
       {
@@ -614,14 +614,14 @@
         "slot": 2,
         "name": "Réception et tir rapide",
         "description": "Koji Kobori se prépare à recevoir le ballon sous le panier. Au moment de la réception, il saute rapidement pour tirer. Lorsqu'un coéquipier en attaque tient le ballon, appuyez sur « Réception et tir rapide ».",
-        "talentText": "1 Tir rapide à longue distance Koji Kobori peut utiliser la Réception et tir rapide à plus longue distance. [imparable Koji Kobori démontre une puissance imparable lors de la charge, augmentant son taux de contact. [Pré-visée Koji Kobori utilise la Pré-visée lors de la préparation de la réception, améliorant la précision de la Réception et tir [Fenêtre de feinte d'appel] Après avoir fait sauter les défenseurs avec sa feinte de tir et créé une ouverture pour le dunk, Koji Kobori saisit cette occasion et améliore sa précision de dunk.",
+        "talentText": "[Tir rapide à longue distance Koji Kobori peut utiliser la Réception et tir rapide à plus longue distance. [imparable Koji Kobori démontre une puissance imparable lors de la charge, augmentant son taux de contact. [Pré-visée Koji Kobori utilise la Pré-visée lors de la préparation de la réception, améliorant la précision de la Réception et tir [Fenêtre de feinte d'appel] Après avoir fait sauter les défenseurs avec sa feinte de tir et créé une ouverture pour le dunk, Koji Kobori saisit cette occasion et améliore sa précision de dunk.",
         "isUltimate": false
       },
       {
         "slot": 3,
         "name": "Rebond en pas latéral",
         "description": "Face à un rebond devant lui, Koji Kobori saute avec détermination, étend le bras en pas latéral et s'empare directement du rebond. Sur un rebond, appuyez sur « Rebond en pas latéral »",
-        "talentText": "TPas latéral agile Koji Kobori possède une technique de rebond agile. L'extension latérale du bras lui permet de trouver de meilleurs angles dans les combats pour le rebond. La valeur de compétition au rebond est plus élevée. extension acharnée] Koji Kobori se bat pour chaque rebond. Sa technique d'extension et| de pas latéral lui permet d'attraper des rebonds de plus loin. \"Seconde chance offensive Après avoir pris un rebond, Koji Kobori sait saisir les opportunités de Seconde chance offensive, augmentant brièvement la précision de son Tir rapide à l'atterrissage.",
+        "talentText": "[Pas latéral agile Koji Kobori possède une technique de rebond agile. L'extension latérale du bras lui permet de trouver de meilleurs angles dans les combats pour le rebond. La valeur de compétition au rebond est plus élevée. extension acharnée] Koji Kobori se bat pour chaque rebond. Sa technique d'extension et| de pas latéral lui permet d'attraper des rebonds de plus loin. \"Seconde chance offensive Après avoir pris un rebond, Koji Kobori sait saisir les opportunités de Seconde chance offensive, augmentant brièvement la précision de son Tir rapide à l'atterrissage.",
         "isUltimate": false
       },
       {
@@ -635,7 +635,7 @@
         "slot": 5,
         "name": "Tir en glissade",
         "description": "Après avoir dribblé vers l'avant, Koji Kobori saute et effectue un tir en glissade. Zone de compétence, appuyez sur « Tir en glissade »",
-        "talentText": "[Tir en glissade à longue distance] Koji Kobori fait preuve d'une technique de tir d'élite, lui permettant d'exécuter un tir en glissade à longue distance. [Domination technique Koji Kobori exploite sa technique supérieure lors de sa Percée et tir en glissade pour obtenir un avantage positionnel, augmentant ses chances de dominer les défenseurs. [Moment forti Lorsque Koji Kobori marque après avoir repoussé ou fait tomber des défenseurs avec sa Percée et tir en glissade, il restaure de l'énergie supplémentaire.",
+        "talentText": "[Tir en glissade à longue distance] Koji Kobori fait preuve d'une technique de tir d'élite, lui permettant d'exécuter un tir en glissade à longue distance. [Domination technique Koji Kobori exploite sa technique supérieure lors de sa Percée et tir en glissade pour obtenir un avantage positionnel, augmentant ses chances de dominer les défenseurs. [Moment fort] Lorsque Koji Kobori marque après avoir repoussé ou fait tomber des défenseurs avec sa Percée et tir en glissade, il restaure de l'énergie supplémentaire.",
         "isUltimate": true
       }
     ],
@@ -764,14 +764,14 @@
         "slot": 2,
         "name": "Sprint extrême",
         "description": "Kôki Furihata court de toutes ses forces, poussant sa vitesse à l'extrême pour poursuivre chaque opportunité. Lorsque vous courez sans ballon, appuyez sur « Sprint extrême »",
-        "talentText": "Accélération technique] En utilisant sa technique de course pendant l'Accélération Extrême, Kôki Furihata répartit mieux son endurance, bénéficiant d'une durée d'accélération prolongée. À plein régime Chaque accélération de Kôki Furihata est un effort maximal, lui conférant une accélération plus rapide. Arrêt brusque éclair] Pendant l'Accélération Extrême, Kôki Furihata arrête plus facilement l'adversaire au contact.",
+        "talentText": "[Accélération technique] En utilisant sa technique de course pendant l'Accélération Extrême, Kôki Furihata répartit mieux son endurance, bénéficiant d'une durée d'accélération prolongée. À plein régime Chaque accélération de Kôki Furihata est un effort maximal, lui conférant une accélération plus rapide. Arrêt brusque éclair] Pendant l'Accélération Extrême, Kôki Furihata arrête plus facilement l'adversaire au contact.",
         "isUltimate": false
       },
       {
         "slot": 3,
         "name": "Interception éclair",
         "description": "Dans un moment d'inattention de l'adversaire, Kôki Furihata plonge rapidement vers l'avant pour intercepter. Lorsque l'adversaire est en possession du ballon, appuyez sur « Interception éclair »",
-        "talentText": "Tinterception instantanée] L'Interception instantanée de Kôki Furihata est difficile à défendre pour l'adversaire, avec plus de chances de réussite. [Technique d'interception Kôki Furihata a plus de chances de prendre le ballon directement. [Ajustement rapide Après une interception risquée échouée, Kôki Furihata ajuste rapidement sa posture pour la défense suivante, réduisant le temps de recharge de l'Accélération Extrême.",
+        "talentText": "[Iinterception instantanée] L'Interception instantanée de Kôki Furihata est difficile à défendre pour l'adversaire, avec plus de chances de réussite. [Technique d'interception Kôki Furihata a plus de chances de prendre le ballon directement. [Ajustement rapide Après une interception risquée échouée, Kôki Furihata ajuste rapidement sa posture pour la défense suivante, réduisant le temps de recharge de l'Accélération Extrême.",
         "isUltimate": false
       },
       {
@@ -897,14 +897,14 @@
         "slot": 2,
         "name": "Réception et tir rapide",
         "description": "à bras tendu » Après avoir reçu la passe, Kôsuke Wakamatsu lève le ballon haut et utilise la force du poignet pour tirer, rendant la contestation difficile pour l'adversaire. En attaque sans ballon, maintenez « Réception et tir rapide",
-        "talentText": "\"Approche du panier] Lorsqu'il utilise le Pivot arrière avec bras tendu, Kôsuke Wakamatsu tire plus près du panier après la percée en pivot, avec une meilleure précision à courte distance. [Relâche ouverte, En utilisant un tir bras tendu dans un espace ouvert, Kôsuke Wakamatsu dispose de suffisamment de temps pour ajuster son relâche, améliorant sa précision en position ouverte. [Sortir de la raquette Kôsuke Wakamatsu attrape et tire depuis plus loin, tirant le défenseur hors de la raquette pour créer un espace d'attaque ouvert pour ses coéquipiers, avec une portée d'utilisation de compétence élargie. [Feinte d'appel Si Kôsuke Wakamatsu réussit à faire sauter l'adversaire pour un contre lors de la feinte, sa précision au lay-up est améliorée. \"Relâche plus haut Dans l'état Déchaînement, le relâche plus haut de Kôsuke Wakamatsu rend la contestation quasi impossible pour l'adversaire, avec un taux de résistance au contest plus élevé.",
+        "talentText": "[Approche du panier] Lorsqu'il utilise le Pivot arrière avec bras tendu, Kôsuke Wakamatsu tire plus près du panier après la percée en pivot, avec une meilleure précision à courte distance. [Relâche ouverte, En utilisant un tir bras tendu dans un espace ouvert, Kôsuke Wakamatsu dispose de suffisamment de temps pour ajuster son relâche, améliorant sa précision en position ouverte. [Sortir de la raquette Kôsuke Wakamatsu attrape et tire depuis plus loin, tirant le défenseur hors de la raquette pour créer un espace d'attaque ouvert pour ses coéquipiers, avec une portée d'utilisation de compétence élargie. [Feinte d'appe] Si Kôsuke Wakamatsu réussit à faire sauter l'adversaire pour un contre lors de la feinte, sa précision au lay-up est améliorée. \"Relâche plus haut Dans l'état Déchaînement, le relâche plus haut de Kôsuke Wakamatsu rend la contestation quasi impossible pour l'adversaire, avec un taux de résistance au contest plus élevé.",
         "isUltimate": false
       },
       {
         "slot": 3,
         "name": "Tomahawk en foulée",
         "description": "En situation sans reprise de dribble, Kôsuke Wakamatsu effectue un pas en avant, saute haut et termine par un tomahawk spectaculaire. Zone de compétence, appuyez sur « Tomahawk en foulée »",
-        "talentText": "[Force irrésistible Pendant un dunk, si Kôsuke Wakamatsu renverse l'adversaire, ill fait face à un panier non défendu, avec une précision de dunk plus élevée. [Saut en foulée, Kôsuke Wakamatsu saute en foulée comme s'il s'envolait pour dunker, pouvant utiliser le Tomahawk en foulée depuis plus loin. [Montagne fenduel Exploitant la puissance de l'état Déchaînement, Kôsuke Wakamatsu claque le ballon dans le panier comme s'il fendait une montagne, sa posture féroce ayant plus de chances de renverser l'adversaire.",
+        "talentText": "[Force irrésistible Pendant un dunk, si Kôsuke Wakamatsu renverse l'adversaire, ill fait face à un panier non défendu, avec une précision de dunk plus élevée. [Saut en foulée, Kôsuke Wakamatsu saute en foulée comme s'il s'envolait pour dunker, pouvant utiliser le Tomahawk en foulée depuis plus loin. [Montagne fendue] Exploitant la puissance de l'état Déchaînement, Kôsuke Wakamatsu claque le ballon dans le panier comme s'il fendait une montagne, sa posture féroce ayant plus de chances de renverser l'adversaire.",
         "isUltimate": false
       },
       {
@@ -918,7 +918,7 @@
         "slot": 5,
         "name": "Rage déchaînée",
         "description": "Avec un rugissement, Kôsuke Wakamatsu libère une force accrue et entre dans un bref état Déchaînement, augmentant sa vitesse de déplacement ainsi que sa portée de contre et de rebond pendant 8 S. Lorsque l'énergie est suffisante, appuyez sur « Rage déchaînée »",
-        "talentText": "[Bras balancés hautı Pendant le Sprint à bras balancés, le mouvement de bras balancés haut de Kôsuke Wakamatsu lui offre un meilleur rythme corporel, avec une vitesse de course plus rapide. [Charge en sprint] Dans l'état Déchaînement, Kôsuke Wakamatsu libère une force d'impact phénoménale, avec une probabilité plus élevée d'arrêter le dribble de l'adversaire.",
+        "talentText": "[Bras balancés haut] Pendant le Sprint à bras balancés, le mouvement de bras balancés haut de Kôsuke Wakamatsu lui offre un meilleur rythme corporel, avec une vitesse de course plus rapide. [Charge en sprint] Dans l'état Déchaînement, Kôsuke Wakamatsu libère une force d'impact phénoménale, avec une probabilité plus élevée d'arrêter le dribble de l'adversaire.",
         "isUltimate": true
       }
     ],
@@ -1042,14 +1042,14 @@
         "slot": 2,
         "name": "Rebond défensif",
         "description": "Face à un rebond défensif devant lui, Liu Wei saute avec détermination, lève les deux mains et s'empare solidement du ballon. Sur un rebond défensif, appuyez sur « Rebond défensif »",
-        "talentText": "TRebond rugissant] Face à un rebond défensif, Liu Wei saute en rugissant avec une détermination inébranlable, repoussant ses limites pour aller chercher le rebond plus loin. [Polyvalence complète] Avec une conscience aiguë du rebond et un sens de l'observation affûté, Liu Wei trouve toujours l'angle et la position optimaux face aux rebonds défensifs, augmentant considérablement sa valeur de compétition au rebond. [Clairon d'assaut] En utilisant « Rebond suprême de la rafale », Liu Wei s'élance comme au son du clairon de la charge. Sans crainte d'aucun adversaire, il parvient à arracher le ballon même depuis une position éloignée.",
+        "talentText": "[Rebond rugissant] Face à un rebond défensif, Liu Wei saute en rugissant avec une détermination inébranlable, repoussant ses limites pour aller chercher le rebond plus loin. [Polyvalence complète] Avec une conscience aiguë du rebond et un sens de l'observation affûté, Liu Wei trouve toujours l'angle et la position optimaux face aux rebonds défensifs, augmentant considérablement sa valeur de compétition au rebond. [Clairon d'assaut] En utilisant « Rebond suprême de la rafale », Liu Wei s'élance comme au son du clairon de la charge. Sans crainte d'aucun adversaire, il parvient à arracher le ballon même depuis une position éloignée.",
         "isUltimate": false
       },
       {
         "slot": 3,
         "name": "Défense en position basse",
         "description": "En défense rapprochée, Liu Wei abaisse son centre de gravité au maximum, lui permettant de suivre latéralement plus rapidement, rendant difficile pour l'adversaire de percer ou de tirer. Lorsque l'adversaire est en possession, maintenez « Défense en position basse »",
-        "talentText": "Adaptation constantel En abaissant profondément son centre de gravité, Liu Weil rend sa position basse inébranlable face à toutes les attaques adverses. [Défense de montagne] Le corps imposant de Liu Wei, massif comme une montagne, lui confère un volume de collision accru lorsqu'il utilise Défense en position basse.",
+        "talentText": "[Adaptation constante] En abaissant profondément son centre de gravité, Liu Weil rend sa position basse inébranlable face à toutes les attaques adverses. [Défense de montagne] Le corps imposant de Liu Wei, massif comme une montagne, lui confère un volume de collision accru lorsqu'il utilise Défense en position basse.",
         "isUltimate": false
       },
       {
@@ -1063,7 +1063,7 @@
         "slot": 5,
         "name": "Sprint du vent",
         "description": "En état sans ballon, Liu Wei peut rapidement abaisser son corps et jaillir comme une rafale, ce qui constitue une compétence d'accélération. En état sans ballon, appuyez sur « Sprint du vent »",
-        "talentText": "Jeu de jambes agile Chaque utilisation de Sprint du vent permet à Liu Wei d'ajuster son centre de gravité et son rythme de foulée, prolongeant ainsi la durée de l'effet d'accélération Rafale. [Course compactel Liu Wei chérit l'effet d'accélération Rafale. Il minimise sa surface de contact corporel pour éviter tout obstacle sur sa trajectoire.",
+        "talentText": "Jeu de jambes agile Chaque utilisation de Sprint du vent permet à Liu Wei d'ajuster son centre de gravité et son rythme de foulée, prolongeant ainsi la durée de l'effet d'accélération Rafale. [Course compacte] Liu Wei chérit l'effet d'accélération Rafale. Il minimise sa surface de contact corporel pour éviter tout obstacle sur sa trajectoire.",
         "isUltimate": true
       }
     ],
@@ -1187,7 +1187,7 @@
         "slot": 1,
         "name": "Le dribble invisible",
         "description": "Tetsuya Kuroko affaiblit sa présence et abaisse son centre de gravité, s'élançant directement hors de la vue du défenseur. En possession du ballon en attaque, appuyez sur « Le dribble invisible »",
-        "talentText": "Exploitation visuelle] Tetsuya Kuroko excelle à exploiter les angles morts visuels de l'adversaire. Il perce depuis des positions inattendues, réduisant la probabilité d'interception. [Dribble penché] Lorsque Tetsuya Kuroko utilise le Dribble disparu. Ultime, sa posture de dribble extrêmement basse rend difficile pour l'adversaire de l'arrêter. TEspace de feinte Lorsque Tetsuya Kuroko utilise le Dribble feinté et réussit à faire sauter l'adversaire, sa confiance augmente, lui permettant de tirer plus sereinement. [Lecture visuelle] Tetsuya Kuroko excelle à lire le regard de l'adversaire. En anticipant les interceptions en fonction de sa ligne de vue, ill bénéficie d'une probabilité accrue d'utiliser le Dribble prédictif.",
+        "talentText": "[Exploitation visuelle] Tetsuya Kuroko excelle à exploiter les angles morts visuels de l'adversaire. Il perce depuis des positions inattendues, réduisant la probabilité d'interception. [Dribble penché] Lorsque Tetsuya Kuroko utilise le Dribble disparu. Ultime, sa posture de dribble extrêmement basse rend difficile pour l'adversaire de l'arrêter. TEspace de feinte Lorsque Tetsuya Kuroko utilise le Dribble feinté et réussit à faire sauter l'adversaire, sa confiance augmente, lui permettant de tirer plus sereinement. [Lecture visuelle] Tetsuya Kuroko excelle à lire le regard de l'adversaire. En anticipant les interceptions en fonction de sa ligne de vue, ill bénéficie d'une probabilité accrue d'utiliser le Dribble prédictif.",
         "isUltimate": false
       },
       {
@@ -1294,14 +1294,14 @@
         "slot": 1,
         "name": "Accélération ardente",
         "description": "Mitsuhiro Hayakawa court avec la détermination de se consumer de fougue, bénéficiant d'une vitesse accrue. Lorsque vous courez sans ballon, appuyez sur « Accélération ardente »",
-        "talentText": "[Endurance brûlanteJ Avec son Endurance brûlée, Mitsuhiro Hayakawa dispose d'une énergie débordante qui lui permet de maintenir l'Accélération ardente plus longtemps. [Saut ardent L'élan fourni par l'Accélération ardente de Mitsuhiro Hayakawa lui confère une explosivité accrue au saut, lui permettant de prendre des rebonds plus hauts et plus lointains. \"Avantage de Box Out L'avantage de position offert par le Box-out compact brûlant permet à Mitsuhiro Hayakawa de bénéficier d'une compétitivité accrue au rebond lors des luttes pour le ballon.",
+        "talentText": "[Endurance brûlante] Avec son Endurance brûlée, Mitsuhiro Hayakawa dispose d'une énergie débordante qui lui permet de maintenir l'Accélération ardente plus longtemps. [Saut ardent L'élan fourni par l'Accélération ardente de Mitsuhiro Hayakawa lui confère une explosivité accrue au saut, lui permettant de prendre des rebonds plus hauts et plus lointains. \"Avantage de Box Out L'avantage de position offert par le Box-out compact brûlant permet à Mitsuhiro Hayakawa de bénéficier d'une compétitivité accrue au rebond lors des luttes pour le ballon.",
         "isUltimate": false
       },
       {
         "slot": 2,
         "name": "Rebond signature",
         "description": "La détente explosive de Mitsuhiro Hayakawa fait de lui un excellent rebondeur. Face à un rebond devant lui, il saute à une vitesse fulgurante pour s'en emparer directement. Sur un rebond, appuyez sur « Rebond signature »",
-        "talentText": "\"Seconde chance offensive Pour exécuter un Dunk poster à l'atterrissage, Mitsuhiro Hayakawa est encore plus actif face aux rebonds offensifs, avec une valeur de compétition plus élevée. [Vivant pour les rebonds] Mitsuhiro Hayakawa vit pour les rebonds, déployant une détente qui dépasse ses limites pour augmenter sa portée de rebond. [Détente rapide brûlante En état de Fougue, Mitsuhiro Hayakawa bénéficie d'une Détente rapide brûlante, lui permettant d'atteindre le rebond plus tôt avec une compétitivité au rebond accrue.",
+        "talentText": "[Seconde chance offensive Pour exécuter un Dunk poster à l'atterrissage, Mitsuhiro Hayakawa est encore plus actif face aux rebonds offensifs, avec une valeur de compétition plus élevée. [Vivant pour les rebonds] Mitsuhiro Hayakawa vit pour les rebonds, déployant une détente qui dépasse ses limites pour augmenter sa portée de rebond. [Détente rapide brûlante En état de Fougue, Mitsuhiro Hayakawa bénéficie d'une Détente rapide brûlante, lui permettant d'atteindre le rebond plus tôt avec une compétitivité au rebond accrue.",
         "isUltimate": false
       },
       {
@@ -1322,7 +1322,7 @@
         "slot": 5,
         "name": "Dunk de reprise à une main",
         "description": "Mitsuhiro Hayakawa s'envole, attrape le rebond à une main en l'air et termine directement par une reprise au panier. Zone de compétence, appuyez sur « Dunk de reprise à une main »",
-        "talentText": "[Puissance Tomahawkj Lorsqu'il utilise un Tomahawk Dunk, Mitsuhiro Hayakawa exploite pleinement la posture Tomahawk pour mobiliser plus de puissance au contact, augmentant ses chances de repousser l'adversaire. [Détente signature] Grâce à sa détente exceptionnelle, Mitsuhiro Hayakawa s'élève depuis plus loin pour prendre les rebonds. rÉtat de Fouguel En état de Fougue, Mitsuhiro Hayakawa récupère rapidement de l'énergie et peut utiliser l'Ultime plus fréquemment.",
+        "talentText": "[Puissance Tomahawk] Lorsqu'il utilise un Tomahawk Dunk, Mitsuhiro Hayakawa exploite pleinement la posture Tomahawk pour mobiliser plus de puissance au contact, augmentant ses chances de repousser l'adversaire. [Détente signature] Grâce à sa détente exceptionnelle, Mitsuhiro Hayakawa s'élève depuis plus loin pour prendre les rebonds. rÉtat de Fouguel En état de Fougue, Mitsuhiro Hayakawa récupère rapidement de l'énergie et peut utiliser l'Ultime plus fréquemment.",
         "isUltimate": true
       }
     ],
@@ -1458,28 +1458,28 @@
         "slot": 2,
         "name": "Écran et roulé",
         "description": "Rinnosuke Mitobe utilise sa rapidité pour exécuter un Écran et roulé avec ses coéquipiers, créant des occasions de marquer. Lorsqu'un coéquipier en attaque tient le ballon, appuyez sur « Écran et roulé ».",
-        "talentText": "Coupe éclairi Après un écran réussi, Rinnosuke Mitobe s'élance plus rapidement vers l'intérieur. [Dunk de ralliementi Chaque dunk réussi de Rinnosuke Mitobe remonte le moral de l'équipe et lui redonne de l'énergie. TÉcran bas] Rinnosuke Mitobe utilise un écran plus bas pour élargir sa portée de contest. [Dunk fulguranti Porté par l'élan de son écran et de sa coupe, Rinnosuke Mitobe effectue un dunk d'une vitesse et d'une puissance fulgurantes, difficile à contester pour l'adversaire.",
+        "talentText": "[Coupe éclair] Après un écran réussi, Rinnosuke Mitobe s'élance plus rapidement vers l'intérieur. [Dunk de ralliement] Chaque dunk réussi de Rinnosuke Mitobe remonte le moral de l'équipe et lui redonne de l'énergie. TÉcran bas] Rinnosuke Mitobe utilise un écran plus bas pour élargir sa portée de contest. [Dunk fulgurant] Porté par l'élan de son écran et de sa coupe, Rinnosuke Mitobe effectue un dunk d'une vitesse et d'une puissance fulgurantes, difficile à contester pour l'adversaire.",
         "isUltimate": false
       },
       {
         "slot": 3,
         "name": "Marquage exemplaire",
         "description": "Grâce à son Marquage exemplaire, Rinnosuke Mitobe couvre une large zone avec un suivi latéral ultra-rapide, rendant sa défense difficile à percer. En défense sur un adversaire, appuyez sur « Marquage exemplaire »",
-        "talentText": "[Perturbation à deux bras] Rinnosuke Mitobe agite ses bras pour contester immédiatement le tir adverse. Poursuite exemplairej La Poursuite exemplaire de Rinnosuke Mitobe lui permet de se déplacer plus rapidement lors de ses actions défensives. [Défense exemplaire] Rinnosuke Mitobe a un marquage très standard, ce qui le rend difficile à dépasser ou à faire tomber.",
+        "talentText": "[Perturbation à deux bras] Rinnosuke Mitobe agite ses bras pour contester immédiatement le tir adverse. Poursuite exemplaire] La Poursuite exemplaire de Rinnosuke Mitobe lui permet de se déplacer plus rapidement lors de ses actions défensives. [Défense exemplaire] Rinnosuke Mitobe a un marquage très standard, ce qui le rend difficile à dépasser ou à faire tomber.",
         "isUltimate": false
       },
       {
         "slot": 4,
         "name": "Tir en crochet",
         "description": "Le Tir en crochet de Rinnosuke Mitobe lui permet de tirer par-dessus l'épaule, rendant ses tirs difficiles à contrer par les adversaires. Zone de compétence, appuyez sur « Tir en crochet »",
-        "talentText": "ITir en crochet étendu L'entraînement acharné de Rinnosuke Mitobe lui permet d'utiliser le Tir en Crochet à plus longue distance. [Maintien du gestel Même après un large pivot, Rinnosuke Mitobe maintient un geste de tir stable, garantissant un bon taux de réussite [Artiste du crochet] Rinnosuke Mitobe utilise le crochet comme arme. Grâce à ses caractéristiques, il peut esquiver le contest adverse tout en effectuant un Tir en Crochet. [Pas d'aide en défense Le recul instantané de Rinnosuke Mitobe lui permet de prendre de la distance face à son adversaire, rendant la défense plus difficile tout en améliorant la précision de son Tir en crochet sauté avec pas en retrait.",
+        "talentText": "[Tir en crochet étendu L'entraînement acharné de Rinnosuke Mitobe lui permet d'utiliser le Tir en Crochet à plus longue distance. [Maintien du geste] Même après un large pivot, Rinnosuke Mitobe maintient un geste de tir stable, garantissant un bon taux de réussite [Artiste du crochet] Rinnosuke Mitobe utilise le crochet comme arme. Grâce à ses caractéristiques, il peut esquiver le contest adverse tout en effectuant un Tir en Crochet. [Pas d'aide en défense Le recul instantané de Rinnosuke Mitobe lui permet de prendre de la distance face à son adversaire, rendant la défense plus difficile tout en améliorant la précision de son Tir en crochet sauté avec pas en retrait.",
         "isUltimate": false
       },
       {
         "slot": 5,
         "name": "Crochet céleste",
         "description": "Rinnosuke Mitobe saute haut en arrière et exécute un Crochet céleste difficile à contrer pour les adversaires. Zone de compétence, appuyez sur « Crochet céleste »",
-        "talentText": "[pieds agiles Le jeu de jambes agile de Rinnosuke Mitobe augmente ses chances de faire tomber l'adversaire. [Crochet céleste lointain] Rinnosuke Mitobel peut utiliser le Crochet céleste à plus longue distance. [Coup de maîtrej Le Tir en Crochet est la compétence la plus maîtrisée de Rinnosuke Mitobe, lui permettant de l'utiliser plus fréquemment en match.",
+        "talentText": "[pieds agiles Le jeu de jambes agile de Rinnosuke Mitobe augmente ses chances de faire tomber l'adversaire. [Crochet céleste lointain] Rinnosuke Mitobel peut utiliser le Crochet céleste à plus longue distance. [Coup de maître] Le Tir en Crochet est la compétence la plus maîtrisée de Rinnosuke Mitobe, lui permettant de l'utiliser plus fréquemment en match.",
         "isUltimate": true
       }
     ],
@@ -1603,21 +1603,21 @@
         "slot": 1,
         "name": "Tir rapide",
         "description": "Ryô Sakurai maîtrise une technique de tir exceptionnelle qui lui permet de tirer tout en sautant, rendant la défense difficile pour ses adversaires. Lorsque vous attaquez avec le ballon, appuyez sur « Tir rapide » pour déclencher.",
-        "talentText": "! Maîtrise L'entraînement personnel assidu de Ryô Sakurai lui permet d'utiliser le Tir rapide depuis plus loin. [Panier ouvert Lorsque Ryô Sakurai marque un tir à 3 pts avec Réception et tir instantané en position ouverte, il gagne de l'énergie supplémentaire [Mémoire musculaire] Le Tir rapide est lal signature de Ryô Sakurai. Il ne craint aucune contestation adverse. [pleine confiance] Lorsque Ryô Sakurai utilise la Réception et tir instantané en position ouverte, il tire avec plus de confiance, augmentant sa précision au tir à 3 pts ouvert.",
+        "talentText": "[Maîtrise L'entraînement personnel assidu de Ryô Sakurai lui permet d'utiliser le Tir rapide depuis plus loin. [Panier ouvert Lorsque Ryô Sakurai marque un tir à 3 pts avec Réception et tir instantané en position ouverte, il gagne de l'énergie supplémentaire [Mémoire musculaire] Le Tir rapide est lal signature de Ryô Sakurai. Il ne craint aucune contestation adverse. [pleine confiance] Lorsque Ryô Sakurai utilise la Réception et tir instantané en position ouverte, il tire avec plus de confiance, augmentant sa précision au tir à 3 pts ouvert.",
         "isUltimate": false
       },
       {
         "slot": 2,
         "name": "Position défensive",
         "description": "En défense, Ryô Sakurai abaisse son centre de gravité au maximum, écarte les bras et se déplace latéralement pour suivre l'adversaire, rendant la percée difficile. En défense, appuyez sur « Position défensive » pour un marquage intensif.",
-        "talentText": "[Forme stablej L'excellent contrôle corporel de Ryô Sakurai le maintient stable et résistant aux Ankle Breakers. [Percée du verrouillage La bonne posture défensive de Ryô Sakurai lui permet de mieux verrouiller la percée adverse et augmente ses chances d'arrêter l'adversaire en pleine percée.",
+        "talentText": "[Forme stable] L'excellent contrôle corporel de Ryô Sakurai le maintient stable et résistant aux Ankle Breakers. [Percée du verrouillage La bonne posture défensive de Ryô Sakurai lui permet de mieux verrouiller la percée adverse et augmente ses chances d'arrêter l'adversaire en pleine percée.",
         "isUltimate": false
       },
       {
         "slot": 3,
         "name": "Accélération d'assaut",
         "description": "Ryô Sakurai possède une vitesse de course et une agilité exceptionnelles, lui conférant une grande mobilité sur le terrain pour se déplacer avec souplesse. En état sans ballon, appuyez sur « Accélération d'assaut »",
-        "talentText": "[Chasser les ouvertures] Lorsqu'un coéquipier est en possession du ballon, Ryô Sakurai court plus vite à chaque utilisation d'Accélération d'assaut pour créer de meilleures opportunités de tir ouvert. [Agilej Pour atteindre rapidement sa destination, Ryô Sakurai observe la situation sur le terrain à chaque course et évite autant que possible les collisions.",
+        "talentText": "[Chasser les ouvertures] Lorsqu'un coéquipier est en possession du ballon, Ryô Sakurai court plus vite à chaque utilisation d'Accélération d'assaut pour créer de meilleures opportunités de tir ouvert. [Agile] Pour atteindre rapidement sa destination, Ryô Sakurai observe la situation sur le terrain à chaque course et évite autant que possible les collisions.",
         "isUltimate": false
       },
       {
@@ -1754,14 +1754,14 @@
         "slot": 2,
         "name": "Percée rythmée",
         "description": "Ryôta Kise enchaîne les changements de rythme pour percer l'adversaire instantanément. En possession du ballon en attaque, appuyez sur « Percée rythmée »",
-        "talentText": "[Dribble agile Ryôta Kise utilise la Percée rythmée avec une agilité accrue, rendant difficile pour l'adversaire de l'arrêter au contact. [Fraction de secondel En déclenchant rapidement une Percée instantanée au moment de la réception, Ryôta Kise empêche l'adversaire de suivre. La Réception et percée instantanée fait tomber l'adversaire plus facilement. [Changement de rythme] En enchaînant les Changements de rythme pendant son dribble, Ryôta Kise fait tomber l'adversaire plus [Pivot agile, La silhouette agile de Ryôta Kise au contact pendant une Percée après pivot croisé.",
+        "talentText": "[Dribble agile Ryôta Kise utilise la Percée rythmée avec une agilité accrue, rendant difficile pour l'adversaire de l'arrêter au contact. [Fraction de seconde] En déclenchant rapidement une Percée instantanée au moment de la réception, Ryôta Kise empêche l'adversaire de suivre. La Réception et percée instantanée fait tomber l'adversaire plus facilement. [Changement de rythme] En enchaînant les Changements de rythme pendant son dribble, Ryôta Kise fait tomber l'adversaire plus [Pivot agile, La silhouette agile de Ryôta Kise au contact pendant une Percée après pivot croisé.",
         "isUltimate": false
       },
       {
         "slot": 3,
         "name": "Balayage bas",
         "description": "Ryôta Kise se baisse pour se cacher du regard de l'adversaire et dévie le ballon d'une main depuis une position très basse. Lorsque l'adversaire est en possession du ballon, appuyez sur « Balayage bas »",
-        "talentText": "[Toucher de balle exceptionnel] Grâce à son toucher de balle exceptionnel, Ryôta Kise contrôle plus facilement le ballon après une interception réussie. [Fenêtre d'une fraction de secondel Ryôta Kise profite de l'instant où l'adversaire est bloqué pour intercepter avec précision, bénéficiant d'un taux d'interception plus élevé. [Tempête de ripostej Après une interception réussie, Ryôta Kise bénéficie d'une vitesse de dribble plus rapide pour sortir de la ligne à 3 pts et lancer la contre-attaque. [Avantage penché] En abaissant le corps et en se penchant vers l'avant pour intercepter, Ryôta Kise rend la tâche difficile à l'adversaire, augmentant son taux d'interception. interception en hauteur] Ryôta Kise possède une détente exceptionnelle, lui permettant d'intercepter des passes plus hautes. [Chasse au ballon Après avoir dévié le ballon, Ryôta Kise le poursuit rapidement. L'interception réussie améliore sa vitesse de déplacement sans ballon. [Réaction rapide La réaction rapide de Ryôta Kise lui permet de dévier le ballon rapidement, augmentant ses chances d'interception.",
+        "talentText": "[Toucher de balle exceptionnel] Grâce à son toucher de balle exceptionnel, Ryôta Kise contrôle plus facilement le ballon après une interception réussie. [Fenêtre d'une fraction de seconde] Ryôta Kise profite de l'instant où l'adversaire est bloqué pour intercepter avec précision, bénéficiant d'un taux d'interception plus élevé. [Tempête de riposte] Après une interception réussie, Ryôta Kise bénéficie d'une vitesse de dribble plus rapide pour sortir de la ligne à 3 pts et lancer la contre-attaque. [Avantage penché] En abaissant le corps et en se penchant vers l'avant pour intercepter, Ryôta Kise rend la tâche difficile à l'adversaire, augmentant son taux d'interception. interception en hauteur] Ryôta Kise possède une détente exceptionnelle, lui permettant d'intercepter des passes plus hautes. [Chasse au ballon Après avoir dévié le ballon, Ryôta Kise le poursuit rapidement. L'interception réussie améliore sa vitesse de déplacement sans ballon. [Réaction rapide La réaction rapide de Ryôta Kise lui permet de dévier le ballon rapidement, augmentant ses chances d'interception.",
         "isUltimate": false
       },
       {
@@ -1901,7 +1901,7 @@
         "slot": 1,
         "name": "Tir en pas de retrait",
         "description": "Satoshi Tsuchida effectue un pas en retrait, puis saute rapidement pour tirer. En possession offensive, appuyez sur « Tir en pas de retrait »",
-        "talentText": "\"Portée accruej La bonne portée de tir de Satoshi Tsuchida lui permet d'utiliser le Tir en pas de retrait depuis plus loin. [Tir concentré Après la réception, Satoshi Tsuchida enchaîne immédiatement un pas en retrait et tire en état de concentration maximale, avec un taux de réussite plus élevé. [Double déplacement Après un pas en retrait suivi d'un flottement, Satoshi Tsuchida tire pleinement parti de la position ouverte ainsi créée, avec un taux de réussite plus élevé. [Réception stable Avec sa Position stable à la réception, Satoshi Tsuchida peut effectuer. un Tir en retrait à la réception depuis plus loin.",
+        "talentText": "[Portée accrue] La bonne portée de tir de Satoshi Tsuchida lui permet d'utiliser le Tir en pas de retrait depuis plus loin. [Tir concentré Après la réception, Satoshi Tsuchida enchaîne immédiatement un pas en retrait et tire en état de concentration maximale, avec un taux de réussite plus élevé. [Double déplacement Après un pas en retrait suivi d'un flottement, Satoshi Tsuchida tire pleinement parti de la position ouverte ainsi créée, avec un taux de réussite plus élevé. [Réception stable Avec sa Position stable à la réception, Satoshi Tsuchida peut effectuer. un Tir en retrait à la réception depuis plus loin.",
         "isUltimate": false
       },
       {
@@ -1915,21 +1915,21 @@
         "slot": 3,
         "name": "Pivot arrière agile",
         "description": "Avec un Pivot arrière agile encore plus fluide, Satoshi Tsuchida bénéficie d'une vitesse et d'une distance accrues lors de sa percée. En possession offensive, appuyez sur « Pivot arrière agile »",
-        "talentText": "[Posture agilej Avec sa posture agile lors des pivots, Satoshi Tsuchida évite les défenseurs en percée, réduisant sa probabilité d'arrêt subi. [Changements successifs] Le Pivot arrière inversé surprenant de Satoshi Tsuchida pendant son pivot offre plus de chances de faire tomber l'adversaire. [Bonus d'Ankle Breaker] Lorsque Satoshi Tsuchida fait tomber l'adversaire, la précision de son Tir en pivot agile est améliorée.",
+        "talentText": "[Posture agile] Avec sa posture agile lors des pivots, Satoshi Tsuchida évite les défenseurs en percée, réduisant sa probabilité d'arrêt subi. [Changements successifs] Le Pivot arrière inversé surprenant de Satoshi Tsuchida pendant son pivot offre plus de chances de faire tomber l'adversaire. [Bonus d'Ankle Breaker] Lorsque Satoshi Tsuchida fait tomber l'adversaire, la précision de son Tir en pivot agile est améliorée.",
         "isUltimate": false
       },
       {
         "slot": 4,
         "name": "Lay-up agile",
         "description": "Pendant le Pivot arrière agile, appuyez sur Tsuchida peut sauter au moment de la percée vers l'avant pour terminer par un lay-up. « Lay-up agile »",
-        "talentText": "Posture sous-main] Avec sa Posture sous-main difficile à défendre, les adversaires ont plus de mal à contester le lay-up de Satoshi Tsuchida. [Inertie du pivot arrière Avec l'inertie de son pivot arrière, Satoshi Tsuchida peut enchaîner un lay-up et utiliser un lay-up agile depuis plus loin. [Bonus après feinte d'appel] Lorsque Satoshi Tsuchida fait sauter l'adversaire pendant un Tir en pas de retrait, la précision de son Lay-up sous-main en revers est améliorée.",
+        "talentText": "[Posture sous-main] Avec sa Posture sous-main difficile à défendre, les adversaires ont plus de mal à contester le lay-up de Satoshi Tsuchida. [Inertie du pivot arrière Avec l'inertie de son pivot arrière, Satoshi Tsuchida peut enchaîner un lay-up et utiliser un lay-up agile depuis plus loin. [Bonus après feinte d'appel] Lorsque Satoshi Tsuchida fait sauter l'adversaire pendant un Tir en pas de retrait, la précision de son Lay-up sous-main en revers est améliorée.",
         "isUltimate": false
       },
       {
         "slot": 5,
         "name": "Tomahawk en vol",
         "description": "Satoshi Tsuchida saute de toutes ses forces, traverse les airs en envol et termine par un Tomahawk en vol. En possession offensive, appuyez sur « Tomahawk en vol »",
-        "talentText": "\"Force du piqué Après avoir plané, Satoshi Tsuchida plonge vers le panier en piqué et| repousse tous ceux qui tentent de l'arrêter. impulsion acharnée] Avec une Impulsion acharnée, Satoshi Tsuchida reste en l'air plus longtemps et peut planer depuis plus loin pour terminer par un dunk. [Tomahawk maîtrisé] Grâce à son entraînement intensif du Tomahawk maîtrisé, Satoshi Tsuchida peut l'utiliser plus tôt dans le match.",
+        "talentText": "[Force du piqué Après avoir plané, Satoshi Tsuchida plonge vers le panier en piqué et| repousse tous ceux qui tentent de l'arrêter. impulsion acharnée] Avec une Impulsion acharnée, Satoshi Tsuchida reste en l'air plus longtemps et peut planer depuis plus loin pour terminer par un dunk. [Tomahawk maîtrisé] Grâce à son entraînement intensif du Tomahawk maîtrisé, Satoshi Tsuchida peut l'utiliser plus tôt dans le match.",
         "isUltimate": true
       }
     ],
@@ -2058,14 +2058,14 @@
         "slot": 2,
         "name": "Tir après arrêt brusque",
         "description": "Pendant sa percée, Seijûrô Akashi s'arrête brusquement pour interrompre la percée et termine par un tir à la forme standard. Tir debout de mépris de l'Empereur : Lorsque Seijûrô Akashi utilise l'Œil de l'Empereur pour saisir l'instant où l'adversaire est victime d'un Ankle Breaker, il enchaîne directement avec un tir debout plus rapide et empreint de mépris. Ce tir est un panier garanti. Dans la zone de compétence, appuyez sur « Tir après arrêt brusque »",
-        "talentText": "Tir à longue distance standard] La posture de tir standard de Seijûrô Akashi rend son tir plus stable, lui permettant de tirer depuis plus loin. [Fureur de l'Empereur cramoisi Lorsqu'un tir manqué de Seijürô Akashi déclenche l'Origine de l'Empereur, il est enflammé par le contre subi. Il s'ajuste rapidement et lance une contre-attaque avec une probabilité accrue d'Ankle Breaker. [Comment oses-tu] Seijûrô Akashi ne tolère pas qu'on le défie d'une position dominante. Si l'adversaire est en état d'Ankle Breaker| lorsqu'il tire, il obtient de l'énergie supplémentaire Tefficacité concisel Le relâche de Seijûrô Akashi est extrêmement rapide. L'adversaire n'a pas le temps de réagir, ce qui rend toute contestation difficile.",
+        "talentText": "[Tir à longue distance standard] La posture de tir standard de Seijûrô Akashi rend son tir plus stable, lui permettant de tirer depuis plus loin. [Fureur de l'Empereur cramoisi Lorsqu'un tir manqué de Seijürô Akashi déclenche l'Origine de l'Empereur, il est enflammé par le contre subi. Il s'ajuste rapidement et lance une contre-attaque avec une probabilité accrue d'Ankle Breaker. [Comment oses-tu] Seijûrô Akashi ne tolère pas qu'on le défie d'une position dominante. Si l'adversaire est en état d'Ankle Breaker| lorsqu'il tire, il obtient de l'énergie supplémentaire Tefficacité concisel Le relâche de Seijûrô Akashi est extrêmement rapide. L'adversaire n'a pas le temps de réagir, ce qui rend toute contestation difficile.",
         "isUltimate": false
       },
       {
         "slot": 3,
         "name": "Lay-up élégant",
         "description": "Seijûrô Akashi saute avec légèreté et termine élégamment un lay-up dans les airs. Changement de main divin de l'Empereur : Seijûrô Akashi utilise l'Œil de l'Empereur pour lire le contre adverse. Au moment où le bras de l'adversaire s'abat, il esquive instantanément le contre et change de main pour un lay-up garanti. (Ne peut pas esquiver les contres de classe Ultime.) Dans la zone de compétence, appuyez sur « Lay-up élégant »",
-        "talentText": "TTir confiant à longue distance] Seijûrô Akashi est très confiant dans sa technique de lay-up, ce qui lui permet d'exécuter Lay-up élégant depuis plus loin. [Position gracieuse] La posture parfaite de Seijûrô Akashi au lay-up lui confère une meilleure précision. [Layup polyvalenti Les attaques de Seijûrô Akashi sont d'une variété infinie, rendant difficile pour l'adversaire de suivre et de contester. [Déploiement de l'Empereur] Lorsqu'il passe le ballon à un coéquipier avec la Passe esquive divine de l'Empereur, Seijûrô Akashi manœuvre comme au shogi. La passe est plus rapide et difficile à intercepter pour l'adversaire. [Prolongation des deux empereurs] Lorsque Seijûrô Akashi marque sur une passe décisive via le Zone. Empereurs jumeaux cramoisis, cela prolonge l'état des deux empereurs et lui accorde de l'énergie supplémentaire.",
+        "talentText": "[Tir confiant à longue distance] Seijûrô Akashi est très confiant dans sa technique de lay-up, ce qui lui permet d'exécuter Lay-up élégant depuis plus loin. [Position gracieuse] La posture parfaite de Seijûrô Akashi au lay-up lui confère une meilleure précision. [Layup polyvalent] Les attaques de Seijûrô Akashi sont d'une variété infinie, rendant difficile pour l'adversaire de suivre et de contester. [Déploiement de l'Empereur] Lorsqu'il passe le ballon à un coéquipier avec la Passe esquive divine de l'Empereur, Seijûrô Akashi manœuvre comme au shogi. La passe est plus rapide et difficile à intercepter pour l'adversaire. [Prolongation des deux empereurs] Lorsque Seijûrô Akashi marque sur une passe décisive via le Zone. Empereurs jumeaux cramoisis, cela prolonge l'état des deux empereurs et lui accorde de l'énergie supplémentaire.",
         "isUltimate": false
       },
       {
@@ -2079,7 +2079,7 @@
         "slot": 5,
         "name": "Œil de l'Empereur",
         "description": "En activant l'Œil de l'Empereur dans différents états, Seijûrô Akashi observe chaque mouvement, même le plus infime, de ses adversaires. Ses compétences sont instantanément renforcées ou de nouvelles compétences sont débloquées. Appuyez sur « Œil de l'Empereur » pour renforcer chaque compétence.",
-        "talentText": "•Vision de l'Empereur cramoisi Doté d'une vision exceptionnelle, l'œil de Seijûrô Akashi perçoit les angles morts les plus discrets. En sprint de poursuite, il peut esquiver les écrans provenant d'angles morts. Finstant absolu À l'instant où l'adversaire s'apprête à passer sans pouvoir annuler son geste, Seijûrô Akashi utilise l'Œil de l'Empereur pour anticiper et intercepter plus tôt. Coupe en voll Seijûrô Akashi s'élève dans les airs pour intercepter les passes plus hautes. [Commandement impérial En tant que capitaine menant la Génération des Miracles, Seijûrô Akashi possède une expérience riche et| une force mentale exceptionnelle, déployant une domination impériale lorsque son équipe est en retard au score. [Tout sous contrôle Seijûrô Akashi considère le basket et le shôgi comme un seul art, orchestrant le jeu sur tout le terrain. Capable de lire l'avenir et de surprendre l'adversaire, il bénéficie d'une probabilité de déclenchement accrue de l'Empereur cramoisi. [Marche de l'Empereur cramoisi Seijûrô Akashi utilise le Pas gracieux de l'Empereur| cramoisi pour coller à l'adversaire, ignorant ses écrans, exerçant une pression défensive considérable et perturbant gravement son attaque, tout en bénéficiant d'une probabilité de déclenchement accrue de l'Empereur| cramoisi.",
+        "talentText": "[Vision de l'Empereur cramoisi Doté d'une vision exceptionnelle, l'œil de Seijûrô Akashi perçoit les angles morts les plus discrets. En sprint de poursuite, il peut esquiver les écrans provenant d'angles morts. Finstant absolu À l'instant où l'adversaire s'apprête à passer sans pouvoir annuler son geste, Seijûrô Akashi utilise l'Œil de l'Empereur pour anticiper et intercepter plus tôt. Coupe en voll Seijûrô Akashi s'élève dans les airs pour intercepter les passes plus hautes. [Commandement impérial En tant que capitaine menant la Génération des Miracles, Seijûrô Akashi possède une expérience riche et| une force mentale exceptionnelle, déployant une domination impériale lorsque son équipe est en retard au score. [Tout sous contrôle Seijûrô Akashi considère le basket et le shôgi comme un seul art, orchestrant le jeu sur tout le terrain. Capable de lire l'avenir et de surprendre l'adversaire, il bénéficie d'une probabilité de déclenchement accrue de l'Empereur cramoisi. [Marche de l'Empereur cramoisi Seijûrô Akashi utilise le Pas gracieux de l'Empereur| cramoisi pour coller à l'adversaire, ignorant ses écrans, exerçant une pression défensive considérable et perturbant gravement son attaque, tout en bénéficiant d'une probabilité de déclenchement accrue de l'Empereur| cramoisi.",
         "isUltimate": true
       }
     ],
@@ -2213,14 +2213,14 @@
         "slot": 2,
         "name": "Tir en retrait agile",
         "description": "Shinji Koganei saute vers l'arrière avec l'agilité d'un lynx et enchaîne un tir. En possession offensive, appuyez sur « Tir en retrait agile »",
-        "talentText": "\"Portée de chasse La capacité de tir à très longue distance de Shinji Koganei lui permet également d'effectuer un Tir en retrait agile à longue distance. [Réception stable] Shinji Koganei peut| recevoir les passes de ses coéquipiers depuis plus loin et effectuer directement un Tir agile en retrait. [prise au dépourvu Le Tir en retrait surprise de Shinji Koganei rend difficile pour l'adversaire de suivre et de contester. [Difficile à marquer Le Tir en retrait agile après percée soudain de Shinji Koganei lors d'une percée rapide rend difficile pour l'adversaire de suivre, améliorant sa précision des tirs à mi-distance ouverts.",
+        "talentText": "[Portée de chasse La capacité de tir à très longue distance de Shinji Koganei lui permet également d'effectuer un Tir en retrait agile à longue distance. [Réception stable] Shinji Koganei peut| recevoir les passes de ses coéquipiers depuis plus loin et effectuer directement un Tir agile en retrait. [prise au dépourvu Le Tir en retrait surprise de Shinji Koganei rend difficile pour l'adversaire de suivre et de contester. [Difficile à marquer Le Tir en retrait agile après percée soudain de Shinji Koganei lors d'une percée rapide rend difficile pour l'adversaire de suivre, améliorant sa précision des tirs à mi-distance ouverts.",
         "isUltimate": false
       },
       {
         "slot": 3,
         "name": "Ramassage félin",
         "description": "Shinji Koganei plonge vers le ballon libre d'un bond félin, s'en emparant plus rapidement que les autres. Se déclencher passivement lors d'une lutte pour un ballon libre",
-        "talentText": "\"Bond félin Avec son Bond félin, Shinji Koganei peut directement attraper des ballons plus hauts. [Ramassage en sprinti Face à un ballon libre, Shinji Koganei accélère et sprinte de toutes ses forces pour le ramasser. [Confiance en l'équipe] Avec sa Confiance en l'équipe, Shinji Koganei se prépare à passer à l'avance, lui permettant d'effectuer des passes plus longues.",
+        "talentText": "[Bond félin Avec son Bond félin, Shinji Koganei peut directement attraper des ballons plus hauts. [Ramassage en sprint] Face à un ballon libre, Shinji Koganei accélère et sprinte de toutes ses forces pour le ramasser. [Confiance en l'équipe] Avec sa Confiance en l'équipe, Shinji Koganei se prépare à passer à l'avance, lui permettant d'effectuer des passes plus longues.",
         "isUltimate": false
       },
       {
@@ -2234,7 +2234,7 @@
         "slot": 5,
         "name": "Tir tout terrain",
         "description": "Shinji Koganei possède de bonnes capacités athlétiques, lui permettant de tirer de n'importe où à l'intérieur de la ligne à 3 pts. En possession offensive, appuyez sur « Tir tout terrain »",
-        "talentText": "TPas en retrait éclair Le Pas en retrait éclair de Shinji Koganei offre plus de chances de faire tomber l'adversaire. [Portée tout terrain Les capacités athlétiques de Shinji Koganei lui confèrent une plus grande portée d'utilisation. [Esprit optimistel Grâce à son Esprit optimiste, Shinji Koganei a besoin de moins d'énergie cumulée pour utiliser son Tir tout terrain.",
+        "talentText": "[Pas en retrait éclair Le Pas en retrait éclair de Shinji Koganei offre plus de chances de faire tomber l'adversaire. [Portée tout terrain Les capacités athlétiques de Shinji Koganei lui confèrent une plus grande portée d'utilisation. [Esprit optimiste] Grâce à son Esprit optimiste, Shinji Koganei a besoin de moins d'énergie cumulée pour utiliser son Tir tout terrain.",
         "isUltimate": true
       }
     ],
@@ -2353,28 +2353,28 @@
         "slot": 1,
         "name": "Dribble violon",
         "description": "Shintarô Midorima feinte une percée d'un côté, puis effectue un Dribble violon dans le dos pour percer de l'autre côté. En possession offensive, appuyez sur « Dribble violon »",
-        "talentText": "[Tireur le plus stable] Après d'innombrables entraînements au tir à 3 pts, Shintarô Midorima maintient un taux de réussite élevé et stable, même sur les tirs en variation pendant une percée. [Variation de feinte La menace de tir terrifiante de Shintarô Midorima mobilise davantage le centre de gravité de l'adversaire, augmentant ses chances de le faire tomber lors de la transition vers la percée. [Violon élégant] Avec sa menace de tir extrême, la défense adverse se concentre souvent sur le haut du corps. Shintarô Midorima abaisse alors son centre de gravité et effectue un Dribble violon, avec plus de chances de faire tomber l'adversaire. [Vigilantı En dribble, Shintarô Midorima est toujours vigilant face aux mouvements du défenseur. S'il détecte une tentative d'interception, il utilise un Violon staccato pour percer l'adversaire, avec plus de chances d'éviter l'interception. [Silhouette agile Avec sa capacité d'observation exceptionnelle et ses qualités physiques solides, Shintarô Midorima s'adapte à la position défensive de l'adversaire pendant sa percée, avec une probabilité d'arrêt subi réduite. [Tour extérieure En tant que grand tireur d'élite, Shintarô Midorima dispose d'un avantage de taille face aux arrières adverses, réduisant le contest causé par tous les arrières sur ses tirs. [Silence à longue distance Shintarô Midorima perfectionne sans cesse sa technique de tir pour étendre sa portée, lui permettant d'utiliser le Tir sauté silence depuis plus loin. [Moment parfait] Shintarô Midorima tire pleinement parti des opportunités créées par sa percée. Si le Tir sauté en pas avant débouche sur une position ouverte, sa précision est améliorée.",
+        "talentText": "[Tireur le plus stable] Après d'innombrables entraînements au tir à 3 pts, Shintarô Midorima maintient un taux de réussite élevé et stable, même sur les tirs en variation pendant une percée. [Variation de feinte La menace de tir terrifiante de Shintarô Midorima mobilise davantage le centre de gravité de l'adversaire, augmentant ses chances de le faire tomber lors de la transition vers la percée. [Violon élégant] Avec sa menace de tir extrême, la défense adverse se concentre souvent sur le haut du corps. Shintarô Midorima abaisse alors son centre de gravité et effectue un Dribble violon, avec plus de chances de faire tomber l'adversaire. [Vigilant] En dribble, Shintarô Midorima est toujours vigilant face aux mouvements du défenseur. S'il détecte une tentative d'interception, il utilise un Violon staccato pour percer l'adversaire, avec plus de chances d'éviter l'interception. [Silhouette agile Avec sa capacité d'observation exceptionnelle et ses qualités physiques solides, Shintarô Midorima s'adapte à la position défensive de l'adversaire pendant sa percée, avec une probabilité d'arrêt subi réduite. [Tour extérieure En tant que grand tireur d'élite, Shintarô Midorima dispose d'un avantage de taille face aux arrières adverses, réduisant le contest causé par tous les arrières sur ses tirs. [Silence à longue distance Shintarô Midorima perfectionne sans cesse sa technique de tir pour étendre sa portée, lui permettant d'utiliser le Tir sauté silence depuis plus loin. [Moment parfait] Shintarô Midorima tire pleinement parti des opportunités créées par sa percée. Si le Tir sauté en pas avant débouche sur une position ouverte, sa précision est améliorée.",
         "isUltimate": false
       },
       {
         "slot": 2,
         "name": "Tir à 3 pts prêt en réception",
         "description": "Shintarô Midorima se tient prêt à tirer en position de réception. Au moment de la réception, il saute directement pour effectuer un tir à 3 pts. Zone de compétence, maintenez « Tir à 3 pts prêt en réception » pour un déclenchement automatique après réception",
-        "talentText": "Finstinct du tir à 3 pts] En cherchant constamment des opportunités à 3 pts, Shintarô Midorima bénéficie d'une précision de tir améliorée lorsque son tir en réception est en position ouverte. Arc haut La trajectoire plus haute du tir de Shintarô Midorima rend difficile pour l'adversaire de le contester, avec un taux de résistance au contest plus élevé [Relâche à ultra-longue distance À force de s'entraîner au tir à 3 pts jour après jour, Shintarô Midorima peut utiliser le Tir à 3 pts prêt en réception depuis plus loin. [Toujours prêt Toujours prêt derrière la ligne à 3 pts, Shintarô Midorima observe attentivement la position de ses coéquipiers et se prépare à tirer, permettant des connexions de tir à 3 pts en réception à plus longue distance.",
+        "talentText": "[Iinstinct du tir à 3 pts] En cherchant constamment des opportunités à 3 pts, Shintarô Midorima bénéficie d'une précision de tir améliorée lorsque son tir en réception est en position ouverte. Arc haut La trajectoire plus haute du tir de Shintarô Midorima rend difficile pour l'adversaire de le contester, avec un taux de résistance au contest plus élevé [Relâche à ultra-longue distance À force de s'entraîner au tir à 3 pts jour après jour, Shintarô Midorima peut utiliser le Tir à 3 pts prêt en réception depuis plus loin. [Toujours prêt Toujours prêt derrière la ligne à 3 pts, Shintarô Midorima observe attentivement la position de ses coéquipiers et se prépare à tirer, permettant des connexions de tir à 3 pts en réception à plus longue distance.",
         "isUltimate": false
       },
       {
         "slot": 3,
         "name": "Tir sauté pivot pendulaire",
         "description": "Shintarô Midorima pivote comme un pendule pour contourner l'adversaire, puis saute rapidement pour tirer. En possession offensive, appuyez sur « Tir sauté pivot pendulaire »",
-        "talentText": "[Grande amplitudel En utilisant sa taille pour effectuer des percées amples, Shintarô Midorima a plus de chances de faire tomber l'adversaire. Panier acrobatique] Lors d'une Feinte et pivot pendulaire, si la feinte fait sauter l'adversaire, marquer après le pivot pendulaire accorde de l'énergie d'Ultime supplémentaire. [Pendule à longue distance Shintarô Midorima possède une menace de tir à 3 pts plus éloignée que les autres extérieurs, augmentant la portée d'utilisation du Tir sauté pivot pendulaire. [Débordé Ses percées successives laissent l'adversaire Débordé, incapable de contester efficacement le tir final de Shintarô Midorima.",
+        "talentText": "[Grande amplitude] En utilisant sa taille pour effectuer des percées amples, Shintarô Midorima a plus de chances de faire tomber l'adversaire. Panier acrobatique] Lors d'une Feinte et pivot pendulaire, si la feinte fait sauter l'adversaire, marquer après le pivot pendulaire accorde de l'énergie d'Ultime supplémentaire. [Pendule à longue distance Shintarô Midorima possède une menace de tir à 3 pts plus éloignée que les autres extérieurs, augmentant la portée d'utilisation du Tir sauté pivot pendulaire. [Débordé Ses percées successives laissent l'adversaire Débordé, incapable de contester efficacement le tir final de Shintarô Midorima.",
         "isUltimate": false
       },
       {
         "slot": 4,
         "name": "Contest de l'émeraude",
         "description": "Face à un tir adverse, la taille exceptionnelle et la détente remarquable de Shintarô Midorima lui permettent de s'élever comme s'il perçait les cieux pour contester directement le ballon. Lorsque l'adversaire tire, appuyez sur « Contest de l'émeraude »",
-        "talentText": "[Tueur à 3 pts] Grâce à ses entraînements de tir à 3 pts jour et nuit, Shintarô Midorima maîtrise facilement le rythme et la trajectoire des tirs adverses, lui permettant de sauter. pour contester depuis plus loin. [Barrière émeraudej Lorsqu'il contre un tir adverse, ses qualités physiques exceptionnelles et son instinct de contre accumulé au fil des ans agissent comme une barrière, lui offrant une plus grande portée de contre. [Contact Avec ses conditions physiques exceptionnelles sur l'aile, Shintarô Midorima peut même rivaliser avec les intérieurs. Lors d'un dunk adverse, il est difficile de le repousser.",
+        "talentText": "[Tueur à 3 pts] Grâce à ses entraînements de tir à 3 pts jour et nuit, Shintarô Midorima maîtrise facilement le rythme et la trajectoire des tirs adverses, lui permettant de sauter. pour contester depuis plus loin. [Barrière émeraude] Lorsqu'il contre un tir adverse, ses qualités physiques exceptionnelles et son instinct de contre accumulé au fil des ans agissent comme une barrière, lui offrant une plus grande portée de contre. [Contact Avec ses conditions physiques exceptionnelles sur l'aile, Shintarô Midorima peut même rivaliser avec les intérieurs. Lors d'un dunk adverse, il est difficile de le repousser.",
         "isUltimate": false
       },
       {
@@ -2518,14 +2518,14 @@
         "slot": 3,
         "name": "Interception en percée",
         "description": "Shôichi Imayoshi observe les mouvements de l'adversaire, se penche et intercepte instantanément le ballon de l'adversaire. Lorsque l'adversaire est en possession du ballon, appuyez sur « Interception en percée »",
-        "talentText": "[Œil perçantı Shôichi Imayoshi observe discrètement l'adversaire avec un Œil perçant. Lorsqu'il détecte un relâchement, il percute immédiatement pour intercepter. [Maîtrise du ballon Après une interception, Shôichi Imayoshi utilise sa Maîtrise du ballon pour garder fermement le ballon sous contrôle. [Avantage du Contesti Lorsque Shôichi Imayoshi conteste l'adversaire, il profite de son inattention pour intercepter avec plus de chances de réussite.",
+        "talentText": "[Œil perçant] Shôichi Imayoshi observe discrètement l'adversaire avec un Œil perçant. Lorsqu'il détecte un relâchement, il percute immédiatement pour intercepter. [Maîtrise du ballon Après une interception, Shôichi Imayoshi utilise sa Maîtrise du ballon pour garder fermement le ballon sous contrôle. [Avantage du Contest] Lorsque Shôichi Imayoshi conteste l'adversaire, il profite de son inattention pour intercepter avec plus de chances de réussite.",
         "isUltimate": false
       },
       {
         "slot": 4,
         "name": "Dribble rapide",
         "description": "Shôichi Imayoshi déploie toute sa puissance et s'élance à une vitesse de dribble fulgurante, s'écartant du défenseur. En possession offensive, appuyez sur « Dribble rapide »",
-        "talentText": "TPas sauté d'écart Shôichi Imayoshi effectue un Pas sauté d'écart vers l'arrière pour prendre de la distance. Si l'adversaire ne suit pas et qu'il est en position ouverte, sa précision est plus élevée. [Démarrage en pas sauté Le Lay-up en pas sauté avant de Shôichi Imayoshi peut être déclenché depuis très loin, rendant difficile pour l'adversaire de suivre et de contester. [Rapide Le dribble rapide de Shôichi Imayoshi augmente sa vitesse de déplacement| en dribble. lEnchaînement latéral] Shôichi Imayoshi enchaîne rapidement son pas sauté latéral avec un tir, rendant le contest difficile pour l'adversaire.",
+        "talentText": "[Pas sauté d'écart Shôichi Imayoshi effectue un Pas sauté d'écart vers l'arrière pour prendre de la distance. Si l'adversaire ne suit pas et qu'il est en position ouverte, sa précision est plus élevée. [Démarrage en pas sauté Le Lay-up en pas sauté avant de Shôichi Imayoshi peut être déclenché depuis très loin, rendant difficile pour l'adversaire de suivre et de contester. [Rapide Le dribble rapide de Shôichi Imayoshi augmente sa vitesse de déplacement| en dribble. lEnchaînement latéral] Shôichi Imayoshi enchaîne rapidement son pas sauté latéral avec un tir, rendant le contest difficile pour l'adversaire.",
         "isUltimate": false
       },
       {
@@ -2671,7 +2671,7 @@
         "slot": 3,
         "name": "Lay-up latéral",
         "description": "Shun Izuki se tourne soudainement de côté dans les airs et effectue un lay-up de côté derrière son adversaire. Lorsque vous attaquez avec le ballon, appuyez sur « Lay-up latéral » pour déclencher.",
-        "talentText": "TAvantage latéral Shun Izuki utilise le côté pour éviter la défense adverse, ce qui lui donne un meilleur taux de réussite au lay-up. [Lay-up à longue distance Shun Izuki peut utiliser le Lay-up latéral à plus longue distance. [Prise au dépourvu] Le Lay-up latéral inattendu de Shun Izuki lors de sa percée ultra-rapide rend le tir difficile à contester pour l'adversaire.",
+        "talentText": "[Avantage latéral Shun Izuki utilise le côté pour éviter la défense adverse, ce qui lui donne un meilleur taux de réussite au lay-up. [Lay-up à longue distance Shun Izuki peut utiliser le Lay-up latéral à plus longue distance. [Prise au dépourvu] Le Lay-up latéral inattendu de Shun Izuki lors de sa percée ultra-rapide rend le tir difficile à contester pour l'adversaire.",
         "isUltimate": false
       },
       {
@@ -2685,7 +2685,7 @@
         "slot": 5,
         "name": "Œil d'Aigle",
         "description": "Shun Izuki active l'Œil d'Aigle pour suivre les positions de ses coéquipiers. Il peut effectuer des passes directement dans leurs mains à tout moment pendant son dribble ou sa percée. Lorsque vous attaquez avec le ballon, appuyez sur « Œil d'Aigle » pour déclencher.",
-        "talentText": "[Commandant du terrain Lorsque Shun Izuki active l'Œil d'Aigle, il voit l'ensemble du terrain avec une clarté cristalline et dirige le jeu. [Trajectoire optimale] Shun Izuki utilise l'Œil d'Aigle pour repérer les failles défensives et| choisit la meilleure trajectoire pour passer rapidement le ballon à ses coéquipiers. [passe stable] Les passes de l'Œil d'Aigle de Shun Izuki atterrissent directement entre les mains de ses coéquipiers. [Chimie parfaite] Lorsque Shun Izuki feinte avec une compétence offensive pour faire sauter le défenseur, puis utilise l'Œil d'Aigle en coordination avec son coéquipier, la précision de tir du coéquipier augmente [Ligne sécuriséej Shun Izuki utilise l'Œil d'Aigle pour lire les positions des défenseurs et délivre le ballon dans la voie de passe la plus sûre.",
+        "talentText": "[Commandant du terrain Lorsque Shun Izuki active l'Œil d'Aigle, il voit l'ensemble du terrain avec une clarté cristalline et dirige le jeu. [Trajectoire optimale] Shun Izuki utilise l'Œil d'Aigle pour repérer les failles défensives et| choisit la meilleure trajectoire pour passer rapidement le ballon à ses coéquipiers. [passe stable] Les passes de l'Œil d'Aigle de Shun Izuki atterrissent directement entre les mains de ses coéquipiers. [Chimie parfaite] Lorsque Shun Izuki feinte avec une compétence offensive pour faire sauter le défenseur, puis utilise l'Œil d'Aigle en coordination avec son coéquipier, la précision de tir du coéquipier augmente [Ligne sécurisée] Shun Izuki utilise l'Œil d'Aigle pour lire les positions des défenseurs et délivre le ballon dans la voie de passe la plus sûre.",
         "isUltimate": true
       }
     ],
@@ -2824,7 +2824,7 @@
         "slot": 3,
         "name": "Contre aérien",
         "description": "La détente exceptionnelle de Taiga Kagami lui permet, face à un tir adverse, de s'élever plus haut dans les airs pour contrer facilement le tir. Lorsque l'adversaire tire, appuyez sur « Contre aérien »",
-        "talentText": "hysique robustel Face à un lay-up ou un dunk adverse, Taiga Kagami, fort de son puissant physique, verrouille la raquette tel un mur infranchissable. Tje m'en occupe La grande envergure de Taiga Kagami lui permet de contester un plus grand rayon de rebonds. [Ardeur au combati L'ardeur combative de Taiga Kagami s'intensifie après chaque Assaut fantomatique réussi, lui accordant de l'énergie supplémentaire. Tje peux sauter Taiga Kagami se renforce face à l'adversité. Face à un lay-up ou un dunk adverse, il libère sa détente naturelle exceptionnelle pour intercepter le ballon à une hauteur encore plus élevée.",
+        "talentText": "[hysique robuste] Face à un lay-up ou un dunk adverse, Taiga Kagami, fort de son puissant physique, verrouille la raquette tel un mur infranchissable. Tje m'en occupe La grande envergure de Taiga Kagami lui permet de contester un plus grand rayon de rebonds. [Ardeur au combat] L'ardeur combative de Taiga Kagami s'intensifie après chaque Assaut fantomatique réussi, lui accordant de l'énergie supplémentaire. Tje peux sauter Taiga Kagami se renforce face à l'adversité. Face à un lay-up ou un dunk adverse, il libère sa détente naturelle exceptionnelle pour intercepter le ballon à une hauteur encore plus élevée.",
         "isUltimate": false
       },
       {
@@ -2984,7 +2984,7 @@
         "slot": 2,
         "name": "Contre rugissant",
         "description": "Face à un dunk ou un lay-up adverse, Taisuke Ôtsubo saute en rugissant pour stopper directement l'attaque. En défense contre un dunk ou un lay-up adverse, appuyez sur « Contre rugissant »",
-        "talentText": "[Taille et envergure En utilisant sa taille et| son envergure, Taisuke Ôtsubo peut contester des tirs plus hauts et plus lointains. [Bonus rugissantı Le contre rugissant de Taisuke Ôtsubo possède une puissance accrue, renversant plus facilement l'adversaire au sol. [pression rugissantej Le balayage rugissant de Taisuke Ôtsubo exerce une pression intense, causant une perturbation majeure même s'il ne réussit pas à contester le tir.",
+        "talentText": "[Taille et envergure En utilisant sa taille et| son envergure, Taisuke Ôtsubo peut contester des tirs plus hauts et plus lointains. [Bonus rugissant] Le contre rugissant de Taisuke Ôtsubo possède une puissance accrue, renversant plus facilement l'adversaire au sol. [pression rugissante] Le balayage rugissant de Taisuke Ôtsubo exerce une pression intense, causant une perturbation majeure même s'il ne réussit pas à contester le tir.",
         "isUltimate": false
       },
       {
@@ -3305,7 +3305,7 @@
         "slot": 5,
         "name": "Misdirection",
         "description": "En mouvement sans ballon, Tetsuya Kuroko utilise ses caractéristiques naturelles et les principes d'induction visuelle pour entrer dans l'état de Misdirection, disparaissant brièvement du champ de vision des adversaires. En mouvement sans ballon, appuyez sur « Misdirection »",
-        "talentText": "rEntrée aisée Le fait que Tetsuya Kuroko entre fréquemment en état de Misdirection lui permet de mieux maîtriser les principes d'induction visuelle, lui permettant d'y entrer plus facilement par la suite. [Traversée fantomatique] En modifiant sa posture de course, Tetsuya Kuroko réduit son volume de collision pour se déplacer plus librement sur le terrain.",
+        "talentText": "[Entrée aisée Le fait que Tetsuya Kuroko entre fréquemment en état de Misdirection lui permet de mieux maîtriser les principes d'induction visuelle, lui permettant d'y entrer plus facilement par la suite. [Traversée fantomatique] En modifiant sa posture de course, Tetsuya Kuroko réduit son volume de collision pour se déplacer plus librement sur le terrain.",
         "isUltimate": true
       }
     ],
@@ -3454,7 +3454,7 @@
         "slot": 1,
         "name": "Tir irrégulier",
         "description": "Les Tirs irréguliers de Yoshitaka Moriyama rendent difficile pour ses adversaires d'anticiper le moment de son tir. Zone de compétence, appuyez sur « Tir irrégulier »",
-        "talentText": "TTir irrégulier lointain après retour en sprint Grâce à son changement de direction rapide en Retour en sprint, Yoshitaka Moriyama empêche l'adversaire de contester le tir à temps, offrant à son Lancer flottant irrégulier après Retour en sprint un taux de réussite plus élevé. [prise au dépourvu La posture de tir irrégulière de Yoshitaka Moriyama empêche l'adversaire d'identifier rapidement son point de relâche, augmentant ainsi sa précision de tir. [Démarquage après retour en sprint Grâce à son changement de direction rapide en Retour en sprint, Yoshitaka Moriyama empêche l'adversaire de contester le tir à temps, offrant à son Lancer flottant irrégulier après Retour en sprint un taux de réussite plus élevé. [Imparable Après avoir fait tomber l'adversaire avec ses changements de direction variés, Yoshitaka Moriyama peut viser",
+        "talentText": "[Tir irrégulier lointain après retour en sprint Grâce à son changement de direction rapide en Retour en sprint, Yoshitaka Moriyama empêche l'adversaire de contester le tir à temps, offrant à son Lancer flottant irrégulier après Retour en sprint un taux de réussite plus élevé. [prise au dépourvu La posture de tir irrégulière de Yoshitaka Moriyama empêche l'adversaire d'identifier rapidement son point de relâche, augmentant ainsi sa précision de tir. [Démarquage après retour en sprint Grâce à son changement de direction rapide en Retour en sprint, Yoshitaka Moriyama empêche l'adversaire de contester le tir à temps, offrant à son Lancer flottant irrégulier après Retour en sprint un taux de réussite plus élevé. [Imparable Après avoir fait tomber l'adversaire avec ses changements de direction variés, Yoshitaka Moriyama peut viser",
         "isUltimate": false
       },
       {
@@ -3475,14 +3475,14 @@
         "slot": 4,
         "name": "Contest à un bras",
         "description": "Face à un tir adverse, Yoshitaka Moriyama étend les bras au maximum et saute pour contester le tir. Lors d'un contre adverse, appuyez sur « Contest à un bras »",
-        "talentText": "TAvantage à un bras] Yoshitaka Moriyama étend ses bras au maximum pour bénéficier| d'une plus grande portée de contre. [Contest maximal Même face à un tir impossible à contester, Yoshitaka Moriyama donne tout pour le contester, augmentant la pression psychologique sur le tireur. Boost d'accélération Grâce au Boost d'accélération, Yoshitaka Moriyama saute plus haut et plus loin, élargissant sa zone de contest.",
+        "talentText": "[Avantage à un bras] Yoshitaka Moriyama étend ses bras au maximum pour bénéficier| d'une plus grande portée de contre. [Contest maximal Même face à un tir impossible à contester, Yoshitaka Moriyama donne tout pour le contester, augmentant la pression psychologique sur le tireur. Boost d'accélération Grâce au Boost d'accélération, Yoshitaka Moriyama saute plus haut et plus loin, élargissant sa zone de contest.",
         "isUltimate": false
       },
       {
         "slot": 5,
         "name": "Tir sans effet",
         "description": "Yoshitaka Moriyama adopte une posture de tir unique et insaisissable pour ses adversaires, lui permettant d'effectuer un Tir sans rotation. Zone de compétence, appuyez sur « Tir sans effet »",
-        "talentText": "Portée étendue] Yoshitaka Moriyama ajuste sa propulsion de force pour effectuer des Tirs sans effet depuis plus loin. Tir sans effet",
+        "talentText": "[Portée étendue] Yoshitaka Moriyama ajuste sa propulsion de force pour effectuer des Tirs sans effet depuis plus loin. Tir sans effet",
         "isUltimate": true
       }
     ],
@@ -3603,28 +3603,28 @@
         "slot": 1,
         "name": "Interception éclair",
         "description": "En sprint, Yukio Kasamatsu jaillit instantanément vers l'avant et dévie le ballon de l'adversaire pendant sa course. En sprint, lorsque l'adversaire est en possession, appuyez sur « Interception éclair »",
-        "talentText": "rÉlan intrépide] Après avoir repoussé le ballon avec Interception éclair, Yukio Kasamatsu court avec détermination pour le récupérer, bénéficiant d'une vitesse de déplacement accrue pendant 3 s. TUne longueur d'avance] Après une interception réussie, la vitesse extrême de Yukio Kasamatsu lui permet de contrôler le ballon plus rapidement que les autres, augmentant ses chances de maîtrise après interception. Dans l'élan] En utilisant l'élan de son accélération pour dévier directement le ballon, Yukio Kasamatsu a plus de chances de le repousser. Tinstinct] Lorsque Yukio Kasamatsu déclenche un Contest éclair, il profite de l'instant où l'adversaire titule ou tient le ballon pour intervenir par pur instinct, avec des chances d'interception plus élevées.",
+        "talentText": "[Élan intrépide] Après avoir repoussé le ballon avec Interception éclair, Yukio Kasamatsu court avec détermination pour le récupérer, bénéficiant d'une vitesse de déplacement accrue pendant 3 s. TUne longueur d'avance] Après une interception réussie, la vitesse extrême de Yukio Kasamatsu lui permet de contrôler le ballon plus rapidement que les autres, augmentant ses chances de maîtrise après interception. Dans l'élan] En utilisant l'élan de son accélération pour dévier directement le ballon, Yukio Kasamatsu a plus de chances de le repousser. Tinstinct] Lorsque Yukio Kasamatsu déclenche un Contest éclair, il profite de l'instant où l'adversaire titule ou tient le ballon pour intervenir par pur instinct, avec des chances d'interception plus élevées.",
         "isUltimate": false
       },
       {
         "slot": 2,
         "name": "Percée à pleine vitesse",
         "description": "La vitesse de Yukio Kasamatsu est juste derrière celle de la Génération des Miracles. Lorsqu'il effectue une Percée à pleine vitesse, l'adversaire a du mal à suivre. Lorsque vous attaquez avec le ballon, appuyez sur « Percée à pleine vitesse » pour déclencher.",
-        "talentText": "[Mouvement fluidel Après sa percée, le Mouvement fluide de Yukio Kasamatsu enchaîne immédiatement avec un lay-up, rendant difficile pour l'adversaire de réagir à temps, avec une précision de lay-up plus élevée. [Feinte de passe et percée La feinte de passe de Yukio Kasamatsu distrait l'adversaire, rendant difficile pour lui de réagir à la percée qui suit, avec une probabilité d'arrêt subi réduite. TÉclair La vitesse de percée extrême de Yukio Kasamatsu rend difficile pour l'adversaire de le suivre, avec des chances d'Ankle Breaker plus élevées. [Polyvalent] Les directions de percée polyvalentes de Yukio Kasamatsu rendent difficile pour l'adversaire d'anticiper, avec des",
+        "talentText": "[Mouvement fluide] Après sa percée, le Mouvement fluide de Yukio Kasamatsu enchaîne immédiatement avec un lay-up, rendant difficile pour l'adversaire de réagir à temps, avec une précision de lay-up plus élevée. [Feinte de passe et percée La feinte de passe de Yukio Kasamatsu distrait l'adversaire, rendant difficile pour lui de réagir à la percée qui suit, avec une probabilité d'arrêt subi réduite. TÉclair La vitesse de percée extrême de Yukio Kasamatsu rend difficile pour l'adversaire de le suivre, avec des chances d'Ankle Breaker plus élevées. [Polyvalent] Les directions de percée polyvalentes de Yukio Kasamatsu rendent difficile pour l'adversaire d'anticiper, avec des",
         "isUltimate": false
       },
       {
         "slot": 3,
         "name": "Tir sauté en pivot",
         "description": "Yukio Kasamatsu pivote rapidement pour prendre de la distance face à l'adversaire, puis saute pour tirer. Zone de compétence, appuyez sur « Tir sauté en pivot »",
-        "talentText": "[Maintien de posture] En utilisant « Tir sauté en pivot » pendant sa percée, Yukio Kasamatsu conserve une posture de tir stable, avec une précision de tir plus élevée. Position ouvertel Avec son Arrêt brusque, la rapidité du tir de Yukio Kasamatsu lui permet d'obtenir plus facilement une position ouverte, avec un taux de réussite plus élevé. [Portée étenduel Yukio Kasamatsu bénéficie d'une portée étendue pour mieux créer de l'espace offensif pour ses coéquipiers, augmentant ainsi la portée d'utilisation de ses compétences. \"Espacej Lorsque Yukio Kasamatsu fait tomber l'adversaire pendant la phase de pivot d'un Tir sauté en pivot, il obtient un espace de tir plus dégagé, augmentant la précision du tir suivant.",
+        "talentText": "[Maintien de posture] En utilisant « Tir sauté en pivot » pendant sa percée, Yukio Kasamatsu conserve une posture de tir stable, avec une précision de tir plus élevée. Position ouvertel Avec son Arrêt brusque, la rapidité du tir de Yukio Kasamatsu lui permet d'obtenir plus facilement une position ouverte, avec un taux de réussite plus élevé. [Portée étendue] Yukio Kasamatsu bénéficie d'une portée étendue pour mieux créer de l'espace offensif pour ses coéquipiers, augmentant ainsi la portée d'utilisation de ses compétences. \"Espacej Lorsque Yukio Kasamatsu fait tomber l'adversaire pendant la phase de pivot d'un Tir sauté en pivot, il obtient un espace de tir plus dégagé, augmentant la précision du tir suivant.",
         "isUltimate": false
       },
       {
         "slot": 4,
         "name": "Passe de rugby",
         "description": "Yukio Kasamatsu effectue ses passes d'un geste de lancer de rugby, avec une vitesse de passe extrême. Lorsque vous attaquez avec le ballon, appuyez sur « Passe de rugby » pour déclencher.",
-        "talentText": "†Passe longue précise Grâce à sa technique de passe spéciale, Yukio Kasamatsu peut passer le ballon de façon sûre et précise même à un coéquipier éloigné Passage éclair Lorsque Yukio Kasamatsu utilise une passe Balle-éclair, le ballon traverse le terrain comme un éclair, rendant l'interception difficile pour l'adversaire. TPasse rapide Yukio Kasamatsu propulse le ballon vers son coéquipier d'un geste de lancer de rugby, à une vitesse de passe plus élevée. [Contre-attaque rapide] Après une interception réussie, Yukio Kasamatsu peut passer instantanément le ballon à son coéquipier même à très longue distance pour lancer rapidement la contre-attaque.",
+        "talentText": "[Passe longue précise Grâce à sa technique de passe spéciale, Yukio Kasamatsu peut passer le ballon de façon sûre et précise même à un coéquipier éloigné Passage éclair Lorsque Yukio Kasamatsu utilise une passe Balle-éclair, le ballon traverse le terrain comme un éclair, rendant l'interception difficile pour l'adversaire. TPasse rapide Yukio Kasamatsu propulse le ballon vers son coéquipier d'un geste de lancer de rugby, à une vitesse de passe plus élevée. [Contre-attaque rapide] Après une interception réussie, Yukio Kasamatsu peut passer instantanément le ballon à son coéquipier même à très longue distance pour lancer rapidement la contre-attaque.",
         "isUltimate": false
       },
       {
@@ -3758,7 +3758,7 @@
         "slot": 1,
         "name": "Percée explosive à changement de vitesse",
         "description": "Daiki Aomine conserve ses gestes de streetball : pendant son dribble, il marque une brève pause explosive du ballon puis accélère immédiatement pour dépasser l'adversaire. Zone. Percée instantanée En Zone, il abaisse son centre de gravité, peut enchaîner des percées sans limite et atteindre plus loin avec des gestes plus directs. En possession du ballon en attaque, appuyez sur « Percée explosive à changement de vitesse »",
-        "talentText": "[Changement de vitessel Les percées instantanées de Daiki Aomine, comparables à un changement de vitesse, sont quasi impossibles à suivre pour un adversaire qui n'est pas en état d'accélération, augmentant les chances de déclencher un Ankle Breaker. One-man-show] Après avoir gelé un adversaire, Daiki Aomine marque comme s'il se produisait sur une scène qui lui est| réservée, et gagne de l'énergie d'Ultime pour Zone Foudre. [Freinage anticipé] En état Zone, Daiki Aomine fait preuve d'une anticipation exceptionnelle. Lors d'une percée avec changement de direction, il lit la position de l'adversaire à l'avance et freine avant l'impact, ce qui réduit ses chances de se faire stopper| net. [Sens du danger Sa grande expérience du basket confère à Daiki Aomine un sens du danger extrêmement développé. Quand un adversaire tente une interception, Daiki Aomine a plus de chances de déclencher Zone. Percée latérale taquine.",
+        "talentText": "[Changement de vitesse] Les percées instantanées de Daiki Aomine, comparables à un changement de vitesse, sont quasi impossibles à suivre pour un adversaire qui n'est pas en état d'accélération, augmentant les chances de déclencher un Ankle Breaker. One-man-show] Après avoir gelé un adversaire, Daiki Aomine marque comme s'il se produisait sur une scène qui lui est| réservée, et gagne de l'énergie d'Ultime pour Zone Foudre. [Freinage anticipé] En état Zone, Daiki Aomine fait preuve d'une anticipation exceptionnelle. Lors d'une percée avec changement de direction, il lit la position de l'adversaire à l'avance et freine avant l'impact, ce qui réduit ses chances de se faire stopper| net. [Sens du danger Sa grande expérience du basket confère à Daiki Aomine un sens du danger extrêmement développé. Quand un adversaire tente une interception, Daiki Aomine a plus de chances de déclencher Zone. Percée latérale taquine.",
         "isUltimate": false
       },
       {
@@ -3772,21 +3772,21 @@
         "slot": 3,
         "name": "Percée instantanée et envol céleste",
         "description": "Après sa percée, Daiki Aomine fait face au défenseur, lève le ballon d'une main et le claque dans le panier avec une puissance d'envol céleste. Zone. Réflexes ultimes En Zone, il réagit aux situations dangereuses à une vitesse fulgurante : si son dunk est contré, il ajuste immédiatement sa posture à l'atterrissage et se lance dans la lutte pour le ballon Dans la zone de compétence, appuyez sur libre. « Percée instantanée et envol céleste »",
-        "talentText": "Rotation aérienne] Grâce à sa puissance de gainage, Daiki Aomine pivote en l'air avant de terminer par un dunk, avec plus de chances de projeter le contreur. Infaillible] En Zone, les dunks de Daiki Aomine ne ratent jamais : même si plusieurs adversaires sautent pour contester, il claque le ballon dans le panier avec assurance. rÉlan de foulée Quand il utilise Réception en foulée et envol, Daiki Aomine ajuste ses appuis après la foulée pour décoller avec plus de puissance, avec plus de chances de projeter l'adversaire. TAccélération et envol] L'élan de sa percée accélérée permet à Daiki Aomine de s'envoler depuis plus loin, avec une plus grande portée d'utilisation de la compétence. [Super repli Quand il utilise Dunk en revers en réception éclair, Daiki Aomine ramène le ballon entre les jambes pour charger un Super repli, puis claque le ballon avec plus de force, avec une meilleure réussite au dunk.",
+        "talentText": "[Rotation aérienne] Grâce à sa puissance de gainage, Daiki Aomine pivote en l'air avant de terminer par un dunk, avec plus de chances de projeter le contreur. Infaillible] En Zone, les dunks de Daiki Aomine ne ratent jamais : même si plusieurs adversaires sautent pour contester, il claque le ballon dans le panier avec assurance. rÉlan de foulée Quand il utilise Réception en foulée et envol, Daiki Aomine ajuste ses appuis après la foulée pour décoller avec plus de puissance, avec plus de chances de projeter l'adversaire. TAccélération et envol] L'élan de sa percée accélérée permet à Daiki Aomine de s'envoler depuis plus loin, avec une plus grande portée d'utilisation de la compétence. [Super repli Quand il utilise Dunk en revers en réception éclair, Daiki Aomine ramène le ballon entre les jambes pour charger un Super repli, puis claque le ballon avec plus de force, avec une meilleure réussite au dunk.",
         "isUltimate": false
       },
       {
         "slot": 4,
         "name": "Crochet latéral",
         "description": "Quand Daiki Aomine a le ballon, appuyez sur « Crochet latéral » pour qu'il se tourne de côté, s'élève et termine son tir en crochet. Zone. Crochet latéral en dérive En Zone, il dérive d'un côté en s'élevant pendant son crochet, créant de la distance avec l'adversaire pour finir son crochet en douceur. Dans la zone de compétence, appuyez sur « Crochet latéral »",
-        "talentText": "[N'importe quand, n'importe où] Grâce à son toucher de balle exceptionnel, Daiki Aomine peut lancer son crochet même loin du panier, avec une plus grande portée d'utilisation de la compétence. Espace ouvert] Quand Daiki Aomine utilise Crochet d'arrêt instantané ou Zone. Dérive instantanée, si un adversaire est victime d'un Ankle Breaker ou est gelé, l'espace de tir ouvert lui offre une meilleure précision. [Canon de précision Quand Daiki Aomine utilise Foudre. Coup de canon, il lève le ballon très haut et le plante dans le panier avec la précision d'un boulet de canon. Si aucun adversaire ne saute pour contester dans un rayon de 3 m, sa précision de tir augmente. [Frisson sauvagel Toujours survolté en match, Daiki Aomine impressionne toute la salle quand il marque avec Foudre. Coup de canon : son panier hors du commun et sa prise de tir inattendue stimulent fortement son instinct sauvage caché, et il gagne de l'énergie d'Ultime supplémentaire. [Tir à grande vitesse] Quand Daiki Aomine utilise Tir debout après avoir infligé un Ankle Breaker ou gelé un adversaire, sa sortie de balle est si rapide que les autres défenseurs ne peuvent pas arriver à temps pour le gêner efficacement, ce qui améliore sa résistance aux contests.",
+        "talentText": "[N'importe quand, n'importe où] Grâce à son toucher de balle exceptionnel, Daiki Aomine peut lancer son crochet même loin du panier, avec une plus grande portée d'utilisation de la compétence. Espace ouvert] Quand Daiki Aomine utilise Crochet d'arrêt instantané ou Zone. Dérive instantanée, si un adversaire est victime d'un Ankle Breaker ou est gelé, l'espace de tir ouvert lui offre une meilleure précision. [Canon de précision Quand Daiki Aomine utilise Foudre. Coup de canon, il lève le ballon très haut et le plante dans le panier avec la précision d'un boulet de canon. Si aucun adversaire ne saute pour contester dans un rayon de 3 m, sa précision de tir augmente. [Frisson sauvage] Toujours survolté en match, Daiki Aomine impressionne toute la salle quand il marque avec Foudre. Coup de canon : son panier hors du commun et sa prise de tir inattendue stimulent fortement son instinct sauvage caché, et il gagne de l'énergie d'Ultime supplémentaire. [Tir à grande vitesse] Quand Daiki Aomine utilise Tir debout après avoir infligé un Ankle Breaker ou gelé un adversaire, sa sortie de balle est si rapide que les autres défenseurs ne peuvent pas arriver à temps pour le gêner efficacement, ce qui améliore sa résistance aux contests.",
         "isUltimate": false
       },
       {
         "slot": 5,
         "name": "Zone",
         "description": "Le talent de basketteur sans égal de Daiki Aomine et sa concentration absolue lui permettent d'entrer facilement en Zone, augmentant sa réussite offensive et sa vitesse de déplacement, renforçant toutes ses compétences par une exécution plus rapide ou des mécaniques améliorées. En Zone, toute l'énergie d'Ultime supplémentaire obtenue en dehors de la régénération naturelle est convertie proportionnellement en durée de Zone. Appuyez sur « Zone » pour renforcer chaque compétence.",
-        "talentText": "Arrêt éclair] Lorsqu'il utilise Foudre. Ombre instantanée, Daiki Aomine apparaît devant| son adversaire en un éclair et a davantage de chances d'arrêter net sa percée ou son dribble. rÉveil sauvage] Dès l'ouverture du match, Daiki Aomine trouve rapidement son rythme, réveille son instinct sauvage et entre plus vite en Zone. Hors Zone, sa vitesse d'accumulation d'Ultime augmente. [Performance maximale] En état Zone, Daiki Aomine exploite 100 % de son potentiel et augmente encore sa vitesse de course avec et sans le ballon. [Mouvement de dimension supérieure] Une fois en état Zone, la vitesse de déplacement de Daiki Aomine devient presque impossible à égaler pour ses adversaires, et il a moins de risques de subir une interception en dribble. [Contre en mismatch Sous l'effet de Zone Foudre, Daiki Aomine rattrape rapidement ses adversaires et vient en aide en défense, même contre des joueurs qu'il ne marque pas directement, avec une portée de contre élargie.",
+        "talentText": "[Arrêt éclair] Lorsqu'il utilise Foudre. Ombre instantanée, Daiki Aomine apparaît devant| son adversaire en un éclair et a davantage de chances d'arrêter net sa percée ou son dribble. rÉveil sauvage] Dès l'ouverture du match, Daiki Aomine trouve rapidement son rythme, réveille son instinct sauvage et entre plus vite en Zone. Hors Zone, sa vitesse d'accumulation d'Ultime augmente. [Performance maximale] En état Zone, Daiki Aomine exploite 100 % de son potentiel et augmente encore sa vitesse de course avec et sans le ballon. [Mouvement de dimension supérieure] Une fois en état Zone, la vitesse de déplacement de Daiki Aomine devient presque impossible à égaler pour ses adversaires, et il a moins de risques de subir une interception en dribble. [Contre en mismatch Sous l'effet de Zone Foudre, Daiki Aomine rattrape rapidement ses adversaires et vient en aide en défense, même contre des joueurs qu'il ne marque pas directement, avec une portée de contre élargie.",
         "isUltimate": true
       }
     ],
@@ -3870,14 +3870,14 @@
         "slot": 1,
         "name": "Tomahawk à pas enflammé",
         "description": "En possession sans reprise de dribble, Taiga Kagami tient le ballon et effectue un pas sauté vers l'avant depuis la ligne des lancers francs pour prendre de l'élan, puis glisse et plane dans les airs pour terminer le dunk. Zone de compétence, appuyez sur « Tomahawk à pas enflammé »",
-        "talentText": "'Balayage du dragon de feu Lorsqu'il utilise Tomahawk à pas enflammé, Taiga Kagami s'élève vers le panier comme un dragon de feu, rendant la défense difficile à contenir avec une probabilité accrue de repousser l'adversaire. [Réflexes ultimes] En état Zone, les réflexes ultimes de Taiga Kagami lui permettent de faire face aux contres adverses avec plus de sang-froid, avec une probabilité accrue de déclencher la Passe dos extrême. [Talent de détentej Taiga Kagami possède un talent de détente inégalé, lui permettant d'utiliser Tomahawk à pas enflammé depuis plus loin. [Super suspension] Lorsqu'il utilise le Dunk replié, la suspension aérienne exceptionnelle de Taiga Kagami lui permet de dunker avec une posture plus stable dans les airs, avec une meilleure précision au dunk.",
+        "talentText": "[Balayage du dragon de feu Lorsqu'il utilise Tomahawk à pas enflammé, Taiga Kagami s'élève vers le panier comme un dragon de feu, rendant la défense difficile à contenir avec une probabilité accrue de repousser l'adversaire. [Réflexes ultimes] En état Zone, les réflexes ultimes de Taiga Kagami lui permettent de faire face aux contres adverses avec plus de sang-froid, avec une probabilité accrue de déclencher la Passe dos extrême. [Talent de détente] Taiga Kagami possède un talent de détente inégalé, lui permettant d'utiliser Tomahawk à pas enflammé depuis plus loin. [Super suspension] Lorsqu'il utilise le Dunk replié, la suspension aérienne exceptionnelle de Taiga Kagami lui permet de dunker avec une posture plus stable dans les airs, avec une meilleure précision au dunk.",
         "isUltimate": false
       },
       {
         "slot": 2,
         "name": "Percée étincelle",
         "description": "La percée de Taiga Kagami, aussi fulgurante qu'une étincelle, crée instantanément de la distance avec l'adversaire. Lorsque vous attaquez avec le ballon, appuyez sur « Percée étincelle » pour déclencher.",
-        "talentText": "TÉclair de flammel Taiga Kagami démarre instantanément sa percée, aussi rapide qu'un éclair de feu fugace, avec une probabilité accrue d'Ankle Breaker. Admiration Lorsqu'il utilise Zone. Dunk rapide de lame ardente, Taiga Kagami s'élève instantanément pour le dunk avant que l'adversaire ne puisse réagir. Si aucun adversaire dans un rayon de 2 m ne tente un contre, ce dunk restaure de l'énergie d'Ultime supplémentaire. \"Serpent de feu agile, Lorsqu'il utilise le Crossover du serpent de feu, Taiga Kagami ajuste sa posture avec souplesse selon le placement de l'adversaire, avec une probabilité d'arrêt subi réduite. [Coup de lame de feu Lorsqu'il utilise Zone. Lame ardente, la percée fulgurante de Taiga Kagami tranche la défense adverse comme une lame de feu, avec une probabilité accrue",
+        "talentText": "[Éclair de flamme] Taiga Kagami démarre instantanément sa percée, aussi rapide qu'un éclair de feu fugace, avec une probabilité accrue d'Ankle Breaker. Admiration Lorsqu'il utilise Zone. Dunk rapide de lame ardente, Taiga Kagami s'élève instantanément pour le dunk avant que l'adversaire ne puisse réagir. Si aucun adversaire dans un rayon de 2 m ne tente un contre, ce dunk restaure de l'énergie d'Ultime supplémentaire. \"Serpent de feu agile, Lorsqu'il utilise le Crossover du serpent de feu, Taiga Kagami ajuste sa posture avec souplesse selon le placement de l'adversaire, avec une probabilité d'arrêt subi réduite. [Coup de lame de feu Lorsqu'il utilise Zone. Lame ardente, la percée fulgurante de Taiga Kagami tranche la défense adverse comme une lame de feu, avec une probabilité accrue",
         "isUltimate": false
       },
       {
@@ -3891,7 +3891,7 @@
         "slot": 4,
         "name": "Tir rapide après percée instantanée",
         "description": "Pendant la Percée étincelle, Taiga Kagami peut s'arrêter brusquement et terminer le tir d'un relâche rapide. En état de Percée étincelle, appuyez sur « Tir rapide après percée instantanée »",
-        "talentText": "[Flammes propagées Tout en maximisant sa précision, Taiga Kagami étend sa portée de tir au maximum, lui permettant d'utiliser le Tir rapide après percée instantanée depuis plus loin. [Surhumain Le contrôle corporel surhumain de Taiga Kagami lui permet de stabiliser sa posture lors de l'utilisation de Tir rapide à pas enflammé, améliorant sa précision de tir. [Verticale explosivel Après avoir attrapé le ballon, Taiga Kagami s'élève directement pour postériser l'adversaire. Sa détente exceptionnelle lui lui offre un point de relâche extrêmement haut, avec une meilleure résistance au contest. [Œil de la tempête Lorsqu'il utilise Zone. Ouragan, la rotation latérale puissante et| rapide de Taiga Kagami donne à l'adversaire l'impression d'être dans l'œil d'une tempête, avec une probabilité d'Ankle Breaker accrue. TAlternance de flamme et pierre] Lorsqu'il utilise Feinte et percée étincelle, Taiga Kagami passe instantanément à la percée. Si l'adversaire est en marquage rapproché, la probabilité d'Ankle Breaker est plus élevée. [Vent sans forme La rotation instantanée de Taiga Kagami, semblable à un ouragan, pousse l'adversaire à paniquer et à effectuer des mouvements défensifs erronés. Si la rotation réussit à faire sauter l'adversaire, la précision de ce tir est améliorée.",
+        "talentText": "[Flammes propagées Tout en maximisant sa précision, Taiga Kagami étend sa portée de tir au maximum, lui permettant d'utiliser le Tir rapide après percée instantanée depuis plus loin. [Surhumain Le contrôle corporel surhumain de Taiga Kagami lui permet de stabiliser sa posture lors de l'utilisation de Tir rapide à pas enflammé, améliorant sa précision de tir. [Verticale explosive] Après avoir attrapé le ballon, Taiga Kagami s'élève directement pour postériser l'adversaire. Sa détente exceptionnelle lui lui offre un point de relâche extrêmement haut, avec une meilleure résistance au contest. [Œil de la tempête Lorsqu'il utilise Zone. Ouragan, la rotation latérale puissante et| rapide de Taiga Kagami donne à l'adversaire l'impression d'être dans l'œil d'une tempête, avec une probabilité d'Ankle Breaker accrue. TAlternance de flamme et pierre] Lorsqu'il utilise Feinte et percée étincelle, Taiga Kagami passe instantanément à la percée. Si l'adversaire est en marquage rapproché, la probabilité d'Ankle Breaker est plus élevée. [Vent sans forme La rotation instantanée de Taiga Kagami, semblable à un ouragan, pousse l'adversaire à paniquer et à effectuer des mouvements défensifs erronés. Si la rotation réussit à faire sauter l'adversaire, la précision de ce tir est améliorée.",
         "isUltimate": false
       },
       {

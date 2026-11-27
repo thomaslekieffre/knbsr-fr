@@ -16,7 +16,7 @@ export const A11Y_AUDIT_DATE = "2026-11-27";
 export const LEGAL_PUBLISHER: string = "LTECH Development";
 export const LEGAL_CONTACT: string = "thomas.lekieffredev@gmail.com";
 /** Hébergeur annoncé (déploiement prévu sur Vercel). À confirmer au déploiement. */
-export const LEGAL_HOST = "Vercel Inc. (vercel.com)";
+export const LEGAL_HOST = "Vercel Inc., 340 S Lemon Ave #4133, Walnut, CA 91789, États-Unis (vercel.com)";
 
 /** Gacha de vœu (joueur) : 10 tirages = 600 gemmes, soit 60 gemmes par tirage (relevé en jeu). Les autres bannières utilisent des tickets. */
 export const PULL_COST_GEMS = 60;
