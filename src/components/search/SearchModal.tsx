@@ -45,6 +45,7 @@ export default function SearchModal({ items }: { items: SearchItem[] }) {
   const onInputKey = (e: React.KeyboardEvent) => {
     if (e.key === "ArrowDown") { e.preventDefault(); setActive((a) => Math.min(a + 1, hits.length - 1)); }
     else if (e.key === "ArrowUp") { e.preventDefault(); setActive((a) => Math.max(a - 1, 0)); }
+    else if (e.key === "Escape") { e.preventDefault(); close(); }
     else if (e.key === "Enter" && hits[active]) { e.preventDefault(); go(hits[active].href); }
   };
 

@@ -36,3 +36,11 @@ Ordre de lecture/tabulation logique · focus jamais piégé · fonctions au clav
 | Date | Portée | Corrigé | Reste |
 |---|---|---|---|
 | 2026-11-27 | Toutes les pages publiques (build de production) | Repère `header`, `nav` nommés, un seul `h1` (fiche joueur), lien d'évitement traduit, contrastes (`--orange`, gris du calendrier), animation infinie supprimée, bouton Pause/Lecture des vidéos + `aria-describedby`, plan du site, page Accessibilité, pied de page avec 3 liens, liens `_blank` annoncés, reflow de la page Sources, textes 11 px → 12 px, portraits décoratifs dans les cartes | Pas de test lecteur d'écran ; pas de transcription dédiée des vidéos ; contact d'accessibilité = l'adresse de l'éditeur (`A11Y_CONTACT`) ; `lang` non posé sur les termes anglais isolés ; textes posés sur images non mesurés |
+
+
+## Thème sombre (2026-11-27)
+
+- Bascule « Mode sombre » (bouton `aria-pressed`, mémorisée, sinon réglage du système). Les couleurs passent par des jetons (`--ink`, `--panel`, `--soft`, `--line`, `--muted`…) redéfinis sous `:root[data-theme="dark"]`.
+- Règle : un **fond** bleu garde sa valeur claire (texte blanc dessus, ≥ 4,5:1) ; le **texte** bleu (liens, dates, étiquettes) est éclairci sous sombre (`.text-blue`, `.text-blue-deep` → #8fb8ff). Les zones qui restent claires dans les deux thèmes (héros d'accueil, texte du héros de la fiche) utilisent `.light-scope` / `.hero-bg`, qui remettent les jetons clairs.
+- Éviter les couleurs en dur dans les composants (`#…` en `style`) : utiliser un jeton ou une variable CSS.
+- Passe du 2026-11-27 : 20 pages auditées avec `tools/a11y/audit.js` en thème sombre, 0 défaut de contraste détecté après correction (liens bleus, étiquettes « Compétence », effets d'éveil, titres de groupes de la frise, pastilles actives). Non fait : mesure sur les dégradés et images (le script ne les évalue pas), test lecteur d'écran.

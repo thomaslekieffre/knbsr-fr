@@ -90,9 +90,9 @@ export default function EventsTimeline({ events, viewSwitch }: { events: GameEve
               const col = colorsOf(type);
               return (
                 <section key={type} aria-label={L.type(type)}>
-                  <h2 className="sticky left-0 m-0 flex items-center gap-2 border-b-2 border-line bg-panel px-4 py-1.5 text-sm font-black uppercase tracking-wide" style={{ color: col.ink }}>
+                  <h2 className="sticky left-0 m-0 flex items-center gap-2 border-b-2 border-line px-4 py-1.5 text-sm font-black uppercase tracking-wide" style={{ color: col.ink, background: col.tint }}>
                     <span aria-hidden="true" className="inline-block h-3 w-3 rounded-sm" style={{ background: col.solid }} />
-                    {L.type(type)} <span className="font-bold text-muted">({list.length})</span>
+                    {L.type(type)} <span className="font-bold">({list.length})</span>
                   </h2>
                   <ul className="m-0 list-none p-0">
                     {list.map(({ e, s, f }) => {

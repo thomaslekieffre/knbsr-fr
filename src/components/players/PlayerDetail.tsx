@@ -170,7 +170,7 @@ export default function PlayerDetail({ player: p }: { player: Player }) {
                 )}
                 <h3 className="m-0 text-xl font-black leading-tight">{s.name}</h3>
                 {p.hasSkillVideos && <SkillVideo src={`/videos/${p.slug}/${s.slot ?? i + 1}.mp4`} label={`${tr("Démonstration", "Demo")} : ${s.name}`} describedBy={s.description ? `skill-desc-${i + 1}` : undefined} name={s.name} description={s.description} icon={p.hasSkillIcons ? { slug: p.slug, slot: s.slot ?? i + 1, ultimate: !!s.isUltimate } : undefined} />}
-                <span className="text-xs font-extrabold uppercase" style={{ color: s.isUltimate ? "var(--orange)" : "var(--blue-deep)" }}>{s.isUltimate ? tr("Ultime", "Ultimate") : s.type ?? tr("Compétence", "Skill")}</span>
+                <span className={`text-xs font-extrabold uppercase ${s.isUltimate ? "" : "text-blue-deep"}`} style={s.isUltimate ? { color: "var(--orange)" } : undefined}>{s.isUltimate ? tr("Ultime", "Ultimate") : s.type ?? tr("Compétence", "Skill")}</span>
                 {s.description ? <p id={`skill-desc-${i + 1}`} className="m-0 text-sm leading-relaxed text-ink2">{s.description}</p> : <Soon label={`${tr("Description", "Description")} : ${t("common.soon")}`} />}
                 {s.talentText && (
                   <div className="mt-1 border-t-2 border-line pt-2">
@@ -201,7 +201,7 @@ export default function PlayerDetail({ player: p }: { player: Player }) {
                     <span className="hex flex h-24 w-24 items-center justify-center text-3xl font-black" style={{ background: on ? "linear-gradient(#FFC15A,#FF8A1F)" : "#c9d3e6", color: on ? "#4a2600" : "#4f5c79" }} aria-hidden="true">{n.index ?? i + 1}</span>
                   )}
                   <span className="text-[15px] font-black leading-tight">{n.name ?? `${tr("Nœud", "Node")} ${n.index ?? i + 1}`}</span>
-                  {n.effect && <span className="text-xl font-black" style={{ color: on ? "#a64b00" : "#4f5c79" }}>{n.effect}</span>}
+                  {n.effect && <span className="text-xl font-black" style={{ color: on ? "var(--orange)" : "var(--muted)" }}>{n.effect}</span>}
                   {n.unlocked != null && <Badge tone={on ? "warn" : "neutral"}>{on ? tr("Débloqué", "Unlocked") : tr("Verrouillé", "Locked")}</Badge>}
                   {n.description && <span className="text-xs leading-snug text-muted">{n.description}</span>}
                 </li>
