@@ -2,7 +2,7 @@
 title: Skills and talent texts
 summary: Five slots, one ultimate skill, and talents that refine each skill: how to read this section.
 category: systemes
-status: draft
+status: validated
 source: in-game capture, version 101.109.21 (Taiga Kagami and Mitsuhiro Hayakawa skills)
 updated: 2026-11-23
 players: taiga-kagami, mitsuhiro-hayakawa

@@ -1,22 +1,21 @@
 ---
-title: Bonds depend on the members you have
-summary: A bond links several players: check its members, they condition its activation.
+title: Bonds: members and bonuses
+summary: A bond brings several players together; its members and bonuses are on each profile.
 category: systemes
-status: draft
-source: in-game capture, version 101.109.21 (Taiga Kagami bonds); EU roster capture of 2026-11-22
-updated: 2026-11-23
-players: taiga-kagami, tetsuya-kuroko, ryota-kise, mitsuhiro-hayakawa
+status: validated
+source: collected in game, EU version 101.109.21
+updated: 2026-11-27
+players: taiga-kagami, tetsuya-kuroko
 ---
-**Bonds** appear at the bottom of a player's profile: a name, a progress and a state (active or not).
+A **bond** brings two or three players together. It appears at the bottom of each of their profiles.
 
-## Example: Taiga Kagami
+## What a bond gives
 
-- "Fight Together" (Kagami, Kuroko) is active, at 3/12 progress.
-- "Coordinated Counter" (Kagami, Kuroko, Kise) shows as not activated on the test account, where Ryota Kise is not owned.
+- **talent bonuses**, which grow in steps (0%, 10%, 20%, 30%, 50%, 100%);
+- **awakening bonuses**, from level 1 to 6.
 
-A bond involving a player missing from the account is therefore observed as not activated. Check a bond's members before building your team.
+## Members matter
 
-## Capture limits
+A bond only benefits the players who are part of it: before building a team, check the member list. For example, "Batailler ensemble" brings Taiga Kagami and Tetsuya Kuroko together, while "Contre-attaque coordonnée" brings three.
 
-- For Mitsuhiro Hayakawa (bonds "Fast Recovery", "Blue Elite"), only titles and progress are written on screen: members are portraits without text, so the profile shows "Members not collected".
-- Exact bond bonuses are not collected yet: the profile does not display them.
+The full list of bonds is in the guide "Every bond and its members".

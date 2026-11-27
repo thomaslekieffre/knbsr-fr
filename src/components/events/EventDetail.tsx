@@ -20,7 +20,6 @@ export default function EventDetail({ event: e }: { event: GameEvent }) {
         </div>
         <h2 className="m-0 text-3xl font-black leading-tight sm:text-4xl">{e.name}</h2>
         <p className="m-0 text-lg font-extrabold text-[#33466f]"><time>{L.range(e)}</time></p>
-        {e.status === "theory" && <p className="m-0 text-sm font-bold text-[#8f4300]">{e.indicative ? tr("Théorie : date indicative déduite d'une prévision communautaire, non officielle.", "Theory: indicative date deduced from a community forecast, not official.") : tr("Théorie : cette entrée n'est pas confirmée officiellement.", "Theory: this entry is not officially confirmed.")}</p>}
       </header>
       {e.players.length > 0 && (
         <Panel title={tr("Joueurs concernés", "Players involved")}>

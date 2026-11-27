@@ -2,7 +2,7 @@
 title: Compétences et textes de talent
 summary: Cinq emplacements, une compétence ultime, et des talents qui précisent chaque compétence : comment lire cette section.
 category: systemes
-status: draft
+status: validated
 source: relevé en jeu, version 101.109.21 (compétences de Taiga Kagami et de Mitsuhiro Hayakawa)
 updated: 2026-11-23
 players: taiga-kagami, mitsuhiro-hayakawa

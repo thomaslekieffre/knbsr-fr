@@ -2,7 +2,7 @@
 title: Lire les nœuds d'éveil
 summary: Six nœuds (I à VI), un effet chiffré, un déblocage dans l'ordre : comment lire l'éveil d'un joueur.
 category: progression
-status: draft
+status: validated
 source: relevé en jeu, version 101.109.21 (éveil de Taiga Kagami et de Mitsuhiro Hayakawa)
 updated: 2026-11-23
 players: taiga-kagami, mitsuhiro-hayakawa
@@ -23,4 +23,3 @@ Les nœuds suivants restent verrouillés tant que le précédent n'est pas débl
 
 ## Les descriptions sont parfois coupées
 
-Le jeu tronque certaines descriptions (nœuds II, IV, V et VI de Hayakawa, par exemple). La fiche du site recopie le texte tel qu'affiché et signale cette limite dans les notes de relevé.

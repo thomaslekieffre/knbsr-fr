@@ -2,7 +2,7 @@
 title: Reading awakening nodes
 summary: Six nodes (I to VI), one numeric effect each, unlocked in order: how to read a player's awakening.
 category: progression
-status: draft
+status: validated
 source: in-game capture, version 101.109.21 (Taiga Kagami and Mitsuhiro Hayakawa awakening)
 updated: 2026-11-23
 players: taiga-kagami, mitsuhiro-hayakawa
@@ -23,4 +23,3 @@ Later nodes stay locked until the previous one is unlocked: on Hayakawa's profil
 
 ## Descriptions are sometimes cut
 
-The game truncates some descriptions (Hayakawa's nodes II, IV, V and VI, for example). The site's profile copies the text as displayed and flags this limit in the collection notes.

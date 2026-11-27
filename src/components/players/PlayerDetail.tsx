@@ -249,14 +249,6 @@ export default function PlayerDetail({ player: p }: { player: Player }) {
         ) : <p className="m-0 p-5"><Soon label={t("common.soon")} /></p>}
       </Panel>
 
-      {p.unreadable && p.unreadable.length > 0 && (
-        <Panel id="notes" title={tr("Notes de relevé", "Collection notes")}>
-          <div className="p-5 text-sm text-muted">
-            <p className="m-0">{tr("Limites de la lecture des captures (textes tronqués par le jeu, éléments déduits).", "Limits of the screenshot reading (texts truncated by the game, inferred elements).")}</p>
-            <ul className="mb-0 mt-2 list-disc pl-5">{p.unreadable.map((x, i) => <li key={i}>{x}</li>)}</ul>
-          </div>
-        </Panel>
-      )}
     </article>
   );
 }

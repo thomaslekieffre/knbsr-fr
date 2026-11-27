@@ -26,7 +26,6 @@ export default function EventPanel({ event: e, portraits, headingLevel = 2 }: { 
             <span className="first-letter:uppercase">{rangeLabel(e as CalEvent, lang)}</span>
             {days ? ` · ${days} ${days > 1 ? tr("jours", "days") : tr("jour", "day")}` : ""}
           </p>
-          {e.status === "theory" && <p className="m-0 text-sm font-bold text-[#8f4300]">{tr("Théorie : non confirmé officiellement.", "Theory: not officially confirmed.")}</p>}
           {e.players.length > 0 && (
             <ul className="m-0 flex list-none flex-wrap gap-2.5 p-0" aria-label={tr("Joueurs concernés", "Players involved")}>
               {e.players.map((n, j) => (

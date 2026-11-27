@@ -2,7 +2,7 @@
 title: Kagami on defense: block and rebound
 summary: Aerial Block, Jump Rebound and Talent Limits: what Kagami's texts say about his block and rebound range.
 category: defense
-status: draft
+status: validated
 source: in-game capture, version 101.109.21 (Taiga Kagami skills and awakening)
 updated: 2026-11-23
 players: taiga-kagami

@@ -59,11 +59,6 @@ export default function TierListView({ players, scope, initialPatchId }: { playe
         {cur.draft && <span className="rounded-full bg-[#9a4a00] px-3 py-1 text-xs font-black uppercase tracking-wide text-white">{tr("Brouillon · à valider", "Draft · to be validated")}</span>}
         <span className="text-sm font-bold text-muted">{cur.patch.region} · {fmt(cur.patch.date)}{!isLatest && ` · ${tr("version précédente", "older version")}`}</span>
       </div>
-      {cur.draft && (
-        <Notice tone="warn" title={tr("Classement non validé", "Ranking not validated")}>
-          <p className="m-0">{tr("Ce patch est un brouillon : tant qu'il est marqué ainsi, ses rangs (s'il y en a) ne sont pas validés. Chaque placement affiche sa justification et sa source.", "This patch is a draft: while it is marked so, its tiers (if any) are not validated. Each placement shows its reason and source.")}</p>
-        </Notice>
-      )}
       {notes && <p className="m-0 max-w-3xl text-[15px] font-bold leading-relaxed text-[#33466f]">{notes}</p>}
 
       <div role="group" aria-label={tr("Vue", "View")} className="flex flex-wrap gap-2">

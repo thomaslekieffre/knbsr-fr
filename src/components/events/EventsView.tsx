@@ -39,23 +39,11 @@ export default function EventsView({ events, portraitSlugs }: { events: GameEven
 
   return (
     <>
-      <div className="flex flex-wrap items-center gap-2 text-sm font-bold text-muted">
-        <Badge tone="ok">✓ {t("common.confirmed")}</Badge> {tr("annonce officielle sourcée", "official, sourced announcement")}
-        <Badge tone="warn">? {t("common.theory")}</Badge> {tr("non confirmé (jamais une date inventée)", "unconfirmed (never an invented date)")}
-      </div>
-
       <form onSubmit={(e) => e.preventDefault()} className="flex flex-wrap items-end gap-3.5 rounded-2xl border-[3px] border-white bg-white p-4 shadow-[0_4px_14px_rgba(20,50,110,.15)] sm:px-5" aria-label={tr("Filtres", "Filters")} id="filtres-evenements">
         <label className="field">Type
           <select className="input" value={type} onChange={(e) => setType(e.target.value)}>
             <option value="">{t("common.all")}</option>
             {types.map((k) => <option key={k} value={k}>{L.type(k)}</option>)}
-          </select>
-        </label>
-        <label className="field">{tr("Statut", "Status")}
-          <select className="input" value={status} onChange={(e) => setStatus(e.target.value as "" | GameEvent["status"])}>
-            <option value="">{t("common.all")}</option>
-            <option value="confirmed">{t("common.confirmed")}</option>
-            <option value="theory">{t("common.theory")}</option>
           </select>
         </label>
         {dirty && <button type="button" className="btn2 !py-2" onClick={() => { setType(""); setStatus(""); }}>{t("common.reset")}</button>}

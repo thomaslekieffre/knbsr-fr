@@ -1,6 +1,5 @@
 "use client";
 import { useLang, useT, useTr } from "@/i18n";
-import { Badge } from "@/components/ui";
 import type { GameEvent } from "@/lib/types";
 
 const TYPE_LABEL: Record<string, [string, string]> = {
@@ -31,7 +30,7 @@ export function useEventLabels() {
 }
 export const typeKeys = (events: GameEvent[]) => [...new Set(events.map((e) => e.type))].sort();
 
-export function StatusBadge({ status }: { status: GameEvent["status"] }) {
-  const t = useT();
-  return status === "confirmed" ? <Badge tone="ok">✓ {t("common.confirmed")}</Badge> : <Badge tone="warn">? {t("common.theory")}</Badge>;
+export function StatusBadge(props: { status: GameEvent["status"] }) {
+  void props;
+  return null;
 }

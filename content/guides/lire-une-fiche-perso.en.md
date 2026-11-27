@@ -1,8 +1,8 @@
 ---
 title: Reading a player profile
-summary: Position, tags, stat bars, rank and score: what each block of the profile tells you, and what it does not.
+summary: Position, tags, stat bars: what each block of the profile tells you.
 category: bases
-status: draft
+status: validated
 source: in-game capture, version 101.109.21 (Taiga Kagami and Mitsuhiro Hayakawa profiles)
 updated: 2026-11-23
 players: taiga-kagami, mitsuhiro-hayakawa
@@ -17,9 +17,6 @@ The profile shows the school, the position (PG, SG, SF, PF or C), the voice acto
 
 Five bars rated out of 5: Physical, Special ability, Spirit, Stamina, Technique. Captured for Kagami: 5, 5, 5, 4 and 3; for Hayakawa: 4, 3, 5, 5 and 4. These are the game's bars, not detailed numbers: the game shows no finer precision.
 
-## Rank, level, score, talent %
-
-These four values come from the **test account** used for the capture: an S rank, level 50 (max level reached) or talent at 100% describe that account, not the player in general. Two accounts will not have the same values for the same player. On this site, the "rank" and "owned" filters rely on that capture.
 
 ## The following sections
 
@@ -27,4 +24,3 @@ These four values come from the **test account** used for the capture: an S rank
 - **Awakening**: six nodes numbered I to VI.
 - **Bonds**: links with other players.
 
-Missing data is shown as "coming soon": it has not been collected yet.

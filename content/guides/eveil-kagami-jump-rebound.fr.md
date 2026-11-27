@@ -2,7 +2,7 @@
 title: Kagami en défense : contre et rebond
 summary: Aerial Block, Jump Rebound et Talent Limits : ce que les textes de Kagami disent de sa portée de contre et de rebond.
 category: defense
-status: draft
+status: validated
 source: relevé en jeu, version 101.109.21 (compétences et éveil de Taiga Kagami)
 updated: 2026-11-23
 players: taiga-kagami

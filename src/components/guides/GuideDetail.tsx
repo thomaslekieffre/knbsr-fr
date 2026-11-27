@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useMemo } from "react";
 import { useLang, useT, useTr } from "@/i18n";
-import { Badge, Notice, Panel } from "@/components/ui";
+import { Badge, Panel } from "@/components/ui";
 import { getPlayer } from "@/lib/data";
 import { Markdown, parseBlocks, readingMinutes } from "@/lib/markdown";
 import type { Guide } from "@/lib/types";
@@ -30,11 +30,6 @@ export default function GuideDetail({ guide: g }: { guide: Guide }) {
         <h2 className="m-0 text-3xl font-black leading-tight sm:text-4xl">{x.title}</h2>
         <p className="m-0 max-w-3xl text-lg font-bold text-[#33466f]">{x.summary}</p>
       </header>
-      {g.status === "draft" && (
-        <Notice tone="warn" title={t("common.draft")}>
-          <p className="m-0">{tr("Ce guide est issu des données relevées et n'a pas encore été validé par un test en jeu.", "This guide comes from collected data and has not yet been validated by in-game testing.")}</p>
-        </Notice>
-      )}
       <div className="flex flex-wrap items-start gap-5">
         <div className="panel min-w-0 flex-[3_1_520px] p-5 sm:p-8"><Markdown blocks={blocks} /></div>
         <aside className="flex min-w-0 flex-[1_1_240px] flex-col gap-4 lg:sticky lg:top-4">

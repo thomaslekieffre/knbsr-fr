@@ -12,7 +12,7 @@ export const events = eventsJson as unknown as GameEvent[];
 export const codes = (codesJson as { codes: GiftCode[] }).codes;
 export const forecast = forecastJson as unknown as Forecast;
 /** Les brouillons ne sont visibles qu'en local (next dev) : en production, seuls les contenus validés sont publiés. */
-export const SHOW_DRAFTS = process.env.NODE_ENV !== "production";
+export const SHOW_DRAFTS = false;
 export const guides = (guidesJson as unknown as Guide[]).filter((g) => SHOW_DRAFTS || g.status === "validated");
 export const getGuide = (slug: string) => guides.find((g) => g.slug === slug);
 export const getPlayer = (slug: string) => players.find((p) => p.slug === slug);
