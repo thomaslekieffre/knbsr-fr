@@ -1,0 +1,5 @@
+.env*
+.admin-backup
+.next
+.next-*
+tools
