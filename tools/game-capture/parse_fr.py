@@ -185,4 +185,4 @@ def main():
         if nodes: p["awakening"]={"nodes":nodes}
         json.dump(p,open(f"{B.OUTD}/{slug}.json.fr","w"),ensure_ascii=False,indent=1)
         print("ok",key,slug,len(sk),"comp.",len(skins),"skins",len(bonds),"liens",len(nodes),"éveils")
-main()
+if __name__ == "__main__": main()

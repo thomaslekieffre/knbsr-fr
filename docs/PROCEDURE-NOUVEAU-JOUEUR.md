@@ -90,6 +90,15 @@ Coordonnées utiles (si un script doit être adapté) : onglets de fiche Détail
 ```
 python3 parse_fr.py <clé>        # écrit ~/Desktop/kuroko-game-captures/extracted/players/<slug>.json.fr
 ```
+**Puis la seconde lecture des compétences et des liens** (ajout 2026-11-29, plus fiable que `parse_fr.py` sur ces deux points) :
+```
+cd ocr && swiftc -O ocr2.swift -o ocr2 && swiftc -O spell.swift -o spell && cd ..   # une seule fois
+python3 reocr_skills.py <clé>    # ~8 min pour 27 joueurs ; écrit extracted/_reocr/skills.json (cache OCR dans $REOCR_WORK)
+python3 apply_reocr.py --dry     # aperçu, puis sans --dry : reporte descriptions + textes de talent dans extracted/players/
+python3 reocr_bonds.py --dry     # paliers de liens écrits sur deux lignes, puis sans --dry
+```
+`apply_reocr.py` liste les textes qui ne finissent pas par une ponctuation : la plupart sont normaux (ligne bleue « …appuyez sur », « se déclenche passivement… ») ; un texte de talent coupé au milieu d'une phrase = fenêtre trop longue pour 6 défilements → recapturer avec plus de pas. Ensuite, passer le **correcteur** sur tous les textes du site (une ligne par texte sur l'entrée de `ocr/spell`, qui rend les mots inconnus) ; les mots inconnus restants doivent être des noms, des termes de basket (dunk, lay-up, contest…) ou des coquilles du jeu lui-même (« titule », Kasamatsu #1 : vérifié sur l'image, laissé tel quel).
+
 **Relire le résultat** (nom, école, tags, 5 compétences, éveils, liens, skins), corriger les fautes d'OCR **à la main dans le JSON** (accents, `[Titre]` mal lus, noms de membres), puis renommer `.json.fr` → `.json`. Ne pas écraser un fichier relu sans le vouloir. Champs inconnus du schéma = rejet par `npm run validate:data` (schéma : `scripts/player-schema.mjs`).
 Contrôles : stats = 5 barres de 1 à 5 ; `position` ∈ PG/SG/SF/PF/C ; noms de membres de liens = noms canoniques des 27+ joueurs ; pas de rang/niveau/score/talent %/possédé dans ce qui est publié (ils sont ignorés à la construction des données, mais ne pas les ajouter à la main).
 
@@ -184,10 +193,20 @@ Mettre à jour aussi les **événements existants** qui changent (ex. liste des 
 
 ---
 
+- **OCR des fenêtres de compétence** (2026-11-29) : `parse_fr.py` dédoublonnait les lignes des captures défilées par ressemblance, ce qui supprimait des lignes voisines proches (« En contestant un **rebond, Atsushi Murasakibara étend ses bras** avec… ») ; le texte de talent, gris clair, était mal lu et les crochets 「」 devenaient `T`, `r`, `'`, `•`… `reocr_skills.py` corrige : recadrage ×2 + contraste, lecture **fr** (accents) **et ja** (crochets justes, sans accents) puis report des titres, recollage **géométrique** (décalage de défilement mesuré entre captures), choix de la lecture d'une ligne au **correcteur macOS** (`ocr/spell`).
+- **Lignes coupées** : une ligne tronquée en haut/bas d'une capture est retirée, **sauf en bas de la dernière** (fin du texte). Ne pas fusionner deux lignes voisines au-dessous de 0,92 de ressemblance (Kise #3 : deux lignes quasi identiques, une perdue).
+- **Noms de compétence sur deux lignes** (« Réception et tir rapide / à bras tendu ») : la fin du nom déborde dans la description ; `apply_reocr.py` garde le nom de la première lecture et retire ce débordement.
+- **Liens** : les paliers écrits sur deux lignes étaient coupés (« Précision de » / « Précision del ») → `reocr_bonds.py`. Sur ces fenêtres, **ne pas agrandir ni contraster** l'image (le texte très clair disparaît). Le jeu écrit bien « tir mi-distance » (sans « à »).
+- **Texte trop long** : Midorima #5 (talent) dépasse 6 défilements ; la fin (« …lors de son Accélération de fixation, bénéficiant d'une… ») n'a jamais été capturée. À recapturer.
+- **Chemins** : les scripts de travail pointaient encore vers `kuroko-datamine` / `kuroba-builder` après le renommage (corrigé le 2026-11-29). `parse_fr.py` ne lance plus `main()` à l'import (importé par `reocr_*.py`).
+
+---
+
 ## 7. Journal des passes (additif)
 
 | Date | Joueur(s) / sujet | Fait | Reste / à surveiller |
 |---|---|---|---|
+| 2026-11-29 | Fautes d'OCR, 27 joueurs | Seconde lecture des 135 compétences (descriptions + talents) et des paliers de liens : lignes perdues retrouvées, crochets de titres, accents ; 64 → 1 mot inconnu du correcteur (« titule », coquille du jeu) ; 63 paliers de liens complétés ; 5 titres corrigés à la main | Midorima #5 : fin du talent jamais capturée (recapture) ; éveils et skins : aucun mot suspect au correcteur |
 | 2026-11-25 → 27 | Les 27 joueurs du lancement EU (+ ZONE Daiki Aomine du 25/11) | Détails, compétences (texte de talent complet), éveils, liens, skins, icônes, vignettes, vidéos (135), grands visuels et portraits détourés, Hall des événements et gacha en français, calendrier | Winter Cup sans date ; boutiques non relevées ; textes de talent avec quelques fautes d'OCR ; portraits en 288 px |
 
 ---
