@@ -125,6 +125,16 @@ listJson(path.join(dmExtracted, "players")).forEach((f) => ingest(f, "datamine")
 // 3. manuel
 listJson(path.join(root, "data/players")).forEach((f) => ingest(f, "manual"));
 
+// Sans le dossier des captures (ex. build Vercel) : les fiches et les événements générés et commités font foi.
+// On ne les reconstruit pas depuis le seed (qui ne contient que quelques fiches) : ils sont relus tels quels.
+const committedPlayers = path.join(root, "src/data/players.generated.json");
+const FROZEN = !fs.existsSync(dmExtracted) && fs.existsSync(committedPlayers);
+if (FROZEN) {
+  players.clear();
+  for (const p of JSON.parse(fs.readFileSync(committedPlayers, "utf8"))) players.set(p.slug, p);
+  console.log("[build-data] captures absentes : fiches et événements commités conservés (src/data/*.generated.json)");
+}
+
 // Résolution des membres de bonds en slugs quand le joueur existe.
 const byName = new Map([...players.values()].map((p) => [p.name, p.slug]));
 for (const p of players.values()) {
@@ -228,9 +238,9 @@ for (const e of evOut) {
 for (const e of evOut) delete e.region;
 // Affichage : événements confirmés datés (début et fin) + prévisions de bannières ; ni autres théories, ni entrées permanentes.
 const evShown = evOut.filter((e) => e.indicative || (e.status === "confirmed" && e.start && e.end));
-fs.writeFileSync(path.join(dataDir, "events.generated.json"), JSON.stringify(evShown, null, 2) + "\n");
+if (!FROZEN) fs.writeFileSync(path.join(dataDir, "events.generated.json"), JSON.stringify(evShown, null, 2) + "\n");
 // Prévision pour l'interface : items avec date de début indicative et id d'événement (n°0 = événement d'ancre confirmé).
-if (forecast) {
+if (forecast && !FROZEN) {
   const fEvents = forecastEvents(forecast);
   const anchorEvent = evOut.find((e) => e.id === forecast.anchor.eventId);
   if (!anchorEvent) { console.error(`[build-data] événement d'ancre introuvable : ${forecast.anchor.eventId}`); process.exit(1); }
@@ -281,4 +291,4 @@ if (gl.errors.length) { console.error("[build-data] guides invalides :"); gl.err
 fs.writeFileSync(path.join(dataDir, "guides.generated.json"), JSON.stringify(gl.guides, null, 2) + "\n");
 
 console.log(`[build-data] ${patches.length} patch(s) de tier list, ${community.length} tier list(s) communautaire(s), ${gl.guides.length} guide(s) ;`);
-console.log(`[build-data] ${out.length} joueurs, ${rm.length} événements affichés, ${skippedEvents} ignorés (hors INCLUDED_REGIONS) (${fs.existsSync(evSrc) ? path.basename(evSrc) : "aucune source"}) ; datamine ${fs.existsSync(dm) ? "trouvé" : "absent -> seed"}`);
+console.log(`[build-data] ${out.length} joueurs, ${rm.length} événements affichés, ${skippedEvents} ignorés (hors INCLUDED_REGIONS) (${fs.existsSync(evSrc) ? path.basename(evSrc) : "aucune source"}) ; datamine ${FROZEN ? "absent -> données commitées conservées" : fs.existsSync(dm) ? "trouvé" : "absent -> seed"}`);
