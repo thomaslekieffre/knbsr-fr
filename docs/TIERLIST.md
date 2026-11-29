@@ -35,7 +35,7 @@ Chaque version est un fichier `data/tierlists/<patchId>.json` (le nom du fichier
 4. Vérifier `/tier-list` (onglet « Changements »), puis committer le JSON de patch **et** le `.generated.json`.
 5. Retirer `draft` une fois validé.
 
-Le premier fichier, `eu-launch.json` (« Lancement EU, 12 nov. 2026 »), est un brouillon où tous les joueurs sont non classés.
+Aucune tier list n'est publiée pour l'instant (le classement provisoire « Lancement EU » sur les barres de stats a été retiré le 2026-11-29 : les tier lists sont écrites à la main). Sans patch précédent, `npm run tier:new` crée un squelette où tous les joueurs sont non classés. Tant qu'aucun patch publié (non brouillon) n'existe, le site affiche « Aucune tier list publiée pour l'instant ».
 
 ## Galerie, globale et tier lists utilisateur
 

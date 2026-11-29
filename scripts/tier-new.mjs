@@ -19,11 +19,11 @@ if (fs.existsSync(target)) fail(`${id}.json existe déjà`);
 const prevs = fs.readdirSync(dir).filter((n) => n.endsWith(".json")).map((n) => JSON.parse(fs.readFileSync(path.join(dir, n), "utf8")))
   .sort((a, b) => a.patch.date.localeCompare(b.patch.date) || a.patch.id.localeCompare(b.patch.id));
 const prev = prevs[prevs.length - 1];
-if (!prev) fail("aucun patch précédent à copier");
-if (date < prev.patch.date) console.warn(`[tier:new] attention : ${date} est antérieure au patch précédent (${prev.patch.date})`);
+if (prev && date < prev.patch.date) console.warn(`[tier:new] attention : ${date} est antérieure au patch précédent (${prev.patch.date})`);
 
-const next = JSON.parse(JSON.stringify(prev));
-next.patch = { id, name, date, region: regionArg || prev.patch.region };
+// Premier patch : squelette vide (tous les joueurs arrivent en « non classés » ci-dessous).
+const next = prev ? JSON.parse(JSON.stringify(prev)) : { patch: {}, positions: {} };
+next.patch = { id, name, date, region: regionArg || prev?.patch.region || "EU" };
 next.draft = true;
 delete next.notes;
 
@@ -42,5 +42,5 @@ if (fs.existsSync(playersFile)) {
 const errs = validateTierPatch(next);
 if (errs.length) fail(`le patch copié est invalide :\n  - ${errs.join("\n  - ")}`);
 fs.writeFileSync(target, JSON.stringify(next, null, 2) + "\n");
-console.log(`[tier:new] ${path.relative(root, target)} créé depuis « ${prev.patch.name} » (${added} joueur(s) ajouté(s) en non classés, draft: true).`);
+console.log(`[tier:new] ${path.relative(root, target)} créé ${prev ? `depuis « ${prev.patch.name} »` : "(premier patch)"} (${added} joueur(s) ajouté(s) en non classés, draft: true).`);
 console.log("Étapes suivantes : éditer les rangs (reason + source obligatoires), puis `npm run validate:data && npm run data`.");
