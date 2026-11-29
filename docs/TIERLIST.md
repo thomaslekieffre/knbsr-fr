@@ -22,15 +22,15 @@ Chaque version est un fichier `data/tierlists/<patchId>.json` (le nom du fichier
 
 - Postes : `PG SG SF PF C`, plus `?` pour les joueurs au poste inconnu dans le jeu. Un joueur doit être dans le poste de sa fiche.
 - Rangs : `S A B C D` et `unranked` (« non classés »).
-- Un joueur **classé** exige `reason` (justification) et `source` (URL ou relevé daté). Un joueur non classé n'a besoin de rien.
+- Un joueur **classé** exige `reason` (justification). `source` (URL ou relevé daté) est **facultative** : sans source, le classement est l'avis de l'auteur et aucune ligne « Source » n'est affichée. Un joueur non classé n'a besoin de rien.
 - `reason` et `notes` : chaîne simple, ou `{ "fr": "…", "en": "…" }` (recommandé).
 - `draft: true` affiche le bandeau « Brouillon · à valider ». Passer à `false` (ou retirer) uniquement après validation.
-- Aucun classement ne doit être inventé : sans justification sourcée, laisser en `unranked`.
+- Chaque joueur classé a une justification (l'avis de l'auteur suffit) ; sans justification, laisser en `unranked`.
 
 ## Workflow de mise à jour à chaque patch
 
 1. `npm run tier:new -- <id> "<nom du patch>" <YYYY-MM-DD> [région]` : copie le dernier patch (nouveau fichier en `draft: true`, nouveaux joueurs ajoutés en non classés).
-2. Éditer `data/tierlists/<id>.json` : déplacer les joueurs concernés, renseigner `reason` et `source`.
+2. Éditer `data/tierlists/<id>.json` : déplacer les joueurs concernés, renseigner `reason` (et `source` si le classement s'appuie sur une source).
 3. `npm run validate:data && npm run data` (vérifie schéma, slugs, doublons ; régénère `src/data/tierlists.generated.json`).
 4. Vérifier `/tier-list` (onglet « Changements »), puis committer le JSON de patch **et** le `.generated.json`.
 5. Retirer `draft` une fois validé.

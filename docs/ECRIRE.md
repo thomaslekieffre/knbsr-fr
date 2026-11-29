@@ -95,8 +95,8 @@ Une entrée dans `data/codes.json`, liste `codes` :
 
 Aucune tier list n'est publiée pour l'instant : elles sont écrites à la main.
 
-- **Avec l'admin** (le plus simple) : Tier lists → « Nouveau patch », placer les joueurs par poste (et dans la globale si voulu), donner pour chaque joueur classé une **justification** et une **source**, puis décocher « brouillon ».
-- **À la main** : `npm run tier:new -- <id> "<nom du patch>" <AAAA-MM-JJ>` crée `data/tierlists/<id>.json` avec tous les joueurs en « non classés » ; déplacer les joueurs dans `S`/`A`/`B`/`C`/`D`, remplir `reason` et `source`, puis passer `"draft": false`.
+- **Avec l'admin** (le plus simple) : Tier lists → « Nouveau patch », placer les joueurs par poste (et dans la globale si voulu), donner pour chaque joueur classé une **justification** (la **source** est facultative : laisse-la vide si c'est ton avis), puis décocher « brouillon ».
+- **À la main** : `npm run tier:new -- <id> "<nom du patch>" <AAAA-MM-JJ>` crée `data/tierlists/<id>.json` avec tous les joueurs en « non classés » ; déplacer les joueurs dans `S`/`A`/`B`/`C`/`D`, remplir `reason` (et `source` si besoin), puis passer `"draft": false`.
 
 Un patch en `"draft": true` n'est affiché nulle part sur le site (seulement dans l'admin) : c'est l'état de travail. Le format complet, la globale et les listes communautaires : [TIERLIST.md](TIERLIST.md).
 

@@ -57,7 +57,7 @@ tools/game-capture/     scripts de capture/OCR/détourage (copie versionnée ; c
 
 ## Règles
 
-- Rien n'est inventé : valeur manquante = « à venir » ; aucune date d'événement estimée, sauf les dates **indicatives** de la prévision communautaire (toujours marquées « théorie ») ; aucun classement sans justification sourcée.
+- Rien n'est inventé : valeur manquante = « à venir » ; aucune date d'événement estimée, sauf les dates **indicatives** de la prévision communautaire (toujours marquées « théorie ») ; aucun classement sans justification (la source est facultative : l'avis de l'auteur suffit).
 - « Rang », « niveau », « score », « talent % » viennent du compte de test et sont présentés comme tels.
 - i18n sans routage par locale : choix FR/EN en localStorage ; chaque texte a ses deux langues (dictionnaires typés `src/i18n`, `useTr("fr", "en")`, guides FR+EN obligatoires).
 - Accessibilité : liens/boutons sémantiques, focus visible, contrastes AA, menu latéral devenant menu mobile.

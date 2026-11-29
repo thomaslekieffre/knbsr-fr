@@ -29,7 +29,6 @@ export function validateTierPatch(j, slugs = null, file = "$") {
       if (e.reason !== undefined && !isLoc(e.reason)) errs.push(`${here}.reason : chaîne ou {fr,en} attendu`);
       if (e.source !== undefined && typeof e.source !== "string") errs.push(`${here}.source : chaîne attendue`);
       if (tier !== "unranked" && !(isStr(e.reason) || (isObj(e.reason) && isLoc(e.reason)))) errs.push(`${here} : un joueur classé doit avoir une "reason" (justification)`);
-      if (tier !== "unranked" && !e.source) errs.push(`${here} : un joueur classé doit avoir une "source"`);
       const key = `${where}:${e.slug}`;
       if (seen.has(key)) errs.push(`${here} : ${e.slug} déjà présent (${seen.get(key)})`);
       seen.set(key, `${at.replace(`${file}.`, "")}`);

@@ -91,7 +91,7 @@ function PatchEditor({ data, playerMap, reload }: { data: Loaded; playerMap: Rec
   const missingFor = (slug: string) => {
     if (!patch) return false;
     const pl = placementOf(patch, scope, slug);
-    return !!pl && pl.tier !== "unranked" && (!pl.entry.reason || !pl.entry.source);
+    return !!pl && pl.tier !== "unranked" && !pl.entry.reason;
   };
 
   return (
@@ -130,7 +130,7 @@ function PatchEditor({ data, playerMap, reload }: { data: Loaded; playerMap: Rec
             <div role="group" aria-label="Périmètre" className="flex flex-wrap gap-2">
               {SCOPES.map((s) => s).concat(["?" as never]).map((s) => <button key={s} type="button" className="pill !min-h-[44px] !px-4" aria-pressed={scope === s} onClick={() => setScope(s)}>{SCOPE_LABEL(s)}</button>)}
             </div>
-            {scope === "global" && <Notice tone="info" title="Liste globale"><p className="m-0">Établie à la main, tous postes confondus ; indépendante des listes par poste. Un joueur classé doit avoir une justification et une source.</p></Notice>}
+            {scope === "global" && <Notice tone="info" title="Liste globale"><p className="m-0">Établie à la main, tous postes confondus ; indépendante des listes par poste. Un joueur classé doit avoir une justification ; la source est facultative.</p></Notice>}
             <TierRows
               rows={TIER_ROWS} slugs={rowsData} players={playerMap} bank={bank}
               onMove={(slug, to) => setPatch(movePlayer(patch, scope, slug, to as TierKey | null))}
@@ -178,7 +178,7 @@ function PlacementForm({ patch, scope, slug, onChange }: { patch: TierPatch; sco
     <div className="grid gap-3 [grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))]">
       <Field label="Justification (FR) *"><textarea className="input min-h-[72px]" value={fr} onChange={(e) => { setFr(e.target.value); push(e.target.value, en, src); }} /></Field>
       <Field label="Justification (EN, facultative)"><textarea className="input min-h-[72px]" value={en} onChange={(e) => { setEn(e.target.value); push(fr, e.target.value, src); }} /></Field>
-      <Field label="Source *" hint="Lien ou description de la source"><input className="input" value={src} onChange={(e) => { setSrc(e.target.value); push(fr, en, e.target.value); }} /></Field>
+      <Field label="Source (facultatif)" hint="Lien ou relevé ; vide si le classement est ton propre avis"><input className="input" value={src} onChange={(e) => { setSrc(e.target.value); push(fr, en, e.target.value); }} /></Field>
     </div>
   );
 }
