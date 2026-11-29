@@ -53,8 +53,12 @@ export default function LegalView() {
         <div className="panel-head"><h2 id="l-data" className={h2}>{tr("Données personnelles et cookies", "Personal data and cookies")}</h2></div>
         <div className="prose-game p-5 sm:p-[22px]">
           <p>{tr(
-            "Le site ne demande aucun compte, ne collecte aucune donnée personnelle et n'utilise aucun cookie, aucun traceur publicitaire ni outil de mesure d'audience.",
-            "The site asks for no account, collects no personal data and uses no cookies, advertising trackers or audience-measurement tools.",
+            "Le site ne demande aucun compte, ne collecte aucune donnée personnelle et n'utilise aucun cookie ni traceur publicitaire.",
+            "The site asks for no account, collects no personal data and uses no cookies or advertising trackers.",
+          )}</p>
+          <p>{tr(
+            "Mesure d'audience : le site utilise Vercel Web Analytics, sans cookie et sans stockage dans votre navigateur. Il compte des visites de façon agrégée (pages vues, pays, type d'appareil, navigateur, site d'origine) ; aucune adresse IP n'est conservée et un visiteur n'est reconnu que par une empreinte anonyme renouvelée chaque jour, qui ne permet pas de le suivre d'un jour à l'autre ni d'un site à l'autre.",
+            "Audience measurement: the site uses Vercel Web Analytics, with no cookies and nothing stored in your browser. It counts visits in aggregate (page views, country, device type, browser, referring site); no IP address is kept and a visitor is only recognised by an anonymous fingerprint renewed every day, which cannot track them from one day to the next or across sites.",
           )}</p>
           <p>{tr(
             "Il enregistre uniquement dans votre navigateur (stockage local, qui ne quitte pas votre appareil) : votre langue (FR/EN), vos tier lists créées et le dernier joueur mis en avant sur l'accueil (le temps de la session). Vous pouvez les effacer en vidant les données du site dans votre navigateur. Un lien de partage de tier list encode la liste dans la partie « # » de l'adresse : elle n'est pas envoyée au serveur.",
@@ -65,8 +69,8 @@ export default function LegalView() {
             "Like any host, the hosting provider may keep technical connection logs (IP address, date) for security and service operation, under its own policy.",
           )}</p>
           <p>{tr(
-            "Conformément au RGPD et à la loi Informatique et Libertés, vous disposez de droits d'accès, de rectification et d'effacement ; comme aucune donnée n'est collectée par le site, il n'y a rien à rectifier ou effacer côté éditeur. Pour toute question, utilisez le contact ci-dessus.",
-            "Under the GDPR and the French Data Protection Act you have rights of access, rectification and erasure; since the site collects no data, there is nothing to rectify or erase on the publisher's side. For any question, use the contact above.",
+            "Conformément au RGPD et à la loi Informatique et Libertés, vous disposez de droits d'accès, de rectification et d'effacement ; comme le site ne collecte aucune donnée personnelle (la mesure d'audience est anonyme et agrégée), il n'y a rien à rectifier ou effacer côté éditeur. Pour toute question, utilisez le contact ci-dessus.",
+            "Under the GDPR and the French Data Protection Act you have rights of access, rectification and erasure; since the site collects no personal data (audience measurement is anonymous and aggregated), there is nothing to rectify or erase on the publisher's side. For any question, use the contact above.",
           )}</p>
         </div>
       </section>

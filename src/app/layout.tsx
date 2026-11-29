@@ -5,6 +5,7 @@ import { LangProvider } from "@/i18n";
 import Sidebar from "@/components/Sidebar";
 import Footer from "@/components/Footer";
 import SkipLink from "@/components/SkipLink";
+import { Analytics } from "@vercel/analytics/next";
 import SearchModal from "@/components/search/SearchModal";
 import { buildSearchItems } from "@/lib/searchItems";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
@@ -45,6 +46,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </div>
           </div>
         </LangProvider>
+        <Analytics />
       </body>
     </html>
   );

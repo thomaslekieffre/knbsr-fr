@@ -6,7 +6,7 @@ Les visuels (portraits, grands visuels) sont des **captures du jeu**, utilisées
 
 ## Stack
 
-Next.js 16 (App Router, pages statiques) + TypeScript + Tailwind CSS v4, police Nunito (`next/font`), images `next/image`. Données en JSON dans le dépôt, aucun appel externe, aucun secret. Déployé sur Vercel : **https://knbsr-fr.vercel.app** (chaque `git push` sur `main` met le site à jour). `NEXT_PUBLIC_SITE_URL` (optionnel, par défaut cette adresse) fixe l'URL absolue du sitemap et des métadonnées OpenGraph.
+Next.js 16 (App Router, pages statiques) + TypeScript + Tailwind CSS v4, police Nunito (`next/font`), images `next/image`. Données en JSON dans le dépôt, aucun secret. Mesure d'audience : Vercel Web Analytics (sans cookie, statistiques dans l'onglet Analytics du projet Vercel). Déployé sur Vercel : **https://knbsr-fr.vercel.app** (chaque `git push` sur `main` met le site à jour). `NEXT_PUBLIC_SITE_URL` (optionnel, par défaut cette adresse) fixe l'URL absolue du sitemap et des métadonnées OpenGraph.
 
 **Écrire du contenu** (guides, événements, codes, tier lists) : voir [`docs/ECRIRE.md`](docs/ECRIRE.md).
 
