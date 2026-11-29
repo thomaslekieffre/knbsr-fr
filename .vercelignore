@@ -1,5 +1,6 @@
+/.env*
 .env*
-.admin-backup
-.next
-.next-*
-tools
+/.admin-backup
+/.next
+/.next-*
+/tools
