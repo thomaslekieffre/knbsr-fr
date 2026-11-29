@@ -6,7 +6,9 @@ Les visuels (portraits, grands visuels) sont des **captures du jeu**, utilisées
 
 ## Stack
 
-Next.js 16 (App Router, pages statiques) + TypeScript + Tailwind CSS v4, police Nunito (`next/font`), images `next/image`. Données en JSON dans le dépôt, aucun appel externe, aucun secret. Déployable sur Vercel (non déployé ici). `NEXT_PUBLIC_SITE_URL` (optionnel) fixe l'URL absolue du sitemap et des métadonnées OpenGraph.
+Next.js 16 (App Router, pages statiques) + TypeScript + Tailwind CSS v4, police Nunito (`next/font`), images `next/image`. Données en JSON dans le dépôt, aucun appel externe, aucun secret. Déployé sur Vercel : **https://knbsr-fr.vercel.app** (chaque `git push` sur `main` met le site à jour). `NEXT_PUBLIC_SITE_URL` (optionnel, par défaut cette adresse) fixe l'URL absolue du sitemap et des métadonnées OpenGraph.
+
+**Écrire du contenu** (guides, événements, codes, tier lists) : voir [`docs/ECRIRE.md`](docs/ECRIRE.md).
 
 ## Démarrage
 
@@ -37,7 +39,7 @@ public/portraits|heroes visuels du jeu
 scripts/                build-data, validate-data, tier-new (+ schémas)
 src/data/*.generated.json  JSON générés (à committer)
 src/components, src/lib, src/i18n
-docs/                   DATA.md, TIERLIST.md, GUIDES.md, ACCESSIBILITE.md (passe RGAA), PROCEDURE-NOUVEAU-JOUEUR.md (à lire en entier avant d'ajouter un joueur)
+docs/                   ECRIRE.md (écrire et publier du contenu), DATA.md, TIERLIST.md, GUIDES.md, ACCESSIBILITE.md (passe RGAA), PROCEDURE-NOUVEAU-JOUEUR.md (à lire en entier avant d'ajouter un joueur)
 tools/game-capture/     scripts de capture/OCR/détourage (copie versionnée ; copie de travail dans ~/Desktop/kuroko-game-captures/tools)
 ```
 
