@@ -127,7 +127,11 @@ listJson(path.join(root, "data/players")).forEach((f) => ingest(f, "manual"));
 // Sans le dossier des captures (ex. build Vercel) : les fiches et les événements générés et commités font foi.
 // On ne les reconstruit pas depuis le seed (qui ne contient que quelques fiches) : ils sont relus tels quels.
 const committedPlayers = path.join(root, "src/data/players.generated.json");
-const FROZEN = !fs.existsSync(dmExtracted) && fs.existsSync(committedPlayers);
+// On teste la présence de fiches, pas seulement du dossier : sur Vercel, .vercelignore retire les
+// fichiers de datamine/ mais peut laisser les dossiers vides.
+const dmPlayersDir = path.join(dmExtracted, "players");
+const hasCaptures = fs.existsSync(dmPlayersDir) && fs.readdirSync(dmPlayersDir).some((n) => n.endsWith(".json"));
+const FROZEN = !hasCaptures && fs.existsSync(committedPlayers);
 if (FROZEN) {
   players.clear();
   for (const p of JSON.parse(fs.readFileSync(committedPlayers, "utf8"))) players.set(p.slug, p);
