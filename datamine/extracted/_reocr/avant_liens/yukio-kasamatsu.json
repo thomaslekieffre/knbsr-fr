@@ -1,0 +1,143 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "yukio-kasamatsu",
+ "name": "Yukio Kasamatsu",
+ "school": "Lycée Kaijô",
+ "cv": "Sôichirô Hoshi",
+ "tags": [
+  "Interception",
+  "Passe"
+ ],
+ "title": "Le capitaine qui mène Kaijô",
+ "position": "PG",
+ "level": 50,
+ "level_max": true,
+ "score": 1022,
+ "talent_progress_pct": 54,
+ "stats_bars": {
+  "physical_ability": 4,
+  "special_ability": 4,
+  "spirit": 4,
+  "stamina": 4,
+  "technique": 4
+ },
+ "stats_bars_max": 5,
+ "owned": true,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Interception éclair",
+   "description": "En sprint, Yukio Kasamatsu jaillit instantanément vers l'avant et dévie le ballon de l'adversaire pendant sa course. En sprint, lorsque l'adversaire est en possession, appuyez sur « Interception éclair »",
+   "is_ultimate": false,
+   "talent_text": "[Élan intrépide] Après avoir repoussé le ballon avec Interception éclair, Yukio Kasamatsu court avec détermination pour le récupérer, bénéficiant d'une vitesse de déplacement accrue pendant 3 s. [Une longueur d'avance] Après une interception réussie, la vitesse extrême de Yukio Kasamatsu lui permet de contrôler le ballon plus rapidement que les autres, augmentant ses chances de maîtrise après interception. [Dans l'élan] En utilisant l'élan de son accélération pour dévier directement le ballon, Yukio Kasamatsu a plus de chances de le repousser. [Instinct] Lorsque Yukio Kasamatsu déclenche un Contest éclair, il profite de l'instant où l'adversaire titule ou tient le ballon pour intervenir par pur instinct, avec des chances d'interception plus élevées."
+  },
+  {
+   "slot": 2,
+   "name": "Percée à pleine vitesse",
+   "description": "La vitesse de Yukio Kasamatsu est juste derrière celle de la Génération des Miracles. Lorsqu'il effectue une Percée à pleine vitesse, l'adversaire a du mal à suivre. Lorsque vous attaquez avec le ballon, appuyez sur « Percée à pleine vitesse » pour déclencher.",
+   "is_ultimate": false,
+   "talent_text": "[Mouvement fluide] Après sa percée, le Mouvement fluide de Yukio Kasamatsu enchaîne immédiatement avec un lay-up, rendant difficile pour l'adversaire de réagir à temps, avec une précision de lay-up plus élevée. [Feinte de passe et percée] La feinte de passe de Yukio Kasamatsu distrait l'adversaire, rendant difficile pour lui de réagir à la percée qui suit, avec une probabilité d'arrêt subi réduite. [Éclair] La vitesse de percée extrême de Yukio Kasamatsu rend difficile pour l'adversaire de le suivre, avec des chances d'Ankle Breaker plus élevées. [Polyvalent] Les directions de percée polyvalentes de Yukio Kasamatsu rendent difficile pour l'adversaire d'anticiper, avec des chances d'Ankle Breaker plus élevées."
+  },
+  {
+   "slot": 3,
+   "name": "Tir sauté en pivot",
+   "description": "Yukio Kasamatsu pivote rapidement pour prendre de la distance face à l'adversaire, puis saute pour tirer. Zone de compétence, appuyez sur « Tir sauté en pivot »",
+   "is_ultimate": false,
+   "talent_text": "[Maintien de posture] En utilisant « Tir sauté en pivot » pendant sa percée, Yukio Kasamatsu conserve une posture de tir stable, avec une précision de tir plus élevée. [Position ouverte] Avec son Arrêt brusque, la rapidité du tir de Yukio Kasamatsu lui permet d'obtenir plus facilement une position ouverte, avec un taux de réussite plus élevé. [Portée étendue] Yukio Kasamatsu bénéficie d'une portée étendue pour mieux créer de l'espace offensif pour ses coéquipiers, augmentant ainsi la portée d'utilisation de ses compétences. [Espace] Lorsque Yukio Kasamatsu fait tomber l'adversaire pendant la phase de pivot d'un Tir sauté en pivot, il obtient un espace de tir plus dégagé, augmentant la précision du tir suivant."
+  },
+  {
+   "slot": 4,
+   "name": "Passe de rugby",
+   "description": "Yukio Kasamatsu effectue ses passes d'un geste de lancer de rugby, avec une vitesse de passe extrême. Lorsque vous attaquez avec le ballon, appuyez sur « Passe de rugby » pour déclencher.",
+   "is_ultimate": false,
+   "talent_text": "†Passe longue précise Grâce à sa technique de passe spéciale, Yukio Kasamatsu peut passer le ballon de façon sûre et précise même à un coéquipier éloigné. [Passage éclair] Lorsque Yukio Kasamatsu utilise une passe Balle-éclair, le ballon traverse le terrain comme un éclair, rendant l'interception difficile pour l'adversaire. [Passe rapide] Yukio Kasamatsu propulse le ballon vers son coéquipier d'un geste de lancer de rugby, à une vitesse de passe plus élevée. [Contre-attaque rapide] Après une interception réussie, Yukio Kasamatsu peut passer instantanément le ballon à son coéquipier même à très longue distance pour lancer rapidement la contre-attaque."
+  },
+  {
+   "slot": 5,
+   "name": "Éclat de Kaijô",
+   "description": "Yukio Kasamatsu entre en état d'Éclat, augmentant considérablement sa vitesse de déplacement et sa vitesse de dribble pendant 25 s. Lorsque l'énergie est suffisante, appuyez sur « Éclat de Kaijô »",
+   "is_ultimate": true,
+   "talent_text": "[Charge éclair] En état d'Éclat, la vitesse de déplacement extrême de Yukio Kasamatsu lui permet de voler le ballon à l'insu de l'adversaire, avec des chances d'interception plus élevées. [Fente éclair] En état d'Éclat, la silhouette agile de Yukio Kasamatsu lui permet de se déplacer rapidement même en pleine circulation, avec un volume de collision réduit. [Dribble éclair] En état d'Éclat, le rythme de dribble plus rapide de Yukio Kasamatsu rend difficile pour l'adversaire de trouver une opportunité d'interception, avec une probabilité d'interception subie réduite. [En pleine forme] Lorsque Yukio Kasamatsu marque avec Riposte d'éclat, cette contre-attaque rapide le met rapidement en condition de match, lui accordant de l'énergie d'Ultime supplémentaire. [Éclat-éclair] Lorsque Yukio Kasamatsu traverse l'adversaire avec Éclat fluide pour la 2e fois consécutive, sa silhouette rapide a plus de chances de faire tomber l'adversaire. [Relâche stable] En utilisant « Tir sauté d'Éclat », Yukio Kasamatsu conserve une stabilité de tir tout en effectuant un relâche extrêmement rapide, améliorant sa précision à mi-distance et à 3 pts."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Étoile Cool",
+   "bonus": "Contrôle du ballon +3",
+   "status": "NEW",
+   "image": "/skins/yukio-kasamatsu/etoile-cool.jpg"
+  },
+  {
+   "name": "Uniforme de Kaijô",
+   "bonus": "Contrôle du ballon +3",
+   "status": "NEW",
+   "image": "/skins/yukio-kasamatsu/uniforme-de-kaijo.jpg"
+  },
+  {
+   "name": "Maillot de Kaijô",
+   "bonus": "Aucun attribut",
+   "status": "Équipé",
+   "image": "/skins/yukio-kasamatsu/maillot-de-kaijo.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "L'Élite bleue",
+   "members": [
+    "Yukio Kasamatsu",
+    "Mitsuhiro Hayakawa",
+    "Yoshitaka Moriyama",
+    "Koji Kobori"
+   ],
+   "description": "Lien à 5 joueurs (Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Contrôle du ballon+1 · 10 % : Interception+1 · 20 % : Contrôle du ballon+1 · 30 % : Contrôle du ballon+1 · 50 % : Interception+2 · 100 % : Contrôle du ballon+2. Éveil — niv. 1 : Réduire la probabilité de vol de passe subi+0,5% · niv. 2 : Probabilité de vol de passe+0,5% · niv. 3 : Réduire la probabilité de vol de passe subi+0,5% · niv. 4 : Probabilité de vol de passe+0,5% · niv. 5 : Réduire la probabilité de vol de passe subi+0,5% · niv. 6 : Probabilité de vol de passe+0,5%."
+  },
+  {
+   "name": "La raclée du capitaine",
+   "members": [
+    "Ryota Kise",
+    "Yukio Kasamatsu"
+   ],
+   "description": "Joueurs : Ryota Kise, Yukio Kasamatsu. Talent — 0 % : Tir à 3 pts+1 · 10 % : Contrôle du ballon+1 · 20 % : Tir à 3 pts+1 · 30 % : Tir à 3 pts+1 · 50 % : Contrôle du ballon+2 · 100 % : Tir à 3 pts+2. Éveil — niv. 1 : Précision del · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Précision de · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Précision de · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Vitesse Fulgurante",
+    "effect": null,
+    "description": "Lorsqu'un coéquipier de Yukio Kasamatsu arrête un adversaire par contact dans un rayon de 3 m, Yukio Kasamatsu peut déclencher",
+    "index": "I"
+   },
+   {
+    "name": "Mission accomplie",
+    "effect": "Course+5",
+    "description": "Lorsque Yukio Kasamatsu utilise une compétence de type Interception éclair et qu'il entre en interaction d'interception avec l'adversaire sans",
+    "index": "II"
+   },
+   {
+    "name": "Transition éclair",
+    "effect": "Anti-contest+5",
+    "description": "Après une interception réussie, la précision offensive de Yukio Kasamatsu augmente pendant 2 secondes (précision au lay-up, à",
+    "index": "III"
+   },
+   {
+    "name": "Pivot en poste profond",
+    "effect": "Tir à 3 pts+5",
+    "description": "Tous les Tirs sautés en pivot de Yukio Kasamatsu bénéficient d'un pivot plus ample, créant un plus grand espace avec l'adversaire. Dans",
+    "index": "IV"
+   },
+   {
+    "name": "Roi du jour éternel",
+    "effect": "Dribble+5",
+    "description": "En état d'Ultime, chaque interception ou passe décisive réussie par Yukio Kasamatsu prolonge la durée de l'Ultime de 4 secondes.",
+    "index": "V"
+   },
+   {
+    "name": "Lay-up en revers",
+    "effect": "Lay-up+5",
+    "description": "Pendant une Percée après pas en retrait, appuyez sur Lay-up en revers pour que Yukio Kasamatsu effectue un pas croisé inverse, puis",
+    "index": "VI"
+   }
+  ]
+ }
+}

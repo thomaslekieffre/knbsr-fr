@@ -1,0 +1,127 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "koki-furihata",
+ "name": "Koki Furihata",
+ "school": "Lycée Seirin",
+ "cv": "Naoki Mizutani",
+ "tags": [
+  "Interception",
+  "Passe"
+ ],
+ "title": "Médiateur de seconde",
+ "position": "PG",
+ "level": 1,
+ "score": 307,
+ "talent_progress_pct": 8,
+ "rank": "D",
+ "stats_bars": {
+  "physical_ability": 2,
+  "special_ability": 2,
+  "spirit": 1,
+  "stamina": 2,
+  "technique": 3
+ },
+ "stats_bars_max": 5,
+ "owned": true,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Lay-up rapide",
+   "description": "Kôki Furihata a perfectionné sa technique de lay-up, lui offrant un relâche plus rapide que les autres, rendant sa défense difficile. En possession offensive, appuyez sur « Lay-up rapide »",
+   "is_ultimate": false,
+   "talent_text": "[Tir sous-main à longue distance] Kôki Furihata peut utiliser un Lay-up sous-main éclair depuis plus loin. [Mains rapides] Kôki Furihata accélère son relâche, rendant difficile pour l'adversaire de le contester. [Spectacle] Lorsque Kôki Furihata fait tomber l'adversaire lors d'une percée, la précision de son lay-up sous-main en percée est considérablement améliorée."
+  },
+  {
+   "slot": 2,
+   "name": "Sprint extrême",
+   "description": "Kôki Furihata court de toutes ses forces, poussant sa vitesse à l'extrême pour poursuivre chaque opportunité. Lorsque vous courez sans ballon, appuyez sur « Sprint extrême »",
+   "is_ultimate": false,
+   "talent_text": "[Accélération technique] En utilisant sa technique de course pendant l'Accélération Extrême, Kôki Furihata répartit mieux son endurance, bénéficiant d'une durée d'accélération prolongée. [À plein régime] Chaque accélération de Kôki Furihata est un effort maximal, lui conférant une accélération plus rapide. [Arrêt brusque éclair] Pendant l'Accélération Extrême, Kôki Furihata arrête plus facilement l'adversaire au contact."
+  },
+  {
+   "slot": 3,
+   "name": "Interception éclair",
+   "description": "Dans un moment d'inattention de l'adversaire, Kôki Furihata plonge rapidement vers l'avant pour intercepter. Lorsque l'adversaire est en possession du ballon, appuyez sur « Interception éclair »",
+   "is_ultimate": false,
+   "talent_text": "[Interception instantanée] L'Interception instantanée de Kôki Furihata est difficile à défendre pour l'adversaire, avec plus de chances de réussite. [Technique d'interception] Kôki Furihata a plus de chances de prendre le ballon directement. [Ajustement rapide] Après une interception risquée échouée, Kôki Furihata ajuste rapidement sa posture pour la défense suivante, réduisant le temps de recharge de l'Accélération Extrême."
+  },
+  {
+   "slot": 4,
+   "name": "Passe rapide à deux mains",
+   "description": "Kôki Furihata effectue ses passes à deux mains, bénéficiant d'une vitesse de passe plus rapide. En possession offensive, appuyez sur « Passe rapide à deux mains »",
+   "is_ultimate": false,
+   "talent_text": "[Passe puissante] La passe puissante à deux bras de Kôki Furihata bénéficie d'une vitesse de passe plus rapide. [Précision] Les passes précises de Kôki Furihata ne sont presque jamais perdues."
+  },
+  {
+   "slot": 5,
+   "name": "Lay-up croisé",
+   "description": "Kôki Furihata saute en possession du ballon, change de main dans les airs pour éviter le contre adverse et termine par un lay-up réussi à coup sûr. En possession offensive, appuyez sur « Lay-up croisé »",
+   "is_ultimate": true,
+   "talent_text": "[Lay-up aérien] Kôki Furihata peut s'envoler depuis plus loin pour effectuer un Lay-up croisé. [Maîtrise du lay-up] Chaque lay-up marqué par Kôki Furihata lui accorde 2 points d'énergie supplémentaires."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Maillot d'entraînement Seirin",
+   "bonus": "Lay-up +3",
+   "status": "NEW",
+   "image": "/skins/koki-furihata/maillot-d-entrainement-seirin.jpg"
+  },
+  {
+   "name": "Maillot de Seirin",
+   "bonus": "Aucun attribut",
+   "status": "Équipé",
+   "image": "/skins/koki-furihata/maillot-de-seirin.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Passe excellente",
+   "members": [
+    "Koki Furihata",
+    "Tetsuya Kuroko"
+   ],
+   "description": "Lien à 2 joueurs (Koki Furihata, Tetsuya Kuroko). Talent — 0 % : Contrôle du ballon+1 · 10 % : Interception+1 · 20 % : Contrôle du ballon+1 · 30 % : Contrôle du ballon+1 · 50 % : Interception+2 · 100 % : Contrôle du ballon+2. Éveil — niv. 1 : Réduire la probabilité de vol de passe subi+0,5% · niv. 2 : Probabilité de vol de passe+0,5% · niv. 3 : Réduire la probabilité de vol de passe subi+0,5% · niv. 4 : Probabilité de vol de passe+0,5% · niv. 5 : Réduire la probabilité de vol de passe subi+0,5% · niv. 6 : Probabilité de vol de passe+0,5%."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Maîtrise acquise",
+    "effect": "Contrôle du ballon+5",
+    "description": "Chaque fois que Kôki Furihata réussit une interception dans ce match, sa probabilité d'interception et sa probabilité d'interception",
+    "index": "I"
+   },
+   {
+    "name": "Lay-up en contre-attaque",
+    "effect": "Lay-up+5",
+    "description": "Lorsque Kôki Furihata réussit une interception avant que l'adversaire ne franchisse la ligne des 3 pts, appuyez sur Lay-up en",
+    "index": "II"
+   },
+   {
+    "name": "Garde prudente",
+    "effect": "Contest+5",
+    "description": "Pendant 3 secondes après une interception réussie, les passes prudentes de Kôki Furihata bénéficient d'une distance de sécurité de",
+    "index": "III"
+   },
+   {
+    "name": "Pivot éclair",
+    "effect": "Course+5",
+    "description": "Grâce à sa vitesse exceptionnelle, Kôki Furihata peut pivoter plus rapidement pendant son Accélération extrême.",
+    "index": "IV"
+   },
+   {
+    "name": "Rythme lent",
+    "effect": "Dribble+5",
+    "description": "En ralentissant son rythme de dribble, Kôki Furihata calme ses coéquipiers. Lorsqu'ils reçoivent sa passe, leur précision à",
+    "index": "V"
+   },
+   {
+    "name": "Interception flash extrême",
+    "effect": null,
+    "description": "En état d'Accélération extrême, appuyez sur Interception flash extrême pour que Kôki Furihata intercepte l'adversaire à une vitesse",
+    "index": "VI"
+   }
+  ]
+ }
+}

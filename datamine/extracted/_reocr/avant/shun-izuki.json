@@ -1,0 +1,142 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "shun-izuki",
+ "name": "Shun Izuki",
+ "school": "Lycée Seirin",
+ "cv": "Hirofumi Nojima",
+ "tags": [
+  "Passe",
+  "Ramassage"
+ ],
+ "title": "Commandant doté de l'« Œil d'Aigle »",
+ "position": "PG",
+ "level": 1,
+ "score": 308,
+ "talent_progress_pct": 0,
+ "rank": "D",
+ "stats_bars": {
+  "physical_ability": 3,
+  "special_ability": 3,
+  "spirit": 3,
+  "stamina": 3,
+  "technique": 4
+ },
+ "stats_bars_max": 5,
+ "owned": true,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Pivot et percée",
+   "description": "Shun Izuki utilise un pivot rapide pour créer de l'espace, puis percute directement l'adversaire. Lorsque vous attaquez avec le ballon, appuyez sur « Pivot et percée » pour déclencher.",
+   "is_ultimate": false,
+   "talent_text": "[pivot éclairi La rotation ultra-rapide de Shun Izuki augmente ses chances de faire tomber l'adversaire. [Crossovers enchaînés] Les enchaînements de changements de direction en percée de Shun Izuki laissent les défenseurs en difficulté et augmentent ses chances de faire tomber l'adversaire. [Percée agiles Shun Izuki utilise son agilité pour être difficile à arrêter pendant ses percées."
+  },
+  {
+   "slot": 2,
+   "name": "Tir sauté en percée",
+   "description": "En pleine percée, Shun Izuki interrompt instantanément son mouvement et s'élève pour terminer le tir. En état de percée, appuyez sur « Tir sauté en percée » pour déclencher.",
+   "is_ultimate": false,
+   "talent_text": "Tir sauté lointain La portée exceptionnelle de Shun Izuki lui permet d'utiliser le Tir sauté en percée de plus loin. [Contrôle du corps] L'excellent contrôle corporel de Shun Izuki rend ses percées plus stables."
+  },
+  {
+   "slot": 3,
+   "name": "Lay-up latéral",
+   "description": "Shun Izuki se tourne soudainement de côté dans les airs et effectue un lay-up de côté derrière son adversaire. Lorsque vous attaquez avec le ballon, appuyez sur « Lay-up latéral » pour déclencher.",
+   "is_ultimate": false,
+   "talent_text": "TAvantage latéral Shun Izuki utilise le côté pour éviter la défense adverse, ce qui lui donne un meilleur taux de réussite au lay-up. [Lay-up à longue distance Shun Izuki peut utiliser le Lay-up latéral à plus longue distance. [Prise au dépourvu] Le Lay-up latéral inattendu de Shun Izuki lors de sa percée ultra-rapide rend le tir difficile à contester pour l'adversaire."
+  },
+  {
+   "slot": 4,
+   "name": "Plongeon en extension",
+   "description": "Face à un ballon libre, Shun Izuki plonge sans hésiter pour le récupérer. En contestant un ballon libre, appuyez sur « Plongeon en extension » pour déclencher.",
+   "is_ultimate": false,
+   "talent_text": "[Charge audacieuse] Shun Izuki plonge sans hésiter pour chaque ballon et peut atteindre des ballons plus hauts. [Plongeon extrême Shun Izuki dépasse ses limites en sprint, saute plus loin et plonge pour des ballons plus éloignés."
+  },
+  {
+   "slot": 5,
+   "name": "Œil d'Aigle",
+   "description": "Shun Izuki active l'Œil d'Aigle pour suivre les positions de ses coéquipiers. Il peut effectuer des passes directement dans leurs mains à tout moment pendant son dribble ou sa percée. Lorsque vous attaquez avec le ballon, appuyez sur « Œil d'Aigle » pour déclencher.",
+   "is_ultimate": true,
+   "talent_text": "[Commandant du terrain Lorsque Shun Izuki active l'Œil d'Aigle, il voit l'ensemble du terrain avec une clarté cristalline et dirige le jeu. [Trajectoire optimale] Shun Izuki utilise l'Œil d'Aigle pour repérer les failles défensives et| choisit la meilleure trajectoire pour passer rapidement le ballon à ses coéquipiers. [passe stable] Les passes de l'Œil d'Aigle de Shun Izuki atterrissent directement entre les mains de ses coéquipiers. [Chimie parfaite] Lorsque Shun Izuki feinte avec une compétence offensive pour faire sauter le défenseur, puis utilise l'Œil d'Aigle en coordination avec son coéquipier, la précision de tir du coéquipier augmente [Ligne sécuriséej Shun Izuki utilise l'Œil d'Aigle pour lire les positions des défenseurs et délivre le ballon dans la voie de passe la plus sûre."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Message du renne",
+   "bonus": "Contrôle du ballon +3",
+   "rarity": "Épique",
+   "status": "NEW",
+   "image": "/skins/shun-izuki/message-du-renne.jpg"
+  },
+  {
+   "name": "Maillot d'entraînement Seirin",
+   "bonus": "Contrôle du ballon +3",
+   "status": "NEW",
+   "image": "/skins/shun-izuki/maillot-d-entrainement-seirin.jpg"
+  },
+  {
+   "name": "Maillot de Seirin",
+   "bonus": "Aucun attribut",
+   "status": "Équipé",
+   "image": "/skins/shun-izuki/maillot-de-seirin.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Pas mal, hein ?",
+   "members": [
+    "Shun Izuki",
+    "Junpei Hyuga"
+   ],
+   "description": "Lien à 2 joueurs (Shun Izuki, Junpei Hyuga). Talent — 0 % : Tir à 3 pts+1 · 10 % : Anti-contest+1 · 20 % : Tir à 3 pts+1 · 30 % : Tir à 3 pts+1 · 50 % : Anti-contest+2 · 100 % : Tir à 3 pts+2. Éveil — niv. 1 : Précision del · niv. 2 : Taux de résistance au contest+0,5% · niv. 3 : Précision de · niv. 4 : Taux de résistance au contest+0,5% · niv. 5 : Précision de · niv. 6 : Taux de résistance au contest+0,5%."
+  },
+  {
+   "name": "T'inquiète, recrue",
+   "members": [
+    "Shun Izuki",
+    "Tetsuya Kuroko"
+   ],
+   "description": "Lien à 2 joueurs (Shun Izuki, Tetsuya Kuroko). Talent — 0 % : Contrôle du ballon+1 · 10 % : Interception+1 · 20 % : Contrôle du ballon+1 · 30 % : Contrôle du ballon+1 · 50 % : Interception+2 · 100 % : Contrôle du ballon+2. Éveil — niv. 1 : Réduire la probabilité de vol de passe subi+0,5% · niv. 2 : Probabilité de vol de passe+0,5% · niv. 3 : Réduire la probabilité de vol de passe subi+0,5% · niv. 4 : Probabilité de vol de passe+0,5% · niv. 5 : Réduire la probabilité de vol de passe subi+0,5% · niv. 6 : Probabilité de vol de passe+0,5%."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Maîtrise de l'Œil d'Aigle",
+    "effect": "Contrôle du ballon+5",
+    "description": "Si Shun Izuki réussit une passe décisive avec Œil d'Aigle, la qualité de passe de son Œil d'Aigle augmente de 0,3 en vitesse de passe et",
+    "index": "I"
+   },
+   {
+    "name": "Œil d'Aigle extrême",
+    "effect": "Anti-contest+5",
+    "description": "Shun Izuki dépasse ses propres limites, lui permettant de déclencher la passe Œil d'Aigle à n'importe quelle phase de sa percée,",
+    "index": "II"
+   },
+   {
+    "name": "Point zéro",
+    "effect": "Lay-up+5",
+    "description": "Shun Izuki modifie son mouvement de Lay-up en revers extrême, lui permettant de déclencher ce mouvement dans une zone plus",
+    "index": "III"
+   },
+   {
+    "name": "Tir sauté entre les jambes",
+    "effect": "Tir à mi-distance+5",
+    "description": "Shun Izuki effectue un changement de direction en percée entre les jambes plus ample. En appuyant sur Tir sauté entre les jambes, il saute",
+    "index": "IV"
+   },
+   {
+    "name": "Choix optimal",
+    "effect": "Course+5",
+    "description": "Lorsque Shun Izuki fait tomber l'adversaire avec une percée, ses attributs sont améliorés pendant 2 secondes (précision au lay-up",
+    "index": "V"
+   },
+   {
+    "name": "Garde de l'Œil d'Aigle",
+    "effect": "Dribble+5",
+    "description": "Lorsque Shun Izuki dispose d'un niveau d'Ultime, il entre automatiquement en état de Garde de l'Œil d'Aigle. Lorsqu'un adversaire",
+    "index": "VI"
+   }
+  ]
+ }
+}

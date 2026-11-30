@@ -1,0 +1,99 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "zone-taiga-kagami",
+ "name": "ZONE Taiga Kagami",
+ "cv": "Yûki Ono",
+ "tags": [
+  "Contre",
+  "Attaque"
+ ],
+ "title": "La « Lumière » au talent infini",
+ "position": "PF",
+ "talent_progress_pct": 0,
+ "stats_bars": {
+  "physical_ability": 5,
+  "special_ability": 5,
+  "spirit": 5,
+  "stamina": 4,
+  "technique": 3
+ },
+ "stats_bars_max": 5,
+ "school": "Lycée Seirin",
+ "special": true,
+ "owned": false,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Tomahawk à pas enflammé",
+   "description": "En possession sans reprise de dribble, Taiga Kagami tient le ballon et effectue un pas sauté vers l'avant depuis la ligne des lancers francs pour prendre de l'élan, puis glisse et plane dans les airs pour terminer le dunk. Zone de compétence, appuyez sur « Tomahawk à pas enflammé »",
+   "is_ultimate": false,
+   "talent_text": "[Balayage du dragon de feu] Lorsqu'il utilise Tomahawk à pas enflammé, Taiga Kagami s'élève vers le panier comme un dragon de feu, rendant la défense difficile à contenir avec une probabilité accrue de repousser l'adversaire. [Réflexes ultimes] En état Zone, les réflexes ultimes de Taiga Kagami lui permettent de faire face aux contres adverses avec plus de sang-froid, avec une probabilité accrue de déclencher la Passe dos extrême. [Talent de détente] Taiga Kagami possède un talent de détente inégalé, lui permettant d'utiliser Tomahawk à pas enflammé depuis plus loin. [Super suspension] Lorsqu'il utilise le Dunk replié, la suspension aérienne exceptionnelle de Taiga Kagami lui permet de dunker avec une posture plus stable dans les airs, avec une meilleure précision au dunk."
+  },
+  {
+   "slot": 2,
+   "name": "Percée étincelle",
+   "description": "La percée de Taiga Kagami, aussi fulgurante qu'une étincelle, crée instantanément de la distance avec l'adversaire. Lorsque vous attaquez avec le ballon, appuyez sur « Percée étincelle » pour déclencher.",
+   "is_ultimate": false,
+   "talent_text": "[Éclair de flamme] Taiga Kagami démarre instantanément sa percée, aussi rapide qu'un éclair de feu fugace, avec une probabilité accrue d'Ankle Breaker. •Admiration Lorsqu'il utilise Zone. Dunk rapide de lame ardente, Taiga Kagami s'élève instantanément pour le dunk avant que l'adversaire ne puisse réagir. Si aucun adversaire dans un rayon de 2 m ne tente un contre, ce dunk restaure de l'énergie d'Ultime supplémentaire. [Serpent de feu agile] Lorsqu'il utilise le Crossover du serpent de feu, Taiga Kagami ajuste sa posture avec souplesse selon le placement de l'adversaire, avec une probabilité d'arrêt subi réduite. [Coup de lame de feu] Lorsqu'il utilise Zone. Lame ardente, la percée fulgurante de Taiga Kagami tranche la défense adverse comme une lame de feu, avec une probabilité accrue d'Ankle Breaker."
+  },
+  {
+   "slot": 3,
+   "name": "Verrouillage flamboyant",
+   "description": "Taiga Kagami s'élève d'un bond flamboyant pour contrer le tir adverse dans les airs. Lorsque l'adversaire tire, appuyez sur « Verrouillage flamboyant »",
+   "is_ultimate": false,
+   "talent_text": "[Physique bestial] Le physique bestial de Taiga Kagami, aussi robuste que celui d'un animal sauvage, lui permet de difficilement se faire repousser même après un contre raté sur un dunk. [Éclipse flamboyante] Taiga Kagami saute haut pour contrer le tir adverse, tel un dragon flamboyant s'élevant pour voiler le ciel, avec une portée de contre accrue. [Suspension aérienne] Lorsqu'il tente un contre, la super suspension de Taiga Kagami lui donne l'impression de s'arrêter dans les airs. Même si le contre échoue, il perturbe au maximum le tir adverse, réduisant sa précision."
+  },
+  {
+   "slot": 4,
+   "name": "Tir rapide après percée instantanée",
+   "description": "Pendant la Percée étincelle, Taiga Kagami peut s'arrêter brusquement et terminer le tir d'un relâche rapide. En état de Percée étincelle, appuyez sur « Tir rapide après percée instantanée »",
+   "is_ultimate": false,
+   "talent_text": "[Flammes propagées] Tout en maximisant sa précision, Taiga Kagami étend sa portée de tir au maximum, lui permettant d'utiliser le Tir rapide après percée instantanée depuis plus loin. [Surhumain] Le contrôle corporel surhumain de Taiga Kagami lui permet de stabiliser sa posture lors de l'utilisation de Tir rapide à pas enflammé, améliorant sa précision de tir. [Verticale explosive] Après avoir attrapé le ballon, Taiga Kagami s'élève directement pour postériser l'adversaire. Sa détente exceptionnelle lui lui offre un point de relâche extrêmement haut, avec une meilleure résistance au contest. [Œil de la tempête] Lorsqu'il utilise Zone. Ouragan, la rotation latérale puissante et rapide de Taiga Kagami donne à l'adversaire l'impression d'être dans l'œil d'une tempête, avec une probabilité d'Ankle Breaker accrue. [Alternance de flamme et pierre] Lorsqu'il utilise Feinte et percée étincelle, Taiga Kagami passe instantanément à la percée. Si l'adversaire est en marquage rapproché, la probabilité d'Ankle Breaker est plus élevée. [Vent sans forme] La rotation instantanée de Taiga Kagami, semblable à un ouragan, pousse l'adversaire à paniquer et à effectuer des mouvements défensifs erronés. Si la rotation réussit à faire sauter l'adversaire, la précision de ce tir est améliorée."
+  },
+  {
+   "slot": 5,
+   "name": "Zone",
+   "description": "Grâce à un long mûrissement, Taiga Kagami entre en état Zone avec un engagement total. Ses compétences de base sont renforcées une fois. La précision des compétences offensives augmente, la portée des compétences défensives s'élargit et la distance des compétences de percée s'étend. Lorsque l'énergie est suffisante, appuyez sur « Zone »",
+   "is_ultimate": true,
+   "talent_text": "[Instinct bestial] En état Zone, Taiga Kagami sprinte sur le terrain telle une bête sauvage, bénéficiant d'une vitesse d'accélération accrue. [Flamme libérée] En état Zone, le dribble rapide de Taiga Kagami traverse le terrain comme un éclat de flamme, avec une vitesse de déplacement en possession plus élevée. [Surmultiplié] En état Zone, le rythme de dribble et la vitesse de déplacement surmultipliés de Taiga Kagami rendent difficile pour l'adversaire de le suivre, réduisant les risques d'interception en possession. [Décollage] Lorsqu'il utilise Zone. Reprise du dragon, Taiga Kagami s'envole comme un dragon sortant de la mer pour effectuer la reprise au panier, avec une compétition au rebond plus élevée. [Gros lot] Taiga Kagami entre dans le match avec fougue. Si le premier panier du match est marqué par lui, il gagne de l'énergie d'Ultime supplémentaire."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Flammes de marée montante",
+   "bonus": "Détente +3",
+   "status": "NEW",
+   "image": "/skins/zone-taiga-kagami/flammes-de-maree-montante.jpg"
+  },
+  {
+   "name": "Flamme écarlate et tonnerre",
+   "bonus": "Détente +3",
+   "status": "NEW",
+   "image": "/skins/zone-taiga-kagami/flamme-ecarlate-et-tonnerre.jpg"
+  },
+  {
+   "name": "Maillot de Seirin",
+   "bonus": "Aucun attribut",
+   "status": "NEW",
+   "image": "/skins/zone-taiga-kagami/maillot-de-seirin.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Boost",
+   "members": [
+    "ZONE Taiga Kagami",
+    "Tetsuya Kuroko"
+   ],
+   "description": "Lien à 2 joueurs (ZONE Taiga Kagami, Tetsuya Kuroko). Talent — 0 % : Contrôle du ballon+1 · 10 % : Rebond+1 · 20 % : Contrôle du ballon+1 · 30 % : Contrôle du ballon+1 · 50 % : Rebond+2 · 100 % : Contrôle du ballon+2. Éveil — niv. 1 : Réduire la probabilité de vol de passe subi+0,5% · niv. 2 : Compétition au rebond+0,5 · niv. 3 : Réduire la probabilité de vol de passe subi+0,5% · niv. 4 : Compétition au rebond+0,5 · niv. 5 : Réduire la probabilité de vol de passe subi+0,5% · niv. 6 : Compétition au rebond+0,5."
+  },
+  {
+   "name": "Revanche décisive",
+   "members": [
+    "ZONE Taiga Kagami",
+    "Ryota Kise"
+   ],
+   "description": "Lien à 2 joueurs (ZONE Taiga Kagami, Ryota Kise). Talent — 0 % : Détente+1 · 10 % : Dunk+1 · 20 % : Détente+1 · 30 % : Détente+1 · 50 % : Dunk+2 · 100 % : Détente+2. Éveil — niv. 1 : Hauteur de contre+0,05 · niv. 2 : Précision de dunk+0,75% · niv. 3 : Hauteur de contre+0,05 · niv. 4 : Précision de dunk+0,75% · niv. 5 : Hauteur de contre+0,05 · niv. 6 : Précision de dunk+0,75%."
+  }
+ ]
+}

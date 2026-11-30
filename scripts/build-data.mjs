@@ -8,7 +8,6 @@
 // Le dossier datamine est lu en LECTURE SEULE (jamais modifié). Variable : KUROKO_CAPTURES_DIR.
 import fs from "node:fs";
 import path from "node:path";
-import os from "node:os";
 import { fileURLToPath } from "node:url";
 import { validateTierPatch } from "./tierlist-schema.mjs";
 import { validateCommunityList } from "./community-schema.mjs";
@@ -17,7 +16,7 @@ import { validateForecast, computeForecast, forecastEvents, bannerLabel } from "
 import { cleanTalentText } from "./talent-clean.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const dm = process.env.KUROKO_CAPTURES_DIR || path.join(os.homedir(), "Desktop", "kuroko-game-captures");
+const dm = process.env.KUROKO_CAPTURES_DIR || path.join(root, "datamine");
 const dmExtracted = path.join(dm, "extracted");
 
 const readJson = (f) => {

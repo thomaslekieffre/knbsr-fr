@@ -5,7 +5,6 @@
 // Les clés commençant par `_` sont des commentaires libres.
 import fs from "node:fs";
 import path from "node:path";
-import os from "node:os";
 import { fileURLToPath } from "node:url";
 import { validateTierPatch } from "./tierlist-schema.mjs";
 import { validateCommunityList } from "./community-schema.mjs";
@@ -13,7 +12,7 @@ import { loadGuides } from "./guides-schema.mjs";
 import { validateFiche } from "./player-schema.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const dm = process.env.KUROKO_CAPTURES_DIR || path.join(os.homedir(), "Desktop", "kuroko-game-captures");
+const dm = process.env.KUROKO_CAPTURES_DIR || path.join(root, "datamine");
 
 const list = (dir, ok = () => true) =>
   fs.existsSync(dir) ? fs.readdirSync(dir).filter((n) => n.endsWith(".json") && ok(n)).sort().map((n) => path.join(dir, n)) : [];

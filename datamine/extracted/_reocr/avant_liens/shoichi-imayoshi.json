@@ -1,0 +1,139 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "shoichi-imayoshi",
+ "name": "Shoichi Imayoshi",
+ "school": "Tôô Gakuen",
+ "cv": "Kazuya Nakai",
+ "tags": [
+  "Attaque",
+  "Interception"
+ ],
+ "title": "Le capitaine stratège",
+ "position": "PG",
+ "talent_progress_pct": 0,
+ "stats_bars": {
+  "physical_ability": 3,
+  "special_ability": 3,
+  "spirit": 5,
+  "stamina": 5,
+  "technique": 5
+ },
+ "stats_bars_max": 5,
+ "owned": false,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Réception et tir rapide",
+   "description": "Shôichi Imayoshi se prépare à l'avance. Au moment de recevoir la passe de son coéquipier, il saute rapidement et tire directement. En attaque sans ballon, maintenez « Réception et tir rapide »",
+   "is_ultimate": false,
+   "talent_text": "[Réception du meneur] En tant que meneur, la Maîtrise du ballon de Shôichi Imayoshi lui permet de recevoir des passes lointaines pour tirer. [Démarrage instantané] Le dribble rapide de Shôichi Imayoshi après sa feinte rend difficile la réaction de l'adversaire, avec plus de chances de le faire tomber directement. [Trajectoire furtive] La trajectoire furtive de Shôichi Imayoshi pendant son dribble rapide rend difficile pour l'adversaire de détecter et d'intercepter la passe. [Vision du meneur] En tant que meneur d'élite, Shôichi Imayoshi peut passer le ballon avec précision à ses coéquipiers même sans les regarder. [Portée étendue] Sa technique de basket exceptionnelle permet à Shôichi Imayoshi d'utiliser la Réception et tir rapide depuis plus loin. [Passe furtive rapide] La Passe furtive de Shôichi Imayoshi conserve une vitesse de passe ultra-rapide."
+  },
+  {
+   "slot": 2,
+   "name": "Lay-up en crochet",
+   "description": "Shôichi Imayoshi utilise un Lay-up en crochet pour tenir le ballon loin du défenseur, rendant la défense difficile. En possession offensive, appuyez sur « Lay-up en crochet »",
+   "is_ultimate": false,
+   "talent_text": "[Lay-up stable] Shôichi Imayoshi utilise le crochet pour tenir le ballon, stabilisant son contrôle et améliorant considérablement sa précision de lay-up. [Lay-up en détente] Grâce à sa détente, Shôichi Imayoshi peut utiliser le Lay-up en crochet depuis plus loin. [Lay-up protégé] Lorsque Shôichi Imayoshi utilise le Lay-up double-clutch, son autre main protège le ballon contre l'adversaire, évitant le contest."
+  },
+  {
+   "slot": 3,
+   "name": "Interception en percée",
+   "description": "Shôichi Imayoshi observe les mouvements de l'adversaire, se penche et intercepte instantanément le ballon de l'adversaire. Lorsque l'adversaire est en possession du ballon, appuyez sur « Interception en percée »",
+   "is_ultimate": false,
+   "talent_text": "[Œil perçant] Shôichi Imayoshi observe discrètement l'adversaire avec un Œil perçant. Lorsqu'il détecte un relâchement, il percute immédiatement pour intercepter. [Maîtrise du ballon] Après une interception, Shôichi Imayoshi utilise sa Maîtrise du ballon pour garder fermement le ballon sous contrôle. [Avantage du Contest] Lorsque Shôichi Imayoshi conteste l'adversaire, il profite de son inattention pour intercepter avec plus de chances de réussite."
+  },
+  {
+   "slot": 4,
+   "name": "Dribble rapide",
+   "description": "Shôichi Imayoshi déploie toute sa puissance et s'élance à une vitesse de dribble fulgurante, s'écartant du défenseur. En possession offensive, appuyez sur « Dribble rapide »",
+   "is_ultimate": false,
+   "talent_text": "[Pas sauté d'écart] Shôichi Imayoshi effectue un Pas sauté d'écart vers l'arrière pour prendre de la distance. Si l'adversaire ne suit pas et qu'il est en position ouverte, sa précision est plus élevée. [Démarrage en pas sauté] Le Lay-up en pas sauté avant de Shôichi Imayoshi peut être déclenché depuis très loin, rendant difficile pour l'adversaire de suivre et de contester. [Rapide] Le dribble rapide de Shôichi Imayoshi augmente sa vitesse de déplacement en dribble. [Enchaînement latéral] Shôichi Imayoshi enchaîne rapidement son pas sauté latéral avec un tir, rendant le contest difficile pour l'adversaire."
+  },
+  {
+   "slot": 5,
+   "name": "Tir à 3 pts au buzzer",
+   "description": "Shôichi Imayoshi calcule bien son timing derrière la ligne des 3 pts et tire avec confiance un Tir à 3 pts au buzzer qui fait mouche à coup sûr. Zone de compétence, appuyez sur « Tir à 3 pts au buzzer »",
+   "is_ultimate": true,
+   "talent_text": "[Tir à 3 pts à longue distance] La capacité de tir exceptionnelle de Shôichi Imayoshi lui permet d'utiliser l'Ultime depuis plus loin. [Contrôle du score] Chaque tir à mi-distance marqué par Shôichi Imayoshi pendant le match lui accorde de l'énergie d'Ultime supplémentaire."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Bond rapide",
+   "bonus": "Interception +3",
+   "rarity": "Épique",
+   "status": "NEW",
+   "image": "/skins/shoichi-imayoshi/bond-rapide.jpg"
+  },
+  {
+   "name": "Uniforme de Tôô",
+   "bonus": "Interception +3",
+   "status": "NEW",
+   "image": "/skins/shoichi-imayoshi/uniforme-de-too.jpg"
+  },
+  {
+   "name": "Maillot de Tôô",
+   "bonus": "Aucun attribut",
+   "status": "NEW",
+   "image": "/skins/shoichi-imayoshi/maillot-de-too.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Mauvais caractère",
+   "members": [
+    "Shoichi Imayoshi",
+    "Yukio Kasamatsu"
+   ],
+   "description": "Lien à 2 joueurs (Shoichi Imayoshi, Yukio Kasamatsu). Talent — 0 % : Contrôle du ballon+1 · 10 % : Interception+1 · 20 % : Contrôle du ballon+1 · 30 % : Contrôle du ballon+1 · 50 % : Interception+2 · 100 % : Contrôle du ballon+2. Éveil — niv. 1 : Réduire la probabilité de vol de passe subi+0,5% · niv. 2 : Probabilité de vol de passe+0,5% · niv. 3 : Réduire la probabilité de vol de passe subi+0,5% · niv. 4 : Probabilité de vol de passe+0,5% · niv. 5 : Réduire la probabilité de vol de passe subi+0,5% · niv. 6 : Probabilité de vol de passe+0,5%."
+  },
+  {
+   "name": "Lunettes malicieuses",
+   "members": [
+    "Shoichi Imayoshi",
+    "Junpei Hyuga"
+   ],
+   "description": "Lien à 2 joueurs (Shoichi Imayoshi, Junpei Hyuga). Talent — 0 % : Contrôle du ballon+1 · 10 % : Tir à 3 pts+1 · 20 % : Contrôle du ballon+1 · 30 % : Contrôle du ballon+1 · 50 % : Tir à 3 pts+2 · 100 % : Contrôle du ballon+2. Éveil — niv. 1 : Réduire la probabilité de vol de passe subi+0,5% · niv. 2 : Précision de · niv. 3 : Réduire la probabilité de vol de passe subi+0,5% · niv. 4 : Précision del · niv. 5 : Réduire la probabilité de vol de passe subi+0,5% · niv. 6 : Précision del."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Poursuite déterminée",
+    "effect": "Tir à mi-distance+5",
+    "description": "Lorsque le temps de match est inférieur à 1 minute et que son équipe est en retard au score, le taux d'accumulation d'énergie de",
+    "index": "I"
+   },
+   {
+    "name": "Verrouillage visuel",
+    "effect": "Anti-contest+5",
+    "description": "En se déplaçant à grande vitesse, Shôichi Imayoshi verrouille son regard sur le panier à l'avance, rendant ses tirs en pas sauté plus",
+    "index": "II"
+   },
+   {
+    "name": "Agir après réflexion",
+    "effect": "Lay-up+5",
+    "description": "Shôichi Imayoshi anticipe le saut de contre de l'adversaire. Lorsqu'il utilise un Lay-up double-clutch, sa précision au lay-up augmente de",
+    "index": "III"
+   },
+   {
+    "name": "Dribble penché",
+    "effect": "Contrôle du ballon+5",
+    "description": "La posture de dribble penchée de Shôichi Imayoshi lui confère une vitesse d'accélération plus élevée et réduit sa probabilité",
+    "index": "IV"
+   },
+   {
+    "name": "Interception en zone",
+    "effect": "Interception+5",
+    "description": "Lorsque Shôichi Imayoshi défend en zone avec ses coéquipiers, il dissimule sa position pour intercepter l'adversaire par surprise. En état de",
+    "index": "V"
+   },
+   {
+    "name": "Interception et sprint",
+    "effect": "Dribble+5",
+    "description": "Après une interception réussie, Shôichi Imayoshi enchaîne directement en dribble et entre en état de dribble rapide.",
+    "index": "VI"
+   }
+  ]
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "tetsuya-kuroko",
+ "name": "Tetsuya Kuroko",
+ "school": "Lycée Seirin",
+ "cv": "Kenshô Ono",
+ "tags": [
+  "Passe",
+  "Ramassage"
+ ],
+ "title": "Le « Sixième joueur fantôme » du collège Teikô",
+ "level": 20,
+ "score": 662,
+ "talent_progress_pct": 16,
+ "rank": "C",
+ "stats_bars": {
+  "physical_ability": 2,
+  "special_ability": 2,
+  "spirit": 4,
+  "stamina": 2,
+  "technique": 3
+ },
+ "stats_bars_max": 5,
+ "owned": true,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Passe accélérée",
+   "description": "Tetsuya Kuroko se prépare à recevoir le ballon. Au moment de la réception, il déclenche une Passe accélérée pour passer instantanément à son coéquipier. En mouvement sans ballon, maintenez « Passe accélérée »",
+   "is_ultimate": false,
+   "talent_text": "[passe rapide fluide En course, Tetsuya Kuroko profite de l'élan pour effectuer une passe rapide fluide, rendant la défense adverse difficile. †Précision d'Alley-oop1 Face à la demande d'Alley-oop de son coéquipier, Tetsuya Kuroko calcule avec précision la trajectoire de passe et la position de l'Alley-oop, avec une force de passe adaptée permettant à son coéquipier d'effectuer le dunk en Alley-oop dans la posture la plus confortable. [Posture parfaite En état de Misdirection, Tetsuya Kuroko peut déployer sa posture plus amplement et effectuer une passe parfaite. \"Rapide comme le venti Grâce à sa passe tournante, Tetsuya Kuroko bénéficie d'une vitesse de passe plus rapide, rendant l'interception difficile pour l'adversaire."
+  },
+  {
+   "slot": 2,
+   "name": "Interception en percée",
+   "description": "Tetsuya Kuroko jaillit de loin et dévie directement le ballon des mains de l'adversaire. Lorsque l'adversaire est en possession du ballon, appuyez sur « Interception en percée »",
+   "is_ultimate": false,
+   "talent_text": "obsession du ballon Tetsuya Kuroko est déterminé à gagner. Il se battra de toutes ses forces pour chaque ballon libre. TYeux perçants Tetsuya Kuroko observe calmement le comportement du porteur du ballon. Lorsque ce dernier tient le ballon à deux mains, les chances de réussite de Fantôme. Percée instantanée augmentent considérablement. [Portée étendue En état de Misdirection, Tetsuya Kuroko relâche la vigilance de l'adversaire, lui permettant de déclencher ses compétences d'interception à plus longue distance. [Perspicacité] Tetsuya Kuroko lit les intentions offensives du porteur du ballon, lui permettant d'effectuer une Interception en percée plus efficacement. [Anticipation] Tetsuya Kuroko possède un sens aigu de la défense, lui permettant d'anticiper les intentions de tir de l'adversaire et d'effectuer des interceptions plus judicieuses."
+  },
+  {
+   "slot": 3,
+   "name": "Interception d'ombre",
+   "description": "Face à une passe adverse, Tetsuya Kuroko se déplace instantanément pour intercepter le ballon. Sur la ligne de passe adverse, a une chance de se déclencher",
+   "is_ultimate": false,
+   "talent_text": "[Ajustement du corps] Face à une passe rapide adverse, Tetsuya Kuroko effectue immédiatement un Ajustement du corps pour| adopter une posture optimale et réaliser une Interception d'ombre, augmentant ainsi ses chances d'interception. [Corps agile] Tetsuya Kuroko possède un Corps agile qui lui permet de sauter plus haut pour intercepter les passes adverses. [Lecture de précision] En état de Misdirection, Tetsuya Kuroko est facilement ignoré par l'adversaire, qui abaisse sa vigilance, permettant à Kuroko de lire calmement les trajectoires de passe et| d'intercepter depuis plus loin."
+  },
+  {
+   "slot": 4,
+   "name": "Anticipation de ballon libre",
+   "description": "Grâce à son excellente capacité d'anticipation, Tetsuya Kuroko peut repérer la position de la balle au sol et la récupérer plus tôt. Face à un ballon libre, a une chance de se déclencher",
+   "is_ultimate": false,
+   "talent_text": "[Lecture rapide Tetsuya Kuroko anticipe rapidement la trajectoire du ballon libre. Grâce à ses réflexes exceptionnels et sa coordination remarquable, il peut récupérer plus de ballons libres. [Ramassage en sprint En sprint, Tetsuya Kuroko peut ramasser le ballon depuis plus loin. [passe fantôme de précision Grâce à ses calculs précis, les passes de Fantôme. Ramassage et passe de Tetsuya Kuroko sont bien moins susceptibles d'être interceptées."
+  },
+  {
+   "slot": 5,
+   "name": "Misdirection",
+   "description": "En mouvement sans ballon, Tetsuya Kuroko utilise ses caractéristiques naturelles et les principes d'induction visuelle pour entrer dans l'état de Misdirection, disparaissant brièvement du champ de vision des adversaires. En mouvement sans ballon, appuyez sur « Misdirection »",
+   "is_ultimate": true,
+   "talent_text": "rEntrée aisée Le fait que Tetsuya Kuroko entre fréquemment en état de Misdirection lui permet de mieux maîtriser les principes d'induction visuelle, lui permettant d'y entrer plus facilement par la suite. [Traversée fantomatique] En modifiant sa posture de course, Tetsuya Kuroko réduit son volume de collision pour se déplacer plus librement sur le terrain."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Ombre nocturne Blues",
+   "bonus": "Contrôle du ballon +3",
+   "rarity": "Épique",
+   "status": "Équipé"
+  },
+  {
+   "name": "Cloche de Noël",
+   "bonus": "Contrôle du ballon +3",
+   "rarity": "Épique",
+   "status": "NEW",
+   "image": "/skins/tetsuya-kuroko/cloche-de-noel.jpg"
+  },
+  {
+   "name": "Brise estivale",
+   "bonus": "Contrôle du ballon +3",
+   "status": "Déjà possédé",
+   "image": "/skins/tetsuya-kuroko/brise-estivale.jpg"
+  },
+  {
+   "name": "Maillot d'entraînement Seirin",
+   "bonus": "Contrôle du ballon +3",
+   "status": "NEW"
+  },
+  {
+   "name": "Chemise Seirin",
+   "bonus": "Contrôle du ballon +3",
+   "status": "NEW",
+   "image": "/skins/tetsuya-kuroko/chemise-seirin.jpg"
+  },
+  {
+   "name": "Balade urbaine",
+   "bonus": "Contrôle du ballon +3",
+   "status": "NEW",
+   "image": "/skins/tetsuya-kuroko/balade-urbaine.jpg"
+  },
+  {
+   "name": "Maillot de Seirin",
+   "bonus": "Aucun attribut",
+   "status": "Déjà possédé",
+   "image": "/skins/tetsuya-kuroko/maillot-de-seirin.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Encouragement",
+   "members": [
+    "Tetsuya Kuroko",
+    "Ryota Kise"
+   ],
+   "description": "Lien à 2 joueurs (Tetsuya Kuroko, Ryota Kise). Talent — 0 % : Contrôle du ballon+1 · 10 % : Interception+1 · 20 % : Contrôle du ballon+1 · 30 % : Contrôle du ballon+1 · 50 % : Interception+2 · 100 % : Contrôle du ballon+2. Éveil — niv. 1 : Réduire la probabilité de vol de passe subi+0,5% · niv. 2 : Probabilité de vol de passe+0,5% · niv. 3 : Réduire la probabilité de vol de passe subi+0,5% · niv. 4 : Probabilité de vol de passe+0,5% · niv. 5 : Réduire la probabilité de vol de passe subi+0,5% · niv. 6 : Probabilité de vol de passe+0,5%."
+  },
+  {
+   "name": "Protecteur",
+   "members": [
+    "Taiga Kagami",
+    "Tetsuya Kuroko",
+    "Ryota Kise"
+   ],
+   "description": "Lien à 3 joueurs (Taiga Kagami, Tetsuya Kuroko, Ryota Kise). Talent — 0 % : Contrôle du ballon+1 · 10 % : Interception+1 · 20 % : Contrôle du ballon+1 · 30 % : Contrôle du ballon+1 · 50 % : Interception+2 · 100 % : Contrôle du ballon+2. Éveil — niv. 1 : Réduire la probabilité de vol de passe subi+0,5% · niv. 2 : Probabilité de vol de passe+0,5% · niv. 3 : Réduire la probabilité de vol de passe subi+0,5% · niv. 4 : Probabilité de vol de passe+0,5% · niv. 5 : Réduire la probabilité de vol de passe subi+0,5% · niv. 6 : Probabilité de vol de passe+0,5%."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Arme unique",
+    "effect": "Contrôle du ballon+5",
+    "description": "L'arme unique de Tetsuya Kuroko, la passe décisive, bénéficie d'une vitesse de passe +3 et d'une distance de sécurité de passe +5 m lorsqu'il",
+    "index": "I"
+   },
+   {
+    "name": "Misdirection avancée",
+    "effect": "Interception+5",
+    "description": "Lorsque Tetsuya Kuroko active Misdirection, selon son état actuel (course/station debout, défense, marquage ou écran), son",
+    "index": "II"
+   },
+   {
+    "name": "Goutte à goutte",
+    "effect": "Anti-contest+5",
+    "description": "Tetsuya Kuroko observe secrètement chaque compétence de tir qui n'a pas déclenché Refus de tir. La prochaine fois que cette compétence",
+    "index": "III"
+   },
+   {
+    "name": "Marquage perce-brume",
+    "effect": "Contest+5",
+    "description": "Lorsque Tetsuya Kuroko utilise la compétence de marquage pour sortir de l'état de Misdirection, ce marquage bénéficie d'un volume de",
+    "index": "IV"
+   },
+   {
+    "name": "Ramassage fantôme",
+    "effect": null,
+    "description": "En état de Misdirection, chaque ramassage réussi de Tetsuya Kuroko augmente sa portée de ramassage de 0,3. (Cumulable jusqu'à 5",
+    "index": "V"
+   },
+   {
+    "name": "Tir visé à longue distance",
+    "effect": "Tir à mi-distance+5",
+    "description": "Bien que Tetsuya Kuroko n'ait pas de capacités de tir exceptionnelles, sa persévérance et son sang-froid lui permettent, avec suffisamment",
+    "index": "VI"
+   }
+  ]
+ }
+}

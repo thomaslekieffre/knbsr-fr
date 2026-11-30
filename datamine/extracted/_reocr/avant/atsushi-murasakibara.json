@@ -1,0 +1,133 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "atsushi-murasakibara",
+ "name": "Atsushi Murasakibara",
+ "school": "Lycée Yôsen",
+ "cv": "Ken'ichi Suzumura",
+ "tags": [
+  "Rebond",
+  "Contre"
+ ],
+ "title": "Le pivot de la « Génération Miracle »",
+ "position": "C",
+ "talent_progress_pct": 0,
+ "stats_bars": {
+  "physical_ability": 5,
+  "special_ability": 5,
+  "spirit": 4,
+  "stamina": 5,
+  "technique": 5
+ },
+ "stats_bars_max": 5,
+ "owned": false,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Contre écrasant",
+   "description": "Face à un lay-up ou un dunk adverse, Atsushi Murasakibara déploie une détermination écrasante pour contrer directement l'adversaire. Quand l'adversaire tire, appuyez sur « Contre écrasant »",
+   "is_ultimate": false,
+   "talent_text": "Avantage d'envergure] L'envergure exceptionnelle d'Atsushi Murasakibara lui confère une plus grande portée de contre. [Tout écraser] Après avoir réussi à verrouiller l'attaque adverse avec Ombre démoniaque, Atsushi Murasakibara devient de plus en plus excité, écrasant toutes les attaques et obtenant de l'énergie supplémentaire."
+  },
+  {
+   "slot": 2,
+   "name": "Rebond ultra-haut",
+   "description": "En luttant pour un rebond devant lui, rebond, Atsushi Murasakibara étend ses bras maximum au moment du saut pour attraper des rebonds ultra-hauts. Sur un rebond, appuyez sur « Rebond ultra-haut»",
+   "is_ultimate": false,
+   "talent_text": "TAllonge maximale En contestant un avec une envergure inégalée, bénéficiant d'une plus grande portée de rebond. [Don de taille] Atsushi Murasakibara possède une taille parmi les plus grandes. Cet avantage naturel lui permet de contester des rebonds plus hauts. [Reprise maîtrisée Lorsque son équipe manque un tir, Atsushi Murasakibara fait preuve d'un sens du rebond remarquable et d'une réaction rapide pour exécuter une reprise maîtrisée au panier."
+  },
+  {
+   "slot": 3,
+   "name": "Dunk destructeur",
+   "description": "Le ballon à deux mains, Atsushi Murasakibara s'élève haut et écrase le ballon dans le panier avec une force destructrice. Dans la zone de compétence, appuyez sur « Dunk destructeur »",
+   "is_ultimate": false,
+   "talent_text": "Tout détruire 1 La puissance destructrice du dunk d'Atsushi Murasakibara est si impressionnante que toute défense est vaine face à lui. [Poids de la montagne] Le dunk d'Atsushi Murasakibara est stable et net, avec un taux de réussite plus élevé. ‹Charge à l'atterrissage] Après être redescendu des airs, Atsushi Murasakibara s'accroupit pour charger. Son second saut est plus haut et plus puissant, avec plus de chances de repousser les adversaires devant lui. [Imparable Le Dunk en revers en alley-oop Lui. d'Atsushi Murasakibara est rapide et puissant. Personne ne peut rivaliser avec lui dans les airs, avec un taux de réussite extrêmement| élevé."
+  },
+  {
+   "slot": 4,
+   "name": "Défense à portée ultra-large",
+   "description": "En position de défense statique, Atsushi Murasakibara écarte ses bras, bénéficiant d'une zone de collision défensive ultra-large. En défense, appuyez sur « Défense à portée ultra-large » pour un marquage intensif.",
+   "is_ultimate": false,
+   "talent_text": "[Prêt au combati Atsushi Murasakibara écarte les bras en attendant l'attaque adverse. Sa posture défensive rend difficile pour l'adversaire de percer. Finébranlable La foulée stable d'Atsushi Murasakibara le rend plus solide face aux percées adverses, réduisant les chances de se faire tomber. [Domination de taille En défense, Atsushi Murasakibara lève ses bras pour couvrir la trajectoire de tir de l'adversaire et bloquer sa vision, avec un taux de contest plus élevé."
+  },
+  {
+   "slot": 5,
+   "name": "Marteau de Thor",
+   "description": "Atsushi Murasakibara reçoit le ballon dos au panier. Pendant sa rotation, il saute comme un marteau lancé, repoussant tous les adversaires alentour avant d'enchaîner par un dunk. (L'énergie n'est obtenue qu'en phase offensive ou par des actions offensives brillantes.) Zone de compétence, maintenez « Marteau de Thor » pour un déclenchement automatique après réception",
+   "is_ultimate": true,
+   "talent_text": "[Descente divine] En utilisant « Marteau de Thor », Atsushi Murasakibara exploite son avantage physique pour initier le contact, avec une zone de collision élargie. [Foudre écrasantej Grand et fort, Atsushi Murasakibara surpasse ses adversaires en puissance. Avec le Marteau briseur, il renverse facilement ses adversaires. TForce individuelle] Atsushi Murasakibara peut affronter plusieurs adversaires à lui seul. En repoussant plusieurs adversaires avec le Marteau de Thor, il obtient de l'énergie supplémentaire. [Bras en travers du ciel L'envergure d'Atsushi Murasakibara est si vaste qu'elle semble traverser l'horizon, rendant sa défense infaillible et lui permettant de contester des tirs plus hauts et plus lointains. [Aide défensive tous azimuts] Les foulées réduit instantanément la distance avec l'attaquant, se porte en aide à temps dans toutes les directions et couvre un rayon défensif plus large."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Fleurs Volantes",
+   "bonus": "Contre +3",
+   "status": "NEW",
+   "image": "/skins/atsushi-murasakibara/fleurs-volantes.jpg"
+  },
+  {
+   "name": "Maillot de Yôsen",
+   "bonus": "Aucun attribut",
+   "status": "NEW",
+   "image": "/skins/atsushi-murasakibara/maillot-de-yosen.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Esprit d'enfant",
+   "members": [
+    "Atsushi Murasakibara",
+    "Taiga Kagami",
+    "Tetsuya Kuroko"
+   ],
+   "description": "Lien à 3 joueurs (Atsushi Murasakibara, Taiga Kagami, Tetsuya Kuroko). Talent — 0 % : Rebond+1 · 10 % : Détente+1 · 20 % : Rebond+1 · 30 % : Rebond+1 · 50 % : Détente+2 · 100 % : Rebond+2. Éveil — niv. 1 : Compétition au rebond+0,5 · niv. 2 : Hauteur de contre+0,05 · niv. 3 : Compétition au rebond+0,5 · niv. 4 : Hauteur de contre+0,05 · niv. 5 : Compétition au rebond+0,5 · niv. 6 : Hauteur de contre+0,05."
+  },
+  {
+   "name": "Étoile double",
+   "members": [
+    "Atsushi Murasakibara",
+    "Daiki Aomine"
+   ],
+   "description": "Lien à 2 joueurs (Atsushi Murasakibara, Daiki Aomine). Talent — 0 % : Rebond+1 · 10 % : Dunk+1 · 20 % : Rebond+1 · 30 % : Rebond+1 · 50 % : Dunk+2 · 100 % : Rebond+2. Éveil — niv. 1 : Compétition au rebond+0,5 · niv. 2 : Précision de dunk+0,75% · niv. 3 : Compétition au rebond+0,5 · niv. 4 : Précision de dunk+0,75% · niv. 5 : Compétition au rebond+0,5 · niv. 6 : Précision de dunk+0,75%."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Offrande divine",
+    "effect": null,
+    "description": "Chaque contre ou dunk réussi par Atsushi Murasakibara réduit de 2 points le plafond d'énergie d'Ultime du Bouclier de Zeus ou du",
+    "index": "I"
+   },
+   {
+    "name": "Force divine",
+    "effect": null,
+    "description": "Lorsqu'Atsushi Murasakibara repousse un adversaire et marque avec le Marteau de Thor, toutes ses compétences de dunk héritent",
+    "index": "II"
+   },
+   {
+    "name": "Réflexe divin",
+    "effect": "Détente+5",
+    "description": "Les réflexes divins hors norme d'Atsushi Murasakibara lui permettent d'utiliser directement le Bouclier de Zeus depuis l'état figé de",
+    "index": "III"
+   },
+   {
+    "name": "Vision divine",
+    "effect": null,
+    "description": "Quand Atsushi Murasakibara conteste un dunk adverse avec le Bouclier de Zeus ou Contre écrasant, sa domination de force absolue",
+    "index": "IV"
+   },
+   {
+    "name": "Domaine de Zeus",
+    "effect": "Contest+5",
+    "description": "Lorsqu'Atsushi Murasakibara réussit un contre avec le Bouclier de Zeus, sa Défense à portée ultra-large génère sa propre zone de",
+    "index": "V"
+   },
+   {
+    "name": "Mise en jeu divine",
+    "effect": "Rebond+5",
+    "description": "L'avantage d'envergure hors norme d'Atsushi Murasakibara lui confère une domination absolue lors des mises en jeu.",
+    "index": "VI"
+   }
+  ]
+ }
+}

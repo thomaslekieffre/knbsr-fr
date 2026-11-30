@@ -1,0 +1,142 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "daiki-aomine",
+ "name": "Daiki Aomine",
+ "school": "Tôô Gakuen",
+ "cv": "Junichi Suwabe",
+ "tags": [
+  "Attaque",
+  "Contre"
+ ],
+ "title": "L'As ultime de la « Génération Miracle »",
+ "position": "PF",
+ "level": 50,
+ "level_max": true,
+ "score": 1074,
+ "talent_progress_pct": 0,
+ "rank": "S",
+ "stats_bars": {
+  "physical_ability": 5,
+  "special_ability": 5,
+  "spirit": 4,
+  "stamina": 4,
+  "technique": 5
+ },
+ "stats_bars_max": 5,
+ "owned": true,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Percée ultra-rapide",
+   "description": "Daiki Aomine saute en arrière pour se préparer, puis percute l'adversaire instantanément avec une accélération fulgurante. En possession du ballon en attaque, appuyez sur « Percée ultra-rapide »",
+   "is_ultimate": false,
+   "talent_text": "imprévisible Pendant sa percée, Daiki Aomine fait rebondir le ballon derrière lui, puis peut percer du même côté ou du côté opposé, rendant difficile pour l'adversaire de l'arrêter au contact. [Changement de rythme Daiki Aomine charge en pas en retrait, puis percute vers l'avant à pleine vitesse, rendant le rythme de sa percée imprévisible et difficile à suivre. [Geste de streetball Daiki Aomine perce soudainement avec un geste de streetball, prenant l'adversaire au dépourvu et augmentant la probabilité d'Ankle Breaker."
+  },
+  {
+   "slot": 2,
+   "name": "Tir en retrait instantané",
+   "description": "Pendant la Percée ultra-rapide, l'agilité exceptionnelle de Daiki Aomine lui permet de décélérer instantanément, puis d'effectuer un tir en retrait. Sans forme. Tir en retrait allongé : Pendant la Percée ultra-rapide, avec son contrôle corporel imbattable, Daiki Aomine prend de la distance face à l'adversaire dans une posture allongée contre-intuitive tout en réalisant un tir précis. Dans la zone de compétence, appuyez sur « Tir en retrait instantané »",
+   "is_ultimate": false,
+   "talent_text": "ITir arrêté à longue distance] La portée d'utiliser le Tir en retrait avec arrêt brusque depuis plus loin. Maîtrise totale] Pendant son tir, Daiki Aomine contrôle ses bras et ses poignets avec aisance, tirant souvent de derrière l'adversaire, rendant le contest difficile. [Tir en retrait équilibré] Grâce à son excellent contrôle corporel, Daiki Aomine conserve son équilibre pendant ses tirs en retrait, avec une meilleure précision. \"Avantage allongé] Daiki Aomine utilise Sans forme. Tir en retrait couché, le corps presque parallèle au sol, pour éviter le contest avec une stabilité de tir accrue. TEsquive aériennej Grâce à sa force de base exceptionnelle, Daiki Aomine peut effectuer des mouvements d'esquive acrobatiques dans les airs pour créer un espace ouvert de côté, avec une meilleure précision."
+  },
+  {
+   "slot": 3,
+   "name": "Dunk planant",
+   "description": "Daiki Aomine s'envole. Ses qualités physiques exceptionnelles lui permettent de planer dans les airs et de terminer par un dunk puissant. Sans forme. Dunk gracieux : Daiki Aomine peut effectuer un dunk depuis plus loin, avec un départ plus rapide et une posture plus gracieuse, telle une danse. Dans la zone de compétence, appuyez sur « Dunk planant »",
+   "is_ultimate": false,
+   "talent_text": "[Toucher de balle, Le toucher de balle exceptionnel de Daiki Aomine lui permet de marquer facilement même dos au panier. [Tir Ouvert Lorsque Daiki Aomine fait tomber l'adversaire pendant sa percée, l'adversaire, incapable de suivre, augmente la précision du Dunk planant. [Saut de la panthère] L'agilité exceptionnelle de Daiki Aomine, qui saute telle une panthère, lui permet d'utiliser Sans forme. Dunk panthère gracieux depuis plus loin. [Glisse gracieuse Daiki Aomine se déplace avec légèreté dans les airs, lui permettant d'utiliser le Dunk planant depuis plus loin. [Leurre La menace de dunk à longue distance de Daiki Aomine est si grande que la défense adverse devient plus agressive. Face à cela, il cherche activement le contact, avec une zone de collision élargie."
+  },
+  {
+   "slot": 4,
+   "name": "Contre surprise",
+   "description": "Grâce à sa vitesse de réaction exceptionnelle, Daiki Aomine observe complètement la ligne d'attaque de l'adversaire avant de sauter instantanément comme une attaque surprise pour contester. Quand l'adversaire tire, appuyez sur « Contre surprise »",
+   "is_ultimate": false,
+   "talent_text": "[Verrouillage par surprise Daiki Aomine connaît parfaitement le rythme offensif de l'adversaire, avec une portée de contre élargie. [Percée panthère à l'atterrissage] Lorsque Daiki Aomine réussit un contre avec Sans forme. Contre panthère, il démarre en sprint à l'atterrissage avec une vitesse accrue. [Pression par surprise Le contre surprise de Daiki Aomine, même s'il échoue, perturbe l'adversaire. Intimidation] Lorsque Daiki Aomine réussit un contre avec Sans forme. Contre panthère, il obtient de l'énergie supplémentaire."
+  },
+  {
+   "slot": 5,
+   "name": "Tir sans forme",
+   "description": "Le style de jeu de Daiki Aomine, libre de toute forme fixe, lui permet de faire évoluer n'importe quelle action de base en une attaque Sans forme selon la position ou la situation. Sans forme. Tir déchaîné : En possession face au panier, Daiki Aomine tient le ballon d'une main, saute en arrière et, dans une posture contre-intuitive, projette rapidement le ballon vers le panier pour marquer sur rebond. (En possession, activez l'Ultime pour remplacer la compétence de tir.) Appuyez sur « Tir sans forme » pour renforcer chaque compétence.",
+   "is_ultimate": true,
+   "talent_text": "Ajustement aérien] L'excellent contrôle du corps de Daiki Aomine lui permet, même en attrapant le ballon dans les airs, d'ajuster| rapidement sa posture et sa main pour un dunk fluide. [Décontraction] Après avoir fait tomber l'adversaire avec un pas croisé, Daiki Aomine effectue un tir en vol avec Décontraction, bénéficiant d'un taux de réussite plus élevé. [Tir de précision La technique de tir en banque de Daiki Aomine rend difficile le contre adverse tout en garantissant un taux de réussite plus élevé. 'Envol en revers] En adoptant une posture en post-up plus stable et puissante, Daiki Aomine a plus de chances de repousser l'adversaire."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Envol Céleste",
+   "bonus": "Détente +3",
+   "status": "NEW",
+   "image": "/skins/daiki-aomine/envol-celeste.jpg"
+  },
+  {
+   "name": "Uniforme de Tôô",
+   "bonus": "Détente +3",
+   "status": "NEW",
+   "image": "/skins/daiki-aomine/uniforme-de-too.jpg"
+  },
+  {
+   "name": "Maillot de Tôô",
+   "bonus": "Aucun attribut",
+   "status": "Équipé",
+   "image": "/skins/daiki-aomine/maillot-de-too.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Fer contre fer",
+   "members": [
+    "Daiki Aomine",
+    "Taiga Kagami"
+   ],
+   "description": "Lien à 2 joueurs (Daiki Aomine, Taiga Kagami). Talent — 0 % : Dunk+1 · 10 % : Rebond+1 · 20 % : Dunk+1 · 30 % : Dunk+1 · 50 % : Rebond+2 · 100 % : Dunk+2. Éveil — niv. 1 : Précision de dunk+0,75% · niv. 2 : Compétition au rebond+0,5 · niv. 3 : Précision de dunk+0,75% · niv. 4 : Compétition au rebond+0,5 · niv. 5 : Précision de dunk+0,75% · niv. 6 : Compétition au rebond+0,5."
+  },
+  {
+   "name": "Coopération parfaite",
+   "members": [
+    "Daiki Aomine",
+    "Tetsuya Kuroko"
+   ],
+   "description": "Lien à 2 joueurs (Daiki Aomine, Tetsuya Kuroko). Talent — 0 % : Détente+1 · 10 % : Rebond+1 · 20 % : Détente+1 · 30 % : Détente+1 · 50 % : Rebond+2 · 100 % : Détente+2. Éveil — niv. 1 : Hauteur de contre+0,05 · niv. 2 : Compétition au rebond+0,5 · niv. 3 : Hauteur de contre+0,05 · niv. 4 : Compétition au rebond+0,5 · niv. 5 : Hauteur de contre+0,05 · niv. 6 : Compétition au rebond+0,5."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Premier aperçu",
+    "effect": "Tir à mi-distance+5",
+    "description": "Lorsque Daiki Aomine utilise une compétence Zone, celle-ci réussit à coup sûr. De plus, marquer avec une compétence Sans forme",
+    "index": "I"
+   },
+   {
+    "name": "Réception éclair",
+    "effect": "Contre+5",
+    "description": "Maintenez Réception éclair pour que Daiki Aomine effectue un pas sauté en arrière très rapide, attrape la passe de son coéquipier et",
+    "index": "II"
+   },
+   {
+    "name": "Trajectoire sonique",
+    "effect": "Anti-contest+5",
+    "description": "Les compétences de tir déchaîné de Daiki Aomine ont une trajectoire plus rapide, rendant le contre plus difficile pour l'adversaire.",
+    "index": "III"
+   },
+   {
+    "name": "Extrême derrière le panneau",
+    "effect": "Lay-up+5",
+    "description": "Pendant l'utilisation de Dunk planant dans la zone centrale face au panier, activez l'Ultime et appuyez sur Sans forme. Extrême",
+    "index": "IV"
+   },
+   {
+    "name": "Percée frénétique",
+    "effect": null,
+    "description": "Les changements de rythme ultra-rapides de la percée de Daiki Aomine élargissent de 20 % la portée d'Ankle Breaker de sa",
+    "index": "V"
+   },
+   {
+    "name": "Rattrapage de l'Œil céleste",
+    "effect": "Rebond+5",
+    "description": "En situation de rebond, activez l'Ultime et appuyez sur Sans forme. Tip-in de l'Œil céleste pour que Daiki Aomine saute à un bras,",
+    "index": "VI"
+   }
+  ]
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "rinnosuke-mitobe",
+ "name": "Rinnosuke Mitobe",
+ "school": "Lycée Seirin",
+ "cv": "Gô Inoue",
+ "tags": [
+  "Écran",
+  "Marquage"
+ ],
+ "title": "Maître silencieux qui soutient la raquette",
+ "position": "C",
+ "level": 25,
+ "score": 451,
+ "talent_progress_pct": 0,
+ "rank": "B",
+ "stats_bars": {
+  "physical_ability": 3,
+  "special_ability": 3,
+  "spirit": 3,
+  "stamina": 4,
+  "technique": 3
+ },
+ "stats_bars_max": 5,
+ "owned": true,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Lay-up en réception",
+   "description": "Au moment où Rinnosuke Mitobe reçoit la passe de son coéquipier, il saute et se penche pour terminer le lay-up. Zone de compétence, maintenez « Lay-up en réception » pour un déclenchement automatique après réception",
+   "is_ultimate": false,
+   "talent_text": "[Lay-up stable] Rinnosuke Mitobe est stable à chaque fois qu'il va au panier, ce qui lui donne un meilleur taux de réussite au lay-up. [Détente] L'excellente détente verticale de Rinnosuke Mitobe lui permet d'effectuer des lay-up à plus longue distance. [Détente fulgurante] Rinnosuke Mitobe accélère son lay-up, rendant son tir difficile à contester pour les adversaires."
+  },
+  {
+   "slot": 2,
+   "name": "Écran et roulé",
+   "description": "Rinnosuke Mitobe utilise sa rapidité pour exécuter un Écran et roulé avec ses coéquipiers, créant des occasions de marquer. Lorsqu'un coéquipier en attaque tient le ballon, appuyez sur « Écran et roulé ».",
+   "is_ultimate": false,
+   "talent_text": "[Coupe éclair] Après un écran réussi, Rinnosuke Mitobe s'élance plus rapidement vers l'intérieur. [Dunk de ralliement] Chaque dunk réussi de Rinnosuke Mitobe remonte le moral de l'équipe et lui redonne de l'énergie. [Écran bas] Rinnosuke Mitobe utilise un écran plus bas pour élargir sa portée de contest. [Dunk fulgurant] Porté par l'élan de son écran et de sa coupe, Rinnosuke Mitobe effectue un dunk d'une vitesse et d'une puissance fulgurantes, difficile à contester pour l'adversaire."
+  },
+  {
+   "slot": 3,
+   "name": "Marquage exemplaire",
+   "description": "Grâce à son Marquage exemplaire, Rinnosuke Mitobe couvre une large zone avec un suivi latéral ultra-rapide, rendant sa défense difficile à percer. En défense sur un adversaire, appuyez sur « Marquage exemplaire »",
+   "is_ultimate": false,
+   "talent_text": "[Perturbation à deux bras] Rinnosuke Mitobe agite ses bras pour contester immédiatement le tir adverse. [Poursuite exemplaire] La Poursuite exemplaire de Rinnosuke Mitobe lui permet de se déplacer plus rapidement lors de ses actions défensives. [Défense exemplaire] Rinnosuke Mitobe a un marquage très standard, ce qui le rend difficile à dépasser ou à faire tomber."
+  },
+  {
+   "slot": 4,
+   "name": "Tir en crochet",
+   "description": "Le Tir en crochet de Rinnosuke Mitobe lui permet de tirer par-dessus l'épaule, rendant ses tirs difficiles à contrer par les adversaires. Zone de compétence, appuyez sur « Tir en crochet »",
+   "is_ultimate": false,
+   "talent_text": "[Tir en crochet étendu] L'entraînement acharné de Rinnosuke Mitobe lui permet d'utiliser le Tir en Crochet à plus longue distance. [Maintien du geste] Même après un large pivot, Rinnosuke Mitobe maintient un geste de tir stable, garantissant un bon taux de réussite. [Artiste du crochet] Rinnosuke Mitobe utilise le crochet comme arme. Grâce à ses caractéristiques, il peut esquiver le contest adverse tout en effectuant un Tir en Crochet. [Pas d'aide en défense] Le recul instantané de Rinnosuke Mitobe lui permet de prendre de la distance face à son adversaire, rendant la défense plus difficile tout en améliorant la précision de son Tir en crochet sauté avec pas en retrait."
+  },
+  {
+   "slot": 5,
+   "name": "Crochet céleste",
+   "description": "Rinnosuke Mitobe saute haut en arrière et exécute un Crochet céleste difficile à contrer pour les adversaires. Zone de compétence, appuyez sur « Crochet céleste »",
+   "is_ultimate": true,
+   "talent_text": "[Pieds agiles] Le jeu de jambes agile de Rinnosuke Mitobe augmente ses chances de faire tomber l'adversaire. [Crochet céleste lointain] Rinnosuke Mitobe peut utiliser le Crochet céleste à plus longue distance. [Coup de maître] Le Tir en Crochet est la compétence la plus maîtrisée de Rinnosuke Mitobe, lui permettant de l'utiliser plus fréquemment en match."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Maillot d'entraînement Seirin",
+   "bonus": "Rebond +3",
+   "status": "NEW",
+   "image": "/skins/rinnosuke-mitobe/maillot-d-entrainement-seirin.jpg"
+  },
+  {
+   "name": "Maillot de Seirin",
+   "bonus": "Aucun attribut",
+   "status": "Équipé",
+   "image": "/skins/rinnosuke-mitobe/maillot-de-seirin.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Défense de zone à trois",
+   "members": [
+    "Junpei Hyuga",
+    "Satoshi Tsuchida",
+    "Rinnosuke Mitobe"
+   ],
+   "description": "Lien à 3 joueurs (Junpei Hyuga, Satoshi Tsuchida, Rinnosuke Mitobe). Talent — 0 % : Rebond+1 · 10 % : Dunk+1 · 20 % : Rebond+1 · 30 % : Rebond+1 · 50 % : Dunk+2 · 100 % : Rebond+2. Éveil — niv. 1 : Compétition au rebond+0,5 · niv. 2 : Précision de dunk+0,75% · niv. 3 : Compétition au rebond+0,5 · niv. 4 : Précision de dunk+0,75% · niv. 5 : Compétition au rebond+0,5 · niv. 6 : Précision de dunk+0,75%."
+  },
+  {
+   "name": "Reprendre du poil de la bête",
+   "members": [
+    "Taiga Kagami",
+    "Junpei Hyuga",
+    "Rinnosuke Mitobe",
+    "Shun Izuki"
+   ],
+   "description": "Lien à 5 joueurs (Taiga Kagami, Junpei Hyuga, Rinnosuke Mitobe, Shun Izuki). Talent — 0 % : Force+1 · 10 % : Contre+1 · 20 % : Force+1 · 30 % : Force+1 · 50 % : Contre+2 · 100 % : Force+2. Éveil — niv. 1 : Probabilité d'arrêt+1% · niv. 2 : Portée de contre+0,05 · niv. 3 : Probabilité d'arrêt+1% · niv. 4 : Portée de contre+0,05 · niv. 5 : Probabilité d'arrêt+1% · niv. 6 : Portée de contre+0,05."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Tactiques d'écran",
+    "effect": "Course+5",
+    "description": "Rinnosuke Mitobe considère l'écran comme sa mission. Chaque écran réussi lui accorde 2 points d'énergie.",
+    "index": "I"
+   },
+   {
+    "name": "Tir en crochet bras tendu",
+    "effect": "Tir à mi-distance+5",
+    "description": "La technique de Tir en crochet bras tendu de Rinnosuke Mitobe permet à tous ses tirs en crochet d'avoir un relâche plus rapide.",
+    "index": "II"
+   },
+   {
+    "name": "Dans l'œuf",
+    "effect": "Force+5",
+    "description": "Rinnosuke Mitobe étouffe les attaques adverses dès le début. Chaque fois qu'il arrête l'adversaire avec Marquage exemplaire, la",
+    "index": "III"
+   },
+   {
+    "name": "Dunk en pas sauté",
+    "effect": "Dunk+5",
+    "description": "Lorsqu'il utilise Dunk à une main en coupe, Rinnosuke Mitobe adopte un mouvement de Dunk en pas sauté plus rapide. La distance de",
+    "index": "IV"
+   },
+   {
+    "name": "Défense combinée sous le panier",
+    "effect": "Rebond+5",
+    "description": "Lorsque Rinnosuke Mitobe réussit à perturber l'attaque adverse avec la compétence Contest à deux bras, sa portée de rebond augmente",
+    "index": "V"
+   },
+   {
+    "name": "Pivot arrière féroce",
+    "effect": "Contrôle du ballon+5",
+    "description": "Rinnosuke Mitobe utilise un Pivot arrière féroce et rapide. Pendant ce Pivot arrière, il peut enchaîner avec la compétence Tir en crochet",
+    "index": "VI"
+   }
+  ]
+ }
+}

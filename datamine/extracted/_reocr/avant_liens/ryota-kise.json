@@ -1,0 +1,140 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "ryota-kise",
+ "name": "Ryota Kise",
+ "school": "Lycée Kaijô",
+ "cv": "Ryôhei Kimura",
+ "tags": [
+  "Interception",
+  "Attaque"
+ ],
+ "title": "Génie en pleine évolution !",
+ "position": "SF",
+ "talent_progress_pct": 0,
+ "stats_bars": {
+  "physical_ability": 5,
+  "special_ability": 5,
+  "spirit": 4,
+  "stamina": 5,
+  "technique": 5
+ },
+ "stats_bars_max": 5,
+ "owned": false,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Tomahawk Dunk",
+   "description": "Ryôta Kise s'envole et termine par un Tomahawk Dunk en l'air. Zone de compétence, appuyez sur « Tomahawk Dunk »",
+   "is_ultimate": false,
+   "talent_text": "Tomahawk à longue distance Ryôta Kise possède une détente exceptionnelle, lui permettant d'utiliser le Tomahawk Dunk depuis plus loin. [Connaissance du panier] Ryôta Kise connaît parfaitement la position du panier, lui permettant de dunker avec précision même sans le regarder. [Pivot astucieux] Lors du Dunk à une main en pivot, si l'adversaire saute pour contester à l'avance, le pivot astucieux de Ryôta Kise crée un meilleur espace offensif, augmentant efficacement sa précision de dunk. [Force d'inertie] Ryôta Kise excelle à utiliser la Force d'inertie de sa percée rapide lors d'un Tomahawk Dunk en percée, augmentant ses chances de repousser l'adversaire."
+  },
+  {
+   "slot": 2,
+   "name": "Percée rythmée",
+   "description": "Ryôta Kise enchaîne les changements de rythme pour percer l'adversaire instantanément. En possession du ballon en attaque, appuyez sur « Percée rythmée »",
+   "is_ultimate": false,
+   "talent_text": "[Dribble agile] Ryôta Kise utilise la Percée rythmée avec une agilité accrue, rendant difficile pour l'adversaire de l'arrêter au contact. [Fraction de seconde] En déclenchant rapidement une Percée instantanée au moment de la réception, Ryôta Kise empêche l'adversaire de suivre. La Réception et percée instantanée fait tomber l'adversaire plus facilement. [Changement de rythme] En enchaînant les Changements de rythme pendant son dribble, Ryôta Kise fait tomber l'adversaire plus facilement. [Pivot agile] La silhouette agile de Ryôta Kise rend plus difficile pour l'adversaire de l'arrêter au contact pendant une Percée après pivot croisé."
+  },
+  {
+   "slot": 3,
+   "name": "Balayage bas",
+   "description": "Ryôta Kise se baisse pour se cacher du regard de l'adversaire et dévie le ballon d'une main depuis une position très basse. Lorsque l'adversaire est en possession du ballon, appuyez sur « Balayage bas »",
+   "is_ultimate": false,
+   "talent_text": "[Toucher de balle exceptionnel] Grâce à son toucher de balle exceptionnel, Ryôta Kise contrôle plus facilement le ballon après une interception réussie. [Fenêtre d'une fraction de seconde] Ryôta Kise profite de l'instant où l'adversaire est bloqué pour intercepter avec précision, bénéficiant d'un taux d'interception plus élevé. [Tempête de riposte] Après une interception réussie, Ryôta Kise bénéficie d'une vitesse de dribble plus rapide pour sortir de la ligne à 3 pts et lancer la contre-attaque. [Avantage penché] En abaissant le corps et en se penchant vers l'avant pour intercepter, Ryôta Kise rend la tâche difficile à l'adversaire, augmentant son taux d'interception. [Interception en hauteur] Ryôta Kise possède une détente exceptionnelle, lui permettant d'intercepter des passes plus hautes. [Chasse au ballon] Après avoir dévié le ballon, Ryôta Kise le poursuit rapidement. L'interception réussie améliore sa vitesse de déplacement sans ballon. [Réaction rapide] La réaction rapide de Ryôta Kise lui permet de dévier le ballon rapidement, augmentant ses chances d'interception."
+  },
+  {
+   "slot": 4,
+   "name": "Tir en retrait",
+   "description": "Pendant la Percée rythmée, Ryôta Kise effectue un retrait éclair en dribble pour prendre de la distance face à l'adversaire, puis saute pour tirer. En état de Percée rythmée, appuyez sur « Tir en retrait »",
+   "is_ultimate": false,
+   "talent_text": "[Leurre par pas en retrait] Lors du pas en retrait de Ryôta Kise, l'adversaire a du mal à le suivre, avec un risque plus élevé de se faire tomber. [Variante] La transition surprise entre le tir et la percée de Ryôta Kise rend difficile pour l'adversaire de suivre le changement de centre de gravité, augmentant les chances de le faire tomber. [Tir concentré] Ryôta Kise observe plus attentivement le comportement du défenseur pour saisir l'occasion d'un pas en retrait, bénéficiant d'une meilleure résistance au contest. [Tir après Ankle Breaker] Lorsque Ryôta Kise fait tomber l'adversaire pendant son retrait, il obtient un espace de tir plus grand, augmentant la précision de son tir suivant."
+  },
+  {
+   "slot": 5,
+   "name": "Copie",
+   "description": "Toute compétence offensive de base de l'adversaire en possession peut être parfaitement copiée par Ryôta Kise lorsqu'elle est utilisée devant lui. Zone de compétence, appuyez sur « Copie »",
+   "is_ultimate": true,
+   "talent_text": "[As absolu] Ryôta Kise démontre la puissance de l'As absolu, lui permettant d'utiliser la Copie plus fréquemment. Lorsque la Copie est en temps de recharge, chaque score réduit le temps de recharge actuel. [Prise au dépourvu] En enchaînant une Copie pendant sa percée, la technique surprise de Ryôta Kise crée plus facilement des opportunités de tir ouvert, avec un taux de réussite plus élevé aux tirs à mi-distance ouverts. [Dunk flamboyant] Ryôta Kise peut exécuter le dunk adverse de façon plus ample et plus flamboyante, augmentant ses chances de repousser l'adversaire. [Passe explosive] Le style de jeu de Ryôta Kise est agile sans manquer de puissance. En utilisant « Passe instantanée », il passe le ballon avec force à son coéquipier, bénéficiant d'une vitesse de passe plus rapide. [Imitation parfaite] Lorsque Ryôta Kise copie une compétence de lay-up, il reproduit parfaitement le geste adverse tout en garantissant un taux de réussite élevé. [Riposte double] Ryôta Kise rend à l'adversaire la pareille avec une Riposte double des techniques apprises. Copier les compétences adverses augmente sa précision offensive. [Force du coéquipier] Après une passe décisive réussie avec Passe instantanée, Ryôta Kise, inspiré par la force de son coéquipier, réduit immédiatement le temps de recharge de la Copie."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Réveillon de Noël",
+   "bonus": "Tir à mi-distance +3",
+   "status": "NEW",
+   "image": "/skins/ryota-kise/reveillon-de-noel.jpg"
+  },
+  {
+   "name": "Uniforme de Kaijô",
+   "bonus": "Tir à mi-distance +3",
+   "status": "NEW",
+   "image": "/skins/ryota-kise/uniforme-de-kaijo.jpg"
+  },
+  {
+   "name": "Maillot de Kaijô",
+   "bonus": "Aucun attribut",
+   "status": "NEW",
+   "image": "/skins/ryota-kise/maillot-de-kaijo.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "La raclée du capitaine",
+   "members": [
+    "Ryota Kise",
+    "Yukio Kasamatsu"
+   ],
+   "description": "Lien à 2 joueurs (Ryota Kise, Yukio Kasamatsu). Talent — 0 % : Tir à mi-distance+1 · 10 % : Contrôle du ballon+1 · 20 % : Tir à mi-distance+1 · 30 % : Tir à mi-distance+1 · 50 % : Contrôle du ballon+2 · 100 % : Tir à mi-distance+2. Éveil — niv. 1 : Précision del · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Précision de · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Précision de · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%."
+  },
+  {
+   "name": "L'élite bleue",
+   "members": [
+    "Yukio Kasamatsu",
+    "Mitsuhiro Hayakawa",
+    "Yoshitaka Moriyama",
+    "Koji Kobori"
+   ],
+   "description": "Lien à 5 joueurs (Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Tir à mi-distance+1 · 10 % : Contrôle du ballon+1 · 20 % : Tir à mi-distance+1 · 30 % : Tir à mi-distance+1 · 50 % : Contrôle du ballon+2 · 100 % : Tir à mi-distance+2. Éveil — niv. 1 : Précision del · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Précision de · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Précision de · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Mimique polyvalente",
+    "effect": "Lay-up+5",
+    "description": "Chaque fois que Ryôta Kise marque avec une compétence de Copie différente, la précision de toutes ses compétences de Copie",
+    "index": "I"
+   },
+   {
+    "name": "Riposte en tir en retrait",
+    "effect": "Tir à mi-distance+5",
+    "description": "Le Tir en pas de retrait de Ryôta Kise s'exécute avec un mouvement de tir en retrait difficile, rendant la défense adverse plus ardue.",
+    "index": "II"
+   },
+   {
+    "name": "Passe enfilant l'aiguille",
+    "effect": null,
+    "description": "Lorsque l'adversaire utilise une compétence actuellement copiée par Ryôta Kise et effectue une passe offensive avec cette",
+    "index": "III"
+   },
+   {
+    "name": "Marcheur du vent",
+    "effect": "Dribble+5",
+    "description": "Lorsque Ryôta Kise déclenche 3 fois la compétence Foulée du vent, son dribble de base est définitivement remplacé par celui de Foulée du",
+    "index": "IV"
+   },
+   {
+    "name": "Copie totale",
+    "effect": "Contrôle du ballon+5",
+    "description": "Si une compétence offensive adverse comporte un mécanisme d'Ankle Breaker, Ryôta Kise conserve ce mécanisme après l'avoir copiée, la",
+    "index": "V"
+   },
+   {
+    "name": "Tomahawk instantané",
+    "effect": null,
+    "description": "Maintenez Tomahawk instantané pour que Ryôta Kise effectue un pas sauté vers l'avant pour attraper la passe de son coéquipier,",
+    "index": "VI"
+   }
+  ]
+ }
+}

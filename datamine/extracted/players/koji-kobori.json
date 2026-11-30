@@ -1,0 +1,134 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "koji-kobori",
+ "name": "Koji Kobori",
+ "school": "Lycée Kaijô",
+ "cv": "Yoshihito Sasaki",
+ "tags": [
+  "Box-Out",
+  "Rebond"
+ ],
+ "title": "Défense solide",
+ "position": "C",
+ "talent_progress_pct": 0,
+ "stats_bars": {
+  "physical_ability": 4,
+  "special_ability": 4,
+  "spirit": 4,
+  "stamina": 5,
+  "technique": 4
+ },
+ "stats_bars_max": 5,
+ "owned": false,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Box-out pivot par élan",
+   "description": "Lorsque Koji Kobori est en Box-out derrière l'adversaire, il a une chance de profiter de la poussée adverse pour pivoter et se placer devant lui, gagnant ainsi une position avantageuse. Dans la zone de compétence, maintenez « Box-out pivot par élan »",
+   "is_ultimate": false,
+   "talent_text": "[Position stable] Lorsque Koji Kobori est en position avantageuse avec un centre de gravité bas, sa stabilité accrue améliore ses attributs de contest de Box Out. [Esquive technique] Koji Kobori maîtrise diverses techniques de Box-out, lui permettant de les utiliser plus fréquemment. [Rebond en extension] L'extension du bras de Koji Kobori lui permet de saisir des rebonds plus élevés."
+  },
+  {
+   "slot": 2,
+   "name": "Réception et tir rapide",
+   "description": "Koji Kobori se prépare à recevoir le ballon sous le panier. Au moment de la réception, il saute rapidement pour tirer. Lorsqu'un coéquipier en attaque tient le ballon, appuyez sur « Réception et tir rapide ».",
+   "is_ultimate": false,
+   "talent_text": "[Tir rapide à longue distance] Koji Kobori peut utiliser la Réception et tir rapide à plus longue distance. [Imparable] Koji Kobori démontre une puissance imparable lors de la charge, augmentant son taux de contact. [Pré-visée] Koji Kobori utilise la Pré-visée lors de la préparation de la réception, améliorant la précision de la Réception et tir rapide. [Fenêtre de feinte d'appel] Après avoir fait sauter les défenseurs avec sa feinte de tir et créé une ouverture pour le dunk, Koji Kobori saisit cette occasion et améliore sa précision de dunk."
+  },
+  {
+   "slot": 3,
+   "name": "Rebond en pas latéral",
+   "description": "Face à un rebond devant lui, Koji Kobori saute avec détermination, étend le bras en pas latéral et s'empare directement du rebond. Sur un rebond, appuyez sur « Rebond en pas latéral »",
+   "is_ultimate": false,
+   "talent_text": "[Pas latéral agile] Koji Kobori possède une technique de rebond agile. L'extension latérale du bras lui permet de trouver de meilleurs angles dans les combats pour le rebond. La valeur de compétition au rebond est plus élevée. [Extension acharnée] Koji Kobori se bat pour chaque rebond. Sa technique d'extension et de pas latéral lui permet d'attraper des rebonds de plus loin. [Seconde chance offensive] Après avoir pris un rebond, Koji Kobori sait saisir les opportunités de Seconde chance offensive, augmentant brièvement la précision de son Tir rapide à l'atterrissage."
+  },
+  {
+   "slot": 4,
+   "name": "Interception sous le panier",
+   "description": "L'instinct de Koji Kobori sous le panier lui permet d'anticiper les intentions de passe de l'adversaire et de déclencher une interception au moment de la passe, déviant directement le ballon. Se déclencher passivement lors d'une passe adverse sous le panier",
+   "is_ultimate": false,
+   "talent_text": "[Avantage du Pivot] En tant que pivot, Koji Kobori utilise son avantage de taille. L'extension de ses bras lui permet d'intercepter des passes plus hautes. [Contre-attaque accélérée] Après une interception réussie, Koji Kobori envoie une passe rapide et puissante à son coéquipier pour un déploiement offensif rapide. [Discrétion] Koji Kobori abaisse son corps pour se faire plus discret, augmentant ses chances d'interception. [Ajustement de posture] Lors des tentatives d'interception de passes, Koji Kobori ajuste sa posture pour favoriser la sécurisation du ballon, augmentant ainsi ses chances de capter l'interception."
+  },
+  {
+   "slot": 5,
+   "name": "Tir en glissade",
+   "description": "Après avoir dribblé vers l'avant, Koji Kobori saute et effectue un tir en glissade. Zone de compétence, appuyez sur « Tir en glissade »",
+   "is_ultimate": true,
+   "talent_text": "[Tir en glissade à longue distance] Koji Kobori fait preuve d'une technique de tir d'élite, lui permettant d'exécuter un tir en glissade à longue distance. [Domination technique] Koji Kobori exploite sa technique supérieure lors de sa Percée et tir en glissade pour obtenir un avantage positionnel, augmentant ses chances de dominer les défenseurs. [Moment fort] Lorsque Koji Kobori marque après avoir repoussé ou fait tomber des défenseurs avec sa Percée et tir en glissade, il restaure de l'énergie supplémentaire."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Uniforme de Kaijô",
+   "bonus": "Rebond +3",
+   "status": "NEW",
+   "image": "/skins/koji-kobori/uniforme-de-kaijo.jpg"
+  },
+  {
+   "name": "Maillot de Kaijô",
+   "bonus": "Aucun attribut",
+   "status": "NEW",
+   "image": "/skins/koji-kobori/maillot-de-kaijo.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Vigueur",
+   "members": [
+    "Koji Kobori",
+    "Mitsuhiro Hayakawa"
+   ],
+   "description": "Lien à 2 joueurs (Koji Kobori, Mitsuhiro Hayakawa). Talent — 0 % : Contre+1 · 10 % : Force+1 · 20 % : Contre+1 · 30 % : Contre+1 · 50 % : Force+2 · 100 % : Contre+2. Éveil — niv. 1 : Portée de contre+0,05 · niv. 2 : Probabilité d'arrêt+1% · niv. 3 : Portée de contre+0,05 · niv. 4 : Probabilité d'arrêt+1% · niv. 5 : Portée de contre+0,05 · niv. 6 : Probabilité d'arrêt+1%."
+  },
+  {
+   "name": "L'élite bleue",
+   "members": [
+    "Yukio Kasamatsu",
+    "Mitsuhiro Hayakawa",
+    "Yoshitaka Moriyama",
+    "Koji Kobori"
+   ],
+   "description": "Lien à 5 joueurs (Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Force+1 · 10 % : Contre+1 · 20 % : Force+1 · 30 % : Force+1 · 50 % : Contre+2 · 100 % : Force+2. Éveil — niv. 1 : Probabilité d'arrêt+1% · niv. 2 : Portée de contre+0,05 · niv. 3 : Probabilité d'arrêt+1% · niv. 4 : Portée de contre+0,05 · niv. 5 : Probabilité d'arrêt+1% · niv. 6 : Portée de contre+0,05."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Récompense du ciel",
+    "effect": "Rebond+5",
+    "description": "Si Koji Kobori est en position désavantagée lors du Box-out et qu'il est poussé sans déclencher Box-out pivot par élan, la",
+    "index": "I"
+   },
+   {
+    "name": "Tir rapide chargé",
+    "effect": "Tir à courte distance+5",
+    "description": "Le Réception et Tir rapide et le Tir rapide à l'atterrissage de Koji Kobori adoptent une posture accroupie, avec une vitesse de saut et de tir",
+    "index": "II"
+   },
+   {
+    "name": "Inébranlable",
+    "effect": "Force+5",
+    "description": "Si Koji Kobori utilise Box-out statique pour placer l'adversaire derrière lui, il peut également déclencher Rebond vertical à deux bras.",
+    "index": "III"
+   },
+   {
+    "name": "Expansion de la Zone",
+    "effect": "Interception+5",
+    "description": "La zone de réponse d'Interception sous le panier s'étend jusqu'à la ligne des 3 pts. De plus, si le passeur vient de prendre un rebond dans",
+    "index": "IV"
+   },
+   {
+    "name": "Destin lié au panneau",
+    "effect": "Détente+5",
+    "description": "Chaque fois que Koji Kobori réussit un rebond avec Rebond vertical à deux bras, sa portée de rebond augmente de 0,2 et son attribut",
+    "index": "V"
+   },
+   {
+    "name": "Tir rapide sous le panier",
+    "effect": "Anti-contest+5",
+    "description": "Koji Kobori débloque une capacité de post-up individuel. Dans la raquette, appuyez sur Tir rapide sous le panier pour qu'il saute rapidement",
+    "index": "VI"
+   }
+  ]
+ }
+}

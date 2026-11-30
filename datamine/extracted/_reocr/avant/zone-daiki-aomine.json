@@ -1,0 +1,98 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "zone-daiki-aomine",
+ "name": "ZONE Daiki Aomine",
+ "cv": "Junichi Suwabe",
+ "tags": [
+  "Attaque",
+  "Interception"
+ ],
+ "title": "L'As ultime de la «Génération Miracle »",
+ "position": "PF",
+ "stats_bars": {
+  "physical_ability": 5,
+  "special_ability": 5,
+  "spirit": 4,
+  "stamina": 4,
+  "technique": 5
+ },
+ "stats_bars_max": 5,
+ "school": "Tôô Gakuen",
+ "special": true,
+ "owned": false,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Percée explosive à changement de vitesse",
+   "description": "Daiki Aomine conserve ses gestes de streetball : pendant son dribble, il marque une brève pause explosive du ballon puis accélère immédiatement pour dépasser l'adversaire. Zone. Percée instantanée En Zone, il abaisse son centre de gravité, peut enchaîner des percées sans limite et atteindre plus loin avec des gestes plus directs. En possession du ballon en attaque, appuyez sur « Percée explosive à changement de vitesse »",
+   "is_ultimate": false,
+   "talent_text": "[Changement de vitessel Les percées instantanées de Daiki Aomine, comparables à un changement de vitesse, sont quasi impossibles à suivre pour un adversaire qui n'est pas en état d'accélération, augmentant les chances de déclencher un Ankle Breaker. One-man-show] Après avoir gelé un adversaire, Daiki Aomine marque comme s'il se produisait sur une scène qui lui est| réservée, et gagne de l'énergie d'Ultime pour Zone Foudre. [Freinage anticipé] En état Zone, Daiki Aomine fait preuve d'une anticipation exceptionnelle. Lors d'une percée avec changement de direction, il lit la position de l'adversaire à l'avance et freine avant l'impact, ce qui réduit ses chances de se faire stopper| net. [Sens du danger Sa grande expérience du basket confère à Daiki Aomine un sens du danger extrêmement développé. Quand un adversaire tente une interception, Daiki Aomine a plus de chances de déclencher Zone. Percée latérale taquine."
+  },
+  {
+   "slot": 2,
+   "name": "Interception instinctive",
+   "description": "Grâce à son intuition aiguë et sa vitesse de réaction surhumaine, Daiki Aomine anticipe instantanément les mouvements de l'adversaire et dévie le ballon. Zone. Frappe dans la faille En Zone, ses chances de réussir une interception augmentent. Quand l'adversaire tient le ballon, Daiki Aomine exploite la faille adverse pour porter un coup fatal et réussit son interception à coup sûr. Dans la zone de compétence, appuyez sur « Interception instinctive »",
+   "is_ultimate": false,
+   "talent_text": "[Contre-attaque rapide] Après Assaut d'interception instantané, Daiki Aomine profite de l'élan pour accélérer son dribble et| préparer une contre-attaque. Sa vitesse de déplacement en dribble augmente pendant 3 S. fLecture de la trajectoire du ballon Grâce à l'élan de Foudre. Ombre instantanée, Daiki Aomine pousse sa vitesse au maximum. Si l'adversaire effectue une passe ordinaire, sal trajectoire plus lente permet à Daiki Aomine de la lire clairement et augmente son rayon. d'interception. [Perception instinctive] Grâce à son expérience du terrain, Daiki Aomine anticipe les actions de l'adversaire et tente l'interception au moment le plus précis, avec plus de chances de réussir. [Réflexes ultimes] Quand Daiki Aomine réussit une interception, ses réflexes extrêmes lui donnent plus de chances de contrôler le ballon. Cet effet est encore renforcé en Zone. TÉcrasement surprise] Lors d'une tentative d'interception, Daiki Aomine enchaîne à l'improviste sur un contre. Si le contre aboutit, il brise le moral de l'adversaire et Zone Foudre gagne de l'énergie d'Ultime supplémentaire."
+  },
+  {
+   "slot": 3,
+   "name": "Percée instantanée et envol céleste",
+   "description": "Après sa percée, Daiki Aomine fait face au défenseur, lève le ballon d'une main et le claque dans le panier avec une puissance d'envol céleste. Zone. Réflexes ultimes En Zone, il réagit aux situations dangereuses à une vitesse fulgurante : si son dunk est contré, il ajuste immédiatement sa posture à l'atterrissage et se lance dans la lutte pour le ballon Dans la zone de compétence, appuyez sur libre. « Percée instantanée et envol céleste »",
+   "is_ultimate": false,
+   "talent_text": "Rotation aérienne] Grâce à sa puissance de gainage, Daiki Aomine pivote en l'air avant de terminer par un dunk, avec plus de chances de projeter le contreur. Infaillible] En Zone, les dunks de Daiki Aomine ne ratent jamais : même si plusieurs adversaires sautent pour contester, il claque le ballon dans le panier avec assurance. rÉlan de foulée Quand il utilise Réception en foulée et envol, Daiki Aomine ajuste ses appuis après la foulée pour décoller avec plus de puissance, avec plus de chances de projeter l'adversaire. TAccélération et envol] L'élan de sa percée accélérée permet à Daiki Aomine de s'envoler depuis plus loin, avec une plus grande portée d'utilisation de la compétence. [Super repli Quand il utilise Dunk en revers en réception éclair, Daiki Aomine ramène le ballon entre les jambes pour charger un Super repli, puis claque le ballon avec plus de force, avec une meilleure réussite au dunk."
+  },
+  {
+   "slot": 4,
+   "name": "Crochet latéral",
+   "description": "Quand Daiki Aomine a le ballon, appuyez sur « Crochet latéral » pour qu'il se tourne de côté, s'élève et termine son tir en crochet. Zone. Crochet latéral en dérive En Zone, il dérive d'un côté en s'élevant pendant son crochet, créant de la distance avec l'adversaire pour finir son crochet en douceur. Dans la zone de compétence, appuyez sur « Crochet latéral »",
+   "is_ultimate": false,
+   "talent_text": "[N'importe quand, n'importe où] Grâce à son toucher de balle exceptionnel, Daiki Aomine peut lancer son crochet même loin du panier, avec une plus grande portée d'utilisation de la compétence. Espace ouvert] Quand Daiki Aomine utilise Crochet d'arrêt instantané ou Zone. Dérive instantanée, si un adversaire est victime d'un Ankle Breaker ou est gelé, l'espace de tir ouvert lui offre une meilleure précision. [Canon de précision Quand Daiki Aomine utilise Foudre. Coup de canon, il lève le ballon très haut et le plante dans le panier avec la précision d'un boulet de canon. Si aucun adversaire ne saute pour contester dans un rayon de 3 m, sa précision de tir augmente. [Frisson sauvagel Toujours survolté en match, Daiki Aomine impressionne toute la salle quand il marque avec Foudre. Coup de canon : son panier hors du commun et sa prise de tir inattendue stimulent fortement son instinct sauvage caché, et il gagne de l'énergie d'Ultime supplémentaire. [Tir à grande vitesse] Quand Daiki Aomine utilise Tir debout après avoir infligé un Ankle Breaker ou gelé un adversaire, sa sortie de balle est si rapide que les autres défenseurs ne peuvent pas arriver à temps pour le gêner efficacement, ce qui améliore sa résistance aux contests."
+  },
+  {
+   "slot": 5,
+   "name": "Zone",
+   "description": "Le talent de basketteur sans égal de Daiki Aomine et sa concentration absolue lui permettent d'entrer facilement en Zone, augmentant sa réussite offensive et sa vitesse de déplacement, renforçant toutes ses compétences par une exécution plus rapide ou des mécaniques améliorées. En Zone, toute l'énergie d'Ultime supplémentaire obtenue en dehors de la régénération naturelle est convertie proportionnellement en durée de Zone. Appuyez sur « Zone » pour renforcer chaque compétence.",
+   "is_ultimate": true,
+   "talent_text": "Arrêt éclair] Lorsqu'il utilise Foudre. Ombre instantanée, Daiki Aomine apparaît devant| son adversaire en un éclair et a davantage de chances d'arrêter net sa percée ou son dribble. rÉveil sauvage] Dès l'ouverture du match, Daiki Aomine trouve rapidement son rythme, réveille son instinct sauvage et entre plus vite en Zone. Hors Zone, sa vitesse d'accumulation d'Ultime augmente. [Performance maximale] En état Zone, Daiki Aomine exploite 100 % de son potentiel et augmente encore sa vitesse de course avec et sans le ballon. [Mouvement de dimension supérieure] Une fois en état Zone, la vitesse de déplacement de Daiki Aomine devient presque impossible à égaler pour ses adversaires, et il a moins de risques de subir une interception en dribble. [Contre en mismatch Sous l'effet de Zone Foudre, Daiki Aomine rattrape rapidement ses adversaires et vient en aide en défense, même contre des joueurs qu'il ne marque pas directement, avec une portée de contre élargie."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Ombre fulgurante",
+   "bonus": "Détente +3",
+   "status": "NEW",
+   "image": "/skins/zone-daiki-aomine/ombre-fulgurante.jpg"
+  },
+  {
+   "name": "Flamme d'azur et vent vif",
+   "bonus": "Détente +3",
+   "status": "NEW",
+   "image": "/skins/zone-daiki-aomine/flamme-d-azur-et-vent-vif.jpg"
+  },
+  {
+   "name": "Maillot de Tôô",
+   "bonus": "Aucun attribut",
+   "status": "NEW",
+   "image": "/skins/zone-daiki-aomine/maillot-de-too.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Équilibre serein",
+   "members": [
+    "ZONE Daiki Aomine",
+    "Shoichi Imayoshi"
+   ],
+   "description": "Lien à 2 joueurs (ZONE Daiki Aomine, Shoichi Imayoshi). Talent — 0 % : Dunk+1 · 10 % : Rebond+1 · 20 % : Dunk+1 · 30 % : Dunk+1 · 50 % : Rebond+2 · 100 % : Dunk+2. Éveil — niv. 1 : Précision de dunk+0,75% · niv. 2 : Compétition au rebond+0,5 · niv. 3 : Précision de dunk+0,75% · niv. 4 : Compétition au rebond+0,5 · niv. 5 : Précision de dunk+0,75% · niv. 6 : Compétition au rebond+0,5."
+  },
+  {
+   "name": "Ami et rival",
+   "members": [
+    "ZONE Daiki Aomine",
+    "Ryota Kise"
+   ],
+   "description": "Lien à 2 joueurs (ZONE Daiki Aomine, Ryota Kise). Talent — 0 % : Dunk+1 · 10 % : Rebond+1 · 20 % : Dunk+1 · 30 % : Dunk+1 · 50 % : Rebond+2 · 100 % : Dunk+2. Éveil — niv. 1 : Précision de dunk+0,75% · niv. 2 : Compétition au rebond+0,5 · niv. 3 : Précision de dunk+0,75% · niv. 4 : Compétition au rebond+0,5 · niv. 5 : Précision de dunk+0,75% · niv. 6 : Compétition au rebond+0,5."
+  }
+ ]
+}

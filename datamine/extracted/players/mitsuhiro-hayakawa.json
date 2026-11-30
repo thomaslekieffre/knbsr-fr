@@ -1,0 +1,145 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "mitsuhiro-hayakawa",
+ "name": "Mitsuhiro Hayakawa",
+ "school": "Lycée Kaijô",
+ "cv": "Kazunori Nomata",
+ "tags": [
+  "Rebond",
+  "Détente"
+ ],
+ "title": "Homme de sport passionné !",
+ "position": "PF",
+ "level": 50,
+ "level_max": true,
+ "score": 1325,
+ "talent_progress_pct": 100,
+ "rank": "S",
+ "stats_bars": {
+  "physical_ability": 4,
+  "special_ability": 4,
+  "spirit": 5,
+  "stamina": 5,
+  "technique": 4
+ },
+ "stats_bars_max": 5,
+ "owned": true,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Accélération ardente",
+   "description": "Mitsuhiro Hayakawa court avec la détermination de se consumer de fougue, bénéficiant d'une vitesse accrue. Lorsque vous courez sans ballon, appuyez sur « Accélération ardente »",
+   "is_ultimate": false,
+   "talent_text": "[Endurance brûlante] Avec son Endurance brûlée, Mitsuhiro Hayakawa dispose d'une énergie débordante qui lui permet de maintenir l'Accélération ardente plus longtemps. [Saut ardent] L'élan fourni par l'Accélération ardente de Mitsuhiro Hayakawa lui confère une explosivité accrue au saut, lui permettant de prendre des rebonds plus hauts et plus lointains. [Avantage de Box Out] L'avantage de position offert par le Box-out compact brûlant permet à Mitsuhiro Hayakawa de bénéficier d'une compétitivité accrue au rebond lors des luttes pour le ballon."
+  },
+  {
+   "slot": 2,
+   "name": "Rebond signature",
+   "description": "La détente explosive de Mitsuhiro Hayakawa fait de lui un excellent rebondeur. Face à un rebond devant lui, il saute à une vitesse fulgurante pour s'en emparer directement. Sur un rebond, appuyez sur « Rebond signature »",
+   "is_ultimate": false,
+   "talent_text": "[Seconde chance offensive] Pour exécuter un Dunk poster à l'atterrissage, Mitsuhiro Hayakawa est encore plus actif face aux rebonds offensifs, avec une valeur de compétition plus élevée. [Vivant pour les rebonds] Mitsuhiro Hayakawa vit pour les rebonds, déployant une détente qui dépasse ses limites pour augmenter sa portée de rebond. [Détente rapide brûlante] En état de Fougue, Mitsuhiro Hayakawa bénéficie d'une Détente rapide brûlante, lui permettant d'atteindre le rebond plus tôt avec une compétitivité au rebond accrue."
+  },
+  {
+   "slot": 3,
+   "name": "Dunk poster rapide",
+   "description": "Grâce à sa détente explosive, Mitsuhiro Hayakawa saute rapidement pour effectuer un Dunk poster sur l'adversaire. Dans la zone de compétence, maintenez « Dunk poster rapide »",
+   "is_ultimate": false,
+   "talent_text": "[Détente fulgurante] La détente de Mitsuhiro Hayakawa au saut est si fulgurante que l'adversaire n'a pas le temps de réagir, réduisant le contest sur ses Dunk poster. [Dunk poster en revers] Le mouvement puissant du Dunk poster en revers de Mitsuhiro Hayakawa lui confère plus de chances de repousser l'adversaire. [Impact d'Ankle Breaker] Après avoir fait tomber l'adversaire avec un pivot arrière, l'adversaire ne peut pas défendre immédiatement, et le Dunk poster en pivot arrière bénéficie d'une précision plus élevée. [Angle vicieux] Lorsque Mitsuhiro Hayakawa tire depuis un angle négatif en zone morte, l'Angle vicieux rend difficile pour l'adversaire de contester son tir."
+  },
+  {
+   "slot": 4,
+   "name": "Âme ardente",
+   "description": "Chaque fois que Mitsuhiro Hayakawa obtient 3 actions brillantes (score, rebond, contre, passe décisive, interception), sa fougue monte en puissance, augmentant son niveau de Fougue. Chaque niveau améliore tous ses attributs. (5 niveaux maximum.) Se déclencher passivement après plusieurs actions brillantes.",
+   "is_ultimate": false,
+   "talent_text": "[Attribut signature] Les capacités de Mitsuhiro Hayakawa s'améliorent davantage en état de Fougue. Chaque niveau de Fougue gagné augmente sa portée de rebond, sa portée de contre et sa précision des dunks. [Coupe éclair] En état de Fougue, les pivots de Mitsuhiro Hayakawa sont extrêmement rapides, rendant difficile pour l'adversaire de suivre, avec plus de chances de le faire tomber."
+  },
+  {
+   "slot": 5,
+   "name": "Dunk de reprise à une main",
+   "description": "Mitsuhiro Hayakawa s'envole, attrape le rebond à une main en l'air et termine directement par une reprise au panier. Zone de compétence, appuyez sur « Dunk de reprise à une main »",
+   "is_ultimate": true,
+   "talent_text": "[Puissance Tomahawk] Lorsqu'il utilise un Tomahawk Dunk, Mitsuhiro Hayakawa exploite pleinement la posture Tomahawk pour mobiliser plus de puissance au contact, augmentant ses chances de repousser l'adversaire. [Détente signature] Grâce à sa détente exceptionnelle, Mitsuhiro Hayakawa s'élève depuis plus loin pour prendre les rebonds. [État de Fougue] En état de Fougue, Mitsuhiro Hayakawa récupère rapidement de l'énergie et peut utiliser l'Ultime plus fréquemment."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Nouvelle étoile ardente",
+   "bonus": "Détente +3",
+   "rarity": "Épique",
+   "status": "Équipé",
+   "image": "/skins/mitsuhiro-hayakawa/nouvelle-etoile-ardente.jpg"
+  },
+  {
+   "name": "Uniforme de Kaijô",
+   "bonus": "Détente +3",
+   "status": "NEW",
+   "image": "/skins/mitsuhiro-hayakawa/uniforme-de-kaijo.jpg"
+  },
+  {
+   "name": "Maillot de Kaijô",
+   "bonus": "Aucun attribut",
+   "status": "Déjà possédé",
+   "image": "/skins/mitsuhiro-hayakawa/maillot-de-kaijo.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Retour défensif rapide",
+   "members": [
+    "Mitsuhiro Hayakawa",
+    "Yukio Kasamatsu"
+   ],
+   "description": "Lien à 2 joueurs (Mitsuhiro Hayakawa, Yukio Kasamatsu). Talent — 0 % : Détente+1 · 10 % : Rebond+1 · 20 % : Détente+1 · 30 % : Détente+1 · 50 % : Rebond+2 · 100 % : Détente+2. Éveil — niv. 1 : Hauteur de contre+0,05 · niv. 2 : Compétition au rebond +0,5 · niv. 3 : Hauteur de contre+0,05 · niv. 4 : Compétition au rebond+0,5 · niv. 5 : Hauteur de contre+0,05 · niv. 6 : Compétition au rebond+0,5."
+  },
+  {
+   "name": "L'élite bleue",
+   "members": [
+    "Yukio Kasamatsu",
+    "Mitsuhiro Hayakawa",
+    "Yoshitaka Moriyama",
+    "Koji Kobori"
+   ],
+   "description": "Lien à 5 joueurs (Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Rebond+1 · 10 % : Dunk+1 · 20 % : Rebond+1 · 30 % : Rebond+1 · 50 % : Dunk+2 · 100 % : Rebond+2. Éveil — niv. 1 : Compétition au rebond+0,5 · niv. 2 : Précision de dunk+0,75% · niv. 3 : Compétition au rebond+0,5 · niv. 4 : Précision de dunk+0,75% · niv. 5 : Compétition au rebond+0,5 · niv. 6 : Précision de dunk+0,75%."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Rebond ardent",
+    "effect": "Rebond+5",
+    "description": "Lorsque Mitsuhiro Hayakawa réussit un rebond, celui-ci compte comme 2 actions brillantes dans le calcul du niveau de Âme ardente.",
+    "index": "I"
+   },
+   {
+    "name": "Accélération explosive",
+    "effect": "Course+5",
+    "description": "Lorsque le niveau de Fougue de Mitsuhiro Hayakawa atteint le niveau 2, l'Accélération brûlante évolue en Accélération",
+    "index": "II"
+   },
+   {
+    "name": "Contrôle de la possession",
+    "effect": "Contest+5",
+    "description": "À mesure que le niveau de Fougue de Mitsuhiro Hayakawa augmente, sa portée de ramassage en état d'Accélération brûlante",
+    "index": "III"
+   },
+   {
+    "name": "Dunk poster en réception rapide",
+    "effect": "Contre+5",
+    "description": "Lorsque le niveau de Fougue de Mitsuhiro Hayakawa atteint le niveau 3, maintenez Dunk poster en réception rapide pour qu'il se",
+    "index": "IV"
+   },
+   {
+    "name": "Apothéose des six niveaux",
+    "effect": "Détente+5",
+    "description": "Le nombre d'actions brillantes requis pour le niveau 6 de Fougue de Mitsuhiro Hayakawa est réduit de 1. De plus, lorsque son niveau de",
+    "index": "V"
+   },
+   {
+    "name": "Pivot en zone morte",
+    "effect": "Dunk+5",
+    "description": "Mitsuhiro Hayakawa fait évoluer sa technique de dunk. Lorsqu'il débloque la compétence Dunk poster brûlant en zone morte, la",
+    "index": "VI"
+   }
+  ]
+ }
+}

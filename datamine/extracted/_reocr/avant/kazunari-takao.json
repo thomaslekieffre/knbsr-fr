@@ -1,0 +1,139 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "kazunari-takao",
+ "name": "Kazunari Takao",
+ "school": "Lycée Shûtoku",
+ "cv": "Tatsuhisa Suzuki",
+ "tags": [
+  "Vol de passe",
+  "Passe"
+ ],
+ "title": "L'« Œil de Faucon » qui voit tout",
+ "position": "PG",
+ "talent_progress_pct": 0,
+ "stats_bars": {
+  "physical_ability": 4,
+  "special_ability": 4,
+  "spirit": 4,
+  "stamina": 3,
+  "technique": 3
+ },
+ "stats_bars_max": 5,
+ "owned": false,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Percée latérale instantanée",
+   "description": "Kazunari Takao effectue un déplacement latéral rapide pour créer de l'espace face à l'adversaire, puis enchaîne instantanément avec une accélération pour le percer. En possession offensive, appuyez sur « Percée latérale instantanée »",
+   "is_ultimate": false,
+   "talent_text": "[Percée en posture basse] En Crossover et percée instantanée, Kazunari Takao abaisse délibérément sa posture pour percer depuis une position plus basse, réduisant ainsi sa probabilité d'être contesté. [Pas latéral agile] Kazunari Takao est extrêmement agile. Pendant la Percée instantanée latérale, il déstabilise plus facilement le centre de gravité de l'adversaire pour le faire tomber. [Faucon planant] Lorsque Kazunari Takao utilise Réception et percée en plein envol, la transition de l'immobilité à l'action est aussi rapide qu'un Faucon planant, avec plus de chances de faire tomber l'adversaire directement."
+  },
+  {
+   "slot": 2,
+   "name": "Lay-up en frappe du Faucon",
+   "description": "Comme un faucon fondant sur sa proie, Kazunari Takao effectue un lay-up extrêmement rapide et discret. En possession offensive, appuyez sur « Lay-up en frappe du Faucon »",
+   "is_ultimate": false,
+   "talent_text": "[Portée étendue] Kazunari Takao peut étendre son corps comme un faucon pour effectuer un Lay-up en frappe du Faucon depuis la plus grande distance. [Moment parfait] Grâce à son excellent contrôle du corps, Kazunari Takao peut ajuster immédiatement son mouvement après un Ankle Breaker pour terminer par un lay-up, augmentant considérablement sa précision de lay-up. [Frappe précise] Kazunari Takao vise le panier avec précision avant même de déclencher son tir, rendant difficile pour l'adversaire de le contester. [Mouvements de grande difficulté] Kazunari Takao peut étendre librement son corps dans les airs comme un faucon, lui permettant d'exécuter facilement des Mouvements de grande difficulté."
+  },
+  {
+   "slot": 3,
+   "name": "Passe sans regard",
+   "description": "Face aux coéquipiers situés sur le côté ou derrière lui, Kazunari Takao excelle dans la Passe sans regard pour tromper l'adversaire, avec une discrétion accrue rendant l'interception difficile. En possession offensive, appuyez sur « Passe sans regard »",
+   "is_ultimate": false,
+   "talent_text": "[Vision du Faucon] Avec une Vision du Faucon, Kazunari Takao peut percevoir la situation environnante même sans regarder ses coéquipiers et effectuer la passe par le meilleur trajet. [Meilleur trajet] Avec sa vision exceptionnelle, Kazunari Takao peut passer le ballon rapidement devant son coéquipier par le"
+  },
+  {
+   "slot": 4,
+   "name": "Interception par balayage",
+   "description": "Face à une passe adverse, Kazunari Takao balaye rapidement le bras pour intercepter directement le ballon. Se déclenche passivement lors d'une passe adverse",
+   "is_ultimate": false,
+   "talent_text": "[Éclair du Faucon] Kazunari Takao possède un excellent contrôle du corps et un regard perçant, lui permettant d'anticiper les intentions de passe de l'adversaire et d'augmenter sa probabilité d'interception. [Bond acharné] Face à une passe haute adverse, Kazunari Takao peut bondir puissamment pour intercepter le ballon plus haut. [Contre-attaque rapide] Kazunari Takao possède une capacité athlétique exceptionnelle, lui permettant d'ajuster rapidement sa posture après une interception| pour contre-attaquer."
+  },
+  {
+   "slot": 5,
+   "name": "Œil du Faucon",
+   "description": "Après avoir observé l'adversaire longuement, Kazunari Takao active l'Œil du Faucon qui lui offre une vision panoramique du terrain, relevant l'angle de vue pour mieux observer les mouvements de tous les joueurs tout en augmentant sa vitesse de déplacement. Cet état dure jusqu'à la fin du match. Appuyez sur « Œil du Faucon »",
+   "is_ultimate": true,
+   "talent_text": "[Équilibre stable] En état d'Œil du Faucon, Kazunari Takao peut observer les actions offensives de l'adversaire sous tous les angles, rendant difficile pour l'adversaire de déstabiliser son centre de gravité. [Frappe précise] En état d'Œil du Faucon, Kazunari Takao peut identifier le moment précis pour frapper, augmentant les chances de réussite de la Frappe en piqué du Faucon. [Atterrissage gracieux] Kazunari Takao saute et atterrit avec la légèreté d'un faucon, lui permettant d'enchaîner plus rapidement un nouveau Pas en piqué."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Regard du Faucon des neiges",
+   "bonus": "Contrôle du ballon +3",
+   "status": "NEW",
+   "image": "/skins/kazunari-takao/regard-du-faucon-des-neiges.jpg"
+  },
+  {
+   "name": "Tenue de sport de Shûtoku",
+   "bonus": "Contrôle du ballon +3",
+   "status": "NEW",
+   "image": "/skins/kazunari-takao/tenue-de-sport-de-shutoku.jpg"
+  },
+  {
+   "name": "Maillot de Shûtoku",
+   "bonus": "Aucun attribut",
+   "status": "NEW",
+   "image": "/skins/kazunari-takao/maillot-de-shutoku.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Même espèce",
+   "members": [
+    "Kazunari Takao",
+    "Tetsuya Kuroko"
+   ],
+   "description": "Lien à 2 joueurs (Kazunari Takao, Tetsuya Kuroko). Talent — 0 % : Contrôle du ballon+1 · 10 % : Interception+1 · 20 % : Contrôle du ballon+1 · 30 % : Contrôle du ballon+1 · 50 % : Interception+2 · 100 % : Contrôle du ballon+2. Éveil — niv. 1 : Réduire la probabilité de vol de passe subi+0,5% · niv. 2 : Probabilité de vol de passe+0,5% · niv. 3 : Réduire la probabilité de vol de passe subi+0,5% · niv. 4 : Probabilité de vol de passe+0,5% · niv. 5 : Réduire la probabilité de vol de passe subi+0,5% · niv. 6 : Probabilité de vol de passe+0,5%."
+  },
+  {
+   "name": "Enchanté",
+   "members": [
+    "Kazunari Takao",
+    "Tetsuya Kuroko",
+    "Shinji Koganei"
+   ],
+   "description": "Lien à 3 joueurs (Kazunari Takao, Tetsuya Kuroko, Shinji Koganei). Talent — 0 % : Contrôle du ballon+1 · 10 % : Tir à 3 pts+1 · 20 % : Contrôle du ballon+1 · 30 % : Contrôle du ballon+1 · 50 % : Tir à 3 pts+2 · 100 % : Contrôle du ballon+2. Éveil — niv. 1 : Réduire la probabilité de vol de passe subi+0,5% · niv. 2 : Précision de · niv. 3 : Réduire la probabilité de vol de passe subi+0,5% · niv. 4 : Précision del · niv. 5 : Réduire la probabilité de vol de passe subi+0,5% · niv. 6 : Précision del."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Désir de l'Œil du Faucon",
+    "effect": "Dribble+5",
+    "description": "Kazunari Takao se consacre pleinement au match pour entrer plus tôt dans l'état de l'Œil du Faucon. Le plafond d'Ultime est réduit",
+    "index": "I"
+   },
+   {
+    "name": "Frappe éclair en piqué du Faucon",
+    "effect": null,
+    "description": "Pendant Pas en piqué, appuyez sur Frappe en piqué du Faucon pour que Kazunari Takao, au moment de l'atterrissage, plonge pour",
+    "index": "II"
+   },
+   {
+    "name": "Le Faucon domine tout",
+    "effect": "Contrôle du ballon+5",
+    "description": "En état d'Œil du Faucon, Kazunari Takao peut rapidement localiser un coéquipier parfaitement ouvert (aucun adversaire dans un",
+    "index": "III"
+   },
+   {
+    "name": "Lay-up du Faucon",
+    "effect": "Lay-up+5",
+    "description": "En état d'Œil du Faucon, Kazunari Takao peut anticiper la position du panier à l'avance, offrant à ses compétences de type Lay-up",
+    "index": "IV"
+   },
+   {
+    "name": "Faucon attrapant l'hirondelle",
+    "effect": "Course+5",
+    "description": "Pendant Pas en piqué, même dans les airs, Kazunari Takao peut instantanément changer de mouvement pour intercepter les passes",
+    "index": "V"
+   },
+   {
+    "name": "Frappe du Faucon en piqué",
+    "effect": "Anti-contest+5",
+    "description": "Pendant Pas en piqué, maintenez Frappe du Faucon en piqué pour que Kazunari Takao, au moment de la réception du ballon à",
+    "index": "VI"
+   }
+  ]
+ }
+}

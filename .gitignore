@@ -43,3 +43,19 @@ next-env.d.ts
 # admin local : sauvegardes (hors dépôt) et dossiers de build alternatifs
 /.admin-backup/
 /.next-*/
+
+# Relevé du jeu (datamine/) : seuls les JSON extraits sont versionnés.
+# APK, bundles du jeu et captures (y compris les écrans de référence, qui montrent
+# le pseudo et l'identifiant du compte) restent en local : dépôt public, droits de
+# l'éditeur, taille (plusieurs Go). Voir docs/RELEVE-DONNEES.md.
+/datamine/*
+!/datamine/README.md
+!/datamine/extracted/
+
+# Outils de capture : binaires Swift compilés (recompiler, voir docs/RELEVE-DONNEES.md)
+/tools/game-capture/ocr/ocr
+/tools/game-capture/ocr/ocr2
+/tools/game-capture/ocr/spell
+/tools/game-capture/cutout/cutout
+/tools/game-capture/cutout/cutout2
+__pycache__/

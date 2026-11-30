@@ -1,0 +1,140 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "seijuro-akashi",
+ "name": "Seijuro Akashi",
+ "school": "Lycée Rakuzan",
+ "cv": "Hiroshi Kamiya",
+ "tags": [
+  "Attaque",
+  "Interception"
+ ],
+ "title": "Le capitaine de la « Génération Miracle »",
+ "position": "PG",
+ "talent_progress_pct": 0,
+ "stats_bars": {
+  "physical_ability": 3,
+  "special_ability": 3,
+  "spirit": 5,
+  "stamina": 4,
+  "technique": 4
+ },
+ "stats_bars_max": 5,
+ "owned": false,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Crossover",
+   "description": "Seijûrô Akashi utilise un Crossover simple mais fulgurant pour percer instantanément l'adversaire. Casse-chevilles de l'Empereur : En état de percée, Seijûrô Akashi utilise l'Œil de l'Empereur pour lire les pas de l'adversaire, exécute instantanément un dribble entre les jambes pour déstabiliser son centre de gravité, et provoque un Ankle Breaker garanti sur les adversaires à portée. En possession du ballon en attaque, appuyez sur « Crossover »",
+   "is_ultimate": false,
+   "talent_text": "[Ouvert après retrait] La retraite soudaine de Seijûrô Akashi est difficile à suivre pour l'adversaire, offrant une meilleure précision de tir. [Prophète] L'œil de Seijûrô Akashi anticipe la posture défensive de l'adversaire à partir du moindre mouvement. Il ajuste sa percée en conséquence, rendant difficile pour l'adversaire de le suivre. [Dors bien] En déstabilisant le centre de gravité de l'adversaire pour le faire tomber, Seijûrô Akashi le projette en arrière. L'adversaire, comme plongé dans le sommeil, est totalement sans défense face à lui. [Démarrage rapide] Le Crossover de Seijûrô Akashi est fulgurant dès le démarrage, rendant difficile pour l'adversaire de pivoter pour suivre, augmentant la probabilité d'Ankle Breaker. [Décret impérial] La percée écrasante de Seijûrô Akashi, tel un décret impérial impossible à défier, a une probabilité accrue de déclencher le Zone. À genoux lorsqu'il fait tomber plusieurs adversaires."
+  },
+  {
+   "slot": 2,
+   "name": "Tir après arrêt brusque",
+   "description": "Pendant sa percée, Seijûrô Akashi s'arrête brusquement pour interrompre la percée et termine par un tir à la forme standard. Tir debout de mépris de l'Empereur : Lorsque Seijûrô Akashi utilise l'Œil de l'Empereur pour saisir l'instant où l'adversaire est victime d'un Ankle Breaker, il enchaîne directement avec un tir debout plus rapide et empreint de mépris. Ce tir est un panier garanti. Dans la zone de compétence, appuyez sur « Tir après arrêt brusque »",
+   "is_ultimate": false,
+   "talent_text": "[Tir à longue distance standard] La posture de tir standard de Seijûrô Akashi rend son tir plus stable, lui permettant de tirer depuis plus loin. [Fureur de l'Empereur cramoisi] Lorsqu'un tir manqué de Seijûrô Akashi déclenche l'Origine de l'Empereur, il est enflammé par le contre subi. Il s'ajuste rapidement et lance une contre-attaque avec une probabilité accrue d'Ankle Breaker. [Comment oses-tu] Seijûrô Akashi ne tolère pas qu'on le défie d'une position dominante. Si l'adversaire est en état d'Ankle Breaker lorsqu'il tire, il obtient de l'énergie supplémentaire. [Efficacité concise] Le relâche de Seijûrô Akashi est extrêmement rapide. L'adversaire n'a pas le temps de réagir, ce qui rend toute contestation difficile."
+  },
+  {
+   "slot": 3,
+   "name": "Lay-up élégant",
+   "description": "Seijûrô Akashi saute avec légèreté et termine élégamment un lay-up dans les airs. Changement de main divin de l'Empereur : Seijûrô Akashi utilise l'Œil de l'Empereur pour lire le contre adverse. Au moment où le bras de l'adversaire s'abat, il esquive instantanément le contre et change de main pour un lay-up garanti. (Ne peut pas esquiver les contres de classe Ultime.) Dans la zone de compétence, appuyez sur « Lay-up élégant »",
+   "is_ultimate": false,
+   "talent_text": "[Tir confiant à longue distance] Seijûrô Akashi est très confiant dans sa technique de lay-up, ce qui lui permet d'exécuter Lay-up élégant depuis plus loin. [Position gracieuse] La posture parfaite de Seijûrô Akashi au lay-up lui confère une meilleure précision. [Layup polyvalent] Les attaques de Seijûrô Akashi sont d'une variété infinie, rendant difficile pour l'adversaire de suivre et de contester. [Déploiement de l'Empereur] Lorsqu'il passe le ballon à un coéquipier avec la Passe esquive divine de l'Empereur, Seijûrô Akashi manœuvre comme au shogi. La passe est plus rapide et difficile à intercepter pour l'adversaire. [Prolongation des deux empereurs] Lorsque Seijûrô Akashi marque sur une passe décisive via le Zone. Empereurs jumeaux cramoisis, cela prolonge l'état des deux empereurs et lui accorde de l'énergie supplémentaire."
+  },
+  {
+   "slot": 4,
+   "name": "Interception furtive",
+   "description": "Seijûrô Akashi se penche pour se soustraire à la vue de l'adversaire et, lorsque ce dernier s'y attend le moins, frappe le ballon de bas en haut pour le déloger. Interception dimensionnelle de l'Empereur : Seijûrô Akashi utilise l'Œil de l'Empereur pour analyser les trajectoires de percée et la position des mains des adversaires à proximité. Il entre dans la dimension de l'Empereur et l'état d'interception dimensionnelle, atteignant à l'avance la position finale de la percée adverse. À l'instant où il arrête l'adversaire, il s'empare directement du ballon. Lorsque l'adversaire est en possession du ballon, appuyez sur « Interception furtive »",
+   "is_ultimate": false,
+   "talent_text": "[Génie du contrôle du ballon] Le talent de contrôle de balle exceptionnel de Seijûrô Akashi lui permet de diriger la trajectoire du ballon lors des interceptions, augmentant la probabilité de récupération du ballon. [Âme impériale éternelle] Après avoir réussi une interception avec l'Interception dimensionnelle de l'Empereur, Seijûrô Akashi organise immédiatement une nouvelle attaque, ne laissant aucun répit à l'adversaire. [Frappe de l'angle mort] Les interceptions de Seijûrô Akashi partent de l'angle mort de l'adversaire, rendant la réaction difficile et augmentant la probabilité d'interception. [Anticipation de l'Empereur] Lorsque Seijûrô Akashi active l'Œil de l'Empereur, il peut anticiper la prochaine action de l'adversaire en fonction de son mouvement actuel et déclencher l'Interception dimensionnelle de l'Empereur depuis plus loin."
+  },
+  {
+   "slot": 5,
+   "name": "Œil de l'Empereur",
+   "description": "En activant l'Œil de l'Empereur dans différents états, Seijûrô Akashi observe chaque mouvement, même le plus infime, de ses adversaires. Ses compétences sont instantanément renforcées ou de nouvelles compétences sont débloquées. Appuyez sur « Œil de l'Empereur » pour renforcer chaque compétence.",
+   "is_ultimate": true,
+   "talent_text": "[Vision de l'Empereur cramoisi] Doté d'une vision exceptionnelle, l'œil de Seijûrô Akashi perçoit les angles morts les plus discrets. En sprint de poursuite, il peut esquiver les écrans provenant d'angles morts. [Instant absolu] À l'instant où l'adversaire s'apprête à passer sans pouvoir annuler son geste, Seijûrô Akashi utilise l'Œil de l'Empereur pour anticiper et intercepter plus tôt. [Coupe en vol] Seijûrô Akashi s'élève dans les airs pour intercepter les passes plus hautes. [Commandement impérial] En tant que capitaine menant la Génération des Miracles, Seijûrô Akashi possède une expérience riche et une force mentale exceptionnelle, déployant une domination impériale lorsque son équipe est en retard au score. [Tout sous contrôle] Seijûrô Akashi considère le basket et le shôgi comme un seul art, orchestrant le jeu sur tout le terrain. Capable de lire l'avenir et de surprendre l'adversaire, il bénéficie d'une probabilité de déclenchement accrue de l'Empereur cramoisi. [Marche de l'Empereur cramoisi] Seijûrô Akashi utilise le Pas gracieux de l'Empereur cramoisi pour coller à l'adversaire, ignorant ses écrans, exerçant une pression défensive considérable et perturbant gravement son attaque, tout en bénéficiant d'une probabilité de déclenchement accrue de l'Empereur cramoisi."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Sweat sportif",
+   "bonus": "Tir à mi-distance +3",
+   "status": "NEW",
+   "image": "/skins/seijuro-akashi/sweat-sportif.jpg"
+  },
+  {
+   "name": "Maillot de Rakuzan",
+   "bonus": "Aucun attribut",
+   "status": "NEW",
+   "image": "/skins/seijuro-akashi/maillot-de-rakuzan.jpg"
+  },
+  {
+   "name": "Sakura onirique",
+   "bonus": "Tir à mi-distance +3",
+   "status": "NEW",
+   "image": "/skins/seijuro-akashi/sakura-onirique.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Rencontre",
+   "members": [
+    "Seijuro Akashi",
+    "Tetsuya Kuroko"
+   ],
+   "description": "Lien à 2 joueurs (Seijuro Akashi, Tetsuya Kuroko). Talent — 0 % : Interception+1 · 10 % : Lay-up+1 · 20 % : Interception+1 · 30 % : Interception+1 · 50 % : Lay-up+2 · 100 % : Interception+2. Éveil — niv. 1 : Probabilité de vol de passe+0,5% · niv. 2 : Précision de lay-up+0,75% · niv. 3 : Probabilité de vol de passe+0,5% · niv. 4 : Précision de lay-up+0,75% · niv. 5 : Probabilité de vol de passe+0,5% · niv. 6 : Précision de lay-up+0,75%."
+  },
+  {
+   "name": "Capitaine le plus fort",
+   "members": [
+    "Yukio Kasamatsu",
+    "Taisuke Otsubo",
+    "Shoichi Imayoshi",
+    "Seijuro Akashi"
+   ],
+   "description": "Joueurs : Yukio Kasamatsu, Taisuke Otsubo, Shoichi Imayoshi, Seijuro Akashi. Talent — 0 % : Anti-contest+1 · 10 % : Tir à mi-distance+1 · 20 % : Anti-contest+1 · 30 % : Anti-contest+1 · 50 % : Tir à mi-distance+2 · 100 % : Anti-contest+2. Éveil — niv. 1 : Taux de résistance au contest+0,5% · niv. 2 : Précision de tir mi-distance ouvert+0,75% · niv. 3 : Taux de résistance au contest+0,5% · niv. 4 : Précision de tir mi-distance ouvert+0,75% · niv. 5 : Taux de résistance au contest+0,5% · niv. 6 : Précision de tir mi-distance ouvert+0,75%."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Moteur de l'Empereur",
+    "effect": "Dribble+5",
+    "description": "Lorsque Seijûrô Akashi réalise une action brillante avec une compétence liée à l'Œil de l'Empereur, il obtient 3 points d'énergie",
+    "index": "I"
+   },
+   {
+    "name": "Moquerie de l'Empereur cramoisi",
+    "effect": "Tir à mi-distance+5",
+    "description": "Après avoir activé le talent de l'Empereur cramoisi, face à une tentative d'interception adverse, Seijûrô Akashi a une",
+    "index": "II"
+   },
+   {
+    "name": "Fureur de l'Empereur",
+    "effect": "Contrôle du ballon+5",
+    "description": "La fureur de Seijûrô Akashi confère au Casse-chevilles de l'Empereur une portée d'Ankle Breaker élargie, pouvant toucher plusieurs",
+    "index": "III"
+   },
+   {
+    "name": "Interdit de l'Empereur cramoisi",
+    "effect": null,
+    "description": "Après avoir activé le talent de l'Empereur cramoisi, face à un tir adverse à courte distance, Seijûrô Akashi a une certaine probabilité",
+    "index": "IV"
+   },
+   {
+    "name": "Ascension divine",
+    "effect": "Anti-contest+5",
+    "description": "À chaque compétence liée à l'Œil de l'Empereur réussie (score, interception, passe décisive, etc.), le niveau de l'Empereur cramoisi",
+    "index": "V"
+   },
+   {
+    "name": "Zone. Pas de l'Empereur",
+    "effect": "Course+5",
+    "description": "Après avoir activé le talent de l'Empereur cramoisi, lors de l'utilisation de Tir debout de mépris de l'Empereur, si un adversaire",
+    "index": "VI"
+   }
+  ]
+ }
+}

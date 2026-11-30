@@ -1,0 +1,141 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "liu-wei",
+ "name": "Liu Wei",
+ "school": "Lycée Yôsen",
+ "cv": "Shigeyuki Susaki",
+ "tags": [
+  "Contre",
+  "Rebond"
+ ],
+ "title": "Un intérieur de grande taille",
+ "position": "SF",
+ "level": 20,
+ "score": 456,
+ "talent_progress_pct": 4,
+ "rank": "C",
+ "stats_bars": {
+  "physical_ability": 5,
+  "special_ability": 5,
+  "spirit": 4,
+  "stamina": 4,
+  "technique": 5
+ },
+ "stats_bars_max": 5,
+ "owned": true,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Contre façon volley-ball",
+   "description": "Face à un tir adverse de face, appuyez sur Contre façon volley-ball pour que Liu Wei s'élève haut comme au volley-ball, lève un bras et effectue le contre. Quand l'adversaire tire, appuyez sur « Contre façon volley-ball »",
+   "is_ultimate": false,
+   "talent_text": "[Bras allongés En utilisant « Contre façon volley-ball », Liu Wei tend ses bras au maximum pour accroître sa portée de contre. TAvantage en ma faveur] Grâce à son avantage de taille et d'envergure, Liu Weil exerce une pression psychologique énorme sur l'adversaire pendant Contre façon volley-ball, perturbant son tir."
+  },
+  {
+   "slot": 2,
+   "name": "Rebond défensif",
+   "description": "Face à un rebond défensif devant lui, Liu Wei saute avec détermination, lève les deux mains et s'empare solidement du ballon. Sur un rebond défensif, appuyez sur « Rebond défensif »",
+   "is_ultimate": false,
+   "talent_text": "TRebond rugissant] Face à un rebond défensif, Liu Wei saute en rugissant avec une détermination inébranlable, repoussant ses limites pour aller chercher le rebond plus loin. [Polyvalence complète] Avec une conscience aiguë du rebond et un sens de l'observation affûté, Liu Wei trouve toujours l'angle et la position optimaux face aux rebonds défensifs, augmentant considérablement sa valeur de compétition au rebond. [Clairon d'assaut] En utilisant « Rebond suprême de la rafale », Liu Wei s'élance comme au son du clairon de la charge. Sans crainte d'aucun adversaire, il parvient à arracher le ballon même depuis une position éloignée."
+  },
+  {
+   "slot": 3,
+   "name": "Défense en position basse",
+   "description": "En défense rapprochée, Liu Wei abaisse son centre de gravité au maximum, lui permettant de suivre latéralement plus rapidement, rendant difficile pour l'adversaire de percer ou de tirer. Lorsque l'adversaire est en possession, maintenez « Défense en position basse »",
+   "is_ultimate": false,
+   "talent_text": "Adaptation constantel En abaissant profondément son centre de gravité, Liu Weil rend sa position basse inébranlable face à toutes les attaques adverses. [Défense de montagne] Le corps imposant de Liu Wei, massif comme une montagne, lui confère un volume de collision accru lorsqu'il utilise Défense en position basse."
+  },
+  {
+   "slot": 4,
+   "name": "Tir flottant en réception",
+   "description": "Lorsqu'un coéquipier est en possession, maintenez « Tir flottant en réception » que Liu Wei se prépare à marquer et saute directement pour un tir flottant dès la réception.",
+   "is_ultimate": false,
+   "talent_text": "[Foi au panieri En utilisant « Tir flottant en course après réception », Liu Wei se décale rapidement sur le côté et déclenche son tir. avec détermination. En position ouverte, sa précision à mi-distance est améliorée. [Jeu trompeur Grâce à son niveau de basket exceptionnel, Liu Wei alterne le vrai et le faux pour déstabiliser l'adversaire. Lorsqu'il utilise Pas en retrait explosif de la rafale, si l'adversaire saute pour contrer sur la feinte, sa précision à mi-distance augmente. [Concentration totale Liu Wei se concentre pleinement sur chaque opportunité de tir, rendant les perturbations extérieures moins efficaces. Le taux de résistance au contest de ses tirs flottants est augmenté."
+  },
+  {
+   "slot": 5,
+   "name": "Sprint du vent",
+   "description": "En état sans ballon, Liu Wei peut rapidement abaisser son corps et jaillir comme une rafale, ce qui constitue une compétence d'accélération. En état sans ballon, appuyez sur « Sprint du vent »",
+   "is_ultimate": true,
+   "talent_text": "Jeu de jambes agile Chaque utilisation de Sprint du vent permet à Liu Wei d'ajuster son centre de gravité et son rythme de foulée, prolongeant ainsi la durée de l'effet d'accélération Rafale. [Course compactel Liu Wei chérit l'effet d'accélération Rafale. Il minimise sa surface de contact corporel pour éviter tout obstacle sur sa trajectoire."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Feux d'artifice traditionnels",
+   "bonus": "Tir à mi-distance +3",
+   "status": "NEW",
+   "image": "/skins/liu-wei/feux-d-artifice-traditionnels.jpg"
+  },
+  {
+   "name": "Uniforme de Yôsen",
+   "bonus": "Tir à mi-distance +3",
+   "status": "NEW",
+   "image": "/skins/liu-wei/uniforme-de-yosen.jpg"
+  },
+  {
+   "name": "Maillot de Yôsen",
+   "bonus": "Aucun attribut",
+   "status": "Équipé",
+   "image": "/skins/liu-wei/maillot-de-yosen.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Instinct de rebond",
+   "members": [
+    "Liu Wei",
+    "Taiga Kagami"
+   ],
+   "description": "Lien à 2 joueurs (Liu Wei, Taiga Kagami). Talent — 0 % : Tir à mi-distance+1 · 10 % : Rebond+1 · 20 % : Tir à mi-distance+1 · 30 % : Tir à mi-distance+1 · 50 % : Rebond+2 · 100 % : Tir à mi-distance+2. Éveil — niv. 1 : Précision del · niv. 2 : Compétition au rebond+0,5 · niv. 3 : Précision de · niv. 4 : Compétition au rebond+0,5 · niv. 5 : Précision de · niv. 6 : Compétition au rebond+0,5."
+  },
+  {
+   "name": "Imposant",
+   "members": [
+    "Liu Wei",
+    "Taisuke Otsubo"
+   ],
+   "description": "Lien à 2 joueurs (Liu Wei, Taisuke Otsubo). Talent — 0 % : Anti-contest+1 · 10 % : Tir à mi-distance+1 · 20 % : Anti-contest+1 · 30 % : Anti-contest+1 · 50 % : Tir à mi-distance+2 · 100 % : Anti-contest+2. Éveil — niv. 1 : Taux de résistance au contest+0,5% · niv. 2 : Précision de · niv. 3 : Taux de résistance au contest+0,5% · niv. 4 : Précision del · niv. 5 : Taux de résistance au contest+0,5% · niv. 6 : Précision del."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Vif comme le vent",
+    "effect": "Rebond+5",
+    "description": "Chaque fois que Liu Wei effectue un contre ou lutte pour un rebond (y compris les rebonds offensifs et défensifs), s'il n'est pas",
+    "index": "I"
+   },
+   {
+    "name": "Rapide comme la foudre",
+    "effect": "Contre+5",
+    "description": "Liu Wei penche davantage son centre de gravité vers l'avant. En utilisant Sprint du vent, il s'élance vers l'avant sur une plus grande",
+    "index": "II"
+   },
+   {
+    "name": "Immobile comme la montagne",
+    "effect": "Contest+5",
+    "description": "Face aux dunks et lay-ups adverses, Liu Wei, grâce à sa stature imposante, garde le panier comme une montagne. Sa probabilité d'être",
+    "index": "III"
+   },
+   {
+    "name": "Agressif comme le feu",
+    "effect": "Détente+5",
+    "description": "Lorsque Liu Wei est en état de déséquilibre après un contre subi (y compris sur un tir, un lay-up ou un dunk), appuyez sur Sprint du",
+    "index": "IV"
+   },
+   {
+    "name": "Posé comme la forêt",
+    "effect": "Force+5",
+    "description": "La nature calme et posée de Liu Wei l'amène à analyser sérieusement son utilisation de Sprint du vent, lui permettant de l'activer plus",
+    "index": "V"
+   },
+   {
+    "name": "Insaisissable comme l'ombre",
+    "effect": "Tir à mi-distance+5",
+    "description": "Liu Wei abaisse légèrement son centre de gravité pour se préparer à marquer. En s'appuyant sur l'élan de la réception, il améliore le",
+    "index": "VI"
+   }
+  ]
+ }
+}

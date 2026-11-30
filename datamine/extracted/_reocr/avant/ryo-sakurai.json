@@ -1,0 +1,132 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "ryo-sakurai",
+ "name": "Ryo Sakurai",
+ "school": "Tôô Gakuen",
+ "cv": "Nobunaga Shimazaki",
+ "tags": [
+  "3 points",
+  "Marquage"
+ ],
+ "title": "Tireur à 3 pts au contraste saisissant",
+ "position": "SG",
+ "talent_progress_pct": 0,
+ "stats_bars": {
+  "physical_ability": 3,
+  "special_ability": 3,
+  "spirit": 3,
+  "stamina": 3,
+  "technique": 4
+ },
+ "stats_bars_max": 5,
+ "owned": false,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Tir rapide",
+   "description": "Ryô Sakurai maîtrise une technique de tir exceptionnelle qui lui permet de tirer tout en sautant, rendant la défense difficile pour ses adversaires. Lorsque vous attaquez avec le ballon, appuyez sur « Tir rapide » pour déclencher.",
+   "is_ultimate": false,
+   "talent_text": "! Maîtrise L'entraînement personnel assidu de Ryô Sakurai lui permet d'utiliser le Tir rapide depuis plus loin. [Panier ouvert Lorsque Ryô Sakurai marque un tir à 3 pts avec Réception et tir instantané en position ouverte, il gagne de l'énergie supplémentaire [Mémoire musculaire] Le Tir rapide est lal signature de Ryô Sakurai. Il ne craint aucune contestation adverse. [pleine confiance] Lorsque Ryô Sakurai utilise la Réception et tir instantané en position ouverte, il tire avec plus de confiance, augmentant sa précision au tir à 3 pts ouvert."
+  },
+  {
+   "slot": 2,
+   "name": "Position défensive",
+   "description": "En défense, Ryô Sakurai abaisse son centre de gravité au maximum, écarte les bras et se déplace latéralement pour suivre l'adversaire, rendant la percée difficile. En défense, appuyez sur « Position défensive » pour un marquage intensif.",
+   "is_ultimate": false,
+   "talent_text": "[Forme stablej L'excellent contrôle corporel de Ryô Sakurai le maintient stable et résistant aux Ankle Breakers. [Percée du verrouillage La bonne posture défensive de Ryô Sakurai lui permet de mieux verrouiller la percée adverse et augmente ses chances d'arrêter l'adversaire en pleine percée."
+  },
+  {
+   "slot": 3,
+   "name": "Accélération d'assaut",
+   "description": "Ryô Sakurai possède une vitesse de course et une agilité exceptionnelles, lui conférant une grande mobilité sur le terrain pour se déplacer avec souplesse. En état sans ballon, appuyez sur « Accélération d'assaut »",
+   "is_ultimate": false,
+   "talent_text": "[Chasser les ouvertures] Lorsqu'un coéquipier est en possession du ballon, Ryô Sakurai court plus vite à chaque utilisation d'Accélération d'assaut pour créer de meilleures opportunités de tir ouvert. [Agilej Pour atteindre rapidement sa destination, Ryô Sakurai observe la situation sur le terrain à chaque course et évite autant que possible les collisions."
+  },
+  {
+   "slot": 4,
+   "name": "Réception, feinte et percée",
+   "description": "Lorsqu'un coéquipier est en possession, ballon, maintenez Réception, feinte et percée pour que Ryô Sakurai feinte un tir dans la posture de Tir rapide et enchaîne immédiatement une percée à gauche ou à droite. maintenez « Réception, feinte et percée »",
+   "is_ultimate": false,
+   "talent_text": "[Feinte réaliste Les feintes de tir et passes réalistes de Ryô Sakurai rendent l'adversaire moins vigilant, réduisant la probabilité d'interception subie. [Tir concentré Ryô Sakurai se concentre pleinement sur chaque tir. Aucun adversaire ne peut ébranler sa détermination à marquer. [Feinte impeccable] Les feintes de tir élever inconsciemment son centre de gravité, augmentant ainsi ses chances de le faire tomber."
+  },
+  {
+   "slot": 5,
+   "name": "Assaut à 3 pts",
+   "description": "Ryô Sakurai possède de solides compétences de base en basket-ball. Dans n'importe quelle situation, il peut rapidement ajuster sa posture pour réussir un tir à trois points. Lorsque vous attaquez avec le ballon, appuyez sur « Assaut à 3 pts » pour déclencher.",
+   "is_ultimate": true,
+   "talent_text": "[Assaut à longue distance Grâce à des années d'entraînement rigoureux en tir à longue distance, Ryô Sakurai peut déclencher| l'Assaut à 3 pts depuis plus loin."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Brise marine d'Été",
+   "bonus": "Tir à 3 pts +3",
+   "status": "NEW",
+   "image": "/skins/ryo-sakurai/brise-marine-d-ete.jpg"
+  },
+  {
+   "name": "Maillot de Tôô",
+   "bonus": "Aucun attribut",
+   "status": "NEW",
+   "image": "/skins/ryo-sakurai/maillot-de-too.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Champignon d'excuses",
+   "members": [
+    "Ryo Sakurai",
+    "Junpei Hyuga"
+   ],
+   "description": "Lien à 2 joueurs (Ryo Sakurai, Junpei Hyuga). Talent — 0 % : Tir à 3 pts+1 · 10 % : Anti-contest+1 · 20 % : Tir à 3 pts+1 · 30 % : Tir à 3 pts+1 · 50 % : Anti-contest+2 · 100 % : Tir à 3 pts+2. Éveil — niv. 1 : Précision del · niv. 2 : Taux de résistance au contest+0,5% · niv. 3 : Précision de · niv. 4 : Taux de résistance au contest+0,5% · niv. 5 : Précision de · niv. 6 : Taux de résistance au contest+0,5%."
+  },
+  {
+   "name": "La meilleure relation",
+   "members": [
+    "Ryo Sakurai",
+    "Daiki Aomine"
+   ],
+   "description": "Lien à 2 joueurs (Ryo Sakurai, Daiki Aomine). Talent — 0 % : Tir à 3 pts+1 · 10 % : Contrôle du ballon+1 · 20 % : Tir à 3 pts+1 · 30 % : Tir à 3 pts+1 · 50 % : Contrôle du ballon+2 · 100 % : Tir à 3 pts+2. Éveil — niv. 1 : Précision del · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Précision de · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Précision de · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Relever le défi",
+    "effect": null,
+    "description": "Face à des adversaires puissants, Ryô Sakurai libère son esprit de compétition et donne le meilleur de lui-même. Chacune de ses",
+    "index": "I"
+   },
+   {
+    "name": "Inattendu",
+    "effect": "Contrôle du ballon+5",
+    "description": "En sprint, Ryô Sakurai exploite pleinement son élan d'accélération. Ses Réception en foulée et tir instantané et Feinte en grande",
+    "index": "II"
+   },
+   {
+    "name": "Pression implacable",
+    "effect": "Contest+5",
+    "description": "Ryô Sakurai possède une excellente conscience défensive et une solide technique défensive, lui permettant d'entrer en marquage en",
+    "index": "III"
+   },
+   {
+    "name": "Assaut fulgurant",
+    "effect": null,
+    "description": "Les années d'entraînement accumulé de Ryô Sakurai accélèrent encore le relâche de ses tirs rapides.",
+    "index": "IV"
+   },
+   {
+    "name": "Victoire par surprise",
+    "effect": "Dribble+5",
+    "description": "Doté d'un QI basket exceptionnel, Ryô Sakurai réinitialise immédiatement le temps de recharge d'Accélération d'assaut lorsqu'il utilise",
+    "index": "V"
+   },
+   {
+    "name": "Capitaine d'assaut",
+    "effect": "Tir à mi-distance+5",
+    "description": "Lorsqu'il utilise « Feinte et passe éclair en percée », appuyez sur Capitaine d'assaut pour que Ryô Sakurai se prépare à l'atterrissage",
+    "index": "VI"
+   }
+  ]
+ }
+}

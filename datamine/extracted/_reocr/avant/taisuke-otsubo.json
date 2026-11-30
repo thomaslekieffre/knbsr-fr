@@ -1,0 +1,139 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "taisuke-otsubo",
+ "name": "Taisuke Otsubo",
+ "school": "Lycée Shûtoku",
+ "cv": "Kensuke Satô",
+ "tags": [
+  "Rebond",
+  "Box-Out"
+ ],
+ "title": "Le grand pivot qui devient le centre de l'attaque !",
+ "position": "C",
+ "talent_progress_pct": 0,
+ "stats_bars": {
+  "physical_ability": 5,
+  "special_ability": 5,
+  "spirit": 4,
+  "stamina": 4,
+  "technique": 4
+ },
+ "stats_bars_max": 5,
+ "owned": false,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Box-out de roc",
+   "description": "En tant que pivot de grande taille, Taisuke Ôtsubo est difficile à pousser lorsqu'il est en position de Box-out avantageuse, tel un roc inébranlable. Sur un rebond, appuyez sur « Box-out de ГОС »",
+   "is_ultimate": false,
+   "talent_text": "[Stable comme une montagne Lorsqu'il utilise Box-out de roc, la stabilité de sa posture, tel un roc, rend difficile pour l'adversaire de le déstabiliser. [Contre-attaque éclair La passe longue de Taisuke Ôtsubo à l'atterrissage, pleine de puissance, bénéficie d'une vitesse de passe plus rapide. [Saut par élan En sautant pendant le Box Out, Taisuke Ôtsubo bénéficie d'une plus grande portée de rebond Tobservation rapide En prenant un rebond, Taisuke Ôtsubo observe rapidement la position de ses coéquipiers et choisit la meilleure trajectoire pour passer."
+  },
+  {
+   "slot": 2,
+   "name": "Contre rugissant",
+   "description": "Face à un dunk ou un lay-up adverse, Taisuke Ôtsubo saute en rugissant pour stopper directement l'attaque. En défense contre un dunk ou un lay-up adverse, appuyez sur « Contre rugissant »",
+   "is_ultimate": false,
+   "talent_text": "[Taille et envergure En utilisant sa taille et| son envergure, Taisuke Ôtsubo peut contester des tirs plus hauts et plus lointains. [Bonus rugissantı Le contre rugissant de Taisuke Ôtsubo possède une puissance accrue, renversant plus facilement l'adversaire au sol. [pression rugissantej Le balayage rugissant de Taisuke Ôtsubo exerce une pression intense, causant une perturbation majeure même s'il ne réussit pas à contester le tir."
+  },
+  {
+   "slot": 3,
+   "name": "Dunk puissant à deux mains",
+   "description": "Taisuke Ôtsubo saisit le ballon à deux mains, saute haut et dunker puissamment dans le panier. En possession du ballon, appuyez sur « Dunk puissant à deux mains »",
+   "is_ultimate": false,
+   "talent_text": "[Force écrasante Le Dunk puissant à deux mains de Taisuke Ôtsubo a plus de chances de repousser l'adversaire. [Dunk puissant en vol Grâce à sa détente rapide et puissante, Taisuke Otsubo peut dunker depuis plus loin. TAvantage d'envergure] Grâce à son avantage de bras longs, Taisuke Ôtsubo peut recevoir les passes de ses coéquipiers depuis plus loin."
+  },
+  {
+   "slot": 4,
+   "name": "Tir sauté en pivot après réception",
+   "description": "Au moment de la réception, Taisuke Ôtsubo pivote pour prendre de la distance face au défenseur et saute directement pour tirer. En attaque sans ballon, maintenez « Tir sauté en pivot après réception »",
+   "is_ultimate": false,
+   "talent_text": "Tpivot en grand pas En utilisant sa taille pour effectuer de grands pas en pivot, Taisuke Ôtsubo peut tirer en sauté depuis plus loin. [Pré-visée En visant le panier pendant son pivot, Taisuke Ôtsubo bénéficie d'une précision de tir sauté plus élevée après le pivot. [Feinte de force Lorsque la feinte de Taisuke Ôtsubo fait sauter l'adversaire, la précision de son Feinte et dunk puissant à deux mains est améliorée."
+  },
+  {
+   "slot": 5,
+   "name": "Rebond gagnant",
+   "description": "Le regard fixé sur le ballon, Taisuke Ôtsubo se jette à corps perdu pour s'emparer du Rebond décisif. Sur un rebond, appuyez sur « Rebond gagnant»",
+   "is_ultimate": true,
+   "talent_text": "Avantage physique En tant que l'un des rares pivots de grande taille de Tokyo, Taisuke Ôtsubo bénéficie d'un avantage physique qui lui confère une plus grande portée de rebond [Vision aérienne] Lorsqu'il prend un rebond, Taisuke Ôtsubo peut repérer dans les airs les coéquipiers les plus éloignés et leur passer le ballon."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Ombre du vent d'azur",
+   "bonus": "Rebond +3",
+   "status": "NEW",
+   "image": "/skins/taisuke-otsubo/ombre-du-vent-d-azur.jpg"
+  },
+  {
+   "name": "Tenue de sport de Shûtoku",
+   "bonus": "Rebond +3",
+   "status": "NEW",
+   "image": "/skins/taisuke-otsubo/tenue-de-sport-de-shutoku.jpg"
+  },
+  {
+   "name": "Maillot de Shûtoku",
+   "bonus": "Aucun attribut",
+   "status": "NEW",
+   "image": "/skins/taisuke-otsubo/maillot-de-shutoku.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Énergie du capitaine",
+   "members": [
+    "Taisuke Otsubo",
+    "Junpei Hyuga"
+   ],
+   "description": "Lien à 2 joueurs (Taisuke Otsubo, Junpei Hyuga). Talent — 0 % : Contre+1 · 10 % : Force+1 · 20 % : Contre+1 · 30 % : Contre+1 · 50 % : Force+2 · 100 % : Contre+2. Éveil — niv. 1 : Portée de contre+0,05 · niv. 2 : Probabilité d'arrêt+1% · niv. 3 : Portée de contre+0,05 · niv. 4 : Probabilité d'arrêt+1% · niv. 5 : Portée de contre+0,05 · niv. 6 : Probabilité d'arrêt+1%."
+  },
+  {
+   "name": "Cœur de Shûtoku",
+   "members": [
+    "Taisuke Otsubo",
+    "Kazunari Takao",
+    "Shintaro Midorima"
+   ],
+   "description": "Lien à 3 joueurs (Taisuke Otsubo, Kazunari Takao, Shintaro Midorima). Talent — 0 % : Rebond+1 · 10 % : Dunk+1 · 20 % : Rebond+1 · 30 % : Rebond+1 · 50 % : Dunk+2 · 100 % : Rebond+2. Éveil — niv. 1 : Compétition au rebond+0,5 · niv. 2 : Précision de dunk+0,75% · niv. 3 : Compétition au rebond+0,5 · niv. 4 : Précision de dunk+0,75% · niv. 5 : Compétition au rebond+0,5 · niv. 6 : Précision de dunk+0,75%."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Contrôle du rebond",
+    "effect": "Rebond+5",
+    "description": "L'énergie requise pour le Rebond gagnant de Taisuke Ôtsubo est réduite de 10 points. En cas d'échec au rebond, il récupère rapidement",
+    "index": "I"
+   },
+   {
+    "name": "Dunk violent",
+    "effect": "Dunk+5",
+    "description": "Taisuke Ôtsubo tient le ballon stablement à deux mains, rendant ses compétences de dunk à deux mains plus rapides au saut.",
+    "index": "II"
+   },
+   {
+    "name": "Saut par élan",
+    "effect": "Force+5",
+    "description": "En Box-out, Taisuke Ôtsubo bénéficie d'un angle de Box-out plus avantageux. En position avantageuse, sa valeur de compétition au rebond",
+    "index": "III"
+   },
+   {
+    "name": "Pivot rapide",
+    "effect": "Tir à courte distance+5",
+    "description": "Grâce à son agilité, Taisuke Ôtsubo bénéficie d'une vitesse et d'une distance accrues pendant le Tir sauté en pivot après réception.",
+    "index": "IV"
+   },
+   {
+    "name": "Passer pour gagner",
+    "effect": "Contrôle du ballon+5",
+    "description": "Lorsque Taisuke Ôtsubo déclenche une Passe gagnante, la distance de passe sécurisée augmente de 3 mètres, et la précision des tirs à",
+    "index": "V"
+   },
+   {
+    "name": "Tir sauté en pivot enchaîné",
+    "effect": "Anti-contest+5",
+    "description": "Pendant le Tir sauté en pivot après réception, appuyez sur Tir sauté en pivot enchaîné pour que Taisuke Ôtsubo pivote à nouveau et tire de",
+    "index": "VI"
+   }
+  ]
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "satoshi-tsuchida",
+ "name": "Satoshi Tsuchida",
+ "cv": "Gô Inoue",
+ "tags": [
+  "Attaque",
+  "Rebond"
+ ],
+ "title": "Héros méconnu",
+ "position": "PF",
+ "level": 1,
+ "score": 260,
+ "talent_progress_pct": 0,
+ "rank": "D",
+ "stats_bars": {
+  "physical_ability": 3,
+  "special_ability": 3,
+  "spirit": 3,
+  "stamina": 2,
+  "technique": 2
+ },
+ "stats_bars_max": 5,
+ "school": "Lycée Seirin",
+ "owned": true,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Tir en pas de retrait",
+   "description": "Satoshi Tsuchida effectue un pas en retrait, puis saute rapidement pour tirer. En possession offensive, appuyez sur « Tir en pas de retrait »",
+   "is_ultimate": false,
+   "talent_text": "\"Portée accruej La bonne portée de tir de Satoshi Tsuchida lui permet d'utiliser le Tir en pas de retrait depuis plus loin. [Tir concentré Après la réception, Satoshi Tsuchida enchaîne immédiatement un pas en retrait et tire en état de concentration maximale, avec un taux de réussite plus élevé. [Double déplacement Après un pas en retrait suivi d'un flottement, Satoshi Tsuchida tire pleinement parti de la position ouverte ainsi créée, avec un taux de réussite plus élevé. [Réception stable Avec sa Position stable à la réception, Satoshi Tsuchida peut effectuer. un Tir en retrait à la réception depuis plus loin."
+  },
+  {
+   "slot": 2,
+   "name": "Rebond à deux bras",
+   "description": "Satoshi Tsuchida excelle au rebond. Face à un rebond devant lui, il lève les bras à deux mains pour augmenter sa portée de contact et aller chercher des rebonds plus hauts. Sur un rebond, appuyez sur « Rebond à deux bras »",
+   "is_ultimate": false,
+   "talent_text": "[Rebond acharné] Avec une Impulsion acharnée et les bras tendus, Satoshi Tsuchida bénéficie d'une plus grande Portée de rebond. [Mouvement fluide, Le Tir en pas de retrait à l'atterrissage direct de Satoshi Tsuchida après un rebond offensif, d'un mouvement fluide et sans retenue, rend difficile pour l'adversaire de le contester."
+  },
+  {
+   "slot": 3,
+   "name": "Pivot arrière agile",
+   "description": "Avec un Pivot arrière agile encore plus fluide, Satoshi Tsuchida bénéficie d'une vitesse et d'une distance accrues lors de sa percée. En possession offensive, appuyez sur « Pivot arrière agile »",
+   "is_ultimate": false,
+   "talent_text": "[Posture agilej Avec sa posture agile lors des pivots, Satoshi Tsuchida évite les défenseurs en percée, réduisant sa probabilité d'arrêt subi. [Changements successifs] Le Pivot arrière inversé surprenant de Satoshi Tsuchida pendant son pivot offre plus de chances de faire tomber l'adversaire. [Bonus d'Ankle Breaker] Lorsque Satoshi Tsuchida fait tomber l'adversaire, la précision de son Tir en pivot agile est améliorée."
+  },
+  {
+   "slot": 4,
+   "name": "Lay-up agile",
+   "description": "Pendant le Pivot arrière agile, appuyez sur Tsuchida peut sauter au moment de la percée vers l'avant pour terminer par un lay-up. « Lay-up agile »",
+   "is_ultimate": false,
+   "talent_text": "Posture sous-main] Avec sa Posture sous-main difficile à défendre, les adversaires ont plus de mal à contester le lay-up de Satoshi Tsuchida. [Inertie du pivot arrière Avec l'inertie de son pivot arrière, Satoshi Tsuchida peut enchaîner un lay-up et utiliser un lay-up agile depuis plus loin. [Bonus après feinte d'appel] Lorsque Satoshi Tsuchida fait sauter l'adversaire pendant un Tir en pas de retrait, la précision de son Lay-up sous-main en revers est améliorée."
+  },
+  {
+   "slot": 5,
+   "name": "Tomahawk en vol",
+   "description": "Satoshi Tsuchida saute de toutes ses forces, traverse les airs en envol et termine par un Tomahawk en vol. En possession offensive, appuyez sur « Tomahawk en vol »",
+   "is_ultimate": true,
+   "talent_text": "\"Force du piqué Après avoir plané, Satoshi Tsuchida plonge vers le panier en piqué et| repousse tous ceux qui tentent de l'arrêter. impulsion acharnée] Avec une Impulsion acharnée, Satoshi Tsuchida reste en l'air plus longtemps et peut planer depuis plus loin pour terminer par un dunk. [Tomahawk maîtrisé] Grâce à son entraînement intensif du Tomahawk maîtrisé, Satoshi Tsuchida peut l'utiliser plus tôt dans le match."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Maillot d'entraînement Seirin",
+   "bonus": "Rebond +3",
+   "status": "NEW",
+   "image": "/skins/satoshi-tsuchida/maillot-d-entrainement-seirin.jpg"
+  },
+  {
+   "name": "Maillot de Seirin",
+   "bonus": "Aucun attribut",
+   "status": "Équipé",
+   "image": "/skins/satoshi-tsuchida/maillot-de-seirin.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Encouragement d'avant-match",
+   "members": [
+    "Shinji Koganei",
+    "Satoshi Tsuchida"
+   ],
+   "description": "Lien à 2 joueurs (Shinji Koganei, Satoshi Tsuchida). Talent — 0 % : Détente+1 · 10 % : Contre+1 · 20 % : Détente+1 · 30 % : Détente+1 · 50 % : Contre+2 · 100 % : Détente+2. Éveil — niv. 1 : Hauteur de contre+0,05 · niv. 2 : Portée de contre+0,05 · niv. 3 : Hauteur de contre+0,05 · niv. 4 : Portée de contre+0,05 · niv. 5 : Hauteur de contre+0,05 · niv. 6 : Portée de contre+0,05."
+  },
+  {
+   "name": "Élèves de première",
+   "members": [
+    "Junpei Hyuga",
+    "Rinnosuke Mitobe",
+    "Shinji Koganei",
+    "Satoshi Tsuchida"
+   ],
+   "description": "Lien à 5 joueurs (Junpei Hyuga, Rinnosuke Mitobe, Shinji Koganei, Satoshi Tsuchida). Talent — 0 % : Rebond+1 · 10 % : Dunk+1 · 20 % : Rebond+1 · 30 % : Rebond+1 · 50 % : Dunk+2 · 100 % : Rebond+2. Éveil — niv. 1 : Compétition au rebond+0,5 · niv. 2 : Précision de dunk+0,75% · niv. 3 : Compétition au rebond+0,5 · niv. 4 : Précision de dunk+0,75% · niv. 5 : Compétition au rebond+0,5 · niv. 6 : Précision de dunk+0,75%."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Se démarquer",
+    "effect": "Rebond+5",
+    "description": "En sprint, la portée de rebond de Satoshi Tsuchida augmente de 0,3 et sa valeur de compétition au rebond augmente de 3.",
+    "index": "I"
+   },
+   {
+    "name": "Pivot rapide",
+    "effect": "Contrôle du ballon+5",
+    "description": "Les pas agiles de Satoshi Tsuchida lui permettent d'effectuer un Pivot arrière plus rapide.",
+    "index": "II"
+   },
+   {
+    "name": "La pratique rend parfait",
+    "effect": "Tir à mi-distance+5",
+    "description": "Chaque fois que Satoshi Tsuchida marque avec une compétence de Tir en pas de retrait au cours d'un match, sa précision à",
+    "index": "III"
+   },
+   {
+    "name": "Pas en retrait rapide",
+    "effect": "Anti-contest+5",
+    "description": "Les pas agiles de Satoshi Tsuchida lui confèrent une vitesse de retrait plus rapide lors de l'utilisation des compétences de tir avec pas en",
+    "index": "IV"
+   },
+   {
+    "name": "Encore une fois",
+    "effect": "Dunk+5",
+    "description": "Même si son Tomahawk en vol est contré par l'adversaire, Satoshi Tsuchida ne se décourage pas et récupère 20 points d'énergie",
+    "index": "V"
+   },
+   {
+    "name": "Lay-up à l'atterrissage",
+    "effect": "Lay-up+5",
+    "description": "Lorsque Satoshi Tsuchida attrape un rebond et atterrit, appuyez sur Lay-up à l'atterrissage pour qu'il saute instantanément et",
+    "index": "VI"
+   }
+  ]
+ }
+}

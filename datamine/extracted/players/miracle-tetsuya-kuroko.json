@@ -1,0 +1,92 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "miracle-tetsuya-kuroko",
+ "name": "Miracle Tetsuya Kuroko",
+ "cv": "Kenshô Ono",
+ "tags": [
+  "Passe",
+  "Attaque"
+ ],
+ "title": "Le « Sixième joueur fantôme » du collège Teikô",
+ "talent_progress_pct": 0,
+ "stats_bars": {
+  "physical_ability": 2,
+  "special_ability": 2,
+  "spirit": 4,
+  "stamina": 2,
+  "technique": 3
+ },
+ "stats_bars_max": 5,
+ "school": "Lycée Seirin",
+ "special": true,
+ "owned": false,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Le dribble invisible",
+   "description": "Tetsuya Kuroko affaiblit sa présence et abaisse son centre de gravité, s'élançant directement hors de la vue du défenseur. En possession du ballon en attaque, appuyez sur « Le dribble invisible »",
+   "is_ultimate": false,
+   "talent_text": "[Exploitation visuelle] Tetsuya Kuroko excelle à exploiter les angles morts visuels de l'adversaire. Il perce depuis des positions inattendues, réduisant la probabilité d'interception. [Dribble penché] Lorsque Tetsuya Kuroko utilise le Dribble disparu. Ultime, sa posture de dribble extrêmement basse rend difficile pour l'adversaire de l'arrêter. [Espace de feinte] Lorsque Tetsuya Kuroko utilise le Dribble feinté et réussit à faire sauter l'adversaire, sa confiance augmente, lui permettant de tirer plus sereinement. [Lecture visuelle] Tetsuya Kuroko excelle à lire le regard de l'adversaire. En anticipant les interceptions en fonction de sa ligne de vue, il bénéficie d'une probabilité accrue d'utiliser le Dribble prédictif."
+  },
+  {
+   "slot": 2,
+   "name": "Tir fantôme",
+   "description": "Sous la direction de Daiki Aomine, Tetsuya Kuroko combine sa technique de passe et sa technique de tir, créant un style de tir unique difficile à contrer. Dans la zone de compétence, appuyez sur « Tir fantôme »",
+   "is_ultimate": false,
+   "talent_text": "[Pré-visée] Lors de la préparation de la réception, Tetsuya Kuroko anticipe à l'avance, rendant difficile pour l'adversaire de le contester. [Ankle Breaker en foulée] La foulée rapide de Tetsuya Kuroko a une certaine probabilité de faire tomber l'adversaire. [Entraînement spécialisé] Tetsuya Kuroko a effectué un vaste entraînement spécialisé en tir, ce qui lui confère un meilleur taux de réussite. [Lecture flexible] Lorsqu'il attaque, Tetsuya Kuroko juge avec souplesse en fonction de l'état défensif adverse. En passant le ballon pendant le tir, il rend difficile pour l'adversaire d'anticiper et d'intercepter. [Maîtrise du tir] Sous la direction d'Aomine, Tetsuya Kuroko a modifié sa posture de tir et l'a élevée au rang de technique spéciale, avec un taux de réussite plus élevé."
+  },
+  {
+   "slot": 3,
+   "name": "Passe accélérée. Rotation",
+   "description": "Lorsqu'un coéquipier est en possession du ballon, maintenez « Passe accélérée. Rotation » pour que Tetsuya Kuroko redirige rapidement la passe du coéquipier en frappant le ballon d'un mouvement rotatif. Lorsqu'un coéquipier est en possession, maintenez « Passe accélérée. Rotation »",
+   "is_ultimate": false,
+   "talent_text": "[Toucher de passe] Tetsuya Kuroko possède un bon toucher de passe et peut effectuer chaque passe extrêmement rapidement. [Passe stable] La technique de passe supérieure de Tetsuya Kuroko reste stable lors des passes à grande vitesse, ce qui les rend difficiles à intercepter."
+  },
+  {
+   "slot": 4,
+   "name": "Plongeon intrépide",
+   "description": "Face à un ballon libre, Tetsuya Kuroko plonge avec détermination pour s'emparer du ballon. En contestant un ballon libre, appuyez sur « Plongeon intrépide » pour déclencher.",
+   "is_ultimate": false,
+   "talent_text": "[Charge audacieuse] Tetsuya Kuroko plonge sans hésiter pour chaque ballon libre, avançant même au risque de se blesser. Il peut ainsi atteindre des ballons plus hauts. [Pleine force] Face à chaque ballon libre, Tetsuya Kuroko plonge de toutes ses forces, étendant ainsi sa portée de plongeon. [Inspiration intrépide] Face aux situations extrêmes, Tetsuya Kuroko n'hésite pas à plonger pour passer, incitant ses coéquipiers à mieux saisir leurs opportunités, ce qui améliore sa propre précision en position ouverte."
+  },
+  {
+   "slot": 5,
+   "name": "Débordement de Misdirection",
+   "description": "Lorsqu'un coéquipier est dans un état de percée et Tetsuya Kuroko se trouve dans un rayon de 4 mètres du coéquipier qui tient le ballon, il s'efforce de renforcer sa présence et d'attirer l'attention du défenseur, faisant disparaître un instant le coéquipier qui tient le ballon pour achever la percée. Lorsqu'un coéquipier perce avec le ballon, appuyez sur Débordement de Misdirection",
+   "is_ultimate": true,
+   "talent_text": "[Appât visuel] Tetsuya Kuroko utilise le Débordement de Misdirection pour attirer considérablement l'attention de l'adversaire, permettant au coéquipier porteur du ballon de percer plus facilement. [Misdirection de temps forts] Après avoir utilisé le Débordement de Misdirection, Tetsuya Kuroko gagne de l'énergie d'Ultime si un coéquipier marque dans les 5 secondes."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Serment de Givre Stellaire",
+   "bonus": "Contrôle du ballon +3",
+   "status": "NEW",
+   "image": "/skins/miracle-tetsuya-kuroko/serment-de-givre-stellaire.jpg"
+  },
+  {
+   "name": "Maillot de Seirin",
+   "bonus": "Aucun attribut",
+   "status": "NEW",
+   "image": "/skins/miracle-tetsuya-kuroko/maillot-de-seirin.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Lumière et Ombre",
+   "members": [
+    "Miracle Tetsuya Kuroko",
+    "ZONE Taiga Kagami"
+   ],
+   "description": "Lien à 2 joueurs (Miracle Tetsuya Kuroko, ZONE Taiga Kagami). Talent — 0 % : Contrôle du ballon+1 · 10 % : Interception+1 · 20 % : Contrôle du ballon+1 · 30 % : Contrôle du ballon+1 · 50 % : Interception+2 · 100 % : Contrôle du ballon+2. Éveil — niv. 1 : Réduire la probabilité de vol de passe subi+0,5% · niv. 2 : Probabilité de vol de passe+0,5% · niv. 3 : Réduire la probabilité de vol de passe subi+0,5% · niv. 4 : Probabilité de vol de passe+0,5% · niv. 5 : Réduire la probabilité de vol de passe subi+0,5% · niv. 6 : Probabilité de vol de passe+0,5%."
+  },
+  {
+   "name": "Lumière d'antan",
+   "members": [
+    "Miracle Tetsuya Kuroko",
+    "Daiki Aomine"
+   ],
+   "description": "Lien à 2 joueurs (Miracle Tetsuya Kuroko, Daiki Aomine). Talent — 0 % : Contrôle du ballon+1 · 10 % : Interception+1 · 20 % : Contrôle du ballon+1 · 30 % : Contrôle du ballon+1 · 50 % : Interception+2 · 100 % : Contrôle du ballon+2. Éveil — niv. 1 : Réduire la probabilité de vol de passe subi+0,5% · niv. 2 : Probabilité de vol de passe+0,5% · niv. 3 : Réduire la probabilité de vol de passe subi+0,5% · niv. 4 : Probabilité de vol de passe+0,5% · niv. 5 : Réduire la probabilité de vol de passe subi+0,5% · niv. 6 : Probabilité de vol de passe+0,5%."
+  }
+ ]
+}

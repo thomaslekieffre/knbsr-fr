@@ -1,0 +1,137 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "yoshitaka-moriyama",
+ "name": "Yoshitaka Moriyama",
+ "school": "Lycée Kaijô",
+ "cv": "Tomoyuki Higuchi",
+ "tags": [
+  "3 points",
+  "Contre"
+ ],
+ "title": "Arrière qui tombe facilement amoureux",
+ "position": "SG",
+ "level": 1,
+ "score": 189,
+ "talent_progress_pct": 0,
+ "rank": "D",
+ "stats_bars": {
+  "physical_ability": 3,
+  "special_ability": 3,
+  "spirit": 3,
+  "stamina": 3,
+  "technique": 3
+ },
+ "stats_bars_max": 5,
+ "owned": true,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Tir irrégulier",
+   "description": "Les Tirs irréguliers de Yoshitaka Moriyama rendent difficile pour ses adversaires d'anticiper le moment de son tir. Zone de compétence, appuyez sur « Tir irrégulier »",
+   "is_ultimate": false,
+   "talent_text": "[Tir irrégulier lointain après retour en] sprint Grâce à son changement de direction rapide en Retour en sprint, Yoshitaka Moriyama empêche l'adversaire de contester le tir à temps, offrant à son Lancer flottant irrégulier après Retour en sprint un taux de réussite plus élevé. Prise au dépourvu La posture de tir irrégulière de Yoshitaka Moriyama empêche l'adversaire d'identifier rapidement son point de relâche, augmentant ainsi sa précision de tir. [Démarquage après retour en sprint] Grâce à son changement de direction rapide en Retour en sprint, Yoshitaka Moriyama empêche l'adversaire de contester le tir à temps, offrant à son Lancer flottant irrégulier après Retour en sprint un taux de réussite plus élevé. [Imparable] Après avoir fait tomber l'adversaire avec ses changements de direction variés, Yoshitaka Moriyama peut viser calmement, augmentant ainsi sa précision de tir."
+  },
+  {
+   "slot": 2,
+   "name": "Percée latérale",
+   "description": "Yoshitaka Moriyama utilise une Percée latérale pour créer instantanément son espace de tir. En possession du ballon en attaque, appuyez sur « Percée latérale »",
+   "is_ultimate": false,
+   "talent_text": "[Déplacement du centre de gravité] La percée de Yoshitaka Moriyama après une feinte de tir profite précisément du moment où le centre de gravité de l'adversaire est déplacé, rendant l'Ankle Breaker plus facile. [Changement rapide] En abaissant son centre de gravité, Yoshitaka Moriyama exécute son Changement penché plus rapidement, augmentant les chances de faire perdre l'équilibre à l'adversaire et de le faire tomber. [Changements multiples] La réception du ballon suivie de Changements multiples pendant le Retour en sprint feint rend difficile pour l'adversaire d'identifier et de contester le mouvement."
+  },
+  {
+   "slot": 3,
+   "name": "Retour en sprint feint",
+   "description": "Yoshitaka Moriyama feint de courir d'un côté, puis change rapidement de direction vers l'autre. Lorsqu'un coéquipier en attaque tient le ballon, appuyez sur « Retour en sprint feint ».",
+   "is_ultimate": false,
+   "talent_text": "[Volonté de vaincre] Face au marquage intense de l'adversaire, Yoshitaka Moriyama redouble d'efforts et enchaîne les déplacements pour créer des opportunités de tir ouvert. [Prise au dépourvu] La passe surprise de Yoshitaka Moriyama pendant son Retour en sprint rend difficile pour l'adversaire de contester. [Toucher de balle] Grâce à son bon toucher de balle, lorsqu'il reçoit le ballon pendant un Retour en sprint feint, Yoshitaka Moriyama s'ajuste rapidement pour scorer dans une posture confortable. [Dans l'élan] Yoshitaka Moriyama profite de l'élan de son Retour en sprint pour enchaîner une passe, bénéficiant d'une vitesse de passe plus rapide."
+  },
+  {
+   "slot": 4,
+   "name": "Contest à un bras",
+   "description": "Face à un tir adverse, Yoshitaka Moriyama étend les bras au maximum et saute pour contester le tir. Lors d'un contre adverse, appuyez sur « Contest à un bras »",
+   "is_ultimate": false,
+   "talent_text": "[Avantage à un bras] Yoshitaka Moriyama étend ses bras au maximum pour bénéficier d'une plus grande portée de contre. [Contest maximal] Même face à un tir impossible à contester, Yoshitaka Moriyama donne tout pour le contester, augmentant la pression psychologique sur le tireur. [Boost d'accélération] Grâce au Boost d'accélération, Yoshitaka Moriyama saute plus haut et plus loin, élargissant sa zone de contest."
+  },
+  {
+   "slot": 5,
+   "name": "Tir sans effet",
+   "description": "Yoshitaka Moriyama adopte une posture de tir unique et insaisissable pour ses adversaires, lui permettant d'effectuer un Tir sans rotation. Zone de compétence, appuyez sur « Tir sans effet »",
+   "is_ultimate": true,
+   "talent_text": "[Portée étendue] Yoshitaka Moriyama ajuste sa propulsion de force pour effectuer des Tirs sans effet depuis plus loin."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Uniforme de Kaijô",
+   "bonus": "Tir à 3 pts +3",
+   "status": "NEW",
+   "image": "/skins/yoshitaka-moriyama/uniforme-de-kaijo.jpg"
+  },
+  {
+   "name": "Maillot de Kaijô",
+   "bonus": "Aucun attribut",
+   "status": "Équipé",
+   "image": "/skins/yoshitaka-moriyama/maillot-de-kaijo.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "La force des titulaires",
+   "members": [
+    "Yoshitaka Moriyama",
+    "Yukio Kasamatsu"
+   ],
+   "description": "Lien à 2 joueurs (Yoshitaka Moriyama, Yukio Kasamatsu). Talent — 0 % : Tir à 3 pts+1 · 10 % : Anti-contest+1 · 20 % : Tir à 3 pts+1 · 30 % : Tir à 3 pts+1 · 50 % : Anti-contest+2 · 100 % : Tir à 3 pts+2. Éveil — niv. 1 : Précision del · niv. 2 : Taux de résistance au contest+0,5% · niv. 3 : Précision de · niv. 4 : Taux de résistance au contest+0,5% · niv. 5 : Précision de · niv. 6 : Taux de résistance au contest+0,5%."
+  },
+  {
+   "name": "L'élite bleue",
+   "members": [
+    "Yukio Kasamatsu",
+    "Mitsuhiro Hayakawa",
+    "Yoshitaka Moriyama",
+    "Koji Kobori"
+   ],
+   "description": "Lien à 5 joueurs (Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Tir à 3 pts+1 · 10 % : Tir à mi-distance+1 · 20 % : Tir à 3 pts+1 · 30 % : Tir à 3 pts+1 · 50 % : Tir à mi-distance+2 · 100 % : Tir à 3 pts+2. Éveil — niv. 1 : Précision del · niv. 2 : Précision del · niv. 3 : Précision del · niv. 4 : Précision de · niv. 5 : Précision del · niv. 6 : Précision del."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Sans crainte",
+    "effect": "Anti-contest+5",
+    "description": "Lorsque Yoshitaka Moriyama rate un Tir irrégulier et qu'un adversaire se trouve dans un rayon de 2 m en état de contre, la précision de ses",
+    "index": "I"
+   },
+   {
+    "name": "Retour en sprint et pivot",
+    "effect": "Contrôle du ballon+5",
+    "description": "Pendant Retour en sprint, maintenez Tir sans effet pour que Yoshitaka Moriyama, tout en créant de la distance avec l'adversaire, utilise un Tir",
+    "index": "II"
+   },
+   {
+    "name": "Aiguille filante",
+    "effect": "Dribble+5",
+    "description": "Lorsqu'il utilise Retour en sprint feint, Yoshitaka Moriyama attrape le ballon d'une main et enchaîne directement en dribble dès la réception de",
+    "index": "III"
+   },
+   {
+    "name": "Contest de lay-up",
+    "effect": "Contre+5",
+    "description": "Face aux lay-ups adverses, Yoshitaka Moriyama peut également utiliser Contest à un bras avec une portée de contre plus large.",
+    "index": "IV"
+   },
+   {
+    "name": "Pivot adaptable",
+    "effect": "Tir à 3 pts+5",
+    "description": "En dehors de la ligne des 3 pts, tous les Tirs irréguliers de Yoshitaka Moriyama adoptent une trajectoire sans rotation plus haute et plus",
+    "index": "V"
+   },
+   {
+    "name": "Hirondelle et dragon",
+    "effect": null,
+    "description": "Pendant l'utilisation de Lancer flottant après retour en sprint, Yoshitaka Moriyama saute légèrement pour attraper le ballon avant",
+    "index": "VI"
+   }
+  ]
+ }
+}

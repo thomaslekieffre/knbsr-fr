@@ -1,0 +1,136 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "shinji-koganei",
+ "name": "Shinji Koganei",
+ "school": "Lycée Seirin",
+ "cv": "Takuya Eguchi",
+ "tags": [
+  "Ramassage",
+  "Contre"
+ ],
+ "title": "L'animateur touche-à-tout",
+ "position": "SF",
+ "level": 1,
+ "score": 330,
+ "talent_progress_pct": 0,
+ "rank": "D",
+ "stats_bars": {
+  "physical_ability": 4,
+  "special_ability": 4,
+  "spirit": 4,
+  "stamina": 4,
+  "technique": 2
+ },
+ "stats_bars_max": 5,
+ "owned": true,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Percée rapide du Lynx",
+   "description": "Lorsqu'il perce, Shinji Koganei est extrêmement concentré, sautant sur l'adversaire aussi rapidement qu'un lynx bondissant. En possession offensive, appuyez sur « Percée rapide du Lynx »",
+   "is_ultimate": false,
+   "talent_text": "[Posture du Lynx] Avec sa Posture du Lynx lors des percées, Shinji Koganei est difficile à arrêter au contact. [Percée éclair] Avec ses mouvements aussi rapides qu'un lynx, Shinji Koganei bénéficie de plus grandes chances d'Ankle Breaker lors de ses percées."
+  },
+  {
+   "slot": 2,
+   "name": "Tir en retrait agile",
+   "description": "Shinji Koganei saute vers l'arrière avec l'agilité d'un lynx et enchaîne un tir. En possession offensive, appuyez sur « Tir en retrait agile »",
+   "is_ultimate": false,
+   "talent_text": "[Portée de chasse] La capacité de tir à très longue distance de Shinji Koganei lui permet également d'effectuer un Tir en retrait agile à longue distance. [Réception stable] Shinji Koganei peut recevoir les passes de ses coéquipiers depuis plus loin et effectuer directement un Tir agile en retrait. [Prise au dépourvu] Le Tir en retrait surprise de Shinji Koganei rend difficile pour l'adversaire de suivre et de contester. [Difficile à marquer] Le Tir en retrait agile après percée soudain de Shinji Koganei lors d'une percée rapide rend difficile pour l'adversaire de suivre, améliorant sa précision des tirs à mi-distance ouverts."
+  },
+  {
+   "slot": 3,
+   "name": "Ramassage félin",
+   "description": "Shinji Koganei plonge vers le ballon libre d'un bond félin, s'en emparant plus rapidement que les autres. Se déclencher passivement lors d'une lutte pour un ballon libre",
+   "is_ultimate": false,
+   "talent_text": "[Bond félin] Avec son Bond félin, Shinji Koganei peut directement attraper des ballons plus hauts. [Ramassage en sprint] Face à un ballon libre, Shinji Koganei accélère et sprinte de toutes ses forces pour le ramasser. [Confiance en l'équipe] Avec sa Confiance en l'équipe, Shinji Koganei se prépare à passer à l'avance, lui permettant d'effectuer des passes plus longues."
+  },
+  {
+   "slot": 4,
+   "name": "Contre sauvage",
+   "description": "Shinji Koganei possède un instinct sauvage. Lorsqu'il se trouve dans la zone défensive du tireur, il peut instinctivement sauter pour contester. Lorsque l'adversaire tire, appuyez sur « Contre sauvage »",
+   "is_ultimate": false,
+   "talent_text": "[Bond acharné] Avec son Instinct sauvage, Shinji Koganei bondit puissamment pour contester le tir, même dans les situations les plus difficiles. [Poursuite sauvage] Après un contre réussi, Shinji Koganei bénéficie d'une vitesse de déplacement accrue pour Poursuite sauvage."
+  },
+  {
+   "slot": 5,
+   "name": "Tir tout terrain",
+   "description": "Shinji Koganei possède de bonnes capacités athlétiques, lui permettant de tirer de n'importe où à l'intérieur de la ligne à 3 pts. En possession offensive, appuyez sur « Tir tout terrain »",
+   "is_ultimate": true,
+   "talent_text": "[Pas en retrait éclair] Le Pas en retrait éclair de Shinji Koganei offre plus de chances de faire tomber l'adversaire. [Portée tout terrain] Les capacités athlétiques de Shinji Koganei lui confèrent une plus grande portée d'utilisation. [Esprit optimiste] Grâce à son Esprit optimiste, Shinji Koganei a besoin de moins d'énergie cumulée pour utiliser son Tir tout terrain."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Maillot d'entraînement Seirin",
+   "bonus": "Tir à mi-distance +3",
+   "status": "NEW",
+   "image": "/skins/shinji-koganei/maillot-d-entrainement-seirin.jpg"
+  },
+  {
+   "name": "Maillot de Seirin",
+   "bonus": "Aucun attribut",
+   "status": "Équipé",
+   "image": "/skins/shinji-koganei/maillot-de-seirin.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Encouragement d'avant-match",
+   "members": [
+    "Shinji Koganei",
+    "Satoshi Tsuchida"
+   ],
+   "description": "Lien à 2 joueurs (Shinji Koganei, Satoshi Tsuchida). Talent — 0 % : Anti-contest+1 · 10 % : Contrôle du ballon+1 · 20 % : Anti-contest+1 · 30 % : Anti-contest+1 · 50 % : Contrôle du ballon+2 · 100 % : Anti-contest+2. Éveil — niv. 1 : Taux de résistance au contest+0,5% · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Taux de résistance au contest+0,5% · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Taux de résistance au contest+0,5% · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%."
+  },
+  {
+   "name": "Préparation de « torture »",
+   "members": [
+    "Shinji Koganei",
+    "Shun Izuki",
+    "Rinnosuke Mitobe"
+   ],
+   "description": "Lien à 3 joueurs (Shinji Koganei, Shun Izuki, Rinnosuke Mitobe). Talent — 0 % : Tir à 3 pts+1 · 10 % : Contre+1 · 20 % : Tir à 3 pts+1 · 30 % : Tir à 3 pts+1 · 50 % : Contre+2 · 100 % : Tir à 3 pts+2. Éveil — niv. 1 : Précision del · niv. 2 : Portée de contre+0,05 · niv. 3 : Précision de · niv. 4 : Portée de contre+0,05 · niv. 5 : Précision de · niv. 6 : Portée de contre+0,05."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Maîtrise intégrale",
+    "effect": null,
+    "description": "[Amélioration d'attributs] Anti-contest+5 (Explication) Selon la situation sur le terrain, Koganei choisit aléatoirement entre un Tir tout terrain ou un Tir pas en retrait pour son tir.",
+    "index": "I"
+   },
+   {
+    "name": "Tir en retrait éclair",
+    "effect": "Détente+5",
+    "description": "Grâce à sa technique de tir maintes fois perfectionnée, les compétences de Tir en retrait agile de Koganei peuvent être exécutées avec une",
+    "index": "II"
+   },
+   {
+    "name": "Compte sur moi",
+    "effect": "Tir à mi-distance+5",
+    "description": "Même si son tir à mi-distance ne réussit pas, la confiance de Koganei ne faiblit pas. Son prochain tir à mi-distance aura une meilleure",
+    "index": "III"
+   },
+   {
+    "name": "Poursuite acharnée",
+    "effect": "Contrôle du ballon+5",
+    "description": "En sprint, la portée et la hauteur de ramassage de Koganei sont considérablement améliorées. De plus, si une passe après ramassage",
+    "index": "IV"
+   },
+   {
+    "name": "Eveil sauvage",
+    "effect": "Contre+5",
+    "description": "Chaque fois que Koganei réussit un contre, sa portée de contre augmente de 0,04 pour ce match, cumulable jusqu'à 5 fois.",
+    "index": "V"
+   },
+   {
+    "name": "Contre en foulée",
+    "effect": "Course+5",
+    "description": "En sprint, Koganei fait un pas en avant avant de sauter pour contrer un tir.",
+    "index": "VI"
+   }
+  ]
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "shintaro-midorima",
+ "name": "Shintaro Midorima",
+ "school": "Lycée Shûtoku",
+ "cv": "Daisuke Ono",
+ "tags": [
+  "3 points",
+  "Contre"
+ ],
+ "title": "Tireur d'élite à 3 pts",
+ "position": "SG",
+ "level": 50,
+ "level_max": true,
+ "score": 1010,
+ "talent_progress_pct": 9,
+ "stats_bars": {
+  "physical_ability": 5,
+  "special_ability": 5,
+  "spirit": 4,
+  "stamina": 4,
+  "technique": 5
+ },
+ "stats_bars_max": 5,
+ "owned": true,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Dribble violon",
+   "description": "Shintarô Midorima feinte une percée d'un côté, puis effectue un Dribble violon dans le dos pour percer de l'autre côté. En possession offensive, appuyez sur « Dribble violon »",
+   "is_ultimate": false,
+   "talent_text": "[Tireur le plus stable] Après d'innombrables entraînements au tir à 3 pts, Shintarô Midorima maintient un taux de réussite élevé et stable, même sur les tirs en variation pendant une percée. [Variation de feinte La menace de tir terrifiante de Shintarô Midorima mobilise davantage le centre de gravité de l'adversaire, augmentant ses chances de le faire tomber lors de la transition vers la percée. [Violon élégant] Avec sa menace de tir extrême, la défense adverse se concentre souvent sur le haut du corps. Shintarô Midorima abaisse alors son centre de gravité et effectue un Dribble violon, avec plus de chances de faire tomber l'adversaire. [Vigilantı En dribble, Shintarô Midorima est toujours vigilant face aux mouvements du défenseur. S'il détecte une tentative d'interception, il utilise un Violon staccato pour percer l'adversaire, avec plus de chances d'éviter l'interception. [Silhouette agile Avec sa capacité d'observation exceptionnelle et ses qualités physiques solides, Shintarô Midorima s'adapte à la position défensive de l'adversaire pendant sa percée, avec une probabilité d'arrêt subi réduite. [Tour extérieure En tant que grand tireur d'élite, Shintarô Midorima dispose d'un avantage de taille face aux arrières adverses, réduisant le contest causé par tous les arrières sur ses tirs. [Silence à longue distance Shintarô Midorima perfectionne sans cesse sa technique de tir pour étendre sa portée, lui permettant d'utiliser le Tir sauté silence depuis plus loin. [Moment parfait] Shintarô Midorima tire pleinement parti des opportunités créées par sa percée. Si le Tir sauté en pas avant débouche sur une position ouverte, sa précision est améliorée."
+  },
+  {
+   "slot": 2,
+   "name": "Tir à 3 pts prêt en réception",
+   "description": "Shintarô Midorima se tient prêt à tirer en position de réception. Au moment de la réception, il saute directement pour effectuer un tir à 3 pts. Zone de compétence, maintenez « Tir à 3 pts prêt en réception » pour un déclenchement automatique après réception",
+   "is_ultimate": false,
+   "talent_text": "Finstinct du tir à 3 pts] En cherchant constamment des opportunités à 3 pts, Shintarô Midorima bénéficie d'une précision de tir améliorée lorsque son tir en réception est en position ouverte. Arc haut La trajectoire plus haute du tir de Shintarô Midorima rend difficile pour l'adversaire de le contester, avec un taux de résistance au contest plus élevé [Relâche à ultra-longue distance À force de s'entraîner au tir à 3 pts jour après jour, Shintarô Midorima peut utiliser le Tir à 3 pts prêt en réception depuis plus loin. [Toujours prêt Toujours prêt derrière la ligne à 3 pts, Shintarô Midorima observe attentivement la position de ses coéquipiers et se prépare à tirer, permettant des connexions de tir à 3 pts en réception à plus longue distance."
+  },
+  {
+   "slot": 3,
+   "name": "Tir sauté pivot pendulaire",
+   "description": "Shintarô Midorima pivote comme un pendule pour contourner l'adversaire, puis saute rapidement pour tirer. En possession offensive, appuyez sur « Tir sauté pivot pendulaire »",
+   "is_ultimate": false,
+   "talent_text": "[Grande amplitudel En utilisant sa taille pour effectuer des percées amples, Shintarô Midorima a plus de chances de faire tomber l'adversaire. Panier acrobatique] Lors d'une Feinte et pivot pendulaire, si la feinte fait sauter l'adversaire, marquer après le pivot pendulaire accorde de l'énergie d'Ultime supplémentaire. [Pendule à longue distance Shintarô Midorima possède une menace de tir à 3 pts plus éloignée que les autres extérieurs, augmentant la portée d'utilisation du Tir sauté pivot pendulaire. [Débordé Ses percées successives laissent l'adversaire Débordé, incapable de contester efficacement le tir final de Shintarô Midorima."
+  },
+  {
+   "slot": 4,
+   "name": "Contest de l'émeraude",
+   "description": "Face à un tir adverse, la taille exceptionnelle et la détente remarquable de Shintarô Midorima lui permettent de s'élever comme s'il perçait les cieux pour contester directement le ballon. Lorsque l'adversaire tire, appuyez sur « Contest de l'émeraude »",
+   "is_ultimate": false,
+   "talent_text": "[Tueur à 3 pts] Grâce à ses entraînements de tir à 3 pts jour et nuit, Shintarô Midorima maîtrise facilement le rythme et la trajectoire des tirs adverses, lui permettant de sauter. pour contester depuis plus loin. [Barrière émeraudej Lorsqu'il contre un tir adverse, ses qualités physiques exceptionnelles et son instinct de contre accumulé au fil des ans agissent comme une barrière, lui offrant une plus grande portée de contre. [Contact Avec ses conditions physiques exceptionnelles sur l'aile, Shintarô Midorima peut même rivaliser avec les intérieurs. Lors d'un dunk adverse, il est difficile de le repousser."
+  },
+  {
+   "slot": 5,
+   "name": "Tir à 3 pts à ultra-longue distance",
+   "description": "Le tir de Shintarô Midorima est un tir à trajectoire ultra-haute couvrant tout le terrain. Si aucun adversaire dans la zone défensive n'est en phase ascendante de contre, le tir est réussi à coup sûr. Sinon, le calcul des attributs normaux s'applique. (Plus la distance par rapport à la ligne à 3 pts est grande, plus le temps de charge requis est long.) En possession offensive, appuyez sur « Tir à 3 pts à ultra-longue distance »",
+   "is_ultimate": true,
+   "talent_text": "[Difficile à couvrir L'immense menace de tir et percée de Shintarô Midorima rend la défense adverse difficile à couvrir. Lorsqu'il utilise Reprise. Tir à 3 pts à longue distance, sa l'adversaire accélère pour suivre, il a plus de chances de le faire tomber pendant la phase de percée. [Passe éclair] Avec son intelligence basket| exceptionnelle, Shintarô Midorima passe rapidement le ballon à son coéquipier s'il juge que le tir n'est pas opportun, bénéficiant d'une vitesse de passe plus élevée. \"Combo parfaitı Après avoir débloqué Aucun interdit, Shintarô Midorima peut passer à un Tir n'importe quel état offensif pour réaliser un Combo parfait. Si la compétence offensive fait sauter l'adversaire et que le Tir à 3 pts à ultra-longue distance marque, il obtient de l'énergie d'Ultime supplémentaire [Visée double Lorsque Shintarô Midorima Visée double lui permet d'avoir plus de confiance au tir même face à un contest au saut, avec un taux de réussite plus élevé aux tirs à 3 pts. [Connexion périphérique] La capacité de tir permet de connecter facilement un Réception. Tir à 3 pts à longue distance même depuis la ligne de touche opposée à son coéquipier. Augmente la distance de réception maximale. [L'homme propose Shintarô Midorima fait toujours de son mieux, et en reçoit souvent les bénéfices. Après deux tirs d'Ultime consécutifs, si l'adversaire a déjà sauté lors de la première phase d'Ultime, ce tir lui accorde de l'énergie d'Ultime supplémentaire. [Trou noir émeraude] La menace de tir terrifiante de Shintarô Midorima agit comme un trou noir, attirant davantage de défenseurs. S'il passe alors le ballon à son coéquipier, cel dernier bénéficie d'une précision offensive en position ouverte plus élevée. [Dépasser les limites] Avec sa persévérance et son esprit combatif, Shintarô Midorima peut| dépasser les limites pendant le match lors de son Accélération de fixation, bénéficiant d'une"
+  }
+ ],
+ "skins": [
+  {
+   "name": "Ombre de bambous au vent",
+   "bonus": "Tir à 3 pts +3",
+   "status": "NEW",
+   "image": "/skins/shintaro-midorima/ombre-de-bambous-au-vent.jpg"
+  },
+  {
+   "name": "Tenue de sport de Shûtoku",
+   "bonus": "Tir à 3 pts +3",
+   "status": "NEW",
+   "image": "/skins/shintaro-midorima/tenue-de-sport-de-shutoku.jpg"
+  },
+  {
+   "name": "Maillot de Shûtoku",
+   "bonus": "Aucun attribut",
+   "status": "Équipé",
+   "image": "/skins/shintaro-midorima/maillot-de-shutoku.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Opposition zodiacale",
+   "members": [
+    "Shintaro Midorima",
+    "Taiga Kagami"
+   ],
+   "description": "Lien à 2 joueurs (Shintaro Midorima, Taiga Kagami). Talent — 0 % : Tir à 3 pts+1 · 10 % : Anti-contest+1 · 20 % : Tir à 3 pts+1 · 30 % : Tir à 3 pts+1 · 50 % : Anti-contest+2 · 100 % : Tir à 3 pts+2. Éveil — niv. 1 : Précision del · niv. 2 : Taux de résistance au contest+0,5% · niv. 3 : Précision de · niv. 4 : Taux de résistance au contest+0,5% · niv. 5 : Précision de · niv. 6 : Taux de résistance au contest+0,5%."
+  },
+  {
+   "name": "Au revoir, coéquipier",
+   "members": [
+    "Shintaro Midorima",
+    "Ryota Kise"
+   ],
+   "description": "Lien à 2 joueurs (Shintaro Midorima, Ryota Kise). Talent — 0 % : Tir à mi-distance+1 · 10 % : Contrôle du ballon+1 · 20 % : Tir à mi-distance+1 · 30 % : Tir à mi-distance+1 · 50 % : Contrôle du ballon+2 · 100 % : Tir à mi-distance+2. Éveil — niv. 1 : Précision del · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Précision de · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Précision de · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Faire cavalier seul",
+    "effect": "Tir à 3 pts+5",
+    "description": "Le plafond d'énergie des Ultimes Percée et Reprise de Shintarô Midorima augmente de 30 points, mais elles ne partagent plus la",
+    "index": "I"
+   },
+   {
+    "name": "Hache pendulaire",
+    "effect": "Tir à mi-distance+5",
+    "description": "Shintarô Midorima effectue un tir sauté avec la Hache pendulaire plus pénétrante, bénéficiant d'une vitesse et d'une portée accrues.",
+    "index": "II"
+   },
+   {
+    "name": "Vérité du tir à 3 pts",
+    "effect": "Anti-contest+5",
+    "description": "Shintarô Midorima considère le tir à 3 pts comme une vérité absolue. Chaque panier à 3 pts marqué lui accorde 5 points d'énergie",
+    "index": "III"
+   },
+   {
+    "name": "Poursuite de l'ombre émeraude",
+    "effect": "Contre+5",
+    "description": "Face à un dunk ou un lay-up adverse devant lui, Shintarô Midorima se lance comme une ombre verte à la poursuite de l'adversaire pour",
+    "index": "IV"
+   },
+   {
+    "name": "Charge des limites",
+    "effect": null,
+    "description": "Chaque Expansion des limites de Shintarô Midorima passe de 0,3 m à 0,4 m. De plus, les compétences utilisées à la portée étendue",
+    "index": "V"
+   },
+   {
+    "name": "As de Shûtoku",
+    "effect": "Course+5",
+    "description": "La durée de l'Accélération de fixation de Shintarô Midorima est augmentée de 1 s. Les compétences d'attaque après réception utilisées",
+    "index": "VI"
+   }
+  ]
+ }
+}

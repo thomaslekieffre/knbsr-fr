@@ -1,0 +1,136 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "junpei-hyuga",
+ "name": "Junpei Hyuga",
+ "school": "Lycée Seirin",
+ "cv": "Yoshimasa Hosoya",
+ "tags": [
+  "3 points",
+  "Vol de passe"
+ ],
+ "title": "Capitaine fiable à double personnalité",
+ "position": "SG",
+ "level": 1,
+ "score": 264,
+ "talent_progress_pct": 0,
+ "rank": "D",
+ "stats_bars": {
+  "physical_ability": 3,
+  "special_ability": 3,
+  "spirit": 4,
+  "stamina": 4,
+  "technique": 3
+ },
+ "stats_bars_max": 5,
+ "owned": true,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Réception et tir rapide",
+   "description": "Junpei Hyûga utilise directement sa position de préparation au tir comme position de réception. Au moment où il reçoit la passe, il saute rapidement pour effectuer le tir. Zone de compétence, maintenez « Réception et tir rapide » pour un déclenchement automatique après réception",
+   "is_ultimate": false,
+   "talent_text": "[Portée étendue] Junpei Hyûga améliore la portée de tir de ses compétences de réception et peut capter le ballon de plus loin. [Instinct d'Arrière] En tant que meilleur arrière tireur, Junpei Hyûga excelle à se démarquer. Lorsqu'il attrape et tire en position ouverte, sa précision à trois points est améliorée. [Démarquage puissant] La précision exceptionnelle de Junpei Hyûga en état agressif oblige les adversaires à défendre son tir intensément. Ses changements de mouvement dans ces moments font tomber les défenseurs plus facilement."
+  },
+  {
+   "slot": 2,
+   "name": "Tir sauté en percée latérale",
+   "description": "Junpei Hyûga effectue une percée latérale pour prendre de la distance face à son adversaire, puis saute pour effectuer un tir. En possession du ballon, appuyez sur « Tir sauté en percée latérale »",
+   "is_ultimate": false,
+   "talent_text": "[Double chance] Lorsque Junpei Hyûga fait tomber un défenseur pendant une percée, il obtient une meilleure opportunité offensive et améliore sa précision de tir. [Feinte d'appel] Lorsque la feinte de tir de Junpei Hyûga fait sauter ses adversaires, il profite mieux de l'occasion et améliore son taux de réussite au tir. [Ankle Breaker] Le Tir sauté en percée latérale rapide de Junpei Hyûga a une chance de faire tomber les défenseurs. [Moment agressif] En état agressif, les compétences de Tir sauté en percée latérale de Junpei Hyûga gagnent en puissance et offrent un taux de réussite plus élevé. [Tir à 3 points en percée latérale] La portée de tir exceptionnelle de Junpei Hyûga lui permet d'utiliser le Tir sauté en percée latérale de plus loin. [Double déplacement] Junpei Hyûga utilise deux pas de saut pour effectuer un large déplacement et créer un espace ouvert, ce qui améliore son taux de réussite aux tirs ouverts."
+  },
+  {
+   "slot": 3,
+   "name": "Sprint penché",
+   "description": "Junpei Hyûga se baisse et modifie sa foulée pour lui permettre d'accélérer plus rapidement. Lorsque vous courez sans ballon, appuyez sur « Sprint penché »",
+   "is_ultimate": false,
+   "talent_text": "[Conviction] La ferme conviction de Junpei Hyûga le soutient lorsqu'il court à fond, ce qui lui confère une meilleure accélération."
+  },
+  {
+   "slot": 4,
+   "name": "Interception acharnée",
+   "description": "En état de Sprint penché, face à une passe adverse, Junpei Hyûga a une certaine chance de s'envoler pour intercepter le ballon. À une chance de se déclencher pendant le Sprint penché",
+   "is_ultimate": false,
+   "talent_text": "[Extension acharnée] Lors des tentatives d'interception, Junpei Hyûga lève les bras aussi haut que possible pour intercepter les passes plus hautes. [Technique d'interception] Face à une passe, Junpei Hyûga utilise sa technique pour intercepter le ballon, augmentant ainsi ses chances d'interception. [Contre-attaque instantanée] Lorsque l'adversaire passe le ballon, Junpei Hyûga réagit rapidement et profite de l'erreur de passe, puis contre-attaque alors que la défense adverse est relâchée."
+  },
+  {
+   "slot": 5,
+   "name": "Double personnalité",
+   "description": "En état de Personnalité agressive, Junpei Hyûga devient un Tireur clutch pendant un certain temps, augmentant considérablement son taux de réussite, et débloque la nouvelle compétence Tir agressif, avec un relâche plus rapide et une posture de tir en retrait que les défenseurs ont du mal à contester. Zone de compétence, appuyez sur « Double personnalité »",
+   "is_ultimate": true,
+   "talent_text": "[Dribble stable] En état agressif, le dribble de Junpei Hyûga est plus fluide et plus difficile à arrêter. [État agressif permanent] Junpei Hyûga maintient son état agressif plus longtemps. [Tireur clutch] Junpei Hyûga saisit les opportunités aux moments critiques et ne gaspille aucun tir, rendant son tir difficile à contester pour les adversaires. [Attaque éclair] En état agressif, Junpei Hyûga percute plus vite avec un taux d'Ankle Breaker plus élevé. [Meilleure option] L'état agressif de Junpei Hyûga attire une défense lourde. Faire une passe décisive à un coéquipier restaure 1 point d'énergie."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Maillot d'entraînement Seirin",
+   "bonus": "Tir à 3 pts +3",
+   "status": "NEW",
+   "image": "/skins/junpei-hyuga/maillot-d-entrainement-seirin.jpg"
+  },
+  {
+   "name": "Maillot de Seirin",
+   "bonus": "Aucun attribut",
+   "status": "Équipé",
+   "image": "/skins/junpei-hyuga/maillot-de-seirin.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "C'est maintenant !",
+   "members": [
+    "Junpei Hyuga",
+    "Rinnosuke Mitobe"
+   ],
+   "description": "Lien à 2 joueurs (Junpei Hyuga, Rinnosuke Mitobe). Talent — 0 % : Tir à 3 pts+1 · 10 % : Contrôle du ballon+1 · 20 % : Tir à 3 pts+1 · 30 % : Tir à 3 pts+1 · 50 % : Contrôle du ballon+2 · 100 % : Tir à 3 pts+2. Éveil — niv. 1 : Précision de tir à 3 pts ouvert+0,75% · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Précision de tir à 3 pts ouvert+0,75% · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Précision de tir à 3 pts ouvert+0,75% · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%."
+  },
+  {
+   "name": "La reconnaissance des aînés",
+   "members": [
+    "Junpei Hyuga",
+    "Rinnosuke Mitobe",
+    "Shun Izuki"
+   ],
+   "description": "Lien à 3 joueurs (Junpei Hyuga, Rinnosuke Mitobe, Shun Izuki). Talent — 0 % : Tir à mi-distance+1 · 10 % : Anti-contest+1 · 20 % : Tir à mi-distance+1 · 30 % : Tir à mi-distance+1 · 50 % : Anti-contest+2 · 100 % : Tir à mi-distance+2. Éveil — niv. 1 : Précision de tir mi-distance ouvert+0,75% · niv. 2 : Taux de résistance au contest+0,5% · niv. 3 : Précision de tir mi-distance ouvert+0,75% · niv. 4 : Taux de résistance au contest+0,5% · niv. 5 : Précision de tir à 3 pts ouvert+0,75% · niv. 6 : Taux de résistance au contest+0,5%."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Double répartition",
+    "effect": null,
+    "description": "En personnalité normale, la vitesse de récupération d'énergie de Junpei Hyûga augmente de 30 %. En personnalité agressive, elle",
+    "index": "I"
+   },
+   {
+    "name": "Dépassement acharné",
+    "effect": null,
+    "description": "Lorsque Junpei Hyûga déclenche avec succès 2 fois Interception acharnée, Interception acharnée peut alors être déclenchée",
+    "index": "II"
+   },
+   {
+    "name": "Portée agressive",
+    "effect": "Tir à 3 pts+5",
+    "description": "En personnalité agressive, Junpei Hyûga bénéficie d'une meilleure précision et portée de tir : précision à 3 pts + 5 % et distance",
+    "index": "III"
+   },
+   {
+    "name": "Pas en retrait penché",
+    "effect": "Course+5",
+    "description": "Tous les tirs avec pas en retrait déclenchés lors de l'Accélération penchée et de l'Accélération agressive de Junpei Hyûga bénéficient",
+    "index": "IV"
+   },
+   {
+    "name": "Contre-attaque totale",
+    "effect": "Contrôle du ballon+5",
+    "description": "La durée du Tir de contre-attaque de Junpei Hyûga est augmentée de 1 seconde. De plus, s'il marque avec Contre-attaque agressive, la durée",
+    "index": "V"
+   },
+   {
+    "name": "Percée et tir agressif",
+    "effect": null,
+    "description": "En état de percée accélérée par la Vitesse agressive, appuyez sur Percée et tir agressif pour que Junpei Hyûga interrompe sa percée et",
+    "index": "VI"
+   }
+  ]
+ }
+}

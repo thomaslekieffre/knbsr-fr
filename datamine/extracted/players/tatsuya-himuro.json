@@ -1,0 +1,135 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "tatsuya-himuro",
+ "name": "Tatsuya Himuro",
+ "school": "Lycée Yôsen",
+ "cv": "Kishô Taniyama",
+ "tags": [
+  "Passe",
+  "Attaque"
+ ],
+ "title": "Le tireur magnifique",
+ "position": "SG",
+ "level": 50,
+ "level_max": true,
+ "score": 1834,
+ "talent_progress_pct": 100,
+ "stats_bars": {
+  "physical_ability": 4,
+  "special_ability": 4,
+  "spirit": 4,
+  "stamina": 4,
+  "technique": 5
+ },
+ "stats_bars_max": 5,
+ "owned": true,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Tir sauté ultra-orthodoxe",
+   "description": "Le mouvement de tir orthodoxe mille fois répété de Tatsuya Himuro rend son tir à mi-distance fluide comme l'eau.",
+   "is_ultimate": false,
+   "talent_text": "[Danse fluide] L'enchaînement fluide de la percée et du tir de Tatsuya Himuro fait croire aux défenseurs qu'ils assistent à une danse, les faisant oublier de défendre, ce qui lui confère une meilleure précision de tir à mi-distance en position ouverte. [En attente] Même sans ballon, Tatsuya Himuro est toujours prêt à tirer. En position ouverte, il a une meilleure précision de tir en réception. [Fondamentaux orthodoxes] Représentant du basket orthodoxe, Tatsuya Himuro possède des fondamentaux de protection de ballon solides. Lors de ses feintes de tir, il a moins de risques de se faire intercepter le ballon. [Tir posé] Après avoir fait tomber l'adversaire, le Tir en retrait explosif avec pas arrière de Tatsuya Himuro bénéficie d'un espace de tir dégagé pour un tir plus posé, avec une meilleure précision de tir en position ouverte. [Percée instantanée] La percée instantanée de Tatsuya Himuro après une feinte de tir force l'adversaire à changer son centre de gravité défensif, avec une plus grande probabilité de provoquer un Ankle Breaker. [Espace de retrait] Le Tir en retrait explosif avec pas arrière de Tatsuya Himuro crée rapidement un espace avec l'adversaire, rendant difficile toute contestation et lui offrant une meilleure résistance au contest."
+  },
+  {
+   "slot": 2,
+   "name": "Percée torsion instantanée",
+   "description": "Tatsuya Himuro feint une percée d'un côté, puis effectue rapidement une torsion pour changer de direction et percer de l'autre côté.",
+   "is_ultimate": false,
+   "talent_text": "[Torsion fluide] La torsion fluide de Tatsuya Himuro lors de sa percée lui confère une probabilité d'arrêt subi plus faible en cas de contact avec l'adversaire. Feinte réaliste La feinte fluide de Tatsuya Himuro, en simulant un rassemblement de tir, fait croire à l'adversaire qu'il s'apprête à shooter. Si l'adversaire est en position de défense rapprochée, cela a plus de chances de provoquer un Ankle Breaker. [Crossover à une main] Le crossover à une main instantané de Tatsuya Himuro, par son changement de rythme rapide, force l'adversaire à perdre son équilibre, avec une plus grande probabilité de provoquer un Ankle Breaker. [Tireur dévoué] Fidèle à sa technique de tir raffinée, Tatsuya Himuro perfectionne constamment ses capacités de tir, stabilisant même les tirs en dérive pour une meilleure précision de tir."
+  },
+  {
+   "slot": 3,
+   "name": "Propulsion glissée",
+   "description": "Tatsuya Himuro accélère avec un mouvement semblable à une Propulsion glissée, bénéficiant d'une vitesse d'accélération accrue.",
+   "is_ultimate": false,
+   "talent_text": "[Chasseur agile] En sprint, Tatsuya Himuro esquive agilement les obstructions adverses pour trouver la meilleure position de tir, avec un volume de collision réduit. [Entraînement physique] Pour garantir son efficacité au tir en match, Tatsuya Himuro ne cesse de forger son corps, développant une endurance hors du commun qui lui permet de maintenir l'accélération plus longtemps. [Persévérance orthodoxe] Tatsuya Himuro cherche obstinément de meilleures opportunités de tir. Lorsqu'il fait sauter l'adversaire avec une compétence de tir et passe rapide, utiliser Propulsion glissée dans les 2 secondes augmente encore plus la vitesse d'accélération."
+  },
+  {
+   "slot": 4,
+   "name": "Passe rapide ultra-orthodoxe",
+   "description": "Lors de tous ses tirs sautés ultra-orthodoxes, le contrôle exceptionnel de Tatsuya Himuro lui permet de passer le ballon à un coéquipier avant le relâche.",
+   "is_ultimate": false,
+   "talent_text": "[Déplacement rapide] Quand Tatsuya Himuro constate que la défense adverse est en place, il peut rapidement transférer le ballon vers le coéquipier le mieux placé, avec une vitesse de passe plus élevée. [Contrôle et passes orthodoxes] Tatsuya Himuro ne possède pas seulement un tir ultra-orthodoxe, mais suit également la tradition en matière de contrôle et de passes, évitant au maximum les erreurs. Tous ses tirs et passes bénéficient d'une probabilité d'interception subie réduite. [Esprit calme] Tatsuya Himuro conserve un esprit calme en match. Tout en tirant, il n'oublie pas d'observer le placement de ses coéquipiers, ce qui lui permet de passer le ballon à des coéquipiers plus éloignés."
+  },
+  {
+   "slot": 5,
+   "name": "Tir mirage",
+   "description": "Tatsuya Himuro saute, atteint le point culminant, envoie le ballon au-dessus de sa tête d'un geste de crochet, puis l'attrape et tire à nouveau.",
+   "is_ultimate": true,
+   "talent_text": "[Technique de tir] La solide technique de tir de Tatsuya Himuro, perfectionnée en s'entraînant sous tous les angles, lui permet d'utiliser Tir mirage depuis plus loin. [Inspiration du mirage] La personnalité de Tatsuya Himuro, renfermé au dehors mais passionné au dedans, le rend particulièrement excité après avoir réussi un Tir mirage en match, lui accordant de l'énergie d'Ultime supplémentaire."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Maillot de Yôsen",
+   "bonus": "Aucun attribut",
+   "status": "Déjà possédé",
+   "image": "/skins/tatsuya-himuro/maillot-de-yosen.jpg"
+  },
+  {
+   "name": "Lame Sakura au Cœur de Glace",
+   "bonus": "Tir à 3 pts +3",
+   "status": "Équipé",
+   "image": "/skins/tatsuya-himuro/lame-sakura-au-cur-de-glace.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Vers un avenir commun",
+   "members": [
+    "Tatsuya Himuro",
+    "Atsushi Murasakibara"
+   ],
+   "description": "Lien à 2 joueurs (Tatsuya Himuro, Atsushi Murasakibara). Talent — 0 % : Tir à 3 pts+1 · 10 % : Contrôle du ballon+1 · 20 % : Tir à 3 pts+1 · 30 % : Tir à 3 pts+1 · 50 % : Contrôle du ballon+2 · 100 % : Tir à 3 pts+2. Éveil — niv. 1 : Précision de tir à 3 pts ouvert+0,75% · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Précision de tir à 3 pts ouvert+0,75% · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Précision de tir à 3 pts ouvert+0,75% · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%."
+  },
+  {
+   "name": "Fraternité",
+   "members": [
+    "Tatsuya Himuro",
+    "Taiga Kagami"
+   ],
+   "description": "Lien à 2 joueurs (Tatsuya Himuro, Taiga Kagami). Talent — 0 % : Tir à 3 pts+1 · 10 % : Anti-contest+1 · 20 % : Tir à 3 pts+1 · 30 % : Tir à 3 pts+1 · 50 % : Anti-contest+2 · 100 % : Tir à 3 pts+2. Éveil — niv. 1 : Précision de tir à 3 pts ouvert+0,75% · niv. 2 : Taux de résistance au contest+0,5% · niv. 3 : Précision de tir à 3 pts ouvert+0,75% · niv. 4 : Taux de résistance au contest+0,5% · niv. 5 : Précision de tir à 3 pts ouvert+0,75% · niv. 6 : Taux de résistance au contest+0,5%."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Lignée orthodoxe",
+    "effect": "Dribble+5",
+    "description": "La posture de tir ultra-orthodoxe de Tatsuya Himuro le rend impossible à contester dès qu'il entre en phase de saut.",
+    "index": "I"
+   },
+   {
+    "name": "Au-delà de l'orthodoxie",
+    "effect": "Tir à mi-distance+5",
+    "description": "Tatsuya Himuro exécute tous ses tirs ultra-orthodoxes avec une vitesse accrue.",
+    "index": "II"
+   },
+   {
+    "name": "Percée transgressive",
+    "effect": "Contrôle du ballon+5",
+    "description": "Le Tir sauté avec pas en retrait explosif et le Dribble arrière dos avec arrêt brusque de Tatsuya Himuro, exécutés avec une qualité",
+    "index": "III"
+   },
+   {
+    "name": "Tir à 3 pts orthodoxe",
+    "effect": "Tir à 3 pts+5",
+    "description": "Depuis la ligne des 3 pts, Tatsuya Himuro peut également remplacer son tir de base par le Tir sauté ultra-orthodoxe.",
+    "index": "IV"
+   },
+   {
+    "name": "Roi des feintes",
+    "effect": "Anti-contest+5",
+    "description": "Lorsque Tatsuya Himuro fait tomber ou fait sauter l'adversaire avec une percée, il obtient un état de précision de tir à mi-distance et à 3 pts +2",
+    "index": "V"
+   },
+   {
+    "name": "Réception éclair glacée",
+    "effect": "Course+5",
+    "description": "Pendant la Propulsion glissée, Tatsuya Himuro s'élance vers l'avant comme un éclair de glace et reçoit le ballon en retrait. De plus,",
+    "index": "VI"
+   }
+  ]
+ }
+}

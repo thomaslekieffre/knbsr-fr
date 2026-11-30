@@ -1,0 +1,132 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "kosuke-wakamatsu",
+ "name": "Kosuke Wakamatsu",
+ "school": "Tôô Gakuen",
+ "cv": "Kôsuke Toriumi",
+ "tags": [
+  "Rebond",
+  "Contre"
+ ],
+ "title": "Homme passionné fier de sa force",
+ "position": "C",
+ "talent_progress_pct": 0,
+ "stats_bars": {
+  "physical_ability": 5,
+  "special_ability": 5,
+  "spirit": 4,
+  "stamina": 5,
+  "technique": 3
+ },
+ "stats_bars_max": 5,
+ "owned": false,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Blocage en vol",
+   "description": "Le corps robuste de Kôsuke Wakamatsu ne craint aucune attaque au panier adverse. Face à un lay-up ou un dunk, il s'élève et effectue un contre à un bras dans les airs. Quand l'adversaire tire, appuyez sur « Blocage en vol »",
+   "is_ultimate": false,
+   "talent_text": "[Frappe en sprint Face au tir adverse, Kôsuke Wakamatsu utilise la Frappe en voll dans des états de mouvement spéciaux (Sprint à bras balancés ou accélération). Une vitesse de déplacement plus élevée lui confère une plus grande portée de contre. Г Contact en vol] Lorsque Kôsuke Wakamatsu s'envole pour contrer un lay-up ou un dunk adverse, il exploite ses qualités physiques pour initier le contact. En cas de contre réussi, il a une probabilité plus élevée de renverser| l'adversaire au sol. TÉquilibre aérien] Dans l'état Déchaînement, tout en sautant avec détermination, le corps robuste de Kôsuke Wakamatsu maintient un bon équilibre, avec une probabilité réduite d'être renversé par l'adversaire."
+  },
+  {
+   "slot": 2,
+   "name": "Réception et tir rapide",
+   "description": "à bras tendu » Après avoir reçu la passe, Kôsuke Wakamatsu lève le ballon haut et utilise la force du poignet pour tirer, rendant la contestation difficile pour l'adversaire. En attaque sans ballon, maintenez « Réception et tir rapide",
+   "is_ultimate": false,
+   "talent_text": "\"Approche du panier] Lorsqu'il utilise le Pivot arrière avec bras tendu, Kôsuke Wakamatsu tire plus près du panier après la percée en pivot, avec une meilleure précision à courte distance. [Relâche ouverte, En utilisant un tir bras tendu dans un espace ouvert, Kôsuke Wakamatsu dispose de suffisamment de temps pour ajuster son relâche, améliorant sa précision en position ouverte. [Sortir de la raquette Kôsuke Wakamatsu attrape et tire depuis plus loin, tirant le défenseur hors de la raquette pour créer un espace d'attaque ouvert pour ses coéquipiers, avec une portée d'utilisation de compétence élargie. [Feinte d'appel Si Kôsuke Wakamatsu réussit à faire sauter l'adversaire pour un contre lors de la feinte, sa précision au lay-up est améliorée. \"Relâche plus haut Dans l'état Déchaînement, le relâche plus haut de Kôsuke Wakamatsu rend la contestation quasi impossible pour l'adversaire, avec un taux de résistance au contest plus élevé."
+  },
+  {
+   "slot": 3,
+   "name": "Tomahawk en foulée",
+   "description": "En situation sans reprise de dribble, Kôsuke Wakamatsu effectue un pas en avant, saute haut et termine par un tomahawk spectaculaire. Zone de compétence, appuyez sur « Tomahawk en foulée »",
+   "is_ultimate": false,
+   "talent_text": "[Force irrésistible Pendant un dunk, si Kôsuke Wakamatsu renverse l'adversaire, ill fait face à un panier non défendu, avec une précision de dunk plus élevée. [Saut en foulée, Kôsuke Wakamatsu saute en foulée comme s'il s'envolait pour dunker, pouvant utiliser le Tomahawk en foulée depuis plus loin. [Montagne fenduel Exploitant la puissance de l'état Déchaînement, Kôsuke Wakamatsu claque le ballon dans le panier comme s'il fendait une montagne, sa posture féroce ayant plus de chances de renverser l'adversaire."
+  },
+  {
+   "slot": 4,
+   "name": "Prise de rebond ascendante",
+   "description": "Avec un rugissement, Kôsuke Wakamatsu saute verticalement, tend les bras comme s'il s'élançait dans les nuages, et ramène le rebond contre sa poitrine. Sur un rebond, appuyez sur « Prise de rebond ascendante »",
+   "is_ultimate": false,
+   "talent_text": "[Contest rugissant, Kôsuke Wakamatsu lutte pour le rebond avec un rugissement puissant. Sa présence tonitruante lui confère une valeur. de compétition au rebond plus élevée. Ancre intérieure] En tant que seul pilier| intérieur de l'Académie Tôô, Kôsuke Wakamatsu s'efforce de capter tous les rebonds sans exception face aux joueurs non-intérieurs, avec une portée de rebond plus élevée. [Placement éclair Lorsqu'il lutte pour un rebond dans un état de mouvement spécial (Sprint à bras balancés ou accélération), la vitesse de déplacement accrue de Kôsuke Wakamatsu lui permet de se positionner| rapidement au point de chute du rebond, avec une valeur de compétition au rebond plus élevée."
+  },
+  {
+   "slot": 5,
+   "name": "Rage déchaînée",
+   "description": "Avec un rugissement, Kôsuke Wakamatsu libère une force accrue et entre dans un bref état Déchaînement, augmentant sa vitesse de déplacement ainsi que sa portée de contre et de rebond pendant 8 S. Lorsque l'énergie est suffisante, appuyez sur « Rage déchaînée »",
+   "is_ultimate": true,
+   "talent_text": "[Bras balancés hautı Pendant le Sprint à bras balancés, le mouvement de bras balancés haut de Kôsuke Wakamatsu lui offre un meilleur rythme corporel, avec une vitesse de course plus rapide. [Charge en sprint] Dans l'état Déchaînement, Kôsuke Wakamatsu libère une force d'impact phénoménale, avec une probabilité plus élevée d'arrêter le dribble de l'adversaire."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Volonté indomptable",
+   "bonus": "Rebond +3",
+   "status": "NEW",
+   "image": "/skins/kosuke-wakamatsu/volonte-indomptable.jpg"
+  },
+  {
+   "name": "Maillot de Tôô",
+   "bonus": "Aucun attribut",
+   "status": "NEW",
+   "image": "/skins/kosuke-wakamatsu/maillot-de-too.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Duo de capitaines complices",
+   "members": [
+    "Kosuke Wakamatsu",
+    "Shoichi Imayoshi"
+   ],
+   "description": "Lien à 2 joueurs (Kosuke Wakamatsu, Shoichi Imayoshi). Talent — 0 % : Rebond+1 · 10 % : Dunk+1 · 20 % : Rebond+1 · 30 % : Rebond+1 · 50 % : Dunk+2 · 100 % : Rebond+2. Éveil — niv. 1 : Compétition au rebond+0,5 · niv. 2 : Précision de dunk+0,75% · niv. 3 : Compétition au rebond+0,5 · niv. 4 : Précision de dunk+0,75% · niv. 5 : Compétition au rebond+0,5 · niv. 6 : Précision de dunk+0,75%."
+  },
+  {
+   "name": "Assiduité et paresse",
+   "members": [
+    "Kosuke Wakamatsu",
+    "Daiki Aomine"
+   ],
+   "description": "Lien à 2 joueurs (Kosuke Wakamatsu, Daiki Aomine). Talent — 0 % : Rebond+1 · 10 % : Dunk+1 · 20 % : Rebond+1 · 30 % : Rebond+1 · 50 % : Dunk+2 · 100 % : Rebond+2. Éveil — niv. 1 : Compétition au rebond+0,5 · niv. 2 : Précision de dunk+0,75% · niv. 3 : Compétition au rebond+0,5 · niv. 4 : Précision de dunk+0,75% · niv. 5 : Compétition au rebond+0,5 · niv. 6 : Précision de dunk+0,75%."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Colère facile",
+    "effect": null,
+    "description": "La personnalité impulsive de Kôsuke Wakamatsu le rend plus facile à irriter, le faisant entrer dans l'état Déchaînement. Plafond d'énergie",
+    "index": "I"
+   },
+   {
+    "name": "Contre en poursuite",
+    "effect": "Contre+5",
+    "description": "Face à un lay-up ou un dunk déjà devant lui, Kôsuke Wakamatsu saute instantanément pour contrer du côté de",
+    "index": "II"
+   },
+   {
+    "name": "Fureur éternelle",
+    "effect": "Tir à mi-distance+5",
+    "description": "Pendant la durée de l'Ultime, si Kôsuke Wakamatsu utilise une action de compétence dans l'état Déchaînement pour obtenir",
+    "index": "III"
+   },
+   {
+    "name": "Réception et tomahawk en foulée",
+    "effect": "Course+5",
+    "description": "Dans l'état Déchaînement, maintenez le bouton Réception et tomahawk en foulée pour que Kôsuke Wakamatsu, au moment de",
+    "index": "IV"
+   },
+   {
+    "name": "Esprit indomptable",
+    "effect": "Détente+5",
+    "description": "Kôsuke Wakamatsu refuse de laisser la victoire à son adversaire. Si Rage déchaînée est activée alors que son équipe est en retard au score,",
+    "index": "V"
+   },
+   {
+    "name": "Reprise à deux mains",
+    "effect": "Rebond+5",
+    "description": "Kôsuke Wakamatsu est désireux d'aider son équipe à percer. Dans l'état Déchaînement, lorsqu'il lutte pour un rebond",
+    "index": "VI"
+   }
+  ]
+ }
+}

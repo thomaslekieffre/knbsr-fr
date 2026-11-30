@@ -1,0 +1,156 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-11-25",
+ "slug": "taiga-kagami",
+ "name": "Taiga Kagami",
+ "school": "Lycée Seirin",
+ "cv": "Yûki Ono",
+ "tags": [
+  "Contre",
+  "Attaque"
+ ],
+ "title": "La « Lumière » au talent infini",
+ "position": "PF",
+ "level": 50,
+ "level_max": true,
+ "score": 1675,
+ "talent_progress_pct": 100,
+ "rank": "S",
+ "stats_bars": {
+  "physical_ability": 5,
+  "special_ability": 5,
+  "spirit": 5,
+  "stamina": 4,
+  "technique": 3
+ },
+ "stats_bars_max": 5,
+ "owned": true,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Dunk réception en foulée",
+   "description": "D'une foulée vers l'avant, Taiga Kagami attrape le ballon en l'air et s'envole pour un dunk. Pendant la foulée vers l'avant, appuyez sur « Dunk réception en foulée »",
+   "is_ultimate": false,
+   "talent_text": "[Grande foulée] La bonne condition physique de Taiga Kagami lui permet d'ajuster l'angle et la puissance de son impulsion en fonction de la direction du ballon, effectuant une foulée plus grande pour réaliser un dunk après réception. [Volonté de gagner] La Volonté de gagner de Taiga Kagami le pousse à donner le meilleur de lui-même lors de chaque attaque au panier, augmentant ainsi ses chances de réussite au dunk. [Tigre déchaîné] Taiga Kagami, au caractère inflexible, ne craint aucune opposition. Face à un contre adverse, il repousse tous ses adversaires tel un tigre déchaîné."
+  },
+  {
+   "slot": 2,
+   "name": "Dunk arrêté en pivot",
+   "description": "Pendant sa percée, Taiga Kagami effectue un arrêt et pivot pour semer son adversaire, puis s'élève pour un dunk. Pendant la percée, appuyez sur « Dunk arrêté en pivot »",
+   "is_ultimate": false,
+   "talent_text": "[Pivot à longue distance] La détente exceptionnelle de Taiga Kagami lui permet, depuis plus loin, d'enchaîner un dunk en vrille et un saut en une seule action pour dunker. [Démarquage] En identifiant les intentions défensives de l'adversaire, Taiga Kagami utilise un arrêt pour se démarquer rapidement, réduisant ainsi le taux de contest adverse. [Taille et envergure] Sa grande taille et son envergure permettent à Taiga Kagami de se battre pour les rebonds dans un plus grand rayon."
+  },
+  {
+   "slot": 3,
+   "name": "Contre aérien",
+   "description": "La détente exceptionnelle de Taiga Kagami lui permet, face à un tir adverse, de s'élever plus haut dans les airs pour contrer facilement le tir. Lorsque l'adversaire tire, appuyez sur « Contre aérien »",
+   "is_ultimate": false,
+   "talent_text": "[Physique robuste] Face à un lay-up ou un dunk adverse, Taiga Kagami, fort de son puissant physique, verrouille la raquette tel un mur infranchissable. [Je m'en occupe] La grande envergure de Taiga Kagami lui permet de contester un plus grand rayon de rebonds. [Ardeur au combat] L'ardeur combative de Taiga Kagami s'intensifie après chaque Assaut fantomatique réussi, lui accordant de l'énergie supplémentaire. [Je peux sauter] Taiga Kagami se renforce face à l'adversité. Face à un lay-up ou un dunk adverse, il libère sa détente naturelle exceptionnelle pour intercepter le ballon à une hauteur encore plus élevée."
+  },
+  {
+   "slot": 4,
+   "name": "Tir arrêté en retrait",
+   "description": "Taiga Kagami s'arrête brusquement, charge, saute puissamment vers l'arrière et effectue un tir en retrait. Zone de compétence, appuyez sur « Tir arrêté en retrait »",
+   "is_ultimate": false,
+   "talent_text": "[Tir en retrait précis] Taiga Kagami conserve un geste stable lors de ses tirs en retrait, améliorant ainsi sa précision. [Arrêt et redémarrage] L'arrêt brusque de Taiga Kagami après un dribble à haute vitesse rend difficile pour l'adversaire de le défendre en raison de l'inertie. [Tir en retrait à longue distance] De solides fondamentaux basket permettent à Taiga Kagami d'effectuer des tirs en retrait depuis plus loin."
+  },
+  {
+   "slot": 5,
+   "name": "Marche aérienne",
+   "description": "Sans reprise de dribble, Taiga Kagami saute depuis la ligne des lancers francs et plane dans les airs pour effectuer un dunk. Zone de compétence, appuyez sur « Marche aérienne »",
+   "is_ultimate": true,
+   "talent_text": "[Combat aérien] Taiga Kagami possède un physique puissant qui lui permet d'ajuster avec précision son angle de contest aérien face à l'adversaire, augmentant considérablement sa capacité de Combat aérien. [Saut par-dessus l'horizon] La puissante explosivité physique de Taiga Kagami lui permet de sauter depuis plus loin du panier et d'effectuer un dunk digne d'un Saut par-dessus l'horizon."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Vision du Nouvel An",
+   "bonus": "Détente +3",
+   "status": "NEW",
+   "image": "/skins/taiga-kagami/vision-du-nouvel-an.jpg"
+  },
+  {
+   "name": "Garçon fougueux",
+   "bonus": "Détente +3",
+   "rarity": "Épique",
+   "status": "Équipé",
+   "image": "/skins/taiga-kagami/garcon-fougueux.jpg"
+  },
+  {
+   "name": "Maillot d'entraînement Seirin",
+   "bonus": "Détente +3",
+   "status": "NEW",
+   "image": "/skins/taiga-kagami/maillot-d-entrainement-seirin.jpg"
+  },
+  {
+   "name": "Étoile de feu",
+   "bonus": "Détente +3",
+   "status": "NEW",
+   "image": "/skins/taiga-kagami/etoile-de-feu.jpg"
+  },
+  {
+   "name": "Maillot de Seirin",
+   "bonus": "Aucun attribut",
+   "status": "Déjà possédé",
+   "image": "/skins/taiga-kagami/maillot-de-seirin.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Batailler ensemble",
+   "members": [
+    "Tetsuya Kuroko",
+    "Taiga Kagami"
+   ],
+   "description": "Lien à 2 joueurs (Tetsuya Kuroko, Taiga Kagami). Talent — 0 % : Dunk+1 · 10 % : Contrôle du ballon+1 · 20 % : Dunk+1 · 30 % : Dunk+1 · 50 % : Contrôle du ballon+2 · 100 % : Dunk+2. Éveil — niv. 1 : Précision de dunk+0,75% · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Précision de dunk+0,75% · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Précision de dunk+0,75% · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%."
+  },
+  {
+   "name": "Contre-attaque coordonnée",
+   "members": [
+    "Taiga Kagami",
+    "Tetsuya Kuroko",
+    "Ryota Kise"
+   ],
+   "description": "Lien à 3 joueurs (Taiga Kagami, Tetsuya Kuroko, Ryota Kise). Talent — 0 % : Dunk+1 · 10 % : Rebond+1 · 20 % : Dunk+1 · 30 % : Dunk+1 · 50 % : Rebond+2 · 100 % : Dunk+2. Éveil — niv. 1 : Précision de dunk+0,75% · niv. 2 : Compétition au rebond+0,5 · niv. 3 : Précision de dunk+0,75% · niv. 4 : Compétition au rebond+0,5 · niv. 5 : Précision de dunk+0,75% · niv. 6 : Compétition au rebond+0,5."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Rebond sauté",
+    "effect": "Rebond+5",
+    "description": "Chaque amélioration de la Détente naturelle accorde également une augmentation de la portée de rebond de 0,2, cumulable jusqu'à 5",
+    "index": "I"
+   },
+   {
+    "name": "Réception et dunk rapides",
+    "effect": "Dunk+5",
+    "description": "Grâce à sa longue complicité avec Kuroko, les attaques après réception de Taiga Kagami deviennent de plus en plus rodées. Toutes",
+    "index": "II"
+   },
+   {
+    "name": "Pivot et percée",
+    "effect": null,
+    "description": "Les compétences de Dunk arrêté en pivot de Taiga Kagami sont si puissantes que leur pivot rapide agit comme une percée, avec une",
+    "index": "III"
+   },
+   {
+    "name": "Alley-oop",
+    "effect": "Détente+5",
+    "description": "Une fois que Taiga Kagami marque 2 paniers avec Alley-oop personnel, la compétence évolue vers Alley-Oop. Lorsque les tirs d'un",
+    "index": "IV"
+   },
+   {
+    "name": "Limite de talent",
+    "effect": "Contre+5",
+    "description": "Le plafond d'utilisation de Détente Naturelle de Taiga Kagami peut augmenter jusqu'à 8 fois, améliorant en continu sa portée de contre et",
+    "index": "V"
+   },
+   {
+    "name": "Pivot en foulée",
+    "effect": "Tir à mi-distance+5",
+    "description": "Lorsque Détente naturelle de Taiga Kagami a été améliorée 2 fois, il débloque la compétence Pivot en foulée. Pendant le Dunk",
+    "index": "VI"
+   }
+  ]
+ }
+}
