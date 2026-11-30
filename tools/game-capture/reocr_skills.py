@@ -11,13 +11,14 @@ usage : python3 reocr_skills.py [CLÉ ...]  → écrit extracted/_reocr/skills.j
 L'outil OCR doit accepter les langues en 1er argument : ocr/ocr2 (voir ocr/ocr2.swift).
 """
 import difflib, json, os, re, subprocess, sys, unicodedata
+import paths as P
 from parse_fr import KEYS, FR  # noqa: E402  (KEYS = clé de dossier → nom du joueur)
 import build_players as B
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OCR2 = os.path.join(HERE, "ocr", "ocr2")
 WORK = os.environ.get("REOCR_WORK", "/tmp/reocr")
-OUT = os.path.join(os.path.dirname(HERE), "extracted", "_reocr", "skills.json")
+OUT = os.path.join(P.EXTRACTED, "_reocr", "skills.json")
 CROP = "crop=720:540:1420:250,scale=iw*2:ih*2:flags=lanczos,format=gray,eq=contrast=2.2:brightness=-0.25"
 H = 1080
 

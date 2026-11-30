@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Détourage local (Vision) des 27 joueurs depuis les fiches FR -> /tmp/cut/<slug>_{hero,portrait}.png"""
 import json, os, subprocess, sys, re
+import paths as P
 sys.argv = [sys.argv[0]]
 import build_players as B
 KEYS = {"PF_0":"Mitsuhiro Hayakawa","PF_1":"Taiga Kagami","PF_2":"Daiki Aomine","PF_3":"Satoshi Tsuchida","PF_4":"ZONE Taiga Kagami","PF_5":"ZONE Daiki Aomine",
@@ -14,8 +15,8 @@ SCHOOL = re.compile(r"^(Lycée|Collège|Académie|Université|Tôô|Seirin|Kaij�
 for key, name in KEYS.items():
     if only and key not in only: continue
     slug = B.slugify(name)
-    f = os.path.expanduser(f"~/Desktop/kuroko-game-captures/captures/fr/{key}/01_details.png")
-    base = os.path.expanduser(f"~/Desktop/kuroko-game-captures/captures/fr/{key}")
+    f = os.path.join(P.DATAMINE, f"captures/fr/{key}/01_details.png")
+    base = os.path.join(P.DATAMINE, f"captures/fr/{key}")
     cands = [f"{base}/skin_{n}.png" for n in range(3) if os.path.exists(f"{base}/skin_{n}.png")]
     O = json.loads(subprocess.run([f"{HERE}/ocr/ocr", *cands], capture_output=True, text=True).stdout)
     def banner(f): return any(110 < i["y"] < 175 and i["x"] > 650 and len(i["text"].strip()) > 5 for i in O.get(f, []))

@@ -9,8 +9,9 @@ Affiche les textes qui ne finissent pas par une ponctuation (probablement coupé
 usage : python3 apply_reocr.py [--dry]
 """
 import difflib, json, os, shutil, sys, unicodedata
+import paths as P
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = P.DATAMINE
 EXT = os.path.join(ROOT, "extracted")
 NEW = json.load(open(os.path.join(EXT, "_reocr", "skills.json")))
 DRY = "--dry" in sys.argv

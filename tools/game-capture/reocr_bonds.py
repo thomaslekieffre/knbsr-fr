@@ -8,12 +8,13 @@ dans extracted/players/<slug>.json (copie de l'ancien fichier dans extracted/_re
 usage : python3 reocr_bonds.py [--dry]
 """
 import json, os, re, shutil, subprocess, sys, unicodedata
+import paths as P
 from parse_fr import KEYS, FR
 import build_players as B
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OCR2 = os.path.join(HERE, "ocr", "ocr2")
-EXT = os.path.join(os.path.dirname(HERE), "extracted")
+EXT = os.path.join(P.EXTRACTED)
 WORK = os.environ.get("REOCR_WORK", "/tmp/reocr")
 CROP = "crop=1400:440:500:560"  # sans agrandissement ni contraste : le texte gris clair y est mieux lu
 DRY = "--dry" in sys.argv

@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Convertit captures/all_players/* (OCR Vision local) en extracted/players/<slug>.json."""
 import json, os, re, subprocess, sys
-ROOT = os.path.expanduser("~/Desktop/kuroko-game-captures")
+import paths as P
+ROOT = P.DATAMINE
 CAP = f"{ROOT}/captures/all_players"
 OUTD = f"{ROOT}/extracted/players"
-OCR = f"{ROOT}/tools/ocr/ocr"
+OCR = f"{P.TOOLS}/ocr/ocr"
 NAMES = {
  "PF_0":"Mitsuhiro Hayakawa","PF_1":"Taiga Kagami","PF_2":"Daiki Aomine","PF_3":"Satoshi Tsuchida","PF_4":"ZONE Taiga Kagami","PF_5":"ZONE Daiki Aomine",
  "PG_0":"Yukio Kasamatsu","PG_1":"Koki Furihata","PG_2":"Shun Izuki","PG_3":"Kazunari Takao","PG_4":"Shoichi Imayoshi","PG_5":"Seijuro Akashi",
