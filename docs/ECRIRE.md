@@ -102,7 +102,7 @@ Un patch en `"draft": true` n'est affiché nulle part sur le site (seulement dan
 
 ### Un nouveau joueur
 
-Le relevé se fait dans le jeu (émulateur) avec les scripts de `tools/game-capture/`. Lire **en entier** [PROCEDURE-NOUVEAU-JOUEUR.md](PROCEDURE-NOUVEAU-JOUEUR.md) avant de commencer. Une simple correction de texte sur une fiche existante peut se faire dans `data/players/<slug>.json` (ou l'admin, section Joueurs), mais une correction qui doit survivre à un nouveau relevé va dans `~/Desktop/kuroko-game-captures/extracted/players/<slug>.json`.
+Le relevé se fait dans le jeu (émulateur) avec les scripts de `tools/game-capture/`. Lire **en entier** [PROCEDURE-NOUVEAU-JOUEUR.md](PROCEDURE-NOUVEAU-JOUEUR.md) avant de commencer. Une simple correction de texte sur une fiche existante peut se faire dans `data/players/<slug>.json` (ou l'admin, section Joueurs), mais une correction qui doit survivre à un nouveau relevé va dans `datamine/extracted/players/<slug>.json`.
 
 ## Règles de rédaction
 

@@ -10,6 +10,8 @@ Next.js 16 (App Router, pages statiques) + TypeScript + Tailwind CSS v4, police 
 
 **Écrire du contenu** (guides, événements, codes, tier lists) : voir [`docs/ECRIRE.md`](docs/ECRIRE.md).
 
+**D'où viennent les données et comment les mettre à jour** (émulateur, captures, OCR, publication) : voir [`docs/RELEVE-DONNEES.md`](docs/RELEVE-DONNEES.md).
+
 ## Démarrage
 
 ```bash
@@ -39,8 +41,10 @@ public/portraits|heroes visuels du jeu
 scripts/                build-data, validate-data, tier-new (+ schémas)
 src/data/*.generated.json  JSON générés (à committer)
 src/components, src/lib, src/i18n
-docs/                   ECRIRE.md (écrire et publier du contenu), DATA.md, TIERLIST.md, GUIDES.md, ACCESSIBILITE.md (passe RGAA), PROCEDURE-NOUVEAU-JOUEUR.md (à lire en entier avant d'ajouter un joueur)
-tools/game-capture/     scripts de capture/OCR/détourage (copie versionnée ; copie de travail dans ~/Desktop/kuroko-game-captures/tools)
+docs/                   RELEVE-DONNEES.md (comment on récupère les infos du jeu), ECRIRE.md (écrire et publier du contenu), DATA.md, TIERLIST.md, GUIDES.md, ACCESSIBILITE.md (passe RGAA), PROCEDURE-NOUVEAU-JOUEUR.md (à lire en entier avant d'ajouter un joueur)
+tools/game-capture/     scripts de capture/OCR/détourage (docs/RELEVE-DONNEES.md)
+datamine/extracted/     fiches JSON relevées en jeu (source des fiches joueurs)
+datamine/captures …     captures brutes et fichiers du jeu : locaux, non versionnés
 ```
 
 ## Accueil
@@ -53,7 +57,7 @@ tools/game-capture/     scripts de capture/OCR/détourage (copie versionnée ; c
 
 ## Données et fusion
 
-`npm run data` (avant `build` et `dev`) fusionne, du moins au plus prioritaire : `data/seed/*` ; `~/Desktop/kuroko-game-captures/extracted/` (`roster_eu_*.json`, `*.sample.json`, `players/<slug>.json`, `events.json`, `events_global.json`) en **lecture seule** (autre chemin : `KUROKO_CAPTURES_DIR`) ; `data/players/*.json` et `data/events.json`. Sans datamine (ex. Vercel), les `.generated.json` committés servent : **committer les `.generated.json` après `npm run data`**. Une fiche partielle n'écrase jamais une fiche plus complète ; `extracted/_vides/` est ignoré. **Région affichée : EU uniquement** pour les événements (liste d'inclusion `INCLUDED_REGIONS` dans `scripts/build-data.mjs` ; les autres régions sont ignorées, jamais supprimées des sources ; pour étendre plus tard, modifier cette liste). Détails : `docs/DATA.md`.
+`npm run data` (avant `build` et `dev`) fusionne, du moins au plus prioritaire : `data/seed/*` ; `datamine/extracted/` (`roster_eu_*.json`, `*.sample.json`, `players/<slug>.json`, `events.json`, `events_global.json`) en **lecture seule** (dossier `datamine/` du dépôt ; autre chemin : `KUROKO_CAPTURES_DIR`) ; `data/players/*.json` et `data/events.json`. Sans datamine (ex. Vercel), les `.generated.json` committés servent : **committer les `.generated.json` après `npm run data`**. Une fiche partielle n'écrase jamais une fiche plus complète ; `extracted/_vides/` est ignoré. **Région affichée : EU uniquement** pour les événements (liste d'inclusion `INCLUDED_REGIONS` dans `scripts/build-data.mjs` ; les autres régions sont ignorées, jamais supprimées des sources ; pour étendre plus tard, modifier cette liste). Détails : `docs/DATA.md`.
 
 ## Règles
 

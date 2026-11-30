@@ -59,15 +59,13 @@ sleep 40; $A shell input tap 1200 775              # « Tap to Start » (écran 
 (nohup caffeinate -dims > /dev/null 2>&1 &)
 ```
 
-Écran 2400×1080 paysage. Capture : `adb exec-out screencap -p > fichier.png`. Outils : `~/Desktop/kuroko-game-captures/tools/` (copie versionnée de référence : `tools/game-capture/` dans le dépôt — **recopier** après toute modification d'un script : `cp ~/Desktop/kuroko-game-captures/tools/*.py tools/game-capture/` etc.). Binaires Swift à (re)compiler si absents :
+Écran 2400×1080 paysage. Capture : `adb exec-out screencap -p > fichier.png`. Outils : `tools/game-capture/` dans le dépôt (copie unique depuis le 2026-11-30 ; les chemins sont dans `paths.py`). Le relevé vit dans `datamine/` à la racine du dépôt (vue d'ensemble : [RELEVE-DONNEES.md](RELEVE-DONNEES.md)). Binaires Swift à (re)compiler si absents :
 ```
-cd ~/Desktop/kuroko-game-captures/tools
-swiftc -O ocr/ocr.swift -o ocr/ocr            # OCR Vision local (fr-FR + en-US)
-swiftc -O cutout/cutout2.swift -o cutout/cutout2   # détourage Vision local
+sh tools/game-capture/build.sh   # ocr, ocr2, spell, cutout, cutout2
 ```
 Dépendances : `ffmpeg` (vidéos), `sips` (recadrage), Python 3 sans Pillow (les scripts lisent les pixels via `sips -s format bmp`).
 
-**Référence du menu principal** (pour `is_main()`) : `~/Desktop/kuroko-game-captures/captures/ref_main_fr.png` = capture de l'écran d'accueil du jeu en français. À refaire si l'interface change.
+**Référence du menu principal** (pour `is_main()`) : `datamine/captures/ref_main_fr.png` = capture de l'écran d'accueil du jeu en français. À refaire si l'interface change.
 
 ---
 
@@ -80,15 +78,15 @@ Menu principal → onglet **Joueur** (1638,1015). Les filtres de poste (colonne 
 
 ### 3.2 Capture automatique de la fiche
 ```
-cd ~/Desktop/kuroko-game-captures/tools
+cd tools/game-capture   # depuis la racine du dépôt
 python3 scrape_fr.py <POSTE>_<index>        # ex. PF_6 ; sans argument = tous les joueurs du PLAN
 ```
-Pour chaque joueur, dans `~/Desktop/kuroko-game-captures/captures/fr/<clé>/` : `01_details.png`, `skill1_0..n.png` (… 5 compétences, la fenêtre est **défilée** par pas de 200 px jusqu'à ce que l'image ne bouge plus), `skin_0..2.png`, `bond.png`, `c0_talent/c0_awak/c1_talent/c1_awak.png`, `awaken_0..6.png`, `meta.json` (présent = joueur terminé ; le script saute les dossiers déjà faits : **supprimer le dossier** pour refaire).
+Pour chaque joueur, dans `datamine/captures/fr/<clé>/` : `01_details.png`, `skill1_0..n.png` (… 5 compétences, la fenêtre est **défilée** par pas de 200 px jusqu'à ce que l'image ne bouge plus), `skin_0..2.png`, `bond.png`, `c0_talent/c0_awak/c1_talent/c1_awak.png`, `awaken_0..6.png`, `meta.json` (présent = joueur terminé ; le script saute les dossiers déjà faits : **supprimer le dossier** pour refaire).
 Coordonnées utiles (si un script doit être adapté) : onglets de fiche Détails (315,990) / Skin (602,990) / Lien (889,990) / Éveil (1178,990) ; icônes de compétence (1626+158·k, 820) ; fenêtre d'info : repère « ouverte » = pixel (296,162) bleu ; défilement du texte `swipe 1770,760→560` ; fermeture = touche BACK uniquement si la fenêtre est ouverte ; liens : cartes (1835,240) et (2190,240), onglet « Lien d'éveil » (375,360), fermeture en tapant une zone vide (60,540) ; nœuds d'éveil (1775,520) (1865,447) (1963,525) (2055,447) (2150,520) (2245,445) ; flèche retour (225,83).
 
 ### 3.3 Conversion (OCR → fiche)
 ```
-python3 parse_fr.py <clé>        # écrit ~/Desktop/kuroko-game-captures/extracted/players/<slug>.json.fr
+python3 parse_fr.py <clé>        # écrit datamine/extracted/players/<slug>.json.fr
 ```
 **Puis la seconde lecture des compétences et des liens** (ajout 2026-11-29, plus fiable que `parse_fr.py` sur ces deux points) :
 ```
@@ -120,7 +118,7 @@ python3 scrape_videos.py <clé>     # screenrecord 6 s par compétence → ffmpe
 
 Menu principal → **Hall des événements** (215,790) : onglets de gauche « Événement limité » (215,215), « Événements de bonus » (217,370), « Actualités » (214,524), « Suivre ». Liste centrale (x≈470) à faire défiler.
 ```
-python3 scrape_events_fr.py         # tout le Hall en lecture seule → ~/Desktop/kuroko-game-captures/captures/events_fr/<onglet>/NN_*.png + index.json
+python3 scrape_events_fr.py         # tout le Hall en lecture seule → datamine/captures/events_fr/<onglet>/NN_*.png + index.json
 ```
 (⚠ la page « Winter Cup » a un bouton « Go Now » : le script ne fait que défiler, jamais taper.) Lire l'OCR de chaque page (titre, **période de l'événement**, tâches/paliers) et surtout **Actualités → Annonce de mise à jour** (liste officielle des nouveautés avec dates UTC).
 **Gacha** (menu principal → Gacha (218,490)) : onglets « Limité » / « Permanent » (330,990) ; pour chaque bannière, capturer l'écran + le **« ? »** ((700,80) joueur, (708,88) tenue) ; faire défiler le texte ; fermer par la croix ((1736,232) joueur ; (1552,333) tenue). **Jamais** les boutons de tirage. Récupérer : date de retrait, points de chance (garantie à 120 ?), taux initial/total, garantie toutes les N tirages et **liste des joueurs garantis avec leurs taux**, report des tickets.
@@ -145,7 +143,7 @@ Mettre à jour aussi les **événements existants** qui changent (ex. liste des 
    - `/sources` : le texte reste exact.
 5. **Rien d'un compte** : `grep -rn "testAccount\|compte de test" src` ne doit rien renvoyer ; pas de « Niv. », « Score », « Possédé », lettre de rang de compte sur les cartes ou les fiches.
 6. **Commits** (un par fonctionnalité, jamais de push) : données joueur ; images ; vidéos ; calendrier/gacha ; docs. Message en français, factuel.
-7. **Mettre à jour CE document** : « Journal des passes » (date, joueur, ce qui a été fait, ce qui manque), « Pièges appris » (tout ce qui a surpris), corriger toute étape devenue fausse. Recopier les scripts modifiés dans `tools/game-capture/`. Mettre à jour la mémoire de Claude (`kuroko-site-etat-…`) si un fait durable change.
+7. **Mettre à jour CE document** : « Journal des passes » (date, joueur, ce qui a été fait, ce qui manque), « Pièges appris » (tout ce qui a surpris), corriger toute étape devenue fausse. Mettre à jour la mémoire de Claude (`kuroko-site-etat-…`) si un fait durable change.
 8. Éteindre l'émulateur (`adb emu kill`), vérifier qu'aucun script ne tourne (`pgrep -fl scrape_`), laisser `caffeinate` si l'utilisateur veut le Mac éveillé.
 
 ### Check-list « rien oublié » (cocher dans le journal de la passe)
@@ -166,7 +164,7 @@ Mettre à jour aussi les **événements existants** qui changent (ex. liste des 
 - [ ] Accessibilité : vidéos avec bouton Pause, images décoratives/`alt`, un seul h1, contrastes (voir `docs/ACCESSIBILITE.md`, passe rapide sur la fiche du nouveau joueur)
 - [ ] Rien lié à un compte
 - [ ] Commits faits, pas de push
-- [ ] Ce document + scripts copiés + mémoire mis à jour
+- [ ] Ce document + mémoire mis à jour
 
 ---
 
@@ -200,12 +198,14 @@ Mettre à jour aussi les **événements existants** qui changent (ex. liste des 
 - **Texte trop long** : Midorima #5 (talent) dépasse 6 défilements ; la fin (« …lors de son Accélération de fixation, bénéficiant d'une… ») n'a jamais été capturée. À recapturer.
 - **Chemins** : les scripts de travail pointaient encore vers `kuroko-datamine` / `kuroba-builder` après le renommage (corrigé le 2026-11-29). `parse_fr.py` ne lance plus `main()` à l'import (importé par `reocr_*.py`).
 
+- **Un seul dossier** (2026-11-30) : `kuroko-game-captures` est devenu `datamine/` dans le dépôt, et `tools/game-capture/` est désormais la **seule** copie des scripts (plus de recopie). Les chemins passent tous par `tools/game-capture/paths.py` : ne plus jamais écrire `~/Desktop/...` en dur dans un script. Ne jamais versionner `datamine/apk`, `datamine/data` ni **aucune** capture, même de référence (dépôt public ; les captures montrent le pseudo et l'identifiant du compte ; droits de l'éditeur ; taille) : voir `.gitignore`.
 ---
 
 ## 7. Journal des passes (additif)
 
 | Date | Joueur(s) / sujet | Fait | Reste / à surveiller |
 |---|---|---|---|
+| 2026-11-30 | Réorganisation | Dossier de captures fusionné dans le dépôt (`datamine/`), scripts unifiés dans `tools/game-capture/` (`paths.py`, `build.sh`), données extraites versionnées (captures, y compris de référence, locales), doc d'ensemble `docs/RELEVE-DONNEES.md` | Les anciens chemins `~/Desktop/kuroko-game-captures` n'existent plus |
 | 2026-11-29 | Fautes d'OCR, 27 joueurs | Seconde lecture des 135 compétences (descriptions + talents) et des paliers de liens : lignes perdues retrouvées, crochets de titres, accents ; 64 → 1 mot inconnu du correcteur (« titule », coquille du jeu) ; 63 paliers de liens complétés ; 5 titres corrigés à la main | Midorima #5 : fin du talent jamais capturée (recapture) ; éveils et skins : aucun mot suspect au correcteur |
 | 2026-11-25 → 27 | Les 27 joueurs du lancement EU (+ ZONE Daiki Aomine du 25/11) | Détails, compétences (texte de talent complet), éveils, liens, skins, icônes, vignettes, vidéos (135), grands visuels et portraits détourés, Hall des événements et gacha en français, calendrier | Winter Cup sans date ; boutiques non relevées ; textes de talent avec quelques fautes d'OCR ; portraits en 288 px |
 
