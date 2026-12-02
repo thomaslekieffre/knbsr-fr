@@ -133,7 +133,7 @@ def main():
         if not os.path.exists(d + "/meta.json"): continue
         for k in range(1, 6):
             imgs = []
-            for n in range(0, 8):
+            for n in range(0, 20):
                 src = f"{d}/skill{k}_{n}.png"
                 if not os.path.exists(src): break
                 dst = f"{WORK}/{key}_s{k}_{n}.png"

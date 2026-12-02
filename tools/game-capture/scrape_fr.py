@@ -63,7 +63,7 @@ def main():
             s.shot(f"{d}/skill{k}_0.png")
             if st=="popup":
                 prev=sig(f"{d}/skill{k}_0.png")
-                for n in range(1,6):
+                for n in range(1,16):   # Midorima #5 demande 8 défilements
                     s.swipe(1770,760,1770,560,700,0.9); s.shot(f"{d}/skill{k}_{n}.png")
                     cur=sig(f"{d}/skill{k}_{n}.png")
                     if cur==prev: break
