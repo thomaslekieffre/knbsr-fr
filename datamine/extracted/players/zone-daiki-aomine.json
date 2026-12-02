@@ -93,6 +93,22 @@
     "Ryota Kise"
    ],
    "description": "Lien à 2 joueurs (ZONE Daiki Aomine, Ryota Kise). Talent — 0 % : Dunk+1 · 10 % : Rebond+1 · 20 % : Dunk+1 · 30 % : Dunk+1 · 50 % : Rebond+2 · 100 % : Dunk+2. Éveil — niv. 1 : Précision de dunk+0,75% · niv. 2 : Compétition au rebond+0,5 · niv. 3 : Précision de dunk+0,75% · niv. 4 : Compétition au rebond+0,5 · niv. 5 : Précision de dunk+0,75% · niv. 6 : Compétition au rebond+0,5."
+  },
+  {
+   "name": "Rouge vs Bleu",
+   "members": [
+    "ZONE Daiki Aomine",
+    "ZONE Taiga Kagami"
+   ],
+   "description": "Lien à 2 joueurs (ZONE Daiki Aomine, ZONE Taiga Kagami). Talent — 0 % : Tir à mi-distance+1 · 10 % : Contre+1 · 20 % : Tir à mi-distance+1 · 30 % : Tir à mi-distance+1 · 50 % : Contre+2 · 100 % : Tir à mi-distance+2. Éveil — niv. 1 : Précision de tir mi-distance ouvert+0,75% · niv. 2 : Portée de contre+0,05 · niv. 3 : Précision de tir mi-distance ouvert+0,75% · niv. 4 : Portée de contre+0,05 · niv. 5 : Précision de tir mi-distance ouvert+0,75% · niv. 6 : Portée de contre+0,05."
+  },
+  {
+   "name": "Ancien confident",
+   "members": [
+    "ZONE Daiki Aomine",
+    "Miracle Tetsuya Kuroko"
+   ],
+   "description": "Lien à 2 joueurs (ZONE Daiki Aomine, Miracle Tetsuya Kuroko). Talent — 0 % : Détente+1 · 10 % : Contrôle du ballon+1 · 20 % : Détente+1 · 30 % : Détente+1 · 50 % : Contrôle du ballon+2 · 100 % : Détente+2. Éveil — niv. 1 : Hauteur de contre+0,05 · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Hauteur de contre+0,05 · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Hauteur de contre+0,05 · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%."
   }
  ]
 }

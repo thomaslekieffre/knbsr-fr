@@ -93,38 +93,38 @@
   "nodes": [
    {
     "name": "Relever le défi",
-    "effect": null,
-    "description": "Face à des adversaires puissants, Ryô Sakurai libère son esprit de compétition et donne le meilleur de lui-même. Chacune de ses",
+    "effect": "Anti-contest+5",
+    "description": "Face à des adversaires puissants, Ryô Sakurai libère son esprit de compétition et donne le meilleur de lui-même. Chacune de ses à 3 pts ouverts de 0,5 %, cumulable jusqu'à 10 fois) ; chaque action brillante de son adversaire direct lui confère 1 cumul de Cœur défensif (chaque cumul améliore le taux de contest de 0,5 %, cumulable jusqu'à 10 fois).",
     "index": "I"
    },
    {
     "name": "Inattendu",
     "effect": "Contrôle du ballon+5",
-    "description": "En sprint, Ryô Sakurai exploite pleinement son élan d'accélération. Ses Réception en foulée et tir instantané et Feinte en grande",
+    "description": "En sprint, Ryô Sakurai exploite pleinement son élan d'accélération. Ses Réception en foulée et tir instantané et Feinte en grande foulée couvrent une plus grande distance.",
     "index": "II"
    },
    {
     "name": "Pression implacable",
     "effect": "Contest+5",
-    "description": "Ryô Sakurai possède une excellente conscience défensive et une solide technique défensive, lui permettant d'entrer en marquage en",
+    "description": "Ryô Sakurai possède une excellente conscience défensive et une solide technique défensive, lui permettant d'entrer en marquage en sprint sans réduire sa vitesse de déplacement.",
     "index": "III"
    },
    {
     "name": "Assaut fulgurant",
-    "effect": null,
+    "effect": "Tir à 3 pts+5",
     "description": "Les années d'entraînement accumulé de Ryô Sakurai accélèrent encore le relâche de ses tirs rapides.",
     "index": "IV"
    },
    {
     "name": "Victoire par surprise",
     "effect": "Dribble+5",
-    "description": "Doté d'un QI basket exceptionnel, Ryô Sakurai réinitialise immédiatement le temps de recharge d'Accélération d'assaut lorsqu'il utilise",
+    "description": "Doté d'un QI basket exceptionnel, Ryô Sakurai réinitialise immédiatement le temps de recharge d'Accélération d'assaut lorsqu'il utilise Feinte et passe éclair en percée pour faire sauter un adversaire ; sa prochaine accélération bénéficie alors d'un bonus d'accélération supplémentaire de 5%.",
     "index": "V"
    },
    {
     "name": "Capitaine d'assaut",
     "effect": "Tir à mi-distance+5",
-    "description": "Lorsqu'il utilise « Feinte et passe éclair en percée », appuyez sur Capitaine d'assaut pour que Ryô Sakurai se prépare à l'atterrissage",
+    "description": "Lorsqu'il utilise « Feinte et passe éclair en percée », appuyez sur Capitaine d'assaut pour que Ryô Sakurai se prépare à l'atterrissage dans les airs et accélère immédiatement en courant après l'atterrissage.",
     "index": "VI"
    }
   ]

@@ -86,12 +86,13 @@
   {
    "name": "Élèves de première",
    "members": [
+    "Shun Izuki",
     "Junpei Hyuga",
     "Rinnosuke Mitobe",
     "Shinji Koganei",
     "Satoshi Tsuchida"
    ],
-   "description": "Lien à 5 joueurs (Junpei Hyuga, Rinnosuke Mitobe, Shinji Koganei, Satoshi Tsuchida). Talent — 0 % : Rebond+1 · 10 % : Dunk+1 · 20 % : Rebond+1 · 30 % : Rebond+1 · 50 % : Dunk+2 · 100 % : Rebond+2. Éveil — niv. 1 : Compétition au rebond+0,5 · niv. 2 : Précision de dunk+0,75% · niv. 3 : Compétition au rebond+0,5 · niv. 4 : Précision de dunk+0,75% · niv. 5 : Compétition au rebond+0,5 · niv. 6 : Précision de dunk+0,75%."
+   "description": "Lien à 5 joueurs (Shun Izuki, Junpei Hyuga, Rinnosuke Mitobe, Shinji Koganei, Satoshi Tsuchida). Talent — 0 % : Rebond+1 · 10 % : Dunk+1 · 20 % : Rebond+1 · 30 % : Rebond+1 · 50 % : Dunk+2 · 100 % : Rebond+2. Éveil — niv. 1 : Compétition au rebond+0,5 · niv. 2 : Précision de dunk+0,75% · niv. 3 : Compétition au rebond+0,5 · niv. 4 : Précision de dunk+0,75% · niv. 5 : Compétition au rebond+0,5 · niv. 6 : Précision de dunk+0,75%."
   }
  ],
  "awakening": {
@@ -111,25 +112,25 @@
    {
     "name": "La pratique rend parfait",
     "effect": "Tir à mi-distance+5",
-    "description": "Chaque fois que Satoshi Tsuchida marque avec une compétence de Tir en pas de retrait au cours d'un match, sa précision à",
+    "description": "Chaque fois que Satoshi Tsuchida marque avec une compétence de Tir en pas de retrait au cours d'un match, sa précision à mi-distance augmente de 1 %, cumulable jusqu'à 5 fois.",
     "index": "III"
    },
    {
     "name": "Pas en retrait rapide",
     "effect": "Anti-contest+5",
-    "description": "Les pas agiles de Satoshi Tsuchida lui confèrent une vitesse de retrait plus rapide lors de l'utilisation des compétences de tir avec pas en",
+    "description": "Les pas agiles de Satoshi Tsuchida lui confèrent une vitesse de retrait plus rapide lors de l'utilisation des compétences de tir avec pas en retrait.",
     "index": "IV"
    },
    {
     "name": "Encore une fois",
     "effect": "Dunk+5",
-    "description": "Même si son Tomahawk en vol est contré par l'adversaire, Satoshi Tsuchida ne se décourage pas et récupère 20 points d'énergie",
+    "description": "Même si son Tomahawk en vol est contré par l'adversaire, Satoshi Tsuchida ne se décourage pas et récupère 20 points d'énergie supplémentaires, lui permettant d'enchaîner rapidement un nouveau Tomahawk en vol.",
     "index": "V"
    },
    {
     "name": "Lay-up à l'atterrissage",
     "effect": "Lay-up+5",
-    "description": "Lorsque Satoshi Tsuchida attrape un rebond et atterrit, appuyez sur Lay-up à l'atterrissage pour qu'il saute instantanément et",
+    "description": "Lorsque Satoshi Tsuchida attrape un rebond et atterrit, appuyez sur Lay-up à l'atterrissage pour qu'il saute instantanément et termine par un lay-up.",
     "index": "VI"
    }
   ]

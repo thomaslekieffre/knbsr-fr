@@ -104,37 +104,37 @@
    {
     "name": "Maîtrise de l'Œil d'Aigle",
     "effect": "Contrôle du ballon+5",
-    "description": "Si Shun Izuki réussit une passe décisive avec Œil d'Aigle, la qualité de passe de son Œil d'Aigle augmente de 0,3 en vitesse de passe et",
+    "description": "Si Shun Izuki réussit une passe décisive avec Œil d'Aigle, la qualité de passe de son Œil d'Aigle augmente de 0,3 en vitesse de passe et de 0,3 m en distance de sécurité de passe pour ce match, cumulable jusqu'à 10 fois.",
     "index": "I"
    },
    {
     "name": "Œil d'Aigle extrême",
     "effect": "Anti-contest+5",
-    "description": "Shun Izuki dépasse ses propres limites, lui permettant de déclencher la passe Œil d'Aigle à n'importe quelle phase de sa percée,",
+    "description": "Shun Izuki dépasse ses propres limites, lui permettant de déclencher la passe Œil d'Aigle à n'importe quelle phase de sa percée, prenant la défense adverse au dépourvu.",
     "index": "II"
    },
    {
     "name": "Point zéro",
     "effect": "Lay-up+5",
-    "description": "Shun Izuki modifie son mouvement de Lay-up en revers extrême, lui permettant de déclencher ce mouvement dans une zone plus",
+    "description": "Shun Izuki modifie son mouvement de Lay-up en revers extrême, lui permettant de déclencher ce mouvement dans une zone plus large.",
     "index": "III"
    },
    {
     "name": "Tir sauté entre les jambes",
     "effect": "Tir à mi-distance+5",
-    "description": "Shun Izuki effectue un changement de direction en percée entre les jambes plus ample. En appuyant sur Tir sauté entre les jambes, il saute",
+    "description": "Shun Izuki effectue un changement de direction en percée entre les jambes plus ample. En appuyant sur Tir sauté entre les jambes, il saute directement pour un tir après le dribble entre les jambes.",
     "index": "IV"
    },
    {
     "name": "Choix optimal",
     "effect": "Course+5",
-    "description": "Lorsque Shun Izuki fait tomber l'adversaire avec une percée, ses attributs sont améliorés pendant 2 secondes (précision au lay-up",
+    "description": "Lorsque Shun Izuki fait tomber l'adversaire avec une percée, ses attributs sont améliorés pendant 2 secondes (précision au lay-up +5 %, précision à mi-distance +5 %, probabilité d'interception subie - 10 %), lui permettant de faire le choix optimal selon la situation sur le terrain.",
     "index": "V"
    },
    {
     "name": "Garde de l'Œil d'Aigle",
     "effect": "Dribble+5",
-    "description": "Lorsque Shun Izuki dispose d'un niveau d'Ultime, il entre automatiquement en état de Garde de l'Œil d'Aigle. Lorsqu'un adversaire",
+    "description": "Lorsque Shun Izuki dispose d'un niveau d'Ultime, il entre automatiquement en état de Garde de l'Œil d'Aigle. Lorsqu'un adversaire tente de lui intercepter le ballon, il a une certaine probabilité de consommer un niveau d'Ultime pour esquiver l'interception et passer le ballon au coéquipier le plus proche.",
     "index": "VI"
    }
   ]

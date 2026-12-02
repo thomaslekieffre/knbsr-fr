@@ -118,37 +118,37 @@
    {
     "name": "Rebond sauté",
     "effect": "Rebond+5",
-    "description": "Chaque amélioration de la Détente naturelle accorde également une augmentation de la portée de rebond de 0,2, cumulable jusqu'à 5",
+    "description": "Chaque amélioration de la Détente naturelle accorde également une augmentation de la portée de rebond de 0,2, cumulable jusqu'à 5 fois.",
     "index": "I"
    },
    {
     "name": "Réception et dunk rapides",
     "effect": "Dunk+5",
-    "description": "Grâce à sa longue complicité avec Kuroko, les attaques après réception de Taiga Kagami deviennent de plus en plus rodées. Toutes",
+    "description": "Grâce à sa longue complicité avec Kuroko, les attaques après réception de Taiga Kagami deviennent de plus en plus rodées. Toutes ses compétences de dunk après réception bénéficient d'une vitesse accrue.",
     "index": "II"
    },
    {
     "name": "Pivot et percée",
-    "effect": null,
-    "description": "Les compétences de Dunk arrêté en pivot de Taiga Kagami sont si puissantes que leur pivot rapide agit comme une percée, avec une",
+    "effect": "Contrôle du ballon+5",
+    "description": "Les compétences de Dunk arrêté en pivot de Taiga Kagami sont si puissantes que leur pivot rapide agit comme une percée, avec une probabilité de provoquer un Ankle Breaker.",
     "index": "III"
    },
    {
     "name": "Alley-oop",
     "effect": "Détente+5",
-    "description": "Une fois que Taiga Kagami marque 2 paniers avec Alley-oop personnel, la compétence évolue vers Alley-Oop. Lorsque les tirs d'un",
+    "description": "Une fois que Taiga Kagami marque 2 paniers avec Alley-oop personnel, la compétence évolue vers Alley-Oop. Lorsque les tirs d'un coéquipier manquent, il peut également utiliser Alley-Oop pour effectuer une reprise au panier.",
     "index": "IV"
    },
    {
     "name": "Limite de talent",
     "effect": "Contre+5",
-    "description": "Le plafond d'utilisation de Détente Naturelle de Taiga Kagami peut augmenter jusqu'à 8 fois, améliorant en continu sa portée de contre et",
+    "description": "Le plafond d'utilisation de Détente Naturelle de Taiga Kagami peut augmenter jusqu'à 8 fois, améliorant en continu sa portée de contre et de rebond.",
     "index": "V"
    },
    {
     "name": "Pivot en foulée",
     "effect": "Tir à mi-distance+5",
-    "description": "Lorsque Détente naturelle de Taiga Kagami a été améliorée 2 fois, il débloque la compétence Pivot en foulée. Pendant le Dunk",
+    "description": "Lorsque Détente naturelle de Taiga Kagami a été améliorée 2 fois, il débloque la compétence Pivot en foulée. Pendant le Dunk réception en foulée, appuyez sur Pivot en foulée pour qu'il effectue un arrêt et un pivot à l'atterrissage, puis termine par un dunk.",
     "index": "VI"
    }
   ]

@@ -103,37 +103,37 @@
    {
     "name": "Vif comme le vent",
     "effect": "Rebond+5",
-    "description": "Chaque fois que Liu Wei effectue un contre ou lutte pour un rebond (y compris les rebonds offensifs et défensifs), s'il n'est pas",
+    "description": "Chaque fois que Liu Wei effectue un contre ou lutte pour un rebond (y compris les rebonds offensifs et défensifs), s'il n'est pas renversé, il peut s'ajuster dans les airs et utiliser Sprint du vent directement à l'atterrissage.",
     "index": "I"
    },
    {
     "name": "Rapide comme la foudre",
     "effect": "Contre+5",
-    "description": "Liu Wei penche davantage son centre de gravité vers l'avant. En utilisant Sprint du vent, il s'élance vers l'avant sur une plus grande",
+    "description": "Liu Wei penche davantage son centre de gravité vers l'avant. En utilisant Sprint du vent, il s'élance vers l'avant sur une plus grande distance, avec la rapidité de la foudre.",
     "index": "II"
    },
    {
     "name": "Immobile comme la montagne",
     "effect": "Contest+5",
-    "description": "Face aux dunks et lay-ups adverses, Liu Wei, grâce à sa stature imposante, garde le panier comme une montagne. Sa probabilité d'être",
+    "description": "Face aux dunks et lay-ups adverses, Liu Wei, grâce à sa stature imposante, garde le panier comme une montagne. Sa probabilité d'être percuté est réduite de 10 %, rendant difficile pour l'adversaire de le déplacer.",
     "index": "III"
    },
    {
     "name": "Agressif comme le feu",
     "effect": "Détente+5",
-    "description": "Lorsque Liu Wei est en état de déséquilibre après un contre subi (y compris sur un tir, un lay-up ou un dunk), appuyez sur Sprint du",
+    "description": "Lorsque Liu Wei est en état de déséquilibre après un contre subi (y compris sur un tir, un lay-up ou un dunk), appuyez sur Sprint du vent pour qu'il ajuste sa posture avec la rapidité du feu et entre instantanément dans l'état Sprint du vent.",
     "index": "IV"
    },
    {
     "name": "Posé comme la forêt",
     "effect": "Force+5",
-    "description": "La nature calme et posée de Liu Wei l'amène à analyser sérieusement son utilisation de Sprint du vent, lui permettant de l'activer plus",
+    "description": "La nature calme et posée de Liu Wei l'amène à analyser sérieusement son utilisation de Sprint du vent, lui permettant de l'activer plus rapidement (réduction du plafond d'énergie de 10). De plus, toute action brillante réalisée dans la seconde suivant l'utilisation de l'Ultime lui accorde 10 points d'énergie supplémentaires.",
     "index": "V"
    },
    {
     "name": "Insaisissable comme l'ombre",
     "effect": "Tir à mi-distance+5",
-    "description": "Liu Wei abaisse légèrement son centre de gravité pour se préparer à marquer. En s'appuyant sur l'élan de la réception, il améliore le",
+    "description": "Liu Wei abaisse légèrement son centre de gravité pour se préparer à marquer. En s'appuyant sur l'élan de la réception, il améliore le relâche de ses tirs flottants. Le nombre d'utilisations de l'Ultime est augmenté de 1.",
     "index": "VI"
    }
   ]

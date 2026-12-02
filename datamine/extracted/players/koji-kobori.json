@@ -83,12 +83,13 @@
   {
    "name": "L'élite bleue",
    "members": [
+    "Ryota Kise",
     "Yukio Kasamatsu",
     "Mitsuhiro Hayakawa",
     "Yoshitaka Moriyama",
     "Koji Kobori"
    ],
-   "description": "Lien à 5 joueurs (Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Force+1 · 10 % : Contre+1 · 20 % : Force+1 · 30 % : Force+1 · 50 % : Contre+2 · 100 % : Force+2. Éveil — niv. 1 : Probabilité d'arrêt+1% · niv. 2 : Portée de contre+0,05 · niv. 3 : Probabilité d'arrêt+1% · niv. 4 : Portée de contre+0,05 · niv. 5 : Probabilité d'arrêt+1% · niv. 6 : Portée de contre+0,05."
+   "description": "Lien à 5 joueurs (Ryota Kise, Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Force+1 · 10 % : Contre+1 · 20 % : Force+1 · 30 % : Force+1 · 50 % : Contre+2 · 100 % : Force+2. Éveil — niv. 1 : Probabilité d'arrêt+1% · niv. 2 : Portée de contre+0,05 · niv. 3 : Probabilité d'arrêt+1% · niv. 4 : Portée de contre+0,05 · niv. 5 : Probabilité d'arrêt+1% · niv. 6 : Portée de contre+0,05."
   }
  ],
  "awakening": {
@@ -96,13 +97,13 @@
    {
     "name": "Récompense du ciel",
     "effect": "Rebond+5",
-    "description": "Si Koji Kobori est en position désavantagée lors du Box-out et qu'il est poussé sans déclencher Box-out pivot par élan, la",
+    "description": "Si Koji Kobori est en position désavantagée lors du Box-out et qu'il est poussé sans déclencher Box-out pivot par élan, la probabilité de déclenchement cumule 3 % jusqu'à ce que Box-out pivot par élan soit utilisé. (La probabilité cumulée se réinitialise après déclenchement.)",
     "index": "I"
    },
    {
     "name": "Tir rapide chargé",
     "effect": "Tir à courte distance+5",
-    "description": "Le Réception et Tir rapide et le Tir rapide à l'atterrissage de Koji Kobori adoptent une posture accroupie, avec une vitesse de saut et de tir",
+    "description": "Le Réception et Tir rapide et le Tir rapide à l'atterrissage de Koji Kobori adoptent une posture accroupie, avec une vitesse de saut et de tir accrues.",
     "index": "II"
    },
    {
@@ -114,19 +115,19 @@
    {
     "name": "Expansion de la Zone",
     "effect": "Interception+5",
-    "description": "La zone de réponse d'Interception sous le panier s'étend jusqu'à la ligne des 3 pts. De plus, si le passeur vient de prendre un rebond dans",
+    "description": "La zone de réponse d'Interception sous le panier s'étend jusqu'à la ligne des 3 pts. De plus, si le passeur vient de prendre un rebond dans les 2 secondes, la probabilité d'interception est augmentée de 5%.",
     "index": "IV"
    },
    {
     "name": "Destin lié au panneau",
     "effect": "Détente+5",
-    "description": "Chaque fois que Koji Kobori réussit un rebond avec Rebond vertical à deux bras, sa portée de rebond augmente de 0,2 et son attribut",
+    "description": "Chaque fois que Koji Kobori réussit un rebond avec Rebond vertical à deux bras, sa portée de rebond augmente de 0,2 et son attribut de contest de Box-out augmente de 1, jusqu'à 5 fois par match.",
     "index": "V"
    },
    {
     "name": "Tir rapide sous le panier",
     "effect": "Anti-contest+5",
-    "description": "Koji Kobori débloque une capacité de post-up individuel. Dans la raquette, appuyez sur Tir rapide sous le panier pour qu'il saute rapidement",
+    "description": "Koji Kobori débloque une capacité de post-up individuel. Dans la raquette, appuyez sur Tir rapide sous le panier pour qu'il saute rapidement et termine par un tir.",
     "index": "VI"
    }
   ]

@@ -94,6 +94,14 @@
     "Junpei Hyuga"
    ],
    "description": "Lien à 2 joueurs (Shoichi Imayoshi, Junpei Hyuga). Talent — 0 % : Contrôle du ballon+1 · 10 % : Tir à 3 pts+1 · 20 % : Contrôle du ballon+1 · 30 % : Contrôle du ballon+1 · 50 % : Tir à 3 pts+2 · 100 % : Contrôle du ballon+2. Éveil — niv. 1 : Réduire la probabilité de vol de passe subi+0,5% · niv. 2 : Précision de tir à 3 pts ouvert+0,75% · niv. 3 : Réduire la probabilité de vol de passe subi+0,5% · niv. 4 : Précision de tir à 3 pts ouvert+0,75% · niv. 5 : Réduire la probabilité de vol de passe subi+0,5% · niv. 6 : Précision de tir à 3 pts ouvert+0,75%."
+  },
+  {
+   "name": "As et âme",
+   "members": [
+    "Shoichi Imayoshi",
+    "Daiki Aomine"
+   ],
+   "description": "Lien à 2 joueurs (Shoichi Imayoshi, Daiki Aomine). Talent — 0 % : Interception+1 · 10 % : Tir à mi-distance+1 · 20 % : Interception+1 · 30 % : Interception+1 · 50 % : Tir à mi-distance+2 · 100 % : Interception+2. Éveil — niv. 1 : Probabilité de vol de passe+0,5% · niv. 2 : Précision de tir mi-distance ouvert+0,75% · niv. 3 : Probabilité de vol de passe+0,5% · niv. 4 : Précision de tir mi-distance ouvert+0,75% · niv. 5 : Probabilité de vol de passe+0,5% · niv. 6 : Précision de tir mi-distance ouvert+0,75%."
   }
  ],
  "awakening": {
@@ -101,31 +109,31 @@
    {
     "name": "Poursuite déterminée",
     "effect": "Tir à mi-distance+5",
-    "description": "Lorsque le temps de match est inférieur à 1 minute et que son équipe est en retard au score, le taux d'accumulation d'énergie de",
+    "description": "Lorsque le temps de match est inférieur à 1 minute et que son équipe est en retard au score, le taux d'accumulation d'énergie de Shôichi Imayoshi augmente de 100 %. De plus, chaque tir marqué lui accorde 8 points d'énergie d'Ultime supplémentaires.",
     "index": "I"
    },
    {
     "name": "Verrouillage visuel",
     "effect": "Anti-contest+5",
-    "description": "En se déplaçant à grande vitesse, Shôichi Imayoshi verrouille son regard sur le panier à l'avance, rendant ses tirs en pas sauté plus",
+    "description": "En se déplaçant à grande vitesse, Shôichi Imayoshi verrouille son regard sur le panier à l'avance, rendant ses tirs en pas sauté plus rapides et plus stables.",
     "index": "II"
    },
    {
     "name": "Agir après réflexion",
     "effect": "Lay-up+5",
-    "description": "Shôichi Imayoshi anticipe le saut de contre de l'adversaire. Lorsqu'il utilise un Lay-up double-clutch, sa précision au lay-up augmente de",
+    "description": "Shôichi Imayoshi anticipe le saut de contre de l'adversaire. Lorsqu'il utilise un Lay-up double-clutch, sa précision au lay-up augmente de 5%.",
     "index": "III"
    },
    {
     "name": "Dribble penché",
     "effect": "Contrôle du ballon+5",
-    "description": "La posture de dribble penchée de Shôichi Imayoshi lui confère une vitesse d'accélération plus élevée et réduit sa probabilité",
+    "description": "La posture de dribble penchée de Shôichi Imayoshi lui confère une vitesse d'accélération plus élevée et réduit sa probabilité d'arrêt subi de 5 % pendant le dribble, rendant difficile pour l'adversaire de l'arrêter.",
     "index": "IV"
    },
    {
     "name": "Interception en zone",
     "effect": "Interception+5",
-    "description": "Lorsque Shôichi Imayoshi défend en zone avec ses coéquipiers, il dissimule sa position pour intercepter l'adversaire par surprise. En état de",
+    "description": "Lorsque Shôichi Imayoshi défend en zone avec ses coéquipiers, il dissimule sa position pour intercepter l'adversaire par surprise. En état de défense en zone, sa probabilité d'interception augmente de 10 %.",
     "index": "V"
    },
    {

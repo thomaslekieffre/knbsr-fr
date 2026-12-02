@@ -97,6 +97,14 @@
     "Tetsuya Kuroko"
    ],
    "description": "Lien à 2 joueurs (Daiki Aomine, Tetsuya Kuroko). Talent — 0 % : Détente+1 · 10 % : Rebond+1 · 20 % : Détente+1 · 30 % : Détente+1 · 50 % : Rebond+2 · 100 % : Détente+2. Éveil — niv. 1 : Hauteur de contre+0,05 · niv. 2 : Compétition au rebond+0,5 · niv. 3 : Hauteur de contre+0,05 · niv. 4 : Compétition au rebond+0,5 · niv. 5 : Hauteur de contre+0,05 · niv. 6 : Compétition au rebond+0,5."
+  },
+  {
+   "name": "La poursuite des juniors",
+   "members": [
+    "Daiki Aomine",
+    "Ryota Kise"
+   ],
+   "description": "Lien à 2 joueurs (Daiki Aomine, Ryota Kise). Talent — 0 % : Détente+1 · 10 % : Contrôle du ballon+1 · 20 % : Détente+1 · 30 % : Détente+1 · 50 % : Contrôle du ballon+2 · 100 % : Détente+2. Éveil — niv. 1 : Hauteur de contre+0,05 · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Hauteur de contre+0,05 · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Hauteur de contre+0,05 · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%."
   }
  ],
  "awakening": {
@@ -104,13 +112,13 @@
    {
     "name": "Premier aperçu",
     "effect": "Tir à mi-distance+5",
-    "description": "Lorsque Daiki Aomine utilise une compétence Zone, celle-ci réussit à coup sûr. De plus, marquer avec une compétence Sans forme",
+    "description": "Lorsque Daiki Aomine utilise une compétence Zone, celle-ci réussit à coup sûr. De plus, marquer avec une compétence Sans forme accorde 4 points d'énergie supplémentaires, et marquer avec une compétence Zone accorde 5 points d'énergie supplémentaires.",
     "index": "I"
    },
    {
     "name": "Réception éclair",
     "effect": "Contre+5",
-    "description": "Maintenez Réception éclair pour que Daiki Aomine effectue un pas sauté en arrière très rapide, attrape la passe de son coéquipier et",
+    "description": "Maintenez Réception éclair pour que Daiki Aomine effectue un pas sauté en arrière très rapide, attrape la passe de son coéquipier et percute instantanément l'adversaire.",
     "index": "II"
    },
    {
@@ -122,19 +130,19 @@
    {
     "name": "Extrême derrière le panneau",
     "effect": "Lay-up+5",
-    "description": "Pendant l'utilisation de Dunk planant dans la zone centrale face au panier, activez l'Ultime et appuyez sur Sans forme. Extrême",
+    "description": "Pendant l'utilisation de Dunk planant dans la zone centrale face au panier, activez l'Ultime et appuyez sur Sans forme. Extrême interrompe instantanément le dunk, esquive le contre adverse dans les airs, plane jusqu'à la position extrême derrière le panneau et termine par un lay-up.",
     "index": "IV"
    },
    {
     "name": "Percée frénétique",
-    "effect": null,
-    "description": "Les changements de rythme ultra-rapides de la percée de Daiki Aomine élargissent de 20 % la portée d'Ankle Breaker de sa",
+    "effect": "Contrôle du ballon+5",
+    "description": "Les changements de rythme ultra-rapides de la percée de Daiki Aomine élargissent de 20 % la portée d'Ankle Breaker de sa percée.",
     "index": "V"
    },
    {
     "name": "Rattrapage de l'Œil céleste",
     "effect": "Rebond+5",
-    "description": "En situation de rebond, activez l'Ultime et appuyez sur Sans forme. Tip-in de l'Œil céleste pour que Daiki Aomine saute à un bras,",
+    "description": "En situation de rebond, activez l'Ultime et appuyez sur Sans forme. Tip-in de l'Œil céleste pour que Daiki Aomine saute à un bras, attrape le rebond sans regarder le panier et termine par un lay-up.",
     "index": "VI"
    }
   ]

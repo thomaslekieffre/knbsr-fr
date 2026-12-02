@@ -86,12 +86,13 @@
   {
    "name": "L'élite bleue",
    "members": [
+    "Ryota Kise",
     "Yukio Kasamatsu",
     "Mitsuhiro Hayakawa",
     "Yoshitaka Moriyama",
     "Koji Kobori"
    ],
-   "description": "Lien à 5 joueurs (Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Tir à 3 pts+1 · 10 % : Tir à mi-distance+1 · 20 % : Tir à 3 pts+1 · 30 % : Tir à 3 pts+1 · 50 % : Tir à mi-distance+2 · 100 % : Tir à 3 pts+2. Éveil — niv. 1 : Précision de tir à 3 pts ouvert+0,75% · niv. 2 : Précision de tir mi-distance ouvert+0,75% · niv. 3 : Précision de tir à 3 pts ouvert+0,75% · niv. 4 : Précision de tir mi-distance ouvert+0,75% · niv. 5 : Précision de tir à 3 pts ouvert+0,75% · niv. 6 : Précision de tir mi-distance ouvert+0,75%."
+   "description": "Lien à 5 joueurs (Ryota Kise, Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Tir à 3 pts+1 · 10 % : Tir à mi-distance+1 · 20 % : Tir à 3 pts+1 · 30 % : Tir à 3 pts+1 · 50 % : Tir à mi-distance+2 · 100 % : Tir à 3 pts+2. Éveil — niv. 1 : Précision de tir à 3 pts ouvert+0,75% · niv. 2 : Précision de tir mi-distance ouvert+0,75% · niv. 3 : Précision de tir à 3 pts ouvert+0,75% · niv. 4 : Précision de tir mi-distance ouvert+0,75% · niv. 5 : Précision de tir à 3 pts ouvert+0,75% · niv. 6 : Précision de tir mi-distance ouvert+0,75%."
   }
  ],
  "awakening": {
@@ -99,19 +100,19 @@
    {
     "name": "Sans crainte",
     "effect": "Anti-contest+5",
-    "description": "Lorsque Yoshitaka Moriyama rate un Tir irrégulier et qu'un adversaire se trouve dans un rayon de 2 m en état de contre, la précision de ses",
+    "description": "Lorsque Yoshitaka Moriyama rate un Tir irrégulier et qu'un adversaire se trouve dans un rayon de 2 m en état de contre, la précision de ses Tirs irréguliers augmente de 3% à à pts et de de % à mi-distance. Cumulable jusqu'au prochain Tir irrégulier réussi.",
     "index": "I"
    },
    {
     "name": "Retour en sprint et pivot",
     "effect": "Contrôle du ballon+5",
-    "description": "Pendant Retour en sprint, maintenez Tir sans effet pour que Yoshitaka Moriyama, tout en créant de la distance avec l'adversaire, utilise un Tir",
+    "description": "Pendant Retour en sprint, maintenez Tir sans effet pour que Yoshitaka Moriyama, tout en créant de la distance avec l'adversaire, utilise un Tir sans rotation instantanément à la réception.",
     "index": "II"
    },
    {
     "name": "Aiguille filante",
     "effect": "Dribble+5",
-    "description": "Lorsqu'il utilise Retour en sprint feint, Yoshitaka Moriyama attrape le ballon d'une main et enchaîne directement en dribble dès la réception de",
+    "description": "Lorsqu'il utilise Retour en sprint feint, Yoshitaka Moriyama attrape le ballon d'une main et enchaîne directement en dribble dès la réception de la passe, dans un mouvement fluide.",
     "index": "III"
    },
    {
@@ -123,13 +124,13 @@
    {
     "name": "Pivot adaptable",
     "effect": "Tir à 3 pts+5",
-    "description": "En dehors de la ligne des 3 pts, tous les Tirs irréguliers de Yoshitaka Moriyama adoptent une trajectoire sans rotation plus haute et plus",
+    "description": "En dehors de la ligne des 3 pts, tous les Tirs irréguliers de Yoshitaka Moriyama adoptent une trajectoire sans rotation plus haute et plus rapide, réduisant la fenêtre de contre.",
     "index": "V"
    },
    {
     "name": "Hirondelle et dragon",
-    "effect": null,
-    "description": "Pendant l'utilisation de Lancer flottant après retour en sprint, Yoshitaka Moriyama saute légèrement pour attraper le ballon avant",
+    "effect": "Tir à mi-distance+5",
+    "description": "Pendant l'utilisation de Lancer flottant après retour en sprint, Yoshitaka Moriyama saute légèrement pour attraper le ballon avant d'effectuer le lancer flottant. Ce lancer plus posé lui permet d'interrompre son mouvement pour utiliser Feinte et percée latérale.",
     "index": "VI"
    }
   ]

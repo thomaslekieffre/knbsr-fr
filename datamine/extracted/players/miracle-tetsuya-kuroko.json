@@ -87,6 +87,17 @@
     "Daiki Aomine"
    ],
    "description": "Lien à 2 joueurs (Miracle Tetsuya Kuroko, Daiki Aomine). Talent — 0 % : Contrôle du ballon+1 · 10 % : Interception+1 · 20 % : Contrôle du ballon+1 · 30 % : Contrôle du ballon+1 · 50 % : Interception+2 · 100 % : Contrôle du ballon+2. Éveil — niv. 1 : Réduire la probabilité de vol de passe subi+0,5% · niv. 2 : Probabilité de vol de passe+0,5% · niv. 3 : Réduire la probabilité de vol de passe subi+0,5% · niv. 4 : Probabilité de vol de passe+0,5% · niv. 5 : Réduire la probabilité de vol de passe subi+0,5% · niv. 6 : Probabilité de vol de passe+0,5%."
+  },
+  {
+   "name": "Accueillir la victoire",
+   "members": [
+    "Miracle Tetsuya Kuroko",
+    "Teppei Kiyoshi",
+    "ZONE Taiga Kagami",
+    "Junpei Hyuga",
+    "Shun Izuki"
+   ],
+   "description": "Lien à 5 joueurs (Miracle Tetsuya Kuroko, Teppei Kiyoshi, ZONE Taiga Kagami, Junpei Hyuga, Shun Izuki). Talent — 0 % : Anti-contest+1 · 10 % : Tir à mi-distance+1 · 20 % : Anti-contest+1 · 30 % : Anti-contest+1 · 50 % : Tir à mi-distance+2 · 100 % : Anti-contest+2. Éveil — niv. 1 : Taux de résistance au contest+0,5% · niv. 2 : Précision de tir mi-distance ouvert+0,75% · niv. 3 : Taux de résistance au contest+0,5% · niv. 4 : Précision de tir mi-distance ouvert+0,75% · niv. 5 : Taux de résistance au contest+0,5% · niv. 6 : Précision de tir mi-distance ouvert+0,75%."
   }
  ]
 }

@@ -94,12 +94,13 @@
   {
    "name": "L'élite bleue",
    "members": [
+    "Ryota Kise",
     "Yukio Kasamatsu",
     "Mitsuhiro Hayakawa",
     "Yoshitaka Moriyama",
     "Koji Kobori"
    ],
-   "description": "Lien à 5 joueurs (Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Rebond+1 · 10 % : Dunk+1 · 20 % : Rebond+1 · 30 % : Rebond+1 · 50 % : Dunk+2 · 100 % : Rebond+2. Éveil — niv. 1 : Compétition au rebond+0,5 · niv. 2 : Précision de dunk+0,75% · niv. 3 : Compétition au rebond+0,5 · niv. 4 : Précision de dunk+0,75% · niv. 5 : Compétition au rebond+0,5 · niv. 6 : Précision de dunk+0,75%."
+   "description": "Lien à 5 joueurs (Ryota Kise, Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Rebond+1 · 10 % : Dunk+1 · 20 % : Rebond+1 · 30 % : Rebond+1 · 50 % : Dunk+2 · 100 % : Rebond+2. Éveil — niv. 1 : Compétition au rebond+0,5 · niv. 2 : Précision de dunk+0,75% · niv. 3 : Compétition au rebond+0,5 · niv. 4 : Précision de dunk+0,75% · niv. 5 : Compétition au rebond+0,5 · niv. 6 : Précision de dunk+0,75%."
   }
  ],
  "awakening": {
@@ -113,31 +114,31 @@
    {
     "name": "Accélération explosive",
     "effect": "Course+5",
-    "description": "Lorsque le niveau de Fougue de Mitsuhiro Hayakawa atteint le niveau 2, l'Accélération brûlante évolue en Accélération",
+    "description": "Lorsque le niveau de Fougue de Mitsuhiro Hayakawa atteint le niveau 2, l'Accélération brûlante évolue en Accélération explosive, avec des mouvements plus sauvages pour une vitesse d'accélération encore plus rapide.",
     "index": "II"
    },
    {
     "name": "Contrôle de la possession",
     "effect": "Contest+5",
-    "description": "À mesure que le niveau de Fougue de Mitsuhiro Hayakawa augmente, sa portée de ramassage en état d'Accélération brûlante",
+    "description": "À mesure que le niveau de Fougue de Mitsuhiro Hayakawa augmente, sa portée de ramassage en état d'Accélération brûlante s'améliore de 0,2 par niveau.",
     "index": "III"
    },
    {
     "name": "Dunk poster en réception rapide",
     "effect": "Contre+5",
-    "description": "Lorsque le niveau de Fougue de Mitsuhiro Hayakawa atteint le niveau 3, maintenez Dunk poster en réception rapide pour qu'il se",
+    "description": "Lorsque le niveau de Fougue de Mitsuhiro Hayakawa atteint le niveau 3, maintenez Dunk poster en réception rapide pour qu'il se prépare à recevoir le ballon. Dès la réception de la passe de son coéquipier, il saute directement pour un Dunk poster.",
     "index": "IV"
    },
    {
     "name": "Apothéose des six niveaux",
     "effect": "Détente+5",
-    "description": "Le nombre d'actions brillantes requis pour le niveau 6 de Fougue de Mitsuhiro Hayakawa est réduit de 1. De plus, lorsque son niveau de",
+    "description": "Le nombre d'actions brillantes requis pour le niveau 6 de Fougue de Mitsuhiro Hayakawa est réduit de 1. De plus, lorsque son niveau de compact et Rebond ardent à deux bras peuvent être déclenchées sans être en état d'accélération. (L'effet d'éveil ne se déclenche que si le talent Niveau limite est débloqué.)",
     "index": "V"
    },
    {
     "name": "Pivot en zone morte",
     "effect": "Dunk+5",
-    "description": "Mitsuhiro Hayakawa fait évoluer sa technique de dunk. Lorsqu'il débloque la compétence Dunk poster brûlant en zone morte, la",
+    "description": "Mitsuhiro Hayakawa fait évoluer sa technique de dunk. Lorsqu'il débloque la compétence Dunk poster brûlant en zone morte, la compétence Dunk poster en pivot arrière peut également être utilisée dans la zone morte.",
     "index": "VI"
    }
   ]

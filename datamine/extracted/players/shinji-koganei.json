@@ -91,32 +91,53 @@
     "Rinnosuke Mitobe"
    ],
    "description": "Lien à 3 joueurs (Shinji Koganei, Shun Izuki, Rinnosuke Mitobe). Talent — 0 % : Tir à 3 pts+1 · 10 % : Contre+1 · 20 % : Tir à 3 pts+1 · 30 % : Tir à 3 pts+1 · 50 % : Contre+2 · 100 % : Tir à 3 pts+2. Éveil — niv. 1 : Précision de tir à 3 pts ouvert+0,75% · niv. 2 : Portée de contre+0,05 · niv. 3 : Précision de tir à 3 pts ouvert+0,75% · niv. 4 : Portée de contre+0,05 · niv. 5 : Précision de tir à 3 pts ouvert+0,75% · niv. 6 : Portée de contre+0,05."
+  },
+  {
+   "name": "« Tetsuya #2 ! »",
+   "members": [
+    "Junpei Hyuga",
+    "Shun Izuki",
+    "Shinji Koganei",
+    "Rinnosuke Mitobe"
+   ],
+   "description": "Lien à 4 joueurs (Junpei Hyuga, Shun Izuki, Shinji Koganei, Rinnosuke Mitobe). Talent — 0 % : Tir à mi-distance+1 · 10 % : Contrôle du ballon+1 · 20 % : Tir à mi-distance+1 · 30 % : Tir à mi-distance+1 · 50 % : Contrôle du ballon+2 · 100 % : Tir à mi-distance+2. Éveil — niv. 1 : Précision de tir mi-distance ouvert+0,75% · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Précision de tir mi-distance ouvert+0,75% · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Précision de tir mi-distance ouvert+0,75% · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%."
+  },
+  {
+   "name": "Élèves de première",
+   "members": [
+    "Shun Izuki",
+    "Junpei Hyuga",
+    "Rinnosuke Mitobe",
+    "Shinji Koganei",
+    "Satoshi Tsuchida"
+   ],
+   "description": "Lien à 5 joueurs (Shun Izuki, Junpei Hyuga, Rinnosuke Mitobe, Shinji Koganei, Satoshi Tsuchida). Talent — 0 % : Tir à 3 pts+1 · 10 % : Tir à mi-distance+1 · 20 % : Tir à 3 pts+1 · 30 % : Tir à 3 pts+1 · 50 % : Tir à mi-distance+2 · 100 % : Tir à 3 pts+2. Éveil — niv. 1 : Précision de tir à 3 pts ouvert+0,75% · niv. 2 : Précision de tir mi-distance ouvert+0,75% · niv. 3 : Précision de tir à 3 pts ouvert+0,75% · niv. 4 : Précision de tir mi-distance ouvert+0,75% · niv. 5 : Précision de tir à 3 pts ouvert+0,75% · niv. 6 : Précision de tir mi-distance ouvert+0,75%."
   }
  ],
  "awakening": {
   "nodes": [
    {
     "name": "Maîtrise intégrale",
-    "effect": null,
-    "description": "[Amélioration d'attributs] Anti-contest+5 (Explication) Selon la situation sur le terrain, Koganei choisit aléatoirement entre un Tir tout terrain ou un Tir pas en retrait pour son tir.",
+    "effect": "Anti-contest+5",
+    "description": "Selon la situation sur le terrain, Koganei choisit aléatoirement entre un Tir tout terrain ou un Tir pas en retrait pour son tir.",
     "index": "I"
    },
    {
     "name": "Tir en retrait éclair",
     "effect": "Détente+5",
-    "description": "Grâce à sa technique de tir maintes fois perfectionnée, les compétences de Tir en retrait agile de Koganei peuvent être exécutées avec une",
+    "description": "Grâce à sa technique de tir maintes fois perfectionnée, les compétences de Tir en retrait agile de Koganei peuvent être exécutées avec une posture de tir plus rapide.",
     "index": "II"
    },
    {
     "name": "Compte sur moi",
     "effect": "Tir à mi-distance+5",
-    "description": "Même si son tir à mi-distance ne réussit pas, la confiance de Koganei ne faiblit pas. Son prochain tir à mi-distance aura une meilleure",
+    "description": "Même si son tir à mi-distance ne réussit pas, la confiance de Koganei ne faiblit pas. Son prochain tir à mi-distance aura une meilleure précision.",
     "index": "III"
    },
    {
     "name": "Poursuite acharnée",
     "effect": "Contrôle du ballon+5",
-    "description": "En sprint, la portée et la hauteur de ramassage de Koganei sont considérablement améliorées. De plus, si une passe après ramassage",
+    "description": "En sprint, la portée et la hauteur de ramassage de Koganei sont considérablement améliorées. De plus, si une passe après ramassage permet à un coéquipier de marquer, il récupère 5 points d'énergie d'Ultime supplémentaires.",
     "index": "IV"
    },
    {

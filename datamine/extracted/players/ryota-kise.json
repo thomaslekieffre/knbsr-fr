@@ -89,12 +89,13 @@
   {
    "name": "L'élite bleue",
    "members": [
+    "Ryota Kise",
     "Yukio Kasamatsu",
     "Mitsuhiro Hayakawa",
     "Yoshitaka Moriyama",
     "Koji Kobori"
    ],
-   "description": "Lien à 5 joueurs (Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Tir à mi-distance+1 · 10 % : Contrôle du ballon+1 · 20 % : Tir à mi-distance+1 · 30 % : Tir à mi-distance+1 · 50 % : Contrôle du ballon+2 · 100 % : Tir à mi-distance+2. Éveil — niv. 1 : Précision de tir mi-distance ouvert+0,75% · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Précision de tir mi-distance ouvert+0,75% · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Précision de tir mi-distance ouvert+0,75% · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%."
+   "description": "Lien à 5 joueurs (Ryota Kise, Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Tir à mi-distance+1 · 10 % : Contrôle du ballon+1 · 20 % : Tir à mi-distance+1 · 30 % : Tir à mi-distance+1 · 50 % : Contrôle du ballon+2 · 100 % : Tir à mi-distance+2. Éveil — niv. 1 : Précision de tir mi-distance ouvert+0,75% · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Précision de tir mi-distance ouvert+0,75% · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Précision de tir mi-distance ouvert+0,75% · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%."
   }
  ],
  "awakening": {
@@ -102,7 +103,7 @@
    {
     "name": "Mimique polyvalente",
     "effect": "Lay-up+5",
-    "description": "Chaque fois que Ryôta Kise marque avec une compétence de Copie différente, la précision de toutes ses compétences de Copie",
+    "description": "Chaque fois que Ryôta Kise marque avec une compétence de Copie différente, la précision de toutes ses compétences de Copie augmente de 1 % pour ce match. L'effet peut se cumuler indéfiniment en utilisant différentes compétences de Copie.",
     "index": "I"
    },
    {
@@ -113,26 +114,26 @@
    },
    {
     "name": "Passe enfilant l'aiguille",
-    "effect": null,
-    "description": "Lorsque l'adversaire utilise une compétence actuellement copiée par Ryôta Kise et effectue une passe offensive avec cette",
+    "effect": "Interception+5",
+    "description": "Lorsque l'adversaire utilise une compétence actuellement copiée par Ryôta Kise et effectue une passe offensive avec cette d'interception +8 % et d'une portée d'interception +0,5 m contre cette passe. De plus, si l'interception réussit, le temps de recharge actuel de l'Ultime est réduit de 5 secondes.",
     "index": "III"
    },
    {
     "name": "Marcheur du vent",
     "effect": "Dribble+5",
-    "description": "Lorsque Ryôta Kise déclenche 3 fois la compétence Foulée du vent, son dribble de base est définitivement remplacé par celui de Foulée du",
+    "description": "Lorsque Ryôta Kise déclenche 3 fois la compétence Foulée du vent, son dribble de base est définitivement remplacé par celui de Foulée du vent pour le reste du match.",
     "index": "IV"
    },
    {
     "name": "Copie totale",
     "effect": "Contrôle du ballon+5",
-    "description": "Si une compétence offensive adverse comporte un mécanisme d'Ankle Breaker, Ryôta Kise conserve ce mécanisme après l'avoir copiée, la",
+    "description": "Si une compétence offensive adverse comporte un mécanisme d'Ankle Breaker, Ryôta Kise conserve ce mécanisme après l'avoir copiée, la base de son propre attribut de Passe et Contrôle. De plus, s'il réussit à faire tomber l'adversaire, sa précision offensive augmente de 5 % pour cette action.",
     "index": "V"
    },
    {
     "name": "Tomahawk instantané",
-    "effect": null,
-    "description": "Maintenez Tomahawk instantané pour que Ryôta Kise effectue un pas sauté vers l'avant pour attraper la passe de son coéquipier,",
+    "effect": "Dunk+5",
+    "description": "Maintenez Tomahawk instantané pour que Ryôta Kise effectue un pas sauté vers l'avant pour attraper la passe de son coéquipier, puis termine par un tomahawk. De plus, pendant la phase de pas sauté vers l'avant, il peut enchaîner avec des compétences copiées.",
     "index": "VI"
    }
   ]

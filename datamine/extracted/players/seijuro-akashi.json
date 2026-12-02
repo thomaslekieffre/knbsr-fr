@@ -89,12 +89,24 @@
   {
    "name": "Capitaine le plus fort",
    "members": [
+    "Junpei Hyuga",
     "Yukio Kasamatsu",
     "Taisuke Otsubo",
     "Shoichi Imayoshi",
     "Seijuro Akashi"
    ],
-   "description": "Joueurs : Yukio Kasamatsu, Taisuke Otsubo, Shoichi Imayoshi, Seijuro Akashi. Talent — 0 % : Anti-contest+1 · 10 % : Tir à mi-distance+1 · 20 % : Anti-contest+1 · 30 % : Anti-contest+1 · 50 % : Tir à mi-distance+2 · 100 % : Anti-contest+2. Éveil — niv. 1 : Taux de résistance au contest+0,5% · niv. 2 : Précision de tir mi-distance ouvert+0,75% · niv. 3 : Taux de résistance au contest+0,5% · niv. 4 : Précision de tir mi-distance ouvert+0,75% · niv. 5 : Taux de résistance au contest+0,5% · niv. 6 : Précision de tir mi-distance ouvert+0,75%."
+   "description": "Lien à 5 joueurs (Junpei Hyuga, Yukio Kasamatsu, Taisuke Otsubo, Shoichi Imayoshi, Seijuro Akashi). Talent — 0 % : Anti-contest+1 · 10 % : Tir à mi-distance+1 · 20 % : Anti-contest+1 · 30 % : Anti-contest+1 · 50 % : Tir à mi-distance+2 · 100 % : Anti-contest+2. Éveil — niv. 1 : Taux de résistance au contest+0,5% · niv. 2 : Précision de tir mi-distance ouvert+0,75% · niv. 3 : Taux de résistance au contest+0,5% · niv. 4 : Précision de tir mi-distance ouvert+0,75% · niv. 5 : Taux de résistance au contest+0,5% · niv. 6 : Précision de tir mi-distance ouvert+0,75%."
+  },
+  {
+   "name": "la Génération Miracle",
+   "members": [
+    "Ryota Kise",
+    "Shintaro Midorima",
+    "Daiki Aomine",
+    "Atsushi Murasakibara",
+    "Seijuro Akashi"
+   ],
+   "description": "Lien à 5 joueurs (Ryota Kise, Shintaro Midorima, Daiki Aomine, Atsushi Murasakibara, Seijuro Akashi). Talent — 0 % : Anti-contest+1 · 10 % : Tir à mi-distance+1 · 20 % : Anti-contest+1 · 30 % : Anti-contest+1 · 50 % : Tir à mi-distance+2 · 100 % : Anti-contest+2. Éveil — niv. 1 : Taux de résistance au contest+0,5% · niv. 2 : Précision de tir mi-distance ouvert+0,75% · niv. 3 : Taux de résistance au contest+0,5% · niv. 4 : Précision de tir mi-distance ouvert+0,75% · niv. 5 : Taux de résistance au contest+0,5% · niv. 6 : Précision de tir mi-distance ouvert+0,75%."
   }
  ],
  "awakening": {
@@ -102,37 +114,37 @@
    {
     "name": "Moteur de l'Empereur",
     "effect": "Dribble+5",
-    "description": "Lorsque Seijûrô Akashi réalise une action brillante avec une compétence liée à l'Œil de l'Empereur, il obtient 3 points d'énergie",
+    "description": "Lorsque Seijûrô Akashi réalise une action brillante avec une compétence liée à l'Œil de l'Empereur, il obtient 3 points d'énergie supplémentaires. De plus, le nombre d'utilisations cumulables de l'Œil de l'Empereur augmente de 1.",
     "index": "I"
    },
    {
     "name": "Moquerie de l'Empereur cramoisi",
     "effect": "Tir à mi-distance+5",
-    "description": "Après avoir activé le talent de l'Empereur cramoisi, face à une tentative d'interception adverse, Seijûrô Akashi a une",
+    "description": "Après avoir activé le talent de l'Empereur cramoisi, face à une tentative d'interception adverse, Seijûrô Akashi a une dos et ridiculiser l'adversaire en le dépassant. De plus, pendant la Moquerie de l'Empereur cramoisi, il peut déclencher directement Tir debout de mépris de l'Empereur via l'Ultime.",
     "index": "II"
    },
    {
     "name": "Fureur de l'Empereur",
     "effect": "Contrôle du ballon+5",
-    "description": "La fureur de Seijûrô Akashi confère au Casse-chevilles de l'Empereur une portée d'Ankle Breaker élargie, pouvant toucher plusieurs",
+    "description": "La fureur de Seijûrô Akashi confère au Casse-chevilles de l'Empereur une portée d'Ankle Breaker élargie, pouvant toucher plusieurs adversaires à la fois.",
     "index": "III"
    },
    {
     "name": "Interdit de l'Empereur cramoisi",
-    "effect": null,
-    "description": "Après avoir activé le talent de l'Empereur cramoisi, face à un tir adverse à courte distance, Seijûrô Akashi a une certaine probabilité",
+    "effect": "Tir à 3 pts+5",
+    "description": "Après avoir activé le talent de l'Empereur cramoisi, face à un tir adverse à courte distance, Seijûrô Akashi a une certaine probabilité d'activer automatiquement l'Œil de l'Empereur pour déloger le ballon des mains de l'adversaire avant même qu'il ne saute.",
     "index": "IV"
    },
    {
     "name": "Ascension divine",
     "effect": "Anti-contest+5",
-    "description": "À chaque compétence liée à l'Œil de l'Empereur réussie (score, interception, passe décisive, etc.), le niveau de l'Empereur cramoisi",
+    "description": "À chaque compétence liée à l'Œil de l'Empereur réussie (score, interception, passe décisive, etc.), le niveau de l'Empereur cramoisi augmente. Plus le niveau est élevé, plus la probabilité de déclenchement des compétences passives innées augmente.",
     "index": "V"
    },
    {
     "name": "Zone. Pas de l'Empereur",
     "effect": "Course+5",
-    "description": "Après avoir activé le talent de l'Empereur cramoisi, lors de l'utilisation de Tir debout de mépris de l'Empereur, si un adversaire",
+    "description": "Après avoir activé le talent de l'Empereur cramoisi, lors de l'utilisation de Tir debout de mépris de l'Empereur, si un adversaire automatiquement. Seijûrô Akashi effectue un pas en retrait, puis tire avec mépris. De plus, le nombre d'utilisations cumulables de l'Œil de l'Empereur augmente de 1.",
     "index": "VI"
    }
   ]

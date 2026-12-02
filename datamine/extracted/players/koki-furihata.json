@@ -89,19 +89,19 @@
    {
     "name": "Maîtrise acquise",
     "effect": "Contrôle du ballon+5",
-    "description": "Chaque fois que Kôki Furihata réussit une interception dans ce match, sa probabilité d'interception et sa probabilité d'interception",
+    "description": "Chaque fois que Kôki Furihata réussit une interception dans ce match, sa probabilité d'interception et sa probabilité d'interception sécurisée augmentent de 1 %, cumulable jusqu'à 5 fois.",
     "index": "I"
    },
    {
     "name": "Lay-up en contre-attaque",
     "effect": "Lay-up+5",
-    "description": "Lorsque Kôki Furihata réussit une interception avant que l'adversaire ne franchisse la ligne des 3 pts, appuyez sur Lay-up en",
+    "description": "Lorsque Kôki Furihata réussit une interception avant que l'adversaire ne franchisse la ligne des 3 pts, appuyez sur Lay-up en contre-attaque pour qu'il effectue un lay-up plus rapide.",
     "index": "II"
    },
    {
     "name": "Garde prudente",
     "effect": "Contest+5",
-    "description": "Pendant 3 secondes après une interception réussie, les passes prudentes de Kôki Furihata bénéficient d'une distance de sécurité de",
+    "description": "Pendant 3 secondes après une interception réussie, les passes prudentes de Kôki Furihata bénéficient d'une distance de sécurité de passe accrue et d'une probabilité d'interception subie réduite.",
     "index": "III"
    },
    {
@@ -113,13 +113,13 @@
    {
     "name": "Rythme lent",
     "effect": "Dribble+5",
-    "description": "En ralentissant son rythme de dribble, Kôki Furihata calme ses coéquipiers. Lorsqu'ils reçoivent sa passe, leur précision à",
+    "description": "En ralentissant son rythme de dribble, Kôki Furihata calme ses coéquipiers. Lorsqu'ils reçoivent sa passe, leur précision à mi-distance et à 3 pts augmente de 5%. De plus, si la passe débouche sur un panier, Kôki Furihata récupère 5 points d'énergie d'Ultime supplémentaires.",
     "index": "V"
    },
    {
     "name": "Interception flash extrême",
-    "effect": null,
-    "description": "En état d'Accélération extrême, appuyez sur Interception flash extrême pour que Kôki Furihata intercepte l'adversaire à une vitesse",
+    "effect": "Interception+5",
+    "description": "En état d'Accélération extrême, appuyez sur Interception flash extrême pour que Kôki Furihata intercepte l'adversaire à une vitesse encore plus grande.",
     "index": "VI"
    }
   ]

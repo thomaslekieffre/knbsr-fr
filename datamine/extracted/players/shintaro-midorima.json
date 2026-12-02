@@ -96,6 +96,15 @@
     "Ryota Kise"
    ],
    "description": "Lien à 2 joueurs (Shintaro Midorima, Ryota Kise). Talent — 0 % : Tir à mi-distance+1 · 10 % : Contrôle du ballon+1 · 20 % : Tir à mi-distance+1 · 30 % : Tir à mi-distance+1 · 50 % : Contrôle du ballon+2 · 100 % : Tir à mi-distance+2. Éveil — niv. 1 : Précision de tir mi-distance ouvert+0,75% · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Précision de tir mi-distance ouvert+0,75% · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Précision de tir mi-distance ouvert+0,75% · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%."
+  },
+  {
+   "name": "Combo d'étoiles montantes",
+   "members": [
+    "Shintaro Midorima",
+    "Taiga Kagami",
+    "Tetsuya Kuroko"
+   ],
+   "description": "Lien à 3 joueurs (Shintaro Midorima, Taiga Kagami, Tetsuya Kuroko). Talent — 0 % : Tir à 3 pts+1 · 10 % : Anti-contest+1 · 20 % : Tir à 3 pts+1 · 30 % : Tir à 3 pts+1 · 50 % : Anti-contest+2 · 100 % : Tir à 3 pts+2. Éveil — niv. 1 : Précision de tir à 3 pts ouvert+0,75% · niv. 2 : Taux de résistance au contest+0,5% · niv. 3 : Précision de tir à 3 pts ouvert+0,75% · niv. 4 : Taux de résistance au contest+0,5% · niv. 5 : Précision de tir à 3 pts ouvert+0,75% · niv. 6 : Taux de résistance au contest+0,5%."
   }
  ],
  "awakening": {
@@ -103,7 +112,7 @@
    {
     "name": "Faire cavalier seul",
     "effect": "Tir à 3 pts+5",
-    "description": "Le plafond d'énergie des Ultimes Percée et Reprise de Shintarô Midorima augmente de 30 points, mais elles ne partagent plus la",
+    "description": "Le plafond d'énergie des Ultimes Percée et Reprise de Shintarô Midorima augmente de 30 points, mais elles ne partagent plus la consommation avec Tir à 3 pts à ultra-longue distance et deviennent des Ultimes indépendants.",
     "index": "I"
    },
    {
@@ -115,25 +124,25 @@
    {
     "name": "Vérité du tir à 3 pts",
     "effect": "Anti-contest+5",
-    "description": "Shintarô Midorima considère le tir à 3 pts comme une vérité absolue. Chaque panier à 3 pts marqué lui accorde 5 points d'énergie",
+    "description": "Shintarô Midorima considère le tir à 3 pts comme une vérité absolue. Chaque panier à 3 pts marqué lui accorde 5 points d'énergie supplémentaires.",
     "index": "III"
    },
    {
     "name": "Poursuite de l'ombre émeraude",
     "effect": "Contre+5",
-    "description": "Face à un dunk ou un lay-up adverse devant lui, Shintarô Midorima se lance comme une ombre verte à la poursuite de l'adversaire pour",
+    "description": "Face à un dunk ou un lay-up adverse devant lui, Shintarô Midorima se lance comme une ombre verte à la poursuite de l'adversaire pour contrer.",
     "index": "IV"
    },
    {
     "name": "Charge des limites",
-    "effect": null,
-    "description": "Chaque Expansion des limites de Shintarô Midorima passe de 0,3 m à 0,4 m. De plus, les compétences utilisées à la portée étendue",
+    "effect": "Contrôle du ballon+5",
+    "description": "Chaque Expansion des limites de Shintarô Midorima passe de 0,3 m à 0,4 m. De plus, les compétences utilisées à la portée étendue bénéficient d'un bonus de précision à 3 pts de +5 %.",
     "index": "V"
    },
    {
     "name": "As de Shûtoku",
     "effect": "Course+5",
-    "description": "La durée de l'Accélération de fixation de Shintarô Midorima est augmentée de 1 s. Les compétences d'attaque après réception utilisées",
+    "description": "La durée de l'Accélération de fixation de Shintarô Midorima est augmentée de 1 s. Les compétences d'attaque après réception utilisées pendant cette durée (Tir à 3 pts prêt en réception et Réception. Tir à 3 pts à longue distance) bénéficient d'un relâche plus rapide.",
     "index": "VI"
    }
   ]

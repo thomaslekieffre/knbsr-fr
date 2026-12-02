@@ -87,12 +87,13 @@
   {
    "name": "Reprendre du poil de la bête",
    "members": [
+    "Tetsuya Kuroko",
     "Taiga Kagami",
     "Junpei Hyuga",
     "Rinnosuke Mitobe",
     "Shun Izuki"
    ],
-   "description": "Lien à 5 joueurs (Taiga Kagami, Junpei Hyuga, Rinnosuke Mitobe, Shun Izuki). Talent — 0 % : Force+1 · 10 % : Contre+1 · 20 % : Force+1 · 30 % : Force+1 · 50 % : Contre+2 · 100 % : Force+2. Éveil — niv. 1 : Probabilité d'arrêt+1% · niv. 2 : Portée de contre+0,05 · niv. 3 : Probabilité d'arrêt+1% · niv. 4 : Portée de contre+0,05 · niv. 5 : Probabilité d'arrêt+1% · niv. 6 : Portée de contre+0,05."
+   "description": "Lien à 5 joueurs (Tetsuya Kuroko, Taiga Kagami, Junpei Hyuga, Rinnosuke Mitobe, Shun Izuki). Talent — 0 % : Force+1 · 10 % : Contre+1 · 20 % : Force+1 · 30 % : Force+1 · 50 % : Contre+2 · 100 % : Force+2. Éveil — niv. 1 : Probabilité d'arrêt+1% · niv. 2 : Portée de contre+0,05 · niv. 3 : Probabilité d'arrêt+1% · niv. 4 : Portée de contre+0,05 · niv. 5 : Probabilité d'arrêt+1% · niv. 6 : Portée de contre+0,05."
   }
  ],
  "awakening": {
@@ -112,25 +113,25 @@
    {
     "name": "Dans l'œuf",
     "effect": "Force+5",
-    "description": "Rinnosuke Mitobe étouffe les attaques adverses dès le début. Chaque fois qu'il arrête l'adversaire avec Marquage exemplaire, la",
+    "description": "Rinnosuke Mitobe étouffe les attaques adverses dès le début. Chaque fois qu'il arrête l'adversaire avec Marquage exemplaire, la zone de collision de Marquage exemplaire augmente de 0,1 et la probabilité d'arrêt subi de 3 %, cumulable jusqu'à 5 fois par match.",
     "index": "III"
    },
    {
     "name": "Dunk en pas sauté",
     "effect": "Dunk+5",
-    "description": "Lorsqu'il utilise Dunk à une main en coupe, Rinnosuke Mitobe adopte un mouvement de Dunk en pas sauté plus rapide. La distance de",
+    "description": "Lorsqu'il utilise Dunk à une main en coupe, Rinnosuke Mitobe adopte un mouvement de Dunk en pas sauté plus rapide. La distance de déclenchement est augmentée de 0,5 m, lui permettant d'utiliser la compétence depuis plus loin.",
     "index": "IV"
    },
    {
     "name": "Défense combinée sous le panier",
     "effect": "Rebond+5",
-    "description": "Lorsque Rinnosuke Mitobe réussit à perturber l'attaque adverse avec la compétence Contest à deux bras, sa portée de rebond augmente",
+    "description": "Lorsque Rinnosuke Mitobe réussit à perturber l'attaque adverse avec la compétence Contest à deux bras, sa portée de rebond augmente de 0,5 et sa valeur de compétition au rebond de 5 pendant 2 secondes.",
     "index": "V"
    },
    {
     "name": "Pivot arrière féroce",
     "effect": "Contrôle du ballon+5",
-    "description": "Rinnosuke Mitobe utilise un Pivot arrière féroce et rapide. Pendant ce Pivot arrière, il peut enchaîner avec la compétence Tir en crochet",
+    "description": "Rinnosuke Mitobe utilise un Pivot arrière féroce et rapide. Pendant ce Pivot arrière, il peut enchaîner avec la compétence Tir en crochet arrêté avec pas en retrait.",
     "index": "VI"
    }
   ]

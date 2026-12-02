@@ -94,6 +94,14 @@
     "Ryota Kise"
    ],
    "description": "Lien à 2 joueurs (ZONE Taiga Kagami, Ryota Kise). Talent — 0 % : Détente+1 · 10 % : Dunk+1 · 20 % : Détente+1 · 30 % : Détente+1 · 50 % : Dunk+2 · 100 % : Détente+2. Éveil — niv. 1 : Hauteur de contre+0,05 · niv. 2 : Précision de dunk+0,75% · niv. 3 : Hauteur de contre+0,05 · niv. 4 : Précision de dunk+0,75% · niv. 5 : Hauteur de contre+0,05 · niv. 6 : Précision de dunk+0,75%."
+  },
+  {
+   "name": "Confrontation Ultime",
+   "members": [
+    "ZONE Taiga Kagami",
+    "Seijuro Akashi"
+   ],
+   "description": "Lien à 2 joueurs (ZONE Taiga Kagami, Seijuro Akashi). Talent — 0 % : Rebond+1 · 10 % : Détente+1 · 20 % : Rebond+1 · 30 % : Rebond+1 · 50 % : Détente+2 · 100 % : Rebond+2. Éveil — niv. 1 : Compétition au rebond+0,5 · niv. 2 : Hauteur de contre+0,05 · niv. 3 : Compétition au rebond+0,5 · niv. 4 : Hauteur de contre+0,05 · niv. 5 : Compétition au rebond+0,5 · niv. 6 : Hauteur de contre+0,05."
   }
  ]
 }

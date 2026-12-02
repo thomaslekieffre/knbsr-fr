@@ -120,6 +120,17 @@
     "Ryota Kise"
    ],
    "description": "Lien à 3 joueurs (Taiga Kagami, Tetsuya Kuroko, Ryota Kise). Talent — 0 % : Contrôle du ballon+1 · 10 % : Interception+1 · 20 % : Contrôle du ballon+1 · 30 % : Contrôle du ballon+1 · 50 % : Interception+2 · 100 % : Contrôle du ballon+2. Éveil — niv. 1 : Réduire la probabilité de vol de passe subi+0,5% · niv. 2 : Probabilité de vol de passe+0,5% · niv. 3 : Réduire la probabilité de vol de passe subi+0,5% · niv. 4 : Probabilité de vol de passe+0,5% · niv. 5 : Réduire la probabilité de vol de passe subi+0,5% · niv. 6 : Probabilité de vol de passe+0,5%."
+  },
+  {
+   "name": "Reprendre du poil de la bête",
+   "members": [
+    "Tetsuya Kuroko",
+    "Taiga Kagami",
+    "Junpei Hyuga",
+    "Rinnosuke Mitobe",
+    "Shun Izuki"
+   ],
+   "description": "Lien à 5 joueurs (Tetsuya Kuroko, Taiga Kagami, Junpei Hyuga, Rinnosuke Mitobe, Shun Izuki). Talent — 0 % : Anti-contest+1 · 10 % : Tir à 3 pts+1 · 20 % : Anti-contest+1 · 30 % : Anti-contest+1 · 50 % : Tir à 3 pts+2 · 100 % : Anti-contest+2. Éveil — niv. 1 : Taux de résistance au contest+0,5% · niv. 2 : Précision de tir à 3 pts ouvert+0,75% · niv. 3 : Taux de résistance au contest+0,5% · niv. 4 : Précision de tir à 3 pts ouvert+0,75% · niv. 5 : Taux de résistance au contest+0,5% · niv. 6 : Précision de tir à 3 pts ouvert+0,75%."
   }
  ],
  "awakening": {
@@ -127,37 +138,37 @@
    {
     "name": "Arme unique",
     "effect": "Contrôle du ballon+5",
-    "description": "L'arme unique de Tetsuya Kuroko, la passe décisive, bénéficie d'une vitesse de passe +3 et d'une distance de sécurité de passe +5 m lorsqu'il",
+    "description": "L'arme unique de Tetsuya Kuroko, la passe décisive, bénéficie d'une vitesse de passe +3 et d'une distance de sécurité de passe +5 m lorsqu'il passe à un coéquipier en état d'attaque après réception.",
     "index": "I"
    },
    {
     "name": "Misdirection avancée",
     "effect": "Interception+5",
-    "description": "Lorsque Tetsuya Kuroko active Misdirection, selon son état actuel (course/station debout, défense, marquage ou écran), son",
+    "description": "Lorsque Tetsuya Kuroko active Misdirection, selon son état actuel (course/station debout, défense, marquage ou écran), son apparence aux yeux de l'adversaire correspondra à cet état. De plus, Misdirection peut être utilisé en état de marquage et d'écran.",
     "index": "II"
    },
    {
     "name": "Goutte à goutte",
     "effect": "Anti-contest+5",
-    "description": "Tetsuya Kuroko observe secrètement chaque compétence de tir qui n'a pas déclenché Refus de tir. La prochaine fois que cette compétence",
+    "description": "Tetsuya Kuroko observe secrètement chaque compétence de tir qui n'a pas déclenché Refus de tir. La prochaine fois que cette compétence est utilisée, la probabilité de déclenchement augmente de 10 %, jusqu'à ce que le tir soit effectivement refusé par Refus de tir.",
     "index": "III"
    },
    {
     "name": "Marquage perce-brume",
     "effect": "Contest+5",
-    "description": "Lorsque Tetsuya Kuroko utilise la compétence de marquage pour sortir de l'état de Misdirection, ce marquage bénéficie d'un volume de",
+    "description": "Lorsque Tetsuya Kuroko utilise la compétence de marquage pour sortir de l'état de Misdirection, ce marquage bénéficie d'un volume de collision +1 et d'une probabilité d'arrêt subi + 10 %. De plus, s'il réussit à arrêter la percée adverse, sa probabilité d'interception augmente de 10 % supplémentaires.",
     "index": "IV"
    },
    {
     "name": "Ramassage fantôme",
-    "effect": null,
-    "description": "En état de Misdirection, chaque ramassage réussi de Tetsuya Kuroko augmente sa portée de ramassage de 0,3. (Cumulable jusqu'à 5",
+    "effect": "Course+5",
+    "description": "En état de Misdirection, chaque ramassage réussi de Tetsuya Kuroko augmente sa portée de ramassage de 0,3. (Cumulable jusqu'à 5 fois.)",
     "index": "V"
    },
    {
     "name": "Tir visé à longue distance",
     "effect": "Tir à mi-distance+5",
-    "description": "Bien que Tetsuya Kuroko n'ait pas de capacités de tir exceptionnelles, sa persévérance et son sang-froid lui permettent, avec suffisamment",
+    "description": "Bien que Tetsuya Kuroko n'ait pas de capacités de tir exceptionnelles, sa persévérance et son sang-froid lui permettent, avec suffisamment de temps de visée et sans contestation, de réaliser des tirs d'une grande précision.",
     "index": "VI"
    }
   ]

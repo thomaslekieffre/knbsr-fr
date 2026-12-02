@@ -101,37 +101,37 @@
    {
     "name": "Désir de l'Œil du Faucon",
     "effect": "Dribble+5",
-    "description": "Kazunari Takao se consacre pleinement au match pour entrer plus tôt dans l'état de l'Œil du Faucon. Le plafond d'Ultime est réduit",
+    "description": "Kazunari Takao se consacre pleinement au match pour entrer plus tôt dans l'état de l'Œil du Faucon. Le plafond d'Ultime est réduit de 20 points. De plus, toute action brillante lui accorde 2 points d'énergie supplémentaires.",
     "index": "I"
    },
    {
     "name": "Frappe éclair en piqué du Faucon",
-    "effect": null,
-    "description": "Pendant Pas en piqué, appuyez sur Frappe en piqué du Faucon pour que Kazunari Takao, au moment de l'atterrissage, plonge pour",
+    "effect": "Interception+5",
+    "description": "Pendant Pas en piqué, appuyez sur Frappe en piqué du Faucon pour que Kazunari Takao, au moment de l'atterrissage, plonge pour intercepter l'adversaire. Si l'interception réussit, le vol du ballon est garanti.",
     "index": "II"
    },
    {
     "name": "Le Faucon domine tout",
     "effect": "Contrôle du ballon+5",
-    "description": "En état d'Œil du Faucon, Kazunari Takao peut rapidement localiser un coéquipier parfaitement ouvert (aucun adversaire dans un",
+    "description": "En état d'Œil du Faucon, Kazunari Takao peut rapidement localiser un coéquipier parfaitement ouvert (aucun adversaire dans un qualité (vitesse de passe +5, distance de sécurité de passe +5 m). De plus, le coéquipier recevant la passe voit sa précision à mi-distance et à 3 pts augmenter de 5 % pendant 2 secondes.",
     "index": "III"
    },
    {
     "name": "Lay-up du Faucon",
     "effect": "Lay-up+5",
-    "description": "En état d'Œil du Faucon, Kazunari Takao peut anticiper la position du panier à l'avance, offrant à ses compétences de type Lay-up",
+    "description": "En état d'Œil du Faucon, Kazunari Takao peut anticiper la position du panier à l'avance, offrant à ses compétences de type Lay-up en frappe du Faucon un relâche plus rapide.",
     "index": "IV"
    },
    {
     "name": "Faucon attrapant l'hirondelle",
     "effect": "Course+5",
-    "description": "Pendant Pas en piqué, même dans les airs, Kazunari Takao peut instantanément changer de mouvement pour intercepter les passes",
+    "description": "Pendant Pas en piqué, même dans les airs, Kazunari Takao peut instantanément changer de mouvement pour intercepter les passes adverses. Chaque interception réussie augmente sa probabilité d'interception de 2 % pour ce match. (Cumulable jusqu'à 5 fois.)",
     "index": "V"
    },
    {
     "name": "Frappe du Faucon en piqué",
     "effect": "Anti-contest+5",
-    "description": "Pendant Pas en piqué, maintenez Frappe du Faucon en piqué pour que Kazunari Takao, au moment de la réception du ballon à",
+    "description": "Pendant Pas en piqué, maintenez Frappe du Faucon en piqué pour que Kazunari Takao, au moment de la réception du ballon à l'atterrissage, se redresse instantanément pour un lay-up plus rapide.",
     "index": "VI"
    }
   ]

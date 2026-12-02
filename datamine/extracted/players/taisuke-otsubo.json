@@ -101,7 +101,7 @@
    {
     "name": "Contrôle du rebond",
     "effect": "Rebond+5",
-    "description": "L'énergie requise pour le Rebond gagnant de Taisuke Ôtsubo est réduite de 10 points. En cas d'échec au rebond, il récupère rapidement",
+    "description": "L'énergie requise pour le Rebond gagnant de Taisuke Ôtsubo est réduite de 10 points. En cas d'échec au rebond, il récupère rapidement 30 points d'énergie. En cas de rebond réussi, sa portée de rebond augmente de 1 point pour le reste du match. (Cumulable jusqu'à 3 fois.)",
     "index": "I"
    },
    {
@@ -113,7 +113,7 @@
    {
     "name": "Saut par élan",
     "effect": "Force+5",
-    "description": "En Box-out, Taisuke Ôtsubo bénéficie d'un angle de Box-out plus avantageux. En position avantageuse, sa valeur de compétition au rebond",
+    "description": "En Box-out, Taisuke Ôtsubo bénéficie d'un angle de Box-out plus avantageux. En position avantageuse, sa valeur de compétition au rebond augmente de 5 points.",
     "index": "III"
    },
    {
@@ -125,13 +125,13 @@
    {
     "name": "Passer pour gagner",
     "effect": "Contrôle du ballon+5",
-    "description": "Lorsque Taisuke Ôtsubo déclenche une Passe gagnante, la distance de passe sécurisée augmente de 3 mètres, et la précision des tirs à",
+    "description": "Lorsque Taisuke Ôtsubo déclenche une Passe gagnante, la distance de passe sécurisée augmente de 3 mètres, et la précision des tirs à mi-distance ouverts et des tirs à 3 pts ouverts du coéquipier receveur augmente de 5 % pendant 3 secondes.",
     "index": "V"
    },
    {
     "name": "Tir sauté en pivot enchaîné",
     "effect": "Anti-contest+5",
-    "description": "Pendant le Tir sauté en pivot après réception, appuyez sur Tir sauté en pivot enchaîné pour que Taisuke Ôtsubo pivote à nouveau et tire de",
+    "description": "Pendant le Tir sauté en pivot après réception, appuyez sur Tir sauté en pivot enchaîné pour que Taisuke Ôtsubo pivote à nouveau et tire de l'autre côté. Le Tir sauté en pivot successif peut également enchaîner avec Feinte et dunk puissant à deux mains.",
     "index": "VI"
    }
   ]

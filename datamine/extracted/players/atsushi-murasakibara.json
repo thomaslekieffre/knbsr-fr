@@ -88,38 +88,46 @@
     "Daiki Aomine"
    ],
    "description": "Lien à 2 joueurs (Atsushi Murasakibara, Daiki Aomine). Talent — 0 % : Rebond+1 · 10 % : Dunk+1 · 20 % : Rebond+1 · 30 % : Rebond+1 · 50 % : Dunk+2 · 100 % : Rebond+2. Éveil — niv. 1 : Compétition au rebond+0,5 · niv. 2 : Précision de dunk+0,75% · niv. 3 : Compétition au rebond+0,5 · niv. 4 : Précision de dunk+0,75% · niv. 5 : Compétition au rebond+0,5 · niv. 6 : Précision de dunk+0,75%."
+  },
+  {
+   "name": "Génie prodigieux",
+   "members": [
+    "Atsushi Murasakibara",
+    "Ryota Kise"
+   ],
+   "description": "Lien à 2 joueurs (Atsushi Murasakibara, Ryota Kise). Talent — 0 % : Contre+1 · 10 % : Force+1 · 20 % : Contre+1 · 30 % : Contre+1 · 50 % : Force+2 · 100 % : Contre+2. Éveil — niv. 1 : Portée de contre+0,05 · niv. 2 : Probabilité d'arrêt+1% · niv. 3 : Portée de contre+0,05 · niv. 4 : Probabilité d'arrêt+1% · niv. 5 : Portée de contre+0,05 · niv. 6 : Probabilité d'arrêt+1%."
   }
  ],
  "awakening": {
   "nodes": [
    {
     "name": "Offrande divine",
-    "effect": null,
-    "description": "Chaque contre ou dunk réussi par Atsushi Murasakibara réduit de 2 points le plafond d'énergie d'Ultime du Bouclier de Zeus ou du",
+    "effect": "Contre+5",
+    "description": "Chaque contre ou dunk réussi par Atsushi Murasakibara réduit de 2 points le plafond d'énergie d'Ultime du Bouclier de Zeus ou du Marteau de Thor. (Cumulable jusqu'à 5 fois.)",
     "index": "I"
    },
    {
     "name": "Force divine",
-    "effect": null,
-    "description": "Lorsqu'Atsushi Murasakibara repousse un adversaire et marque avec le Marteau de Thor, toutes ses compétences de dunk héritent",
+    "effect": "Dunk+5",
+    "description": "Lorsqu'Atsushi Murasakibara repousse un adversaire et marque avec le Marteau de Thor, toutes ses compétences de dunk héritent de la force du dieu du tonnerre, bénéficiant d'une zone de collision et d'une puissance de choc accrues.",
     "index": "II"
    },
    {
     "name": "Réflexe divin",
     "effect": "Détente+5",
-    "description": "Les réflexes divins hors norme d'Atsushi Murasakibara lui permettent d'utiliser directement le Bouclier de Zeus depuis l'état figé de",
+    "description": "Les réflexes divins hors norme d'Atsushi Murasakibara lui permettent d'utiliser directement le Bouclier de Zeus depuis l'état figé de n'importe quelle compétence de contre.",
     "index": "III"
    },
    {
     "name": "Vision divine",
-    "effect": null,
-    "description": "Quand Atsushi Murasakibara conteste un dunk adverse avec le Bouclier de Zeus ou Contre écrasant, sa domination de force absolue",
+    "effect": "Force+5",
+    "description": "Quand Atsushi Murasakibara conteste un dunk adverse avec le Bouclier de Zeus ou Contre écrasant, sa domination de force absolue a une certaine probabilité d'assommer l'adversaire au sol. Si l'adversaire est assommé, il obtient 10 points d'énergie supplémentaires. (Plus la force est grande, plus la probabilité est élevée.)",
     "index": "IV"
    },
    {
     "name": "Domaine de Zeus",
     "effect": "Contest+5",
-    "description": "Lorsqu'Atsushi Murasakibara réussit un contre avec le Bouclier de Zeus, sa Défense à portée ultra-large génère sa propre zone de",
+    "description": "Lorsqu'Atsushi Murasakibara réussit un contre avec le Bouclier de Zeus, sa Défense à portée ultra-large génère sa propre zone de contestation. Tout attaquant touché par cette zone subit une pression défensive.",
     "index": "V"
    },
    {

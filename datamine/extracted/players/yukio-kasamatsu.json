@@ -84,12 +84,13 @@
   {
    "name": "L'Élite bleue",
    "members": [
+    "Ryota Kise",
     "Yukio Kasamatsu",
     "Mitsuhiro Hayakawa",
     "Yoshitaka Moriyama",
     "Koji Kobori"
    ],
-   "description": "Lien à 5 joueurs (Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Contrôle du ballon+1 · 10 % : Interception+1 · 20 % : Contrôle du ballon+1 · 30 % : Contrôle du ballon+1 · 50 % : Interception+2 · 100 % : Contrôle du ballon+2. Éveil — niv. 1 : Réduire la probabilité de vol de passe subi+0,5% · niv. 2 : Probabilité de vol de passe+0,5% · niv. 3 : Réduire la probabilité de vol de passe subi+0,5% · niv. 4 : Probabilité de vol de passe+0,5% · niv. 5 : Réduire la probabilité de vol de passe subi+0,5% · niv. 6 : Probabilité de vol de passe+0,5%."
+   "description": "Lien à 5 joueurs (Ryota Kise, Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Contrôle du ballon+1 · 10 % : Interception+1 · 20 % : Contrôle du ballon+1 · 30 % : Contrôle du ballon+1 · 50 % : Interception+2 · 100 % : Contrôle du ballon+2. Éveil — niv. 1 : Réduire la probabilité de vol de passe subi+0,5% · niv. 2 : Probabilité de vol de passe+0,5% · niv. 3 : Réduire la probabilité de vol de passe subi+0,5% · niv. 4 : Probabilité de vol de passe+0,5% · niv. 5 : Réduire la probabilité de vol de passe subi+0,5% · niv. 6 : Probabilité de vol de passe+0,5%."
   },
   {
    "name": "La raclée du capitaine",
@@ -104,26 +105,26 @@
   "nodes": [
    {
     "name": "Vitesse Fulgurante",
-    "effect": null,
-    "description": "Lorsqu'un coéquipier de Yukio Kasamatsu arrête un adversaire par contact dans un rayon de 3 m, Yukio Kasamatsu peut déclencher",
+    "effect": "Interception+5",
+    "description": "Lorsqu'un coéquipier de Yukio Kasamatsu arrête un adversaire par contact dans un rayon de 3 m, Yukio Kasamatsu peut déclencher Interception éclair en un clin d'œil.",
     "index": "I"
    },
    {
     "name": "Mission accomplie",
     "effect": "Course+5",
-    "description": "Lorsque Yukio Kasamatsu utilise une compétence de type Interception éclair et qu'il entre en interaction d'interception avec l'adversaire sans",
+    "description": "Lorsque Yukio Kasamatsu utilise une compétence de type Interception éclair et qu'il entre en interaction d'interception avec l'adversaire sans réussir l'interception, son temps de figé est réduit.",
     "index": "II"
    },
    {
     "name": "Transition éclair",
     "effect": "Anti-contest+5",
-    "description": "Après une interception réussie, la précision offensive de Yukio Kasamatsu augmente pendant 2 secondes (précision au lay-up, à",
+    "description": "Après une interception réussie, la précision offensive de Yukio Kasamatsu augmente pendant 2 secondes (précision au lay-up, à mi-distance et à 3 pts +5 %).",
     "index": "III"
    },
    {
     "name": "Pivot en poste profond",
     "effect": "Tir à 3 pts+5",
-    "description": "Tous les Tirs sautés en pivot de Yukio Kasamatsu bénéficient d'un pivot plus ample, créant un plus grand espace avec l'adversaire. Dans",
+    "description": "Tous les Tirs sautés en pivot de Yukio Kasamatsu bénéficient d'un pivot plus ample, créant un plus grand espace avec l'adversaire. Dans les deux coins, il lui est plus facile de pivoter hors de la ligne des 3 pts pour effectuer un tir sauté.",
     "index": "IV"
    },
    {
@@ -135,7 +136,7 @@
    {
     "name": "Lay-up en revers",
     "effect": "Lay-up+5",
-    "description": "Pendant une Percée après pas en retrait, appuyez sur Lay-up en revers pour que Yukio Kasamatsu effectue un pas croisé inverse, puis",
+    "description": "Pendant une Percée après pas en retrait, appuyez sur Lay-up en revers pour que Yukio Kasamatsu effectue un pas croisé inverse, puis enchaîne rapidement vers l'avant pour un lay-up.",
     "index": "VI"
    }
   ]

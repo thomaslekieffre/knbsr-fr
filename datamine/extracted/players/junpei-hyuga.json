@@ -91,44 +91,54 @@
     "Shun Izuki"
    ],
    "description": "Lien à 3 joueurs (Junpei Hyuga, Rinnosuke Mitobe, Shun Izuki). Talent — 0 % : Tir à mi-distance+1 · 10 % : Anti-contest+1 · 20 % : Tir à mi-distance+1 · 30 % : Tir à mi-distance+1 · 50 % : Anti-contest+2 · 100 % : Tir à mi-distance+2. Éveil — niv. 1 : Précision de tir mi-distance ouvert+0,75% · niv. 2 : Taux de résistance au contest+0,5% · niv. 3 : Précision de tir mi-distance ouvert+0,75% · niv. 4 : Taux de résistance au contest+0,5% · niv. 5 : Précision de tir à 3 pts ouvert+0,75% · niv. 6 : Taux de résistance au contest+0,5%."
+  },
+  {
+   "name": "Prêt au combat",
+   "members": [
+    "Junpei Hyuga",
+    "Rinnosuke Mitobe",
+    "Shun Izuki",
+    "Taiga Kagami"
+   ],
+   "description": "Lien à 4 joueurs (Junpei Hyuga, Rinnosuke Mitobe, Shun Izuki, Taiga Kagami). Talent — 0 % : Tir à 3 pts+1 · 10 % : Anti-contest+1 · 20 % : Tir à 3 pts+1 · 30 % : Tir à 3 pts+1 · 50 % : Anti-contest+2 · 100 % : Tir à 3 pts+2. Éveil — niv. 1 : Précision de tir à 3 pts ouvert+0,75% · niv. 2 : Taux de résistance au contest+0,5% · niv. 3 : Précision de tir à 3 pts ouvert+0,75% · niv. 4 : Taux de résistance au contest+0,5% · niv. 5 : Précision de tir à 3 pts ouvert+0,75% · niv. 6 : Taux de résistance au contest+0,5%."
   }
  ],
  "awakening": {
   "nodes": [
    {
     "name": "Double répartition",
-    "effect": null,
-    "description": "En personnalité normale, la vitesse de récupération d'énergie de Junpei Hyûga augmente de 30 %. En personnalité agressive, elle",
+    "effect": "Anti-contest+5",
+    "description": "En personnalité normale, la vitesse de récupération d'énergie de Junpei Hyûga augmente de 30 %. En personnalité agressive, elle diminue de 20%.",
     "index": "I"
    },
    {
     "name": "Dépassement acharné",
-    "effect": null,
-    "description": "Lorsque Junpei Hyûga déclenche avec succès 2 fois Interception acharnée, Interception acharnée peut alors être déclenchée",
+    "effect": "Interception+5",
+    "description": "Lorsque Junpei Hyûga déclenche avec succès 2 fois Interception acharnée, Interception acharnée peut alors être déclenchée même en état de non-accélération.",
     "index": "II"
    },
    {
     "name": "Portée agressive",
     "effect": "Tir à 3 pts+5",
-    "description": "En personnalité agressive, Junpei Hyûga bénéficie d'une meilleure précision et portée de tir : précision à 3 pts + 5 % et distance",
+    "description": "En personnalité agressive, Junpei Hyûga bénéficie d'une meilleure précision et portée de tir : précision à 3 pts + 5 % et distance d'atténuation à 3 pts + 2.",
     "index": "III"
    },
    {
     "name": "Pas en retrait penché",
     "effect": "Course+5",
-    "description": "Tous les tirs avec pas en retrait déclenchés lors de l'Accélération penchée et de l'Accélération agressive de Junpei Hyûga bénéficient",
+    "description": "Tous les tirs avec pas en retrait déclenchés lors de l'Accélération penchée et de l'Accélération agressive de Junpei Hyûga bénéficient d'une distance de pas en retrait accrue grâce à l'élan de l'accélération.",
     "index": "IV"
    },
    {
     "name": "Contre-attaque totale",
     "effect": "Contrôle du ballon+5",
-    "description": "La durée du Tir de contre-attaque de Junpei Hyûga est augmentée de 1 seconde. De plus, s'il marque avec Contre-attaque agressive, la durée",
+    "description": "La durée du Tir de contre-attaque de Junpei Hyûga est augmentée de 1 seconde. De plus, s'il marque avec Contre-attaque agressive, la durée de la personnalité agressive est prolongée de 4 secondes.",
     "index": "V"
    },
    {
     "name": "Percée et tir agressif",
-    "effect": null,
-    "description": "En état de percée accélérée par la Vitesse agressive, appuyez sur Percée et tir agressif pour que Junpei Hyûga interrompe sa percée et",
+    "effect": "Tir à mi-distance+5",
+    "description": "En état de percée accélérée par la Vitesse agressive, appuyez sur Percée et tir agressif pour que Junpei Hyûga interrompe sa percée et s'élève directement pour un tir agressif.",
     "index": "VI"
    }
   ]
