@@ -91,7 +91,7 @@
     "sources": [
       "Jeu en français, version EU 101.109.21 (écran Gacha, règles), relevé le 2026-11-26 ; heures en UTC"
     ],
-    "note": "Portail permanent. Il faut définir un joueur souhaité avant de tirer : tout joueur tiré est remplacé par ce joueur. 1 point de chance par tirage, garanti à 120 points (probabilité initiale 0,30 %, 1,11 % avec la garantie). Garantie d'un joueur toutes les 20 tirages parmi une liste. Les doublons donnent 2 cartes d'éveil. Limite de 9 999 tirages par jour ; récompenses de progression réinitialisées une fois récupérées. Joueurs phares : Akashi, Aomine, Murasakibara, Midorima, Kise."
+    "note": "Portail permanent. Il faut définir un joueur souhaité avant de tirer : tout joueur tiré est remplacé par ce joueur. 1 point de chance par tirage, garanti à 120 points (probabilité initiale 0,30 %, 1,11 % avec la garantie). Garantie d'un joueur toutes les 20 tirages parmi une liste. Les doublons donnent 2 cartes d'éveil. Limite de 9 999 tirages par jour ; récompenses de progression réinitialisées une fois récupérées. Joueurs phares : Akashi, Aomine, Murasakibara, Midorima, Kise. Depuis le 1/12, Tatsuya Himuro et Teppei Kiyoshi sont aussi dans le pool."
   },
   {
     "id": "2026-11-12-eu-event-himuro-battle-pass",
@@ -487,5 +487,68 @@
       "https://x.com/KBSR_EU/status/2120457225655505147"
     ],
     "note": "Annonce postérieure à l'annonce « 7 jours avant » (2026-11-05) et antérieure au lancement ; date exacte inconnue."
+  },
+  {
+    "id": "2026-12-01-eu-event-parcours-saisonnier-decembre",
+    "name": "Parcours Saisonnier de décembre (Teppei Kiyoshi)",
+    "type": "event",
+    "start": "2026-12-01",
+    "end": "2026-12-31",
+    "players": [
+      "teppei-kiyoshi"
+    ],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "Jeu en français, version EU 101.109.21 (Actualités « Annonce de mise à jour », Gacha, Parcours Saisonnier), relevé le 2026-12-02 ; heures en UTC"
+    ],
+    "note": "Du 1/12 00:00 au 31/12 23:59. Les tâches du pass donnent des tickets de Trésor Miracle, des manuels d'entraînement avancé, des fragments de potentiel et d'autres matériaux. Le Parcours Saisonnier Avancé (payant) donne en plus le joueur Teppei Kiyoshi, sa carte d'entraînement et le skin « T-shirt rose ». Le pass va du 1er au dernier jour de chaque mois ; son contenu se rafraîchit tous les 7 jours à 00:00."
+  },
+  {
+    "id": "2026-12-01-eu-gacha-plongee-sous-la-mer-d-azur",
+    "name": "Plongée sous la mer d'azur (tirage de skin Teppei Kiyoshi)",
+    "type": "gacha",
+    "start": "2026-12-01",
+    "end": "2026-12-14",
+    "players": [
+      "teppei-kiyoshi"
+    ],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "Jeu en français, version EU 101.109.21 (Actualités « Annonce de mise à jour », Gacha, Parcours Saisonnier), relevé le 2026-12-02 ; heures en UTC"
+    ],
+    "note": "Du 1/12 00:00 au 14/12 23:59. Tirage de skin à pool sans remise (140 tirages) : jeton de gacha « Plongée sous la mer d'azur ». Grand prix 1 : « Carte d'entraînement Teppei Kiyoshi ×3 » garantie au plus tard au 30e tirage ; grand prix 2 : skin « Teppei Kiyoshi – Plongée sous la mer d'azur » garanti au plus tard au 120e tirage. Au premier tirage : skin 0,01 %, carte ×3 0,3 %, carte ×1 2 % ; les probabilités évoluent à chaque tirage."
+  },
+  {
+    "id": "2026-12-01-eu-gacha-extension-tresor-miracle",
+    "name": "Himuro et Kiyoshi rejoignent le Trésor Miracle",
+    "type": "gacha",
+    "start": "2026-12-01",
+    "end": null,
+    "players": [
+      "tatsuya-himuro",
+      "teppei-kiyoshi"
+    ],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "Jeu en français, version EU 101.109.21 (Actualités « Annonce de mise à jour », Gacha, Parcours Saisonnier), relevé le 2026-12-02 ; heures en UTC"
+    ],
+    "note": "À partir du 1/12 00:00, de façon permanente : Tatsuya Himuro et Teppei Kiyoshi rejoignent le pool du Trésor Miracle."
+  },
+  {
+    "id": "2026-12-02-eu-event-match-tasks",
+    "name": "Tâches de match",
+    "type": "event",
+    "start": "2026-12-02",
+    "end": "2026-12-08",
+    "players": [],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "Jeu en français, version EU 101.109.21 (Hall des événements), relevé le 2026-12-02 ; heures en UTC"
+    ],
+    "note": "Du 2/12 00:00 au 8/12 23:59. Tâches quotidiennes, dont : 1 match classé, 20 points marqués en match classé, 2 MVP."
   }
 ]
