@@ -862,5 +862,37 @@
    "description": "Lorsqu'un coéquipier est dans un état de percée et Tetsuya Kuroko se trouve dans un rayon de 4 mètres du coéquipier qui tient le ballon, il s'efforce de renforcer sa présence et d'attirer l'attention du défenseur, faisant disparaître un instant le coéquipier qui tient le ballon pour achever la percée. Lorsqu'un coéquipier perce avec le ballon, appuyez sur Débordement de Misdirection",
    "talent_text": "[Appât visuel] Tetsuya Kuroko utilise le Débordement de Misdirection pour attirer considérablement l'attention de l'adversaire, permettant au coéquipier porteur du ballon de percer plus facilement. [Misdirection de temps forts] Après avoir utilisé le Débordement de Misdirection, Tetsuya Kuroko gagne de l'énergie d'Ultime si un coéquipier marque dans les 5 secondes."
   }
+ ],
+ "teppei-kiyoshi": [
+  {
+   "slot": 1,
+   "name": "Crochet de foulée",
+   "description": "Teppei Kiyoshi esquive les défenseurs d'un pas latéral, puis saute pour un tir en crochet. Réactif. Passe à une main Grâce à sa maîtrise du ballon, Teppei Kiyoshi peut transformer son Crochet de foulée en passe vers un coéquipier à portée. En possession du ballon en attaque, appuyez sur « Crochet de foulée »",
+   "talent_text": "[Esquive latérale] Avec Réactif. Crochet céleste latéral, Teppei Kiyoshi écarte les défenseurs pour éviter la contest et stabiliser son tir. [Contrôle de distance] Le contrôle de distance très précis de Teppei Kiyoshi lui permet d'utiliser le Crochet de foulée depuis plus loin. [Main chaude] Quand Teppei Kiyoshi a la main chaude sur ses tirs en crochet, la précision à mi-distance du Crochet de foulée augmente. [Objectif du pivot] Les pivots de Teppei Kiyoshi le rendent plus difficile à garder : quand il est démarqué, la précision à mi-distance ouverte de son Crochet de foulée en pivot augmente. [Général de la raquette] Grâce à ses qualités de meneur de jeu, Teppei Kiyoshi dirige le jeu dans la raquette : ses passes réactives augmentent la précision offensive du coéquipier récepteur pendant 3 secondes."
+  },
+  {
+   "slot": 2,
+   "name": "Contre à un bras",
+   "description": "Quand l'adversaire tente un lay-up ou un dunk, Teppei Kiyoshi lève un bras très haut pour contrer son attaque. Réactif. Contre feinté Quand Teppei Kiyoshi contre l'adversaire avec Contre à un bras et active son Ultime, appuyez sur Réactif. Contre feinté pour feindre le saut du contre, puis sauter à nouveau pour contrer. En état sans ballon, appuyez sur « Contre à un bras »",
+   "talent_text": "[Extension à un bras] En contrant, Teppei Kiyoshi écarte davantage les bras, ce qui élargit sa portée de contre. [Contre réactif] Avec Réactif. Contre feinté, si Teppei Kiyoshi effectue le second contre, sa portée de contre augmente. [Ne me sous-estime pas] Quand Teppei Kiyoshi réussit un Réactif. Contre feinté, il récupère de l'énergie d'Ultime supplémentaire."
+  },
+  {
+   "slot": 3,
+   "name": "Distribution en réception",
+   "description": "Après avoir reçu une passe dans la raquette, Teppei Kiyoshi protège le ballon d'une main, repère ses coéquipiers, puis passe. Réactif. Crochet en pivot Pendant la réception de passe, Teppei Kiyoshi active son Ultime : appuyez sur Réactif. Crochet en pivot pour feinter la passe, puis pivoter rapidement et tirer en crochet. Lorsqu'un coéquipier est en possession, maintenez « Distribution en réception »",
+   "talent_text": "[Relais en réception] Quand la distribution en réception de Teppei Kiyoshi déclenche une Passe excellente, la précision offensive de ses coéquipiers augmente pendant 3 secondes. [Feinte réactive] Quand Teppei Kiyoshi utilise Réactif. Dunk en pivot et que le défenseur est en état de contre, la précision de son dunk augmente. [Réception lente, passe rapide] En réception, Teppei Kiyoshi arme lentement sa passe, mais le ballon part avec force et une vitesse de passe supérieure. [Attaque en pivot] Quand Teppei Kiyoshi utilise Réactif. Crochet en pivot, l'adversaire a du mal à réagir en défense et la précision à mi-distance du crochet augmente."
+  },
+  {
+   "slot": 4,
+   "name": "Dunk à une main en réception",
+   "description": "Teppei Kiyoshi se prépare à recevoir dans la raquette, saute dès la réception et termine d'un dunk à une main. Réactif. Lay-up en crochet Pendant la phase de dunk à une main, Teppei Kiyoshi active son Ultime : appuyez sur Réactif. Lay-up en crochet pour changer la position de la main dans les airs et terminer par un lay-up. Lorsqu'un coéquipier est en possession, maintenez « Dunk à une main en réception »",
+   "talent_text": "[Contrôle et distribution] La maîtrise du ballon de Teppei Kiyoshi accélère ses passes pendant le dunk. [Conscience du ballon] Teppei Kiyoshi a une excellente conscience du ballon : quand le ballon lui est passé, il peut le recevoir et attaquer depuis plus loin. Expérience dans la raquette Grâce à sa grande expérience d'attaque dans la raquette, Teppei Kiyoshi améliore la précision de son Dunk à une main en réception. [Feinte en pas de saut] Quand le Dunk en réception sur pas de saut de Teppei Kiyoshi fait sauter l'adversaire, la précision à mi-distance du Crochet de foulée sur pas de saut augmente. [Avantage du pas de saut] L'avantage du pas de saut permet à Teppei Kiyoshi d'utiliser Dunk en réception sur pas de saut depuis plus loin. [Réaction rapide] Quand Teppei Kiyoshi repère instantanément une occasion de passe pendant son dunk, son risque de passe manquée diminue."
+  },
+  {
+   "slot": 5,
+   "name": "Droit de report",
+   "description": "Grâce à ses grandes mains, Teppei Kiyoshi contrôle le ballon et observe le mouvement adverse avant de s'engager.",
+   "talent_text": "[Ancre d'équipe] La présence de Teppei Kiyoshi rassure ses coéquipiers : même menés au score, le moral reste fort et sa récupération d'énergie d'Ultime s'accélère. [Retour sur le terrain] De retour sur le terrain, Teppei Kiyoshi joue avec plus de concentration et réduit le plafond d'énergie nécessaire pour utiliser le Droit de report. [Prise à une main] La technique de Prise à une main de Teppei Kiyoshi lui permet de sécuriser les rebonds plus vite dans les airs, améliorant nettement sa compétition au rebond."
+  }
  ]
 }

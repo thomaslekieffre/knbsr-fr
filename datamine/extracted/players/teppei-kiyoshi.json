@@ -1,0 +1,150 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.21, compte test, 2026-12-02",
+ "slug": "teppei-kiyoshi",
+ "name": "Teppei Kiyoshi",
+ "school": "Lycée Seirin",
+ "cv": "Kenji Hamada",
+ "tags": [
+  "Attaque",
+  "Contre"
+ ],
+ "title": "le « Cœur de Fer » qui a fondé le club de basket de Seirin",
+ "position": "C",
+ "stats_bars": {
+  "physical_ability": 4,
+  "special_ability": 4,
+  "spirit": 5,
+  "stamina": 3,
+  "technique": 4
+ },
+ "stats_bars_max": 5,
+ "owned": false,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Crochet de foulée",
+   "description": "Teppei Kiyoshi esquive les défenseurs d'un pas latéral, puis saute pour un tir en crochet. Réactif. Passe à une main Grâce à sa maîtrise du ballon, Teppei Kiyoshi peut transformer son Crochet de foulée en passe vers un coéquipier à portée. En possession du ballon en attaque, appuyez sur « Crochet de foulée »",
+   "is_ultimate": false,
+   "talent_text": "[Esquive latérale] Avec Réactif. Crochet céleste latéral, Teppei Kiyoshi écarte les défenseurs pour éviter la contest et stabiliser son tir. [Contrôle de distance] Le contrôle de distance très précis de Teppei Kiyoshi lui permet d'utiliser le Crochet de foulée depuis plus loin. [Main chaude] Quand Teppei Kiyoshi a la main chaude sur ses tirs en crochet, la précision à mi-distance du Crochet de foulée augmente. [Objectif du pivot] Les pivots de Teppei Kiyoshi le rendent plus difficile à garder : quand il est démarqué, la précision à mi-distance ouverte de son Crochet de foulée en pivot augmente. [Général de la raquette] Grâce à ses qualités de meneur de jeu, Teppei Kiyoshi dirige le jeu dans la raquette : ses passes réactives augmentent la précision offensive du coéquipier récepteur pendant 3 secondes."
+  },
+  {
+   "slot": 2,
+   "name": "Contre à un bras",
+   "description": "Quand l'adversaire tente un lay-up ou un dunk, Teppei Kiyoshi lève un bras très haut pour contrer son attaque. Réactif. Contre feinté Quand Teppei Kiyoshi contre l'adversaire avec Contre à un bras et active son Ultime, appuyez sur Réactif. Contre feinté pour feindre le saut du contre, puis sauter à nouveau pour contrer. En état sans ballon, appuyez sur « Contre à un bras »",
+   "is_ultimate": false,
+   "talent_text": "[Extension à un bras] En contrant, Teppei Kiyoshi écarte davantage les bras, ce qui élargit sa portée de contre. [Contre réactif] Avec Réactif. Contre feinté, si Teppei Kiyoshi effectue le second contre, sa portée de contre augmente. [Ne me sous-estime pas] Quand Teppei Kiyoshi réussit un Réactif. Contre feinté, il récupère de l'énergie d'Ultime supplémentaire."
+  },
+  {
+   "slot": 3,
+   "name": "Distribution en réception",
+   "description": "Après avoir reçu une passe dans la raquette, Teppei Kiyoshi protège le ballon d'une main, repère ses coéquipiers, puis passe. Réactif. Crochet en pivot Pendant la réception de passe, Teppei Kiyoshi active son Ultime : appuyez sur Réactif. Crochet en pivot pour feinter la passe, puis pivoter rapidement et tirer en crochet. Lorsqu'un coéquipier est en possession, maintenez « Distribution en réception »",
+   "is_ultimate": false,
+   "talent_text": "[Relais en réception] Quand la distribution en réception de Teppei Kiyoshi déclenche une Passe excellente, la précision offensive de ses coéquipiers augmente pendant 3 secondes. [Feinte réactive] Quand Teppei Kiyoshi utilise Réactif. Dunk en pivot et que le défenseur est en état de contre, la précision de son dunk augmente. [Réception lente, passe rapide] En réception, Teppei Kiyoshi arme lentement sa passe, mais le ballon part avec force et une vitesse de passe supérieure. [Attaque en pivot] Quand Teppei Kiyoshi utilise Réactif. Crochet en pivot, l'adversaire a du mal à réagir en défense et la précision à mi-distance du crochet augmente."
+  },
+  {
+   "slot": 4,
+   "name": "Dunk à une main en réception",
+   "description": "Teppei Kiyoshi se prépare à recevoir dans la raquette, saute dès la réception et termine d'un dunk à une main. Réactif. Lay-up en crochet Pendant la phase de dunk à une main, Teppei Kiyoshi active son Ultime : appuyez sur Réactif. Lay-up en crochet pour changer la position de la main dans les airs et terminer par un lay-up. Lorsqu'un coéquipier est en possession, maintenez « Dunk à une main en réception »",
+   "is_ultimate": false,
+   "talent_text": "[Contrôle et distribution] La maîtrise du ballon de Teppei Kiyoshi accélère ses passes pendant le dunk. [Conscience du ballon] Teppei Kiyoshi a une excellente conscience du ballon : quand le ballon lui est passé, il peut le recevoir et attaquer depuis plus loin. [Expérience dans la raquette] Grâce à sa grande expérience d'attaque dans la raquette, Teppei Kiyoshi améliore la précision de son Dunk à une main en réception. [Feinte en pas de saut] Quand le Dunk en réception sur pas de saut de Teppei Kiyoshi fait sauter l'adversaire, la précision à mi-distance du Crochet de foulée sur pas de saut augmente. [Avantage du pas de saut] L'avantage du pas de saut permet à Teppei Kiyoshi d'utiliser Dunk en réception sur pas de saut depuis plus loin. [Réaction rapide] Quand Teppei Kiyoshi repère instantanément une occasion de passe pendant son dunk, son risque de passe manquée diminue."
+  },
+  {
+   "slot": 5,
+   "name": "Droit de report",
+   "description": "Grâce à ses grandes mains, Teppei Kiyoshi contrôle le ballon et observe le mouvement adverse avant de s'engager.",
+   "is_ultimate": true,
+   "talent_text": "[Ancre d'équipe] La présence de Teppei Kiyoshi rassure ses coéquipiers : même menés au score, le moral reste fort et sa récupération d'énergie d'Ultime s'accélère. [Retour sur le terrain] De retour sur le terrain, Teppei Kiyoshi joue avec plus de concentration et réduit le plafond d'énergie nécessaire pour utiliser le Droit de report. [Prise à une main] La technique de Prise à une main de Teppei Kiyoshi lui permet de sécuriser les rebonds plus vite dans les airs, améliorant nettement sa compétition au rebond."
+  }
+ ],
+ "skins": [
+  {
+   "name": "Plongée sous la mer d'azur",
+   "bonus": "Tir à mi-distance +3",
+   "status": "NEW",
+   "image": "/skins/teppei-kiyoshi/plongee-sous-la-mer-d-azur.jpg"
+  },
+  {
+   "name": "T-shirt rose",
+   "bonus": "Tir à mi-distance +3",
+   "rarity": "Épique",
+   "status": "NEW",
+   "image": "/skins/teppei-kiyoshi/t-shirt-rose.jpg"
+  },
+  {
+   "name": "Maillot de Seirin",
+   "bonus": "Aucun attribut",
+   "status": "NEW",
+   "image": "/skins/teppei-kiyoshi/maillot-de-seirin.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "La promesse d'être le meilleur du Japon",
+   "members": [
+    "Teppei Kiyoshi",
+    "Junpei Hyuga"
+   ],
+   "description": "Lien à 2 joueurs (Teppei Kiyoshi, Junpei Hyuga). Talent — 0 % : Contre+1 · 10 % : Contrôle du ballon+1 · 20 % : Contre+1 · 30 % : Contre+1 · 50 % : Contrôle du ballon+2 · 100 % : Contre+2. Éveil — niv. 1 : Portée de contre+0,05 · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Portée de contre+0,05 · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Portée de contre+0,05 · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%."
+  },
+  {
+   "name": "Duel dans la raquette",
+   "members": [
+    "Teppei Kiyoshi",
+    "Atsushi Murasakibara",
+    "Taisuke Otsubo"
+   ],
+   "description": "Lien à 3 joueurs (Teppei Kiyoshi, Atsushi Murasakibara, Taisuke Otsubo). Talent — 0 % : Rebond+1 · 10 % : Dunk+1 · 20 % : Rebond+1 · 30 % : Rebond+1 · 50 % : Dunk+2 · 100 % : Rebond+2. Éveil — niv. 1 : Compétition au rebond+0,5 · niv. 2 : Précision de dunk+0,75% · niv. 3 : Compétition au rebond+0,5 · niv. 4 : Précision de dunk+0,75% · niv. 5 : Compétition au rebond+0,5 · niv. 6 : Précision de dunk+0,75%."
+  },
+  {
+   "name": "Le miracle de Seirin",
+   "members": [
+    "Teppei Kiyoshi",
+    "Junpei Hyuga",
+    "Taiga Kagami",
+    "Tetsuya Kuroko",
+    "Shun Izuki"
+   ],
+   "description": "Lien à 5 joueurs (Teppei Kiyoshi, Junpei Hyuga, Taiga Kagami, Tetsuya Kuroko, Shun Izuki). Talent — 0 % : Contre+1 · 10 % : Force+1 · 20 % : Contre+1 · 30 % : Contre+1 · 50 % : Force+2 · 100 % : Contre+2. Éveil — niv. 1 : Portée de contre+0,05 · niv. 2 : Probabilité d'arrêt+1% · niv. 3 : Portée de contre+0,05 · niv. 4 : Probabilité d'arrêt+1% · niv. 5 : Portée de contre+0,05 · niv. 6 : Probabilité d'arrêt+1%."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Forgé au combat",
+    "effect": "Rebond+5",
+    "description": "Lorsque Teppei Kiyoshi délivre une passe décisive avec une compétence de passe réactive (Passe réactive, Passe de dunk) ou marque en pivot réactif, Réactif. Crochet en pivot, Réactif. Dunk en pivot, Réactif. Lay-up en crochet), il récupère 10 points d'énergie d'Ultime supplémentaires.",
+    "index": "I"
+   },
+   {
+    "name": "Technique de crochet",
+    "effect": "Anti-contest+5",
+    "description": "Grâce à son contrôle du ballon à une main, Teppei Kiyoshi exécute plus rapidement ses tirs en crochet (Crochet de foulée, Crochet de foulée en pivot, Crochet de foulée sur pas de saut).",
+    "index": "II"
+   },
+   {
+    "name": "Toucher doux",
+    "effect": "Tir à mi-distance+5",
+    "description": "Lorsque Teppei Kiyoshi réussit un tir en crochet (Crochet de foulée, Crochet de foulée en pivot, Réactif. Crochet en pivot, Crochet de foulée sur pas de saut), sa précision au tir à mi-distance augmente définitivement de 1 % pour le reste du match, cumulable jusqu'à 5 fois.",
+    "index": "III"
+   },
+   {
+    "name": "Double enchaînement réactif",
+    "effect": "Contrôle du ballon+5",
+    "description": "Lorsque Teppei Kiyoshi utilise Réactif. Crochet en pivot ou Réactif. Lay-up en crochet, il peut à nouveau activer son Ultime pour transformer la compétence en passe.",
+    "index": "IV"
+   },
+   {
+    "name": "Puissance d'ailier",
+    "effect": "Force+5",
+    "description": "Au poste de pivot, Teppei Kiyoshi ne manque pas de force : lorsqu'il contre un dunk adverse, la probabilité d'être repoussé diminue de 10 %. De plus, chaque contre réussi augmente définitivement sa portée de contre de 0,35, jusqu'à 3 fois.",
+    "index": "V"
+   },
+   {
+    "name": "Une main couvre le ciel",
+    "effect": "Contre+5",
+    "description": "En état d'accélération, appuyez sur le bouton « Une main couvre le ciel » : Teppei Kiyoshi fait un pas en avant et s'élève. Le geste est plus lent, mais il peut contrer les tirs lointains des adversaires.",
+    "index": "VI"
+   }
+  ]
+ }
+}
