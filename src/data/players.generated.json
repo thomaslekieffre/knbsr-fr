@@ -70,6 +70,18 @@
           "atsushi-murasakibara",
           "daiki-aomine"
         ]
+      },
+      {
+        "name": "Génie prodigieux",
+        "members": [
+          "Atsushi Murasakibara",
+          "Ryota Kise"
+        ],
+        "description": "Lien à 2 joueurs (Atsushi Murasakibara, Ryota Kise). Talent — 0 % : Contre+1 · 10 % : Force+1 · 20 % : Contre+1 · 30 % : Contre+1 · 50 % : Force+2 · 100 % : Contre+2. Éveil — niv. 1 : Portée de contre+0,05 · niv. 2 : Probabilité d'arrêt+1% · niv. 3 : Portée de contre+0,05 · niv. 4 : Probabilité d'arrêt+1% · niv. 5 : Portée de contre+0,05 · niv. 6 : Probabilité d'arrêt+1%.",
+        "memberSlugs": [
+          "atsushi-murasakibara",
+          "ryota-kise"
+        ]
       }
     ],
     "sources": [
@@ -106,29 +118,32 @@
         {
           "index": "I",
           "name": "Offrande divine",
-          "description": "Chaque contre ou dunk réussi par Atsushi Murasakibara réduit de 2 points le plafond d'énergie d'Ultime du Bouclier de Zeus ou du"
+          "effect": "Contre+5",
+          "description": "Chaque contre ou dunk réussi par Atsushi Murasakibara réduit de 2 points le plafond d'énergie d'Ultime du Bouclier de Zeus ou du Marteau de Thor. (Cumulable jusqu'à 5 fois.)"
         },
         {
           "index": "II",
           "name": "Force divine",
-          "description": "Lorsqu'Atsushi Murasakibara repousse un adversaire et marque avec le Marteau de Thor, toutes ses compétences de dunk héritent"
+          "effect": "Dunk+5",
+          "description": "Lorsqu'Atsushi Murasakibara repousse un adversaire et marque avec le Marteau de Thor, toutes ses compétences de dunk héritent de la force du dieu du tonnerre, bénéficiant d'une zone de collision et d'une puissance de choc accrues."
         },
         {
           "index": "III",
           "name": "Réflexe divin",
           "effect": "Détente+5",
-          "description": "Les réflexes divins hors norme d'Atsushi Murasakibara lui permettent d'utiliser directement le Bouclier de Zeus depuis l'état figé de"
+          "description": "Les réflexes divins hors norme d'Atsushi Murasakibara lui permettent d'utiliser directement le Bouclier de Zeus depuis l'état figé de n'importe quelle compétence de contre."
         },
         {
           "index": "IV",
           "name": "Vision divine",
-          "description": "Quand Atsushi Murasakibara conteste un dunk adverse avec le Bouclier de Zeus ou Contre écrasant, sa domination de force absolue"
+          "effect": "Force+5",
+          "description": "Quand Atsushi Murasakibara conteste un dunk adverse avec le Bouclier de Zeus ou Contre écrasant, sa domination de force absolue a une certaine probabilité d'assommer l'adversaire au sol. Si l'adversaire est assommé, il obtient 10 points d'énergie supplémentaires. (Plus la force est grande, plus la probabilité est élevée.)"
         },
         {
           "index": "V",
           "name": "Domaine de Zeus",
           "effect": "Contest+5",
-          "description": "Lorsqu'Atsushi Murasakibara réussit un contre avec le Bouclier de Zeus, sa Défense à portée ultra-large génère sa propre zone de"
+          "description": "Lorsqu'Atsushi Murasakibara réussit un contre avec le Bouclier de Zeus, sa Défense à portée ultra-large génère sa propre zone de contestation. Tout attaquant touché par cette zone subit une pression défensive."
         },
         {
           "index": "VI",
@@ -213,6 +228,18 @@
           "daiki-aomine",
           "tetsuya-kuroko"
         ]
+      },
+      {
+        "name": "La poursuite des juniors",
+        "members": [
+          "Daiki Aomine",
+          "Ryota Kise"
+        ],
+        "description": "Lien à 2 joueurs (Daiki Aomine, Ryota Kise). Talent — 0 % : Détente+1 · 10 % : Contrôle du ballon+1 · 20 % : Détente+1 · 30 % : Détente+1 · 50 % : Contrôle du ballon+2 · 100 % : Détente+2. Éveil — niv. 1 : Hauteur de contre+0,05 · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Hauteur de contre+0,05 · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Hauteur de contre+0,05 · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%.",
+        "memberSlugs": [
+          "daiki-aomine",
+          "ryota-kise"
+        ]
       }
     ],
     "school": "Tôô Gakuen",
@@ -257,13 +284,13 @@
           "index": "I",
           "name": "Premier aperçu",
           "effect": "Tir à mi-distance+5",
-          "description": "Lorsque Daiki Aomine utilise une compétence Zone, celle-ci réussit à coup sûr. De plus, marquer avec une compétence Sans forme"
+          "description": "Lorsque Daiki Aomine utilise une compétence Zone, celle-ci réussit à coup sûr. De plus, marquer avec une compétence Sans forme accorde 4 points d'énergie supplémentaires, et marquer avec une compétence Zone accorde 5 points d'énergie supplémentaires."
         },
         {
           "index": "II",
           "name": "Réception éclair",
           "effect": "Contre+5",
-          "description": "Maintenez Réception éclair pour que Daiki Aomine effectue un pas sauté en arrière très rapide, attrape la passe de son coéquipier et"
+          "description": "Maintenez Réception éclair pour que Daiki Aomine effectue un pas sauté en arrière très rapide, attrape la passe de son coéquipier et percute instantanément l'adversaire."
         },
         {
           "index": "III",
@@ -275,18 +302,19 @@
           "index": "IV",
           "name": "Extrême derrière le panneau",
           "effect": "Lay-up+5",
-          "description": "Pendant l'utilisation de Dunk planant dans la zone centrale face au panier, activez l'Ultime et appuyez sur Sans forme. Extrême"
+          "description": "Pendant l'utilisation de Dunk planant dans la zone centrale face au panier, activez l'Ultime et appuyez sur Sans forme. Extrême interrompe instantanément le dunk, esquive le contre adverse dans les airs, plane jusqu'à la position extrême derrière le panneau et termine par un lay-up."
         },
         {
           "index": "V",
           "name": "Percée frénétique",
-          "description": "Les changements de rythme ultra-rapides de la percée de Daiki Aomine élargissent de 20 % la portée d'Ankle Breaker de sa"
+          "effect": "Contrôle du ballon+5",
+          "description": "Les changements de rythme ultra-rapides de la percée de Daiki Aomine élargissent de 20 % la portée d'Ankle Breaker de sa percée."
         },
         {
           "index": "VI",
           "name": "Rattrapage de l'Œil céleste",
           "effect": "Rebond+5",
-          "description": "En situation de rebond, activez l'Ultime et appuyez sur Sans forme. Tip-in de l'Œil céleste pour que Daiki Aomine saute à un bras,"
+          "description": "En situation de rebond, activez l'Ultime et appuyez sur Sans forme. Tip-in de l'Œil céleste pour que Daiki Aomine saute à un bras, attrape le rebond sans regarder le panier et termine par un lay-up."
         }
       ]
     },
@@ -367,6 +395,22 @@
           "rinnosuke-mitobe",
           "shun-izuki"
         ]
+      },
+      {
+        "name": "Prêt au combat",
+        "members": [
+          "Junpei Hyuga",
+          "Rinnosuke Mitobe",
+          "Shun Izuki",
+          "Taiga Kagami"
+        ],
+        "description": "Lien à 4 joueurs (Junpei Hyuga, Rinnosuke Mitobe, Shun Izuki, Taiga Kagami). Talent — 0 % : Tir à 3 pts+1 · 10 % : Anti-contest+1 · 20 % : Tir à 3 pts+1 · 30 % : Tir à 3 pts+1 · 50 % : Anti-contest+2 · 100 % : Tir à 3 pts+2. Éveil — niv. 1 : Précision de tir à 3 pts ouvert+0,75% · niv. 2 : Taux de résistance au contest+0,5% · niv. 3 : Précision de tir à 3 pts ouvert+0,75% · niv. 4 : Taux de résistance au contest+0,5% · niv. 5 : Précision de tir à 3 pts ouvert+0,75% · niv. 6 : Taux de résistance au contest+0,5%.",
+        "memberSlugs": [
+          "junpei-hyuga",
+          "rinnosuke-mitobe",
+          "shun-izuki",
+          "taiga-kagami"
+        ]
       }
     ],
     "school": "Lycée Seirin",
@@ -403,35 +447,38 @@
         {
           "index": "I",
           "name": "Double répartition",
-          "description": "En personnalité normale, la vitesse de récupération d'énergie de Junpei Hyûga augmente de 30 %. En personnalité agressive, elle"
+          "effect": "Anti-contest+5",
+          "description": "En personnalité normale, la vitesse de récupération d'énergie de Junpei Hyûga augmente de 30 %. En personnalité agressive, elle diminue de 20%."
         },
         {
           "index": "II",
           "name": "Dépassement acharné",
-          "description": "Lorsque Junpei Hyûga déclenche avec succès 2 fois Interception acharnée, Interception acharnée peut alors être déclenchée"
+          "effect": "Interception+5",
+          "description": "Lorsque Junpei Hyûga déclenche avec succès 2 fois Interception acharnée, Interception acharnée peut alors être déclenchée même en état de non-accélération."
         },
         {
           "index": "III",
           "name": "Portée agressive",
           "effect": "Tir à 3 pts+5",
-          "description": "En personnalité agressive, Junpei Hyûga bénéficie d'une meilleure précision et portée de tir : précision à 3 pts + 5 % et distance"
+          "description": "En personnalité agressive, Junpei Hyûga bénéficie d'une meilleure précision et portée de tir : précision à 3 pts + 5 % et distance d'atténuation à 3 pts + 2."
         },
         {
           "index": "IV",
           "name": "Pas en retrait penché",
           "effect": "Course+5",
-          "description": "Tous les tirs avec pas en retrait déclenchés lors de l'Accélération penchée et de l'Accélération agressive de Junpei Hyûga bénéficient"
+          "description": "Tous les tirs avec pas en retrait déclenchés lors de l'Accélération penchée et de l'Accélération agressive de Junpei Hyûga bénéficient d'une distance de pas en retrait accrue grâce à l'élan de l'accélération."
         },
         {
           "index": "V",
           "name": "Contre-attaque totale",
           "effect": "Contrôle du ballon+5",
-          "description": "La durée du Tir de contre-attaque de Junpei Hyûga est augmentée de 1 seconde. De plus, s'il marque avec Contre-attaque agressive, la durée"
+          "description": "La durée du Tir de contre-attaque de Junpei Hyûga est augmentée de 1 seconde. De plus, s'il marque avec Contre-attaque agressive, la durée de la personnalité agressive est prolongée de 4 secondes."
         },
         {
           "index": "VI",
           "name": "Percée et tir agressif",
-          "description": "En état de percée accélérée par la Vitesse agressive, appuyez sur Percée et tir agressif pour que Junpei Hyûga interrompe sa percée et"
+          "effect": "Tir à mi-distance+5",
+          "description": "En état de percée accélérée par la Vitesse agressive, appuyez sur Percée et tir agressif pour que Junpei Hyûga interrompe sa percée et s'élève directement pour un tir agressif."
         }
       ]
     },
@@ -555,36 +602,37 @@
           "index": "I",
           "name": "Désir de l'Œil du Faucon",
           "effect": "Dribble+5",
-          "description": "Kazunari Takao se consacre pleinement au match pour entrer plus tôt dans l'état de l'Œil du Faucon. Le plafond d'Ultime est réduit"
+          "description": "Kazunari Takao se consacre pleinement au match pour entrer plus tôt dans l'état de l'Œil du Faucon. Le plafond d'Ultime est réduit de 20 points. De plus, toute action brillante lui accorde 2 points d'énergie supplémentaires."
         },
         {
           "index": "II",
           "name": "Frappe éclair en piqué du Faucon",
-          "description": "Pendant Pas en piqué, appuyez sur Frappe en piqué du Faucon pour que Kazunari Takao, au moment de l'atterrissage, plonge pour"
+          "effect": "Interception+5",
+          "description": "Pendant Pas en piqué, appuyez sur Frappe en piqué du Faucon pour que Kazunari Takao, au moment de l'atterrissage, plonge pour intercepter l'adversaire. Si l'interception réussit, le vol du ballon est garanti."
         },
         {
           "index": "III",
           "name": "Le Faucon domine tout",
           "effect": "Contrôle du ballon+5",
-          "description": "En état d'Œil du Faucon, Kazunari Takao peut rapidement localiser un coéquipier parfaitement ouvert (aucun adversaire dans un"
+          "description": "En état d'Œil du Faucon, Kazunari Takao peut rapidement localiser un coéquipier parfaitement ouvert (aucun adversaire dans un qualité (vitesse de passe +5, distance de sécurité de passe +5 m). De plus, le coéquipier recevant la passe voit sa précision à mi-distance et à 3 pts augmenter de 5 % pendant 2 secondes."
         },
         {
           "index": "IV",
           "name": "Lay-up du Faucon",
           "effect": "Lay-up+5",
-          "description": "En état d'Œil du Faucon, Kazunari Takao peut anticiper la position du panier à l'avance, offrant à ses compétences de type Lay-up"
+          "description": "En état d'Œil du Faucon, Kazunari Takao peut anticiper la position du panier à l'avance, offrant à ses compétences de type Lay-up en frappe du Faucon un relâche plus rapide."
         },
         {
           "index": "V",
           "name": "Faucon attrapant l'hirondelle",
           "effect": "Course+5",
-          "description": "Pendant Pas en piqué, même dans les airs, Kazunari Takao peut instantanément changer de mouvement pour intercepter les passes"
+          "description": "Pendant Pas en piqué, même dans les airs, Kazunari Takao peut instantanément changer de mouvement pour intercepter les passes adverses. Chaque interception réussie augmente sa probabilité d'interception de 2 % pour ce match. (Cumulable jusqu'à 5 fois.)"
         },
         {
           "index": "VI",
           "name": "Frappe du Faucon en piqué",
           "effect": "Anti-contest+5",
-          "description": "Pendant Pas en piqué, maintenez Frappe du Faucon en piqué pour que Kazunari Takao, au moment de la réception du ballon à"
+          "description": "Pendant Pas en piqué, maintenez Frappe du Faucon en piqué pour que Kazunari Takao, au moment de la réception du ballon à l'atterrissage, se redresse instantanément pour un lay-up plus rapide."
         }
       ]
     },
@@ -655,13 +703,15 @@
       {
         "name": "L'élite bleue",
         "members": [
+          "Ryota Kise",
           "Yukio Kasamatsu",
           "Mitsuhiro Hayakawa",
           "Yoshitaka Moriyama",
           "Koji Kobori"
         ],
-        "description": "Lien à 5 joueurs (Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Force+1 · 10 % : Contre+1 · 20 % : Force+1 · 30 % : Force+1 · 50 % : Contre+2 · 100 % : Force+2. Éveil — niv. 1 : Probabilité d'arrêt+1% · niv. 2 : Portée de contre+0,05 · niv. 3 : Probabilité d'arrêt+1% · niv. 4 : Portée de contre+0,05 · niv. 5 : Probabilité d'arrêt+1% · niv. 6 : Portée de contre+0,05.",
+        "description": "Lien à 5 joueurs (Ryota Kise, Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Force+1 · 10 % : Contre+1 · 20 % : Force+1 · 30 % : Force+1 · 50 % : Contre+2 · 100 % : Force+2. Éveil — niv. 1 : Probabilité d'arrêt+1% · niv. 2 : Portée de contre+0,05 · niv. 3 : Probabilité d'arrêt+1% · niv. 4 : Portée de contre+0,05 · niv. 5 : Probabilité d'arrêt+1% · niv. 6 : Portée de contre+0,05.",
         "memberSlugs": [
+          "ryota-kise",
           "yukio-kasamatsu",
           "mitsuhiro-hayakawa",
           "yoshitaka-moriyama",
@@ -704,13 +754,13 @@
           "index": "I",
           "name": "Récompense du ciel",
           "effect": "Rebond+5",
-          "description": "Si Koji Kobori est en position désavantagée lors du Box-out et qu'il est poussé sans déclencher Box-out pivot par élan, la"
+          "description": "Si Koji Kobori est en position désavantagée lors du Box-out et qu'il est poussé sans déclencher Box-out pivot par élan, la probabilité de déclenchement cumule 3 % jusqu'à ce que Box-out pivot par élan soit utilisé. (La probabilité cumulée se réinitialise après déclenchement.)"
         },
         {
           "index": "II",
           "name": "Tir rapide chargé",
           "effect": "Tir à courte distance+5",
-          "description": "Le Réception et Tir rapide et le Tir rapide à l'atterrissage de Koji Kobori adoptent une posture accroupie, avec une vitesse de saut et de tir"
+          "description": "Le Réception et Tir rapide et le Tir rapide à l'atterrissage de Koji Kobori adoptent une posture accroupie, avec une vitesse de saut et de tir accrues."
         },
         {
           "index": "III",
@@ -722,19 +772,19 @@
           "index": "IV",
           "name": "Expansion de la Zone",
           "effect": "Interception+5",
-          "description": "La zone de réponse d'Interception sous le panier s'étend jusqu'à la ligne des 3 pts. De plus, si le passeur vient de prendre un rebond dans"
+          "description": "La zone de réponse d'Interception sous le panier s'étend jusqu'à la ligne des 3 pts. De plus, si le passeur vient de prendre un rebond dans les 2 secondes, la probabilité d'interception est augmentée de 5%."
         },
         {
           "index": "V",
           "name": "Destin lié au panneau",
           "effect": "Détente+5",
-          "description": "Chaque fois que Koji Kobori réussit un rebond avec Rebond vertical à deux bras, sa portée de rebond augmente de 0,2 et son attribut"
+          "description": "Chaque fois que Koji Kobori réussit un rebond avec Rebond vertical à deux bras, sa portée de rebond augmente de 0,2 et son attribut de contest de Box-out augmente de 1, jusqu'à 5 fois par match."
         },
         {
           "index": "VI",
           "name": "Tir rapide sous le panier",
           "effect": "Anti-contest+5",
-          "description": "Koji Kobori débloque une capacité de post-up individuel. Dans la raquette, appuyez sur Tir rapide sous le panier pour qu'il saute rapidement"
+          "description": "Koji Kobori débloque une capacité de post-up individuel. Dans la raquette, appuyez sur Tir rapide sous le panier pour qu'il saute rapidement et termine par un tir."
         }
       ]
     },
@@ -838,19 +888,19 @@
           "index": "I",
           "name": "Maîtrise acquise",
           "effect": "Contrôle du ballon+5",
-          "description": "Chaque fois que Kôki Furihata réussit une interception dans ce match, sa probabilité d'interception et sa probabilité d'interception"
+          "description": "Chaque fois que Kôki Furihata réussit une interception dans ce match, sa probabilité d'interception et sa probabilité d'interception sécurisée augmentent de 1 %, cumulable jusqu'à 5 fois."
         },
         {
           "index": "II",
           "name": "Lay-up en contre-attaque",
           "effect": "Lay-up+5",
-          "description": "Lorsque Kôki Furihata réussit une interception avant que l'adversaire ne franchisse la ligne des 3 pts, appuyez sur Lay-up en"
+          "description": "Lorsque Kôki Furihata réussit une interception avant que l'adversaire ne franchisse la ligne des 3 pts, appuyez sur Lay-up en contre-attaque pour qu'il effectue un lay-up plus rapide."
         },
         {
           "index": "III",
           "name": "Garde prudente",
           "effect": "Contest+5",
-          "description": "Pendant 3 secondes après une interception réussie, les passes prudentes de Kôki Furihata bénéficient d'une distance de sécurité de"
+          "description": "Pendant 3 secondes après une interception réussie, les passes prudentes de Kôki Furihata bénéficient d'une distance de sécurité de passe accrue et d'une probabilité d'interception subie réduite."
         },
         {
           "index": "IV",
@@ -862,12 +912,13 @@
           "index": "V",
           "name": "Rythme lent",
           "effect": "Dribble+5",
-          "description": "En ralentissant son rythme de dribble, Kôki Furihata calme ses coéquipiers. Lorsqu'ils reçoivent sa passe, leur précision à"
+          "description": "En ralentissant son rythme de dribble, Kôki Furihata calme ses coéquipiers. Lorsqu'ils reçoivent sa passe, leur précision à mi-distance et à 3 pts augmente de 5%. De plus, si la passe débouche sur un panier, Kôki Furihata récupère 5 points d'énergie d'Ultime supplémentaires."
         },
         {
           "index": "VI",
           "name": "Interception flash extrême",
-          "description": "En état d'Accélération extrême, appuyez sur Interception flash extrême pour que Kôki Furihata intercepte l'adversaire à une vitesse"
+          "effect": "Interception+5",
+          "description": "En état d'Accélération extrême, appuyez sur Interception flash extrême pour que Kôki Furihata intercepte l'adversaire à une vitesse encore plus grande."
         }
       ]
     },
@@ -946,6 +997,18 @@
           "kosuke-wakamatsu",
           "daiki-aomine"
         ]
+      },
+      {
+        "name": "Combat enflammé",
+        "members": [
+          "Kosuke Wakamatsu",
+          "ZONE Taiga Kagami"
+        ],
+        "description": "Lien à 2 joueurs (Kosuke Wakamatsu, ZONE Taiga Kagami). Talent — 0 % : Contre+1 · 10 % : Force+1 · 20 % : Contre+1 · 30 % : Contre+1 · 50 % : Force+2 · 100 % : Contre+2. Éveil — niv. 1 : Portée de contre+0,05 · niv. 2 : Probabilité d'arrêt+1% · niv. 3 : Portée de contre+0,05 · niv. 4 : Probabilité d'arrêt+1% · niv. 5 : Portée de contre+0,05 · niv. 6 : Probabilité d'arrêt+1%.",
+        "memberSlugs": [
+          "kosuke-wakamatsu",
+          "zone-taiga-kagami"
+        ]
       }
     ],
     "sources": [
@@ -982,37 +1045,38 @@
         {
           "index": "I",
           "name": "Colère facile",
-          "description": "La personnalité impulsive de Kôsuke Wakamatsu le rend plus facile à irriter, le faisant entrer dans l'état Déchaînement. Plafond d'énergie"
+          "effect": "Anti-contest+5",
+          "description": "La personnalité impulsive de Kôsuke Wakamatsu le rend plus facile à irriter, le faisant entrer dans l'état Déchaînement. Plafond d'énergie d'Ultime réduit. Taux de récupération d'énergie +25 % hors état Déchaînement."
         },
         {
           "index": "II",
           "name": "Contre en poursuite",
           "effect": "Contre+5",
-          "description": "Face à un lay-up ou un dunk déjà devant lui, Kôsuke Wakamatsu saute instantanément pour contrer du côté de"
+          "description": "Face à un lay-up ou un dunk déjà devant lui, Kôsuke Wakamatsu saute instantanément pour contrer du côté de l'adversaire."
         },
         {
           "index": "III",
           "name": "Fureur éternelle",
           "effect": "Tir à mi-distance+5",
-          "description": "Pendant la durée de l'Ultime, si Kôsuke Wakamatsu utilise une action de compétence dans l'état Déchaînement pour obtenir"
+          "description": "Pendant la durée de l'Ultime, si Kôsuke Wakamatsu utilise une action de compétence dans l'état Déchaînement pour obtenir une action brillante, la durée de l'Ultime est prolongée de 3 s."
         },
         {
           "index": "IV",
           "name": "Réception et tomahawk en foulée",
           "effect": "Course+5",
-          "description": "Dans l'état Déchaînement, maintenez le bouton Réception et tomahawk en foulée pour que Kôsuke Wakamatsu, au moment de"
+          "description": "Dans l'état Déchaînement, maintenez le bouton Réception et tomahawk en foulée pour que Kôsuke Wakamatsu, au moment de la réception, effectue un pas en avant, saute et termine par un dunk tomahawk."
         },
         {
           "index": "V",
           "name": "Esprit indomptable",
           "effect": "Détente+5",
-          "description": "Kôsuke Wakamatsu refuse de laisser la victoire à son adversaire. Si Rage déchaînée est activée alors que son équipe est en retard au score,"
+          "description": "Kôsuke Wakamatsu refuse de laisser la victoire à son adversaire. Si Rage déchaînée est activée alors que son équipe est en retard au score, la durée de l'Ultime est prolongée de 2 s supplémentaires."
         },
         {
           "index": "VI",
           "name": "Reprise à deux mains",
           "effect": "Rebond+5",
-          "description": "Kôsuke Wakamatsu est désireux d'aider son équipe à percer. Dans l'état Déchaînement, lorsqu'il lutte pour un rebond"
+          "description": "Kôsuke Wakamatsu est désireux d'aider son équipe à percer. Dans l'état Déchaînement, lorsqu'il lutte pour un rebond offensif, appuyez sur Reprise à deux mains pour qu'il saute rapidement, attrape le rebond à deux mains et effectue une reprise au panier."
         }
       ]
     },
@@ -1134,37 +1198,37 @@
           "index": "I",
           "name": "Vif comme le vent",
           "effect": "Rebond+5",
-          "description": "Chaque fois que Liu Wei effectue un contre ou lutte pour un rebond (y compris les rebonds offensifs et défensifs), s'il n'est pas"
+          "description": "Chaque fois que Liu Wei effectue un contre ou lutte pour un rebond (y compris les rebonds offensifs et défensifs), s'il n'est pas renversé, il peut s'ajuster dans les airs et utiliser Sprint du vent directement à l'atterrissage."
         },
         {
           "index": "II",
           "name": "Rapide comme la foudre",
           "effect": "Contre+5",
-          "description": "Liu Wei penche davantage son centre de gravité vers l'avant. En utilisant Sprint du vent, il s'élance vers l'avant sur une plus grande"
+          "description": "Liu Wei penche davantage son centre de gravité vers l'avant. En utilisant Sprint du vent, il s'élance vers l'avant sur une plus grande distance, avec la rapidité de la foudre."
         },
         {
           "index": "III",
           "name": "Immobile comme la montagne",
           "effect": "Contest+5",
-          "description": "Face aux dunks et lay-ups adverses, Liu Wei, grâce à sa stature imposante, garde le panier comme une montagne. Sa probabilité d'être"
+          "description": "Face aux dunks et lay-ups adverses, Liu Wei, grâce à sa stature imposante, garde le panier comme une montagne. Sa probabilité d'être percuté est réduite de 10 %, rendant difficile pour l'adversaire de le déplacer."
         },
         {
           "index": "IV",
           "name": "Agressif comme le feu",
           "effect": "Détente+5",
-          "description": "Lorsque Liu Wei est en état de déséquilibre après un contre subi (y compris sur un tir, un lay-up ou un dunk), appuyez sur Sprint du"
+          "description": "Lorsque Liu Wei est en état de déséquilibre après un contre subi (y compris sur un tir, un lay-up ou un dunk), appuyez sur Sprint du vent pour qu'il ajuste sa posture avec la rapidité du feu et entre instantanément dans l'état Sprint du vent."
         },
         {
           "index": "V",
           "name": "Posé comme la forêt",
           "effect": "Force+5",
-          "description": "La nature calme et posée de Liu Wei l'amène à analyser sérieusement son utilisation de Sprint du vent, lui permettant de l'activer plus"
+          "description": "La nature calme et posée de Liu Wei l'amène à analyser sérieusement son utilisation de Sprint du vent, lui permettant de l'activer plus rapidement (réduction du plafond d'énergie de 10). De plus, toute action brillante réalisée dans la seconde suivant l'utilisation de l'Ultime lui accorde 10 points d'énergie supplémentaires."
         },
         {
           "index": "VI",
           "name": "Insaisissable comme l'ombre",
           "effect": "Tir à mi-distance+5",
-          "description": "Liu Wei abaisse légèrement son centre de gravité pour se préparer à marquer. En s'appuyant sur l'élan de la réception, il améliore le"
+          "description": "Liu Wei abaisse légèrement son centre de gravité pour se préparer à marquer. En s'appuyant sur l'élan de la réception, il améliore le relâche de ses tirs flottants. Le nombre d'utilisations de l'Ultime est augmenté de 1."
         }
       ]
     },
@@ -1242,6 +1306,24 @@
         "memberSlugs": [
           "miracle-tetsuya-kuroko",
           "daiki-aomine"
+        ]
+      },
+      {
+        "name": "Accueillir la victoire",
+        "members": [
+          "Miracle Tetsuya Kuroko",
+          "Teppei Kiyoshi",
+          "ZONE Taiga Kagami",
+          "Junpei Hyuga",
+          "Shun Izuki"
+        ],
+        "description": "Lien à 5 joueurs (Miracle Tetsuya Kuroko, Teppei Kiyoshi, ZONE Taiga Kagami, Junpei Hyuga, Shun Izuki). Talent — 0 % : Anti-contest+1 · 10 % : Tir à mi-distance+1 · 20 % : Anti-contest+1 · 30 % : Anti-contest+1 · 50 % : Tir à mi-distance+2 · 100 % : Anti-contest+2. Éveil — niv. 1 : Taux de résistance au contest+0,5% · niv. 2 : Précision de tir mi-distance ouvert+0,75% · niv. 3 : Taux de résistance au contest+0,5% · niv. 4 : Précision de tir mi-distance ouvert+0,75% · niv. 5 : Taux de résistance au contest+0,5% · niv. 6 : Précision de tir mi-distance ouvert+0,75%.",
+        "memberSlugs": [
+          "miracle-tetsuya-kuroko",
+          "teppei-kiyoshi",
+          "zone-taiga-kagami",
+          "junpei-hyuga",
+          "shun-izuki"
         ]
       }
     ],
@@ -1342,13 +1424,15 @@
       {
         "name": "L'élite bleue",
         "members": [
+          "Ryota Kise",
           "Yukio Kasamatsu",
           "Mitsuhiro Hayakawa",
           "Yoshitaka Moriyama",
           "Koji Kobori"
         ],
-        "description": "Lien à 5 joueurs (Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Rebond+1 · 10 % : Dunk+1 · 20 % : Rebond+1 · 30 % : Rebond+1 · 50 % : Dunk+2 · 100 % : Rebond+2. Éveil — niv. 1 : Compétition au rebond+0,5 · niv. 2 : Précision de dunk+0,75% · niv. 3 : Compétition au rebond+0,5 · niv. 4 : Précision de dunk+0,75% · niv. 5 : Compétition au rebond+0,5 · niv. 6 : Précision de dunk+0,75%.",
+        "description": "Lien à 5 joueurs (Ryota Kise, Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Rebond+1 · 10 % : Dunk+1 · 20 % : Rebond+1 · 30 % : Rebond+1 · 50 % : Dunk+2 · 100 % : Rebond+2. Éveil — niv. 1 : Compétition au rebond+0,5 · niv. 2 : Précision de dunk+0,75% · niv. 3 : Compétition au rebond+0,5 · niv. 4 : Précision de dunk+0,75% · niv. 5 : Compétition au rebond+0,5 · niv. 6 : Précision de dunk+0,75%.",
         "memberSlugs": [
+          "ryota-kise",
           "yukio-kasamatsu",
           "mitsuhiro-hayakawa",
           "yoshitaka-moriyama",
@@ -1404,31 +1488,31 @@
           "index": "II",
           "name": "Accélération explosive",
           "effect": "Course+5",
-          "description": "Lorsque le niveau de Fougue de Mitsuhiro Hayakawa atteint le niveau 2, l'Accélération brûlante évolue en Accélération"
+          "description": "Lorsque le niveau de Fougue de Mitsuhiro Hayakawa atteint le niveau 2, l'Accélération brûlante évolue en Accélération explosive, avec des mouvements plus sauvages pour une vitesse d'accélération encore plus rapide."
         },
         {
           "index": "III",
           "name": "Contrôle de la possession",
           "effect": "Contest+5",
-          "description": "À mesure que le niveau de Fougue de Mitsuhiro Hayakawa augmente, sa portée de ramassage en état d'Accélération brûlante"
+          "description": "À mesure que le niveau de Fougue de Mitsuhiro Hayakawa augmente, sa portée de ramassage en état d'Accélération brûlante s'améliore de 0,2 par niveau."
         },
         {
           "index": "IV",
           "name": "Dunk poster en réception rapide",
           "effect": "Contre+5",
-          "description": "Lorsque le niveau de Fougue de Mitsuhiro Hayakawa atteint le niveau 3, maintenez Dunk poster en réception rapide pour qu'il se"
+          "description": "Lorsque le niveau de Fougue de Mitsuhiro Hayakawa atteint le niveau 3, maintenez Dunk poster en réception rapide pour qu'il se prépare à recevoir le ballon. Dès la réception de la passe de son coéquipier, il saute directement pour un Dunk poster."
         },
         {
           "index": "V",
           "name": "Apothéose des six niveaux",
           "effect": "Détente+5",
-          "description": "Le nombre d'actions brillantes requis pour le niveau 6 de Fougue de Mitsuhiro Hayakawa est réduit de 1. De plus, lorsque son niveau de"
+          "description": "Le nombre d'actions brillantes requis pour le niveau 6 de Fougue de Mitsuhiro Hayakawa est réduit de 1. De plus, lorsque son niveau de compact et Rebond ardent à deux bras peuvent être déclenchées sans être en état d'accélération. (L'effet d'éveil ne se déclenche que si le talent Niveau limite est débloqué.)"
         },
         {
           "index": "VI",
           "name": "Pivot en zone morte",
           "effect": "Dunk+5",
-          "description": "Mitsuhiro Hayakawa fait évoluer sa technique de dunk. Lorsqu'il débloque la compétence Dunk poster brûlant en zone morte, la"
+          "description": "Mitsuhiro Hayakawa fait évoluer sa technique de dunk. Lorsqu'il débloque la compétence Dunk poster brûlant en zone morte, la compétence Dunk poster en pivot arrière peut également être utilisée dans la zone morte."
         }
       ]
     },
@@ -1501,13 +1585,15 @@
       {
         "name": "Reprendre du poil de la bête",
         "members": [
+          "Tetsuya Kuroko",
           "Taiga Kagami",
           "Junpei Hyuga",
           "Rinnosuke Mitobe",
           "Shun Izuki"
         ],
-        "description": "Lien à 5 joueurs (Taiga Kagami, Junpei Hyuga, Rinnosuke Mitobe, Shun Izuki). Talent — 0 % : Force+1 · 10 % : Contre+1 · 20 % : Force+1 · 30 % : Force+1 · 50 % : Contre+2 · 100 % : Force+2. Éveil — niv. 1 : Probabilité d'arrêt+1% · niv. 2 : Portée de contre+0,05 · niv. 3 : Probabilité d'arrêt+1% · niv. 4 : Portée de contre+0,05 · niv. 5 : Probabilité d'arrêt+1% · niv. 6 : Portée de contre+0,05.",
+        "description": "Lien à 5 joueurs (Tetsuya Kuroko, Taiga Kagami, Junpei Hyuga, Rinnosuke Mitobe, Shun Izuki). Talent — 0 % : Force+1 · 10 % : Contre+1 · 20 % : Force+1 · 30 % : Force+1 · 50 % : Contre+2 · 100 % : Force+2. Éveil — niv. 1 : Probabilité d'arrêt+1% · niv. 2 : Portée de contre+0,05 · niv. 3 : Probabilité d'arrêt+1% · niv. 4 : Portée de contre+0,05 · niv. 5 : Probabilité d'arrêt+1% · niv. 6 : Portée de contre+0,05.",
         "memberSlugs": [
+          "tetsuya-kuroko",
           "taiga-kagami",
           "junpei-hyuga",
           "rinnosuke-mitobe",
@@ -1562,25 +1648,25 @@
           "index": "III",
           "name": "Dans l'œuf",
           "effect": "Force+5",
-          "description": "Rinnosuke Mitobe étouffe les attaques adverses dès le début. Chaque fois qu'il arrête l'adversaire avec Marquage exemplaire, la"
+          "description": "Rinnosuke Mitobe étouffe les attaques adverses dès le début. Chaque fois qu'il arrête l'adversaire avec Marquage exemplaire, la zone de collision de Marquage exemplaire augmente de 0,1 et la probabilité d'arrêt subi de 3 %, cumulable jusqu'à 5 fois par match."
         },
         {
           "index": "IV",
           "name": "Dunk en pas sauté",
           "effect": "Dunk+5",
-          "description": "Lorsqu'il utilise Dunk à une main en coupe, Rinnosuke Mitobe adopte un mouvement de Dunk en pas sauté plus rapide. La distance de"
+          "description": "Lorsqu'il utilise Dunk à une main en coupe, Rinnosuke Mitobe adopte un mouvement de Dunk en pas sauté plus rapide. La distance de déclenchement est augmentée de 0,5 m, lui permettant d'utiliser la compétence depuis plus loin."
         },
         {
           "index": "V",
           "name": "Défense combinée sous le panier",
           "effect": "Rebond+5",
-          "description": "Lorsque Rinnosuke Mitobe réussit à perturber l'attaque adverse avec la compétence Contest à deux bras, sa portée de rebond augmente"
+          "description": "Lorsque Rinnosuke Mitobe réussit à perturber l'attaque adverse avec la compétence Contest à deux bras, sa portée de rebond augmente de 0,5 et sa valeur de compétition au rebond de 5 pendant 2 secondes."
         },
         {
           "index": "VI",
           "name": "Pivot arrière féroce",
           "effect": "Contrôle du ballon+5",
-          "description": "Rinnosuke Mitobe utilise un Pivot arrière féroce et rapide. Pendant ce Pivot arrière, il peut enchaîner avec la compétence Tir en crochet"
+          "description": "Rinnosuke Mitobe utilise un Pivot arrière féroce et rapide. Pendant ce Pivot arrière, il peut enchaîner avec la compétence Tir en crochet arrêté avec pas en retrait."
         }
       ]
     },
@@ -1695,36 +1781,38 @@
         {
           "index": "I",
           "name": "Relever le défi",
-          "description": "Face à des adversaires puissants, Ryô Sakurai libère son esprit de compétition et donne le meilleur de lui-même. Chacune de ses"
+          "effect": "Anti-contest+5",
+          "description": "Face à des adversaires puissants, Ryô Sakurai libère son esprit de compétition et donne le meilleur de lui-même. Chacune de ses à 3 pts ouverts de 0,5 %, cumulable jusqu'à 10 fois) ; chaque action brillante de son adversaire direct lui confère 1 cumul de Cœur défensif (chaque cumul améliore le taux de contest de 0,5 %, cumulable jusqu'à 10 fois)."
         },
         {
           "index": "II",
           "name": "Inattendu",
           "effect": "Contrôle du ballon+5",
-          "description": "En sprint, Ryô Sakurai exploite pleinement son élan d'accélération. Ses Réception en foulée et tir instantané et Feinte en grande"
+          "description": "En sprint, Ryô Sakurai exploite pleinement son élan d'accélération. Ses Réception en foulée et tir instantané et Feinte en grande foulée couvrent une plus grande distance."
         },
         {
           "index": "III",
           "name": "Pression implacable",
           "effect": "Contest+5",
-          "description": "Ryô Sakurai possède une excellente conscience défensive et une solide technique défensive, lui permettant d'entrer en marquage en"
+          "description": "Ryô Sakurai possède une excellente conscience défensive et une solide technique défensive, lui permettant d'entrer en marquage en sprint sans réduire sa vitesse de déplacement."
         },
         {
           "index": "IV",
           "name": "Assaut fulgurant",
+          "effect": "Tir à 3 pts+5",
           "description": "Les années d'entraînement accumulé de Ryô Sakurai accélèrent encore le relâche de ses tirs rapides."
         },
         {
           "index": "V",
           "name": "Victoire par surprise",
           "effect": "Dribble+5",
-          "description": "Doté d'un QI basket exceptionnel, Ryô Sakurai réinitialise immédiatement le temps de recharge d'Accélération d'assaut lorsqu'il utilise"
+          "description": "Doté d'un QI basket exceptionnel, Ryô Sakurai réinitialise immédiatement le temps de recharge d'Accélération d'assaut lorsqu'il utilise Feinte et passe éclair en percée pour faire sauter un adversaire ; sa prochaine accélération bénéficie alors d'un bonus d'accélération supplémentaire de 5%."
         },
         {
           "index": "VI",
           "name": "Capitaine d'assaut",
           "effect": "Tir à mi-distance+5",
-          "description": "Lorsqu'il utilise « Feinte et passe éclair en percée », appuyez sur Capitaine d'assaut pour que Ryô Sakurai se prépare à l'atterrissage"
+          "description": "Lorsqu'il utilise « Feinte et passe éclair en percée », appuyez sur Capitaine d'assaut pour que Ryô Sakurai se prépare à l'atterrissage dans les airs et accélère immédiatement en courant après l'atterrissage."
         }
       ]
     },
@@ -1795,13 +1883,15 @@
       {
         "name": "L'élite bleue",
         "members": [
+          "Ryota Kise",
           "Yukio Kasamatsu",
           "Mitsuhiro Hayakawa",
           "Yoshitaka Moriyama",
           "Koji Kobori"
         ],
-        "description": "Lien à 5 joueurs (Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Tir à mi-distance+1 · 10 % : Contrôle du ballon+1 · 20 % : Tir à mi-distance+1 · 30 % : Tir à mi-distance+1 · 50 % : Contrôle du ballon+2 · 100 % : Tir à mi-distance+2. Éveil — niv. 1 : Précision de tir mi-distance ouvert+0,75% · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Précision de tir mi-distance ouvert+0,75% · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Précision de tir mi-distance ouvert+0,75% · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%.",
+        "description": "Lien à 5 joueurs (Ryota Kise, Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Tir à mi-distance+1 · 10 % : Contrôle du ballon+1 · 20 % : Tir à mi-distance+1 · 30 % : Tir à mi-distance+1 · 50 % : Contrôle du ballon+2 · 100 % : Tir à mi-distance+2. Éveil — niv. 1 : Précision de tir mi-distance ouvert+0,75% · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Précision de tir mi-distance ouvert+0,75% · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Précision de tir mi-distance ouvert+0,75% · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%.",
         "memberSlugs": [
+          "ryota-kise",
           "yukio-kasamatsu",
           "mitsuhiro-hayakawa",
           "yoshitaka-moriyama",
@@ -1850,7 +1940,7 @@
           "index": "I",
           "name": "Mimique polyvalente",
           "effect": "Lay-up+5",
-          "description": "Chaque fois que Ryôta Kise marque avec une compétence de Copie différente, la précision de toutes ses compétences de Copie"
+          "description": "Chaque fois que Ryôta Kise marque avec une compétence de Copie différente, la précision de toutes ses compétences de Copie augmente de 1 % pour ce match. L'effet peut se cumuler indéfiniment en utilisant différentes compétences de Copie."
         },
         {
           "index": "II",
@@ -1861,24 +1951,26 @@
         {
           "index": "III",
           "name": "Passe enfilant l'aiguille",
-          "description": "Lorsque l'adversaire utilise une compétence actuellement copiée par Ryôta Kise et effectue une passe offensive avec cette"
+          "effect": "Interception+5",
+          "description": "Lorsque l'adversaire utilise une compétence actuellement copiée par Ryôta Kise et effectue une passe offensive avec cette d'interception +8 % et d'une portée d'interception +0,5 m contre cette passe. De plus, si l'interception réussit, le temps de recharge actuel de l'Ultime est réduit de 5 secondes."
         },
         {
           "index": "IV",
           "name": "Marcheur du vent",
           "effect": "Dribble+5",
-          "description": "Lorsque Ryôta Kise déclenche 3 fois la compétence Foulée du vent, son dribble de base est définitivement remplacé par celui de Foulée du"
+          "description": "Lorsque Ryôta Kise déclenche 3 fois la compétence Foulée du vent, son dribble de base est définitivement remplacé par celui de Foulée du vent pour le reste du match."
         },
         {
           "index": "V",
           "name": "Copie totale",
           "effect": "Contrôle du ballon+5",
-          "description": "Si une compétence offensive adverse comporte un mécanisme d'Ankle Breaker, Ryôta Kise conserve ce mécanisme après l'avoir copiée, la"
+          "description": "Si une compétence offensive adverse comporte un mécanisme d'Ankle Breaker, Ryôta Kise conserve ce mécanisme après l'avoir copiée, la base de son propre attribut de Passe et Contrôle. De plus, s'il réussit à faire tomber l'adversaire, sa précision offensive augmente de 5 % pour cette action."
         },
         {
           "index": "VI",
           "name": "Tomahawk instantané",
-          "description": "Maintenez Tomahawk instantané pour que Ryôta Kise effectue un pas sauté vers l'avant pour attraper la passe de son coéquipier,"
+          "effect": "Dunk+5",
+          "description": "Maintenez Tomahawk instantané pour que Ryôta Kise effectue un pas sauté vers l'avant pour attraper la passe de son coéquipier, puis termine par un tomahawk. De plus, pendant la phase de pas sauté vers l'avant, il peut enchaîner avec des compétences copiées."
         }
       ]
     },
@@ -1949,13 +2041,15 @@
       {
         "name": "Élèves de première",
         "members": [
+          "Shun Izuki",
           "Junpei Hyuga",
           "Rinnosuke Mitobe",
           "Shinji Koganei",
           "Satoshi Tsuchida"
         ],
-        "description": "Lien à 5 joueurs (Junpei Hyuga, Rinnosuke Mitobe, Shinji Koganei, Satoshi Tsuchida). Talent — 0 % : Rebond+1 · 10 % : Dunk+1 · 20 % : Rebond+1 · 30 % : Rebond+1 · 50 % : Dunk+2 · 100 % : Rebond+2. Éveil — niv. 1 : Compétition au rebond+0,5 · niv. 2 : Précision de dunk+0,75% · niv. 3 : Compétition au rebond+0,5 · niv. 4 : Précision de dunk+0,75% · niv. 5 : Compétition au rebond+0,5 · niv. 6 : Précision de dunk+0,75%.",
+        "description": "Lien à 5 joueurs (Shun Izuki, Junpei Hyuga, Rinnosuke Mitobe, Shinji Koganei, Satoshi Tsuchida). Talent — 0 % : Rebond+1 · 10 % : Dunk+1 · 20 % : Rebond+1 · 30 % : Rebond+1 · 50 % : Dunk+2 · 100 % : Rebond+2. Éveil — niv. 1 : Compétition au rebond+0,5 · niv. 2 : Précision de dunk+0,75% · niv. 3 : Compétition au rebond+0,5 · niv. 4 : Précision de dunk+0,75% · niv. 5 : Compétition au rebond+0,5 · niv. 6 : Précision de dunk+0,75%.",
         "memberSlugs": [
+          "shun-izuki",
           "junpei-hyuga",
           "rinnosuke-mitobe",
           "shinji-koganei",
@@ -2010,25 +2104,25 @@
           "index": "III",
           "name": "La pratique rend parfait",
           "effect": "Tir à mi-distance+5",
-          "description": "Chaque fois que Satoshi Tsuchida marque avec une compétence de Tir en pas de retrait au cours d'un match, sa précision à"
+          "description": "Chaque fois que Satoshi Tsuchida marque avec une compétence de Tir en pas de retrait au cours d'un match, sa précision à mi-distance augmente de 1 %, cumulable jusqu'à 5 fois."
         },
         {
           "index": "IV",
           "name": "Pas en retrait rapide",
           "effect": "Anti-contest+5",
-          "description": "Les pas agiles de Satoshi Tsuchida lui confèrent une vitesse de retrait plus rapide lors de l'utilisation des compétences de tir avec pas en"
+          "description": "Les pas agiles de Satoshi Tsuchida lui confèrent une vitesse de retrait plus rapide lors de l'utilisation des compétences de tir avec pas en retrait."
         },
         {
           "index": "V",
           "name": "Encore une fois",
           "effect": "Dunk+5",
-          "description": "Même si son Tomahawk en vol est contré par l'adversaire, Satoshi Tsuchida ne se décourage pas et récupère 20 points d'énergie"
+          "description": "Même si son Tomahawk en vol est contré par l'adversaire, Satoshi Tsuchida ne se décourage pas et récupère 20 points d'énergie supplémentaires, lui permettant d'enchaîner rapidement un nouveau Tomahawk en vol."
         },
         {
           "index": "VI",
           "name": "Lay-up à l'atterrissage",
           "effect": "Lay-up+5",
-          "description": "Lorsque Satoshi Tsuchida attrape un rebond et atterrit, appuyez sur Lay-up à l'atterrissage pour qu'il saute instantanément et"
+          "description": "Lorsque Satoshi Tsuchida attrape un rebond et atterrit, appuyez sur Lay-up à l'atterrissage pour qu'il saute instantanément et termine par un lay-up."
         }
       ]
     },
@@ -2099,16 +2193,36 @@
       {
         "name": "Capitaine le plus fort",
         "members": [
+          "Junpei Hyuga",
           "Yukio Kasamatsu",
           "Taisuke Otsubo",
           "Shoichi Imayoshi",
           "Seijuro Akashi"
         ],
-        "description": "Joueurs : Yukio Kasamatsu, Taisuke Otsubo, Shoichi Imayoshi, Seijuro Akashi. Talent — 0 % : Anti-contest+1 · 10 % : Tir à mi-distance+1 · 20 % : Anti-contest+1 · 30 % : Anti-contest+1 · 50 % : Tir à mi-distance+2 · 100 % : Anti-contest+2. Éveil — niv. 1 : Taux de résistance au contest+0,5% · niv. 2 : Précision de tir mi-distance ouvert+0,75% · niv. 3 : Taux de résistance au contest+0,5% · niv. 4 : Précision de tir mi-distance ouvert+0,75% · niv. 5 : Taux de résistance au contest+0,5% · niv. 6 : Précision de tir mi-distance ouvert+0,75%.",
+        "description": "Lien à 5 joueurs (Junpei Hyuga, Yukio Kasamatsu, Taisuke Otsubo, Shoichi Imayoshi, Seijuro Akashi). Talent — 0 % : Anti-contest+1 · 10 % : Tir à mi-distance+1 · 20 % : Anti-contest+1 · 30 % : Anti-contest+1 · 50 % : Tir à mi-distance+2 · 100 % : Anti-contest+2. Éveil — niv. 1 : Taux de résistance au contest+0,5% · niv. 2 : Précision de tir mi-distance ouvert+0,75% · niv. 3 : Taux de résistance au contest+0,5% · niv. 4 : Précision de tir mi-distance ouvert+0,75% · niv. 5 : Taux de résistance au contest+0,5% · niv. 6 : Précision de tir mi-distance ouvert+0,75%.",
         "memberSlugs": [
+          "junpei-hyuga",
           "yukio-kasamatsu",
           "taisuke-otsubo",
           "shoichi-imayoshi",
+          "seijuro-akashi"
+        ]
+      },
+      {
+        "name": "la Génération Miracle",
+        "members": [
+          "Ryota Kise",
+          "Shintaro Midorima",
+          "Daiki Aomine",
+          "Atsushi Murasakibara",
+          "Seijuro Akashi"
+        ],
+        "description": "Lien à 5 joueurs (Ryota Kise, Shintaro Midorima, Daiki Aomine, Atsushi Murasakibara, Seijuro Akashi). Talent — 0 % : Anti-contest+1 · 10 % : Tir à mi-distance+1 · 20 % : Anti-contest+1 · 30 % : Anti-contest+1 · 50 % : Tir à mi-distance+2 · 100 % : Anti-contest+2. Éveil — niv. 1 : Taux de résistance au contest+0,5% · niv. 2 : Précision de tir mi-distance ouvert+0,75% · niv. 3 : Taux de résistance au contest+0,5% · niv. 4 : Précision de tir mi-distance ouvert+0,75% · niv. 5 : Taux de résistance au contest+0,5% · niv. 6 : Précision de tir mi-distance ouvert+0,75%.",
+        "memberSlugs": [
+          "ryota-kise",
+          "shintaro-midorima",
+          "daiki-aomine",
+          "atsushi-murasakibara",
           "seijuro-akashi"
         ]
       }
@@ -2154,36 +2268,37 @@
           "index": "I",
           "name": "Moteur de l'Empereur",
           "effect": "Dribble+5",
-          "description": "Lorsque Seijûrô Akashi réalise une action brillante avec une compétence liée à l'Œil de l'Empereur, il obtient 3 points d'énergie"
+          "description": "Lorsque Seijûrô Akashi réalise une action brillante avec une compétence liée à l'Œil de l'Empereur, il obtient 3 points d'énergie supplémentaires. De plus, le nombre d'utilisations cumulables de l'Œil de l'Empereur augmente de 1."
         },
         {
           "index": "II",
           "name": "Moquerie de l'Empereur cramoisi",
           "effect": "Tir à mi-distance+5",
-          "description": "Après avoir activé le talent de l'Empereur cramoisi, face à une tentative d'interception adverse, Seijûrô Akashi a une"
+          "description": "Après avoir activé le talent de l'Empereur cramoisi, face à une tentative d'interception adverse, Seijûrô Akashi a une dos et ridiculiser l'adversaire en le dépassant. De plus, pendant la Moquerie de l'Empereur cramoisi, il peut déclencher directement Tir debout de mépris de l'Empereur via l'Ultime."
         },
         {
           "index": "III",
           "name": "Fureur de l'Empereur",
           "effect": "Contrôle du ballon+5",
-          "description": "La fureur de Seijûrô Akashi confère au Casse-chevilles de l'Empereur une portée d'Ankle Breaker élargie, pouvant toucher plusieurs"
+          "description": "La fureur de Seijûrô Akashi confère au Casse-chevilles de l'Empereur une portée d'Ankle Breaker élargie, pouvant toucher plusieurs adversaires à la fois."
         },
         {
           "index": "IV",
           "name": "Interdit de l'Empereur cramoisi",
-          "description": "Après avoir activé le talent de l'Empereur cramoisi, face à un tir adverse à courte distance, Seijûrô Akashi a une certaine probabilité"
+          "effect": "Tir à 3 pts+5",
+          "description": "Après avoir activé le talent de l'Empereur cramoisi, face à un tir adverse à courte distance, Seijûrô Akashi a une certaine probabilité d'activer automatiquement l'Œil de l'Empereur pour déloger le ballon des mains de l'adversaire avant même qu'il ne saute."
         },
         {
           "index": "V",
           "name": "Ascension divine",
           "effect": "Anti-contest+5",
-          "description": "À chaque compétence liée à l'Œil de l'Empereur réussie (score, interception, passe décisive, etc.), le niveau de l'Empereur cramoisi"
+          "description": "À chaque compétence liée à l'Œil de l'Empereur réussie (score, interception, passe décisive, etc.), le niveau de l'Empereur cramoisi augmente. Plus le niveau est élevé, plus la probabilité de déclenchement des compétences passives innées augmente."
         },
         {
           "index": "VI",
           "name": "Zone. Pas de l'Empereur",
           "effect": "Course+5",
-          "description": "Après avoir activé le talent de l'Empereur cramoisi, lors de l'utilisation de Tir debout de mépris de l'Empereur, si un adversaire"
+          "description": "Après avoir activé le talent de l'Empereur cramoisi, lors de l'utilisation de Tir debout de mépris de l'Empereur, si un adversaire automatiquement. Seijûrô Akashi effectue un pas en retrait, puis tire avec mépris. De plus, le nombre d'utilisations cumulables de l'Œil de l'Empereur augmente de 1."
         }
       ]
     },
@@ -2264,6 +2379,40 @@
           "shun-izuki",
           "rinnosuke-mitobe"
         ]
+      },
+      {
+        "name": "« Tetsuya #2 ! »",
+        "members": [
+          "Junpei Hyuga",
+          "Shun Izuki",
+          "Shinji Koganei",
+          "Rinnosuke Mitobe"
+        ],
+        "description": "Lien à 4 joueurs (Junpei Hyuga, Shun Izuki, Shinji Koganei, Rinnosuke Mitobe). Talent — 0 % : Tir à mi-distance+1 · 10 % : Contrôle du ballon+1 · 20 % : Tir à mi-distance+1 · 30 % : Tir à mi-distance+1 · 50 % : Contrôle du ballon+2 · 100 % : Tir à mi-distance+2. Éveil — niv. 1 : Précision de tir mi-distance ouvert+0,75% · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Précision de tir mi-distance ouvert+0,75% · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Précision de tir mi-distance ouvert+0,75% · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%.",
+        "memberSlugs": [
+          "junpei-hyuga",
+          "shun-izuki",
+          "shinji-koganei",
+          "rinnosuke-mitobe"
+        ]
+      },
+      {
+        "name": "Élèves de première",
+        "members": [
+          "Shun Izuki",
+          "Junpei Hyuga",
+          "Rinnosuke Mitobe",
+          "Shinji Koganei",
+          "Satoshi Tsuchida"
+        ],
+        "description": "Lien à 5 joueurs (Shun Izuki, Junpei Hyuga, Rinnosuke Mitobe, Shinji Koganei, Satoshi Tsuchida). Talent — 0 % : Tir à 3 pts+1 · 10 % : Tir à mi-distance+1 · 20 % : Tir à 3 pts+1 · 30 % : Tir à 3 pts+1 · 50 % : Tir à mi-distance+2 · 100 % : Tir à 3 pts+2. Éveil — niv. 1 : Précision de tir à 3 pts ouvert+0,75% · niv. 2 : Précision de tir mi-distance ouvert+0,75% · niv. 3 : Précision de tir à 3 pts ouvert+0,75% · niv. 4 : Précision de tir mi-distance ouvert+0,75% · niv. 5 : Précision de tir à 3 pts ouvert+0,75% · niv. 6 : Précision de tir mi-distance ouvert+0,75%.",
+        "memberSlugs": [
+          "shun-izuki",
+          "junpei-hyuga",
+          "rinnosuke-mitobe",
+          "shinji-koganei",
+          "satoshi-tsuchida"
+        ]
       }
     ],
     "school": "Lycée Seirin",
@@ -2300,25 +2449,26 @@
         {
           "index": "I",
           "name": "Maîtrise intégrale",
-          "description": "[Amélioration d'attributs] Anti-contest+5 (Explication) Selon la situation sur le terrain, Koganei choisit aléatoirement entre un Tir tout terrain ou un Tir pas en retrait pour son tir."
+          "effect": "Anti-contest+5",
+          "description": "Selon la situation sur le terrain, Koganei choisit aléatoirement entre un Tir tout terrain ou un Tir pas en retrait pour son tir."
         },
         {
           "index": "II",
           "name": "Tir en retrait éclair",
           "effect": "Détente+5",
-          "description": "Grâce à sa technique de tir maintes fois perfectionnée, les compétences de Tir en retrait agile de Koganei peuvent être exécutées avec une"
+          "description": "Grâce à sa technique de tir maintes fois perfectionnée, les compétences de Tir en retrait agile de Koganei peuvent être exécutées avec une posture de tir plus rapide."
         },
         {
           "index": "III",
           "name": "Compte sur moi",
           "effect": "Tir à mi-distance+5",
-          "description": "Même si son tir à mi-distance ne réussit pas, la confiance de Koganei ne faiblit pas. Son prochain tir à mi-distance aura une meilleure"
+          "description": "Même si son tir à mi-distance ne réussit pas, la confiance de Koganei ne faiblit pas. Son prochain tir à mi-distance aura une meilleure précision."
         },
         {
           "index": "IV",
           "name": "Poursuite acharnée",
           "effect": "Contrôle du ballon+5",
-          "description": "En sprint, la portée et la hauteur de ramassage de Koganei sont considérablement améliorées. De plus, si une passe après ramassage"
+          "description": "En sprint, la portée et la hauteur de ramassage de Koganei sont considérablement améliorées. De plus, si une passe après ramassage permet à un coéquipier de marquer, il récupère 5 points d'énergie d'Ultime supplémentaires."
         },
         {
           "index": "V",
@@ -2409,6 +2559,20 @@
           "shintaro-midorima",
           "ryota-kise"
         ]
+      },
+      {
+        "name": "Combo d'étoiles montantes",
+        "members": [
+          "Shintaro Midorima",
+          "Taiga Kagami",
+          "Tetsuya Kuroko"
+        ],
+        "description": "Lien à 3 joueurs (Shintaro Midorima, Taiga Kagami, Tetsuya Kuroko). Talent — 0 % : Tir à 3 pts+1 · 10 % : Anti-contest+1 · 20 % : Tir à 3 pts+1 · 30 % : Tir à 3 pts+1 · 50 % : Anti-contest+2 · 100 % : Tir à 3 pts+2. Éveil — niv. 1 : Précision de tir à 3 pts ouvert+0,75% · niv. 2 : Taux de résistance au contest+0,5% · niv. 3 : Précision de tir à 3 pts ouvert+0,75% · niv. 4 : Taux de résistance au contest+0,5% · niv. 5 : Précision de tir à 3 pts ouvert+0,75% · niv. 6 : Taux de résistance au contest+0,5%.",
+        "memberSlugs": [
+          "shintaro-midorima",
+          "taiga-kagami",
+          "tetsuya-kuroko"
+        ]
       }
     ],
     "sources": [
@@ -2452,7 +2616,7 @@
           "index": "I",
           "name": "Faire cavalier seul",
           "effect": "Tir à 3 pts+5",
-          "description": "Le plafond d'énergie des Ultimes Percée et Reprise de Shintarô Midorima augmente de 30 points, mais elles ne partagent plus la"
+          "description": "Le plafond d'énergie des Ultimes Percée et Reprise de Shintarô Midorima augmente de 30 points, mais elles ne partagent plus la consommation avec Tir à 3 pts à ultra-longue distance et deviennent des Ultimes indépendants."
         },
         {
           "index": "II",
@@ -2464,24 +2628,25 @@
           "index": "III",
           "name": "Vérité du tir à 3 pts",
           "effect": "Anti-contest+5",
-          "description": "Shintarô Midorima considère le tir à 3 pts comme une vérité absolue. Chaque panier à 3 pts marqué lui accorde 5 points d'énergie"
+          "description": "Shintarô Midorima considère le tir à 3 pts comme une vérité absolue. Chaque panier à 3 pts marqué lui accorde 5 points d'énergie supplémentaires."
         },
         {
           "index": "IV",
           "name": "Poursuite de l'ombre émeraude",
           "effect": "Contre+5",
-          "description": "Face à un dunk ou un lay-up adverse devant lui, Shintarô Midorima se lance comme une ombre verte à la poursuite de l'adversaire pour"
+          "description": "Face à un dunk ou un lay-up adverse devant lui, Shintarô Midorima se lance comme une ombre verte à la poursuite de l'adversaire pour contrer."
         },
         {
           "index": "V",
           "name": "Charge des limites",
-          "description": "Chaque Expansion des limites de Shintarô Midorima passe de 0,3 m à 0,4 m. De plus, les compétences utilisées à la portée étendue"
+          "effect": "Contrôle du ballon+5",
+          "description": "Chaque Expansion des limites de Shintarô Midorima passe de 0,3 m à 0,4 m. De plus, les compétences utilisées à la portée étendue bénéficient d'un bonus de précision à 3 pts de +5 %."
         },
         {
           "index": "VI",
           "name": "As de Shûtoku",
           "effect": "Course+5",
-          "description": "La durée de l'Accélération de fixation de Shintarô Midorima est augmentée de 1 s. Les compétences d'attaque après réception utilisées"
+          "description": "La durée de l'Accélération de fixation de Shintarô Midorima est augmentée de 1 s. Les compétences d'attaque après réception utilisées pendant cette durée (Tir à 3 pts prêt en réception et Réception. Tir à 3 pts à longue distance) bénéficient d'un relâche plus rapide."
         }
       ]
     },
@@ -2560,6 +2725,18 @@
           "shoichi-imayoshi",
           "junpei-hyuga"
         ]
+      },
+      {
+        "name": "As et âme",
+        "members": [
+          "Shoichi Imayoshi",
+          "Daiki Aomine"
+        ],
+        "description": "Lien à 2 joueurs (Shoichi Imayoshi, Daiki Aomine). Talent — 0 % : Interception+1 · 10 % : Tir à mi-distance+1 · 20 % : Interception+1 · 30 % : Interception+1 · 50 % : Tir à mi-distance+2 · 100 % : Interception+2. Éveil — niv. 1 : Probabilité de vol de passe+0,5% · niv. 2 : Précision de tir mi-distance ouvert+0,75% · niv. 3 : Probabilité de vol de passe+0,5% · niv. 4 : Précision de tir mi-distance ouvert+0,75% · niv. 5 : Probabilité de vol de passe+0,5% · niv. 6 : Précision de tir mi-distance ouvert+0,75%.",
+        "memberSlugs": [
+          "shoichi-imayoshi",
+          "daiki-aomine"
+        ]
       }
     ],
     "sources": [
@@ -2604,31 +2781,31 @@
           "index": "I",
           "name": "Poursuite déterminée",
           "effect": "Tir à mi-distance+5",
-          "description": "Lorsque le temps de match est inférieur à 1 minute et que son équipe est en retard au score, le taux d'accumulation d'énergie de"
+          "description": "Lorsque le temps de match est inférieur à 1 minute et que son équipe est en retard au score, le taux d'accumulation d'énergie de Shôichi Imayoshi augmente de 100 %. De plus, chaque tir marqué lui accorde 8 points d'énergie d'Ultime supplémentaires."
         },
         {
           "index": "II",
           "name": "Verrouillage visuel",
           "effect": "Anti-contest+5",
-          "description": "En se déplaçant à grande vitesse, Shôichi Imayoshi verrouille son regard sur le panier à l'avance, rendant ses tirs en pas sauté plus"
+          "description": "En se déplaçant à grande vitesse, Shôichi Imayoshi verrouille son regard sur le panier à l'avance, rendant ses tirs en pas sauté plus rapides et plus stables."
         },
         {
           "index": "III",
           "name": "Agir après réflexion",
           "effect": "Lay-up+5",
-          "description": "Shôichi Imayoshi anticipe le saut de contre de l'adversaire. Lorsqu'il utilise un Lay-up double-clutch, sa précision au lay-up augmente de"
+          "description": "Shôichi Imayoshi anticipe le saut de contre de l'adversaire. Lorsqu'il utilise un Lay-up double-clutch, sa précision au lay-up augmente de 5%."
         },
         {
           "index": "IV",
           "name": "Dribble penché",
           "effect": "Contrôle du ballon+5",
-          "description": "La posture de dribble penchée de Shôichi Imayoshi lui confère une vitesse d'accélération plus élevée et réduit sa probabilité"
+          "description": "La posture de dribble penchée de Shôichi Imayoshi lui confère une vitesse d'accélération plus élevée et réduit sa probabilité d'arrêt subi de 5 % pendant le dribble, rendant difficile pour l'adversaire de l'arrêter."
         },
         {
           "index": "V",
           "name": "Interception en zone",
           "effect": "Interception+5",
-          "description": "Lorsque Shôichi Imayoshi défend en zone avec ses coéquipiers, il dissimule sa position pour intercepter l'adversaire par surprise. En état de"
+          "description": "Lorsque Shôichi Imayoshi défend en zone avec ses coéquipiers, il dissimule sa position pour intercepter l'adversaire par surprise. En état de défense en zone, sa probabilité d'interception augmente de 10 %."
         },
         {
           "index": "VI",
@@ -2757,37 +2934,37 @@
           "index": "I",
           "name": "Maîtrise de l'Œil d'Aigle",
           "effect": "Contrôle du ballon+5",
-          "description": "Si Shun Izuki réussit une passe décisive avec Œil d'Aigle, la qualité de passe de son Œil d'Aigle augmente de 0,3 en vitesse de passe et"
+          "description": "Si Shun Izuki réussit une passe décisive avec Œil d'Aigle, la qualité de passe de son Œil d'Aigle augmente de 0,3 en vitesse de passe et de 0,3 m en distance de sécurité de passe pour ce match, cumulable jusqu'à 10 fois."
         },
         {
           "index": "II",
           "name": "Œil d'Aigle extrême",
           "effect": "Anti-contest+5",
-          "description": "Shun Izuki dépasse ses propres limites, lui permettant de déclencher la passe Œil d'Aigle à n'importe quelle phase de sa percée,"
+          "description": "Shun Izuki dépasse ses propres limites, lui permettant de déclencher la passe Œil d'Aigle à n'importe quelle phase de sa percée, prenant la défense adverse au dépourvu."
         },
         {
           "index": "III",
           "name": "Point zéro",
           "effect": "Lay-up+5",
-          "description": "Shun Izuki modifie son mouvement de Lay-up en revers extrême, lui permettant de déclencher ce mouvement dans une zone plus"
+          "description": "Shun Izuki modifie son mouvement de Lay-up en revers extrême, lui permettant de déclencher ce mouvement dans une zone plus large."
         },
         {
           "index": "IV",
           "name": "Tir sauté entre les jambes",
           "effect": "Tir à mi-distance+5",
-          "description": "Shun Izuki effectue un changement de direction en percée entre les jambes plus ample. En appuyant sur Tir sauté entre les jambes, il saute"
+          "description": "Shun Izuki effectue un changement de direction en percée entre les jambes plus ample. En appuyant sur Tir sauté entre les jambes, il saute directement pour un tir après le dribble entre les jambes."
         },
         {
           "index": "V",
           "name": "Choix optimal",
           "effect": "Course+5",
-          "description": "Lorsque Shun Izuki fait tomber l'adversaire avec une percée, ses attributs sont améliorés pendant 2 secondes (précision au lay-up"
+          "description": "Lorsque Shun Izuki fait tomber l'adversaire avec une percée, ses attributs sont améliorés pendant 2 secondes (précision au lay-up +5 %, précision à mi-distance +5 %, probabilité d'interception subie - 10 %), lui permettant de faire le choix optimal selon la situation sur le terrain."
         },
         {
           "index": "VI",
           "name": "Garde de l'Œil d'Aigle",
           "effect": "Dribble+5",
-          "description": "Lorsque Shun Izuki dispose d'un niveau d'Ultime, il entre automatiquement en état de Garde de l'Œil d'Aigle. Lorsqu'un adversaire"
+          "description": "Lorsque Shun Izuki dispose d'un niveau d'Ultime, il entre automatiquement en état de Garde de l'Œil d'Aigle. Lorsqu'un adversaire tente de lui intercepter le ballon, il a une certaine probabilité de consommer un niveau d'Ultime pour esquiver l'interception et passer le ballon au coéquipier le plus proche."
         }
       ]
     },
@@ -2888,36 +3065,37 @@
           "index": "I",
           "name": "Rebond sauté",
           "effect": "Rebond+5",
-          "description": "Chaque amélioration de la Détente naturelle accorde également une augmentation de la portée de rebond de 0,2, cumulable jusqu'à 5"
+          "description": "Chaque amélioration de la Détente naturelle accorde également une augmentation de la portée de rebond de 0,2, cumulable jusqu'à 5 fois."
         },
         {
           "index": "II",
           "name": "Réception et dunk rapides",
           "effect": "Dunk+5",
-          "description": "Grâce à sa longue complicité avec Kuroko, les attaques après réception de Taiga Kagami deviennent de plus en plus rodées. Toutes"
+          "description": "Grâce à sa longue complicité avec Kuroko, les attaques après réception de Taiga Kagami deviennent de plus en plus rodées. Toutes ses compétences de dunk après réception bénéficient d'une vitesse accrue."
         },
         {
           "index": "III",
           "name": "Pivot et percée",
-          "description": "Les compétences de Dunk arrêté en pivot de Taiga Kagami sont si puissantes que leur pivot rapide agit comme une percée, avec une"
+          "effect": "Contrôle du ballon+5",
+          "description": "Les compétences de Dunk arrêté en pivot de Taiga Kagami sont si puissantes que leur pivot rapide agit comme une percée, avec une probabilité de provoquer un Ankle Breaker."
         },
         {
           "index": "IV",
           "name": "Alley-oop",
           "effect": "Détente+5",
-          "description": "Une fois que Taiga Kagami marque 2 paniers avec Alley-oop personnel, la compétence évolue vers Alley-Oop. Lorsque les tirs d'un"
+          "description": "Une fois que Taiga Kagami marque 2 paniers avec Alley-oop personnel, la compétence évolue vers Alley-Oop. Lorsque les tirs d'un coéquipier manquent, il peut également utiliser Alley-Oop pour effectuer une reprise au panier."
         },
         {
           "index": "V",
           "name": "Limite de talent",
           "effect": "Contre+5",
-          "description": "Le plafond d'utilisation de Détente Naturelle de Taiga Kagami peut augmenter jusqu'à 8 fois, améliorant en continu sa portée de contre et"
+          "description": "Le plafond d'utilisation de Détente Naturelle de Taiga Kagami peut augmenter jusqu'à 8 fois, améliorant en continu sa portée de contre et de rebond."
         },
         {
           "index": "VI",
           "name": "Pivot en foulée",
           "effect": "Tir à mi-distance+5",
-          "description": "Lorsque Détente naturelle de Taiga Kagami a été améliorée 2 fois, il débloque la compétence Pivot en foulée. Pendant le Dunk"
+          "description": "Lorsque Détente naturelle de Taiga Kagami a été améliorée 2 fois, il débloque la compétence Pivot en foulée. Pendant le Dunk réception en foulée, appuyez sur Pivot en foulée pour qu'il effectue un arrêt et un pivot à l'atterrissage, puis termine par un dunk."
         }
       ]
     },
@@ -3078,7 +3256,7 @@
           "index": "I",
           "name": "Contrôle du rebond",
           "effect": "Rebond+5",
-          "description": "L'énergie requise pour le Rebond gagnant de Taisuke Ôtsubo est réduite de 10 points. En cas d'échec au rebond, il récupère rapidement"
+          "description": "L'énergie requise pour le Rebond gagnant de Taisuke Ôtsubo est réduite de 10 points. En cas d'échec au rebond, il récupère rapidement 30 points d'énergie. En cas de rebond réussi, sa portée de rebond augmente de 1 point pour le reste du match. (Cumulable jusqu'à 3 fois.)"
         },
         {
           "index": "II",
@@ -3090,7 +3268,7 @@
           "index": "III",
           "name": "Saut par élan",
           "effect": "Force+5",
-          "description": "En Box-out, Taisuke Ôtsubo bénéficie d'un angle de Box-out plus avantageux. En position avantageuse, sa valeur de compétition au rebond"
+          "description": "En Box-out, Taisuke Ôtsubo bénéficie d'un angle de Box-out plus avantageux. En position avantageuse, sa valeur de compétition au rebond augmente de 5 points."
         },
         {
           "index": "IV",
@@ -3102,13 +3280,13 @@
           "index": "V",
           "name": "Passer pour gagner",
           "effect": "Contrôle du ballon+5",
-          "description": "Lorsque Taisuke Ôtsubo déclenche une Passe gagnante, la distance de passe sécurisée augmente de 3 mètres, et la précision des tirs à"
+          "description": "Lorsque Taisuke Ôtsubo déclenche une Passe gagnante, la distance de passe sécurisée augmente de 3 mètres, et la précision des tirs à mi-distance ouverts et des tirs à 3 pts ouverts du coéquipier receveur augmente de 5 % pendant 3 secondes."
         },
         {
           "index": "VI",
           "name": "Tir sauté en pivot enchaîné",
           "effect": "Anti-contest+5",
-          "description": "Pendant le Tir sauté en pivot après réception, appuyez sur Tir sauté en pivot enchaîné pour que Taisuke Ôtsubo pivote à nouveau et tire de"
+          "description": "Pendant le Tir sauté en pivot après réception, appuyez sur Tir sauté en pivot enchaîné pour que Taisuke Ôtsubo pivote à nouveau et tire de l'autre côté. Le Tir sauté en pivot successif peut également enchaîner avec Feinte et dunk puissant à deux mains."
         }
       ]
     },
@@ -3236,7 +3414,7 @@
           "index": "III",
           "name": "Percée transgressive",
           "effect": "Contrôle du ballon+5",
-          "description": "Le Tir sauté avec pas en retrait explosif et le Dribble arrière dos avec arrêt brusque de Tatsuya Himuro, exécutés avec une qualité"
+          "description": "Le Tir sauté avec pas en retrait explosif et le Dribble arrière dos avec arrêt brusque de Tatsuya Himuro, exécutés avec une qualité irréprochable, ont une probabilité de faire tomber l'adversaire."
         },
         {
           "index": "IV",
@@ -3248,16 +3426,188 @@
           "index": "V",
           "name": "Roi des feintes",
           "effect": "Anti-contest+5",
-          "description": "Lorsque Tatsuya Himuro fait tomber ou fait sauter l'adversaire avec une percée, il obtient un état de précision de tir à mi-distance et à 3 pts +2"
+          "description": "Lorsque Tatsuya Himuro fait tomber ou fait sauter l'adversaire avec une percée, il obtient un état de précision de tir à mi-distance et à 3 pts +2 % pendant 3 secondes. Cet état est cumulable."
         },
         {
           "index": "VI",
           "name": "Réception éclair glacée",
           "effect": "Course+5",
-          "description": "Pendant la Propulsion glissée, Tatsuya Himuro s'élance vers l'avant comme un éclair de glace et reçoit le ballon en retrait. De plus,"
+          "description": "Pendant la Propulsion glissée, Tatsuya Himuro s'élance vers l'avant comme un éclair de glace et reçoit le ballon en retrait. De plus, pendant la Réception éclair glacée, il peut utiliser la compétence de talent Tir en retrait explosif avec pas arrière plus rapidement."
         }
       ]
     },
+    "hasPortrait": true,
+    "hasHero": true,
+    "hasSkillIcons": true,
+    "hasSkillVideos": true,
+    "hasAwakeningIcons": true
+  },
+  {
+    "slug": "teppei-kiyoshi",
+    "name": "Teppei Kiyoshi",
+    "position": "C",
+    "tags": [
+      "Attaque",
+      "Contre"
+    ],
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Crochet de foulée",
+        "description": "Teppei Kiyoshi esquive les défenseurs d'un pas latéral, puis saute pour un tir en crochet. Réactif. Passe à une main Grâce à sa maîtrise du ballon, Teppei Kiyoshi peut transformer son Crochet de foulée en passe vers un coéquipier à portée. En possession du ballon en attaque, appuyez sur « Crochet de foulée »",
+        "talentText": "[Esquive latérale] Avec Réactif. Crochet céleste latéral, Teppe] Kiyoshi écarte les défenseurs pour éviter la contest et stabiliser son tir. [Contrôle de distance] Le contrôle de distance très précis de Teppe] Kiyoshi lui permet d'utiliser le Crochet de foulée depuis plus loin. [Main chaude] Quand Teppe] Kiyoshi a la main chaude sur ses tirs en crochet, la précision à mi-distance du Crochet de foulée augmente. [Objectif du pivot] Les pivots de Teppe] Kiyoshi le rendent plus difficile à garder : quand il est démarqué, la précision à mi-distance ouverte de son Crochet de foulée en pivot augmente. [Général de la raquette] Grâce à ses qualités de meneur de jeu, Teppe] Kiyoshi dirige le jeu dans la raquette : ses passes réactives augmentent la précision offensive du coéquipier récepteur pendant 3 secondes.",
+        "isUltimate": false
+      },
+      {
+        "slot": 2,
+        "name": "Contre à un bras",
+        "description": "Quand l'adversaire tente un lay-up ou un dunk, Teppei Kiyoshi lève un bras très haut pour contrer son attaque. Réactif. Contre feinté Quand Teppei Kiyoshi contre l'adversaire avec Contre à un bras et active son Ultime, appuyez sur Réactif. Contre feinté pour feindre le saut du contre, puis sauter à nouveau pour contrer. En état sans ballon, appuyez sur « Contre à un bras »",
+        "talentText": "[Extension à un bras] En contrant, Teppe] Kiyoshi écarte davantage les bras, ce qui élargit sa portée de contre. [Contre réactif] Avec Réactif. Contre feinté, si Teppe] Kiyoshi effectue le second contre, sa portée de contre augmente. [Ne me sous-estime pas] Quand Teppe] Kiyoshi réussit un Réactif. Contre feinté, il récupère de l'énergie d'Ultime supplémentaire.",
+        "isUltimate": false
+      },
+      {
+        "slot": 3,
+        "name": "Distribution en réception",
+        "description": "Après avoir reçu une passe dans la raquette, Teppei Kiyoshi protège le ballon d'une main, repère ses coéquipiers, puis passe. Réactif. Crochet en pivot Pendant la réception de passe, Teppei Kiyoshi active son Ultime : appuyez sur Réactif. Crochet en pivot pour feinter la passe, puis pivoter rapidement et tirer en crochet. Lorsqu'un coéquipier est en possession, maintenez « Distribution en réception »",
+        "talentText": "[Relais en réception] Quand la distribution en réception de Teppe] Kiyoshi déclenche une Passe excellente, la précision offensive de ses coéquipiers augmente pendant 3 secondes. [Feinte réactive] Quand Teppe] Kiyoshi utilise Réactif. Dunk en pivot et que le défenseur est en état de contre, la précision de son dunk augmente. [Réception lente, passe rapide] En réception, Teppe] Kiyoshi arme lentement sa passe, mais le ballon part avec force et une vitesse de passe supérieure. [Attaque en pivot] Quand Teppe] Kiyoshi utilise Réactif. Crochet en pivot, l'adversaire a du mal à réagir en défense et la précision à mi-distance du crochet augmente.",
+        "isUltimate": false
+      },
+      {
+        "slot": 4,
+        "name": "Dunk à une main en réception",
+        "description": "Teppei Kiyoshi se prépare à recevoir dans la raquette, saute dès la réception et termine d'un dunk à une main. Réactif. Lay-up en crochet Pendant la phase de dunk à une main, Teppei Kiyoshi active son Ultime : appuyez sur Réactif. Lay-up en crochet pour changer la position de la main dans les airs et terminer par un lay-up. Lorsqu'un coéquipier est en possession, maintenez « Dunk à une main en réception »",
+        "talentText": "[Contrôle et distribution] La maîtrise du ballon de Teppe] Kiyoshi accélère ses passes pendant le dunk. [Conscience du ballon] Teppe] Kiyoshi a une excellente conscience du ballon : quand le ballon lui est passé, il peut le recevoir et attaquer depuis plus loin. [Expérience dans la raquette] Grâce à sa grande expérience d'attaque dans la raquette, Teppe] Kiyoshi améliore la précision de son Dunk à une main en réception. [Feinte en pas de saut] Quand le Dunk en réception sur pas de saut de Teppe] Kiyoshi fait sauter l'adversaire, la précision à mi-distance du Crochet de foulée sur pas de saut augmente. [Avantage du pas de saut] L'avantage du pas de saut permet à Teppe] Kiyoshi d'utiliser Dunk en réception sur pas de saut depuis plus loin. [Réaction rapide] Quand Teppe] Kiyoshi repère instantanément une occasion de passe pendant son dunk, son risque de passe manquée diminue.",
+        "isUltimate": false
+      },
+      {
+        "slot": 5,
+        "name": "Droit de report",
+        "description": "Grâce à ses grandes mains, Teppei Kiyoshi contrôle le ballon et observe le mouvement adverse avant de s'engager.",
+        "talentText": "[Ancre d'équipe] La présence de Teppe] Kiyoshi rassure ses coéquipiers : même menés au score, le moral reste fort et sa récupération d'énergie d'Ultime s'accélère. [Retour sur le terrain] De retour sur le terrain, Teppe] Kiyoshi joue avec plus de concentration et réduit le plafond d'énergie nécessaire pour utiliser le Droit de report. [Prise à une main] La technique de Prise à une main de Teppe] Kiyoshi lui permet de sécuriser les rebonds plus vite dans les airs, améliorant nettement sa compétition au rebond.",
+        "isUltimate": true
+      }
+    ],
+    "bonds": [
+      {
+        "name": "La promesse d'être le meilleur du Japon",
+        "members": [
+          "Teppei Kiyoshi",
+          "Junpei Hyuga"
+        ],
+        "description": "Lien à 2 joueurs (Teppei Kiyoshi, Junpei Hyuga). Talent — 0 % : Contre+1 · 10 % : Contrôle du ballon+1 · 20 % : Contre+1 · 30 % : Contre+1 · 50 % : Contrôle du ballon+2 · 100 % : Contre+2. Éveil — niv. 1 : Portée de contre+0,05 · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Portée de contre+0,05 · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Portée de contre+0,05 · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%.",
+        "memberSlugs": [
+          "teppei-kiyoshi",
+          "junpei-hyuga"
+        ]
+      },
+      {
+        "name": "Duel dans la raquette",
+        "members": [
+          "Teppei Kiyoshi",
+          "Atsushi Murasakibara",
+          "Taisuke Otsubo"
+        ],
+        "description": "Lien à 3 joueurs (Teppei Kiyoshi, Atsushi Murasakibara, Taisuke Otsubo). Talent — 0 % : Rebond+1 · 10 % : Dunk+1 · 20 % : Rebond+1 · 30 % : Rebond+1 · 50 % : Dunk+2 · 100 % : Rebond+2. Éveil — niv. 1 : Compétition au rebond+0,5 · niv. 2 : Précision de dunk+0,75% · niv. 3 : Compétition au rebond+0,5 · niv. 4 : Précision de dunk+0,75% · niv. 5 : Compétition au rebond+0,5 · niv. 6 : Précision de dunk+0,75%.",
+        "memberSlugs": [
+          "teppei-kiyoshi",
+          "atsushi-murasakibara",
+          "taisuke-otsubo"
+        ]
+      },
+      {
+        "name": "Le miracle de Seirin",
+        "members": [
+          "Teppei Kiyoshi",
+          "Junpei Hyuga",
+          "Taiga Kagami",
+          "Tetsuya Kuroko",
+          "Shun Izuki"
+        ],
+        "description": "Lien à 5 joueurs (Teppei Kiyoshi, Junpei Hyuga, Taiga Kagami, Tetsuya Kuroko, Shun Izuki). Talent — 0 % : Contre+1 · 10 % : Force+1 · 20 % : Contre+1 · 30 % : Contre+1 · 50 % : Force+2 · 100 % : Contre+2. Éveil — niv. 1 : Portée de contre+0,05 · niv. 2 : Probabilité d'arrêt+1% · niv. 3 : Portée de contre+0,05 · niv. 4 : Probabilité d'arrêt+1% · niv. 5 : Portée de contre+0,05 · niv. 6 : Probabilité d'arrêt+1%.",
+        "memberSlugs": [
+          "teppei-kiyoshi",
+          "junpei-hyuga",
+          "taiga-kagami",
+          "tetsuya-kuroko",
+          "shun-izuki"
+        ]
+      }
+    ],
+    "school": "Lycée Seirin",
+    "cv": "Kenji Hamada",
+    "title": "le « Cœur de Fer » qui a fondé le club de basket de Seirin",
+    "statsBars": {
+      "physical_ability": 4,
+      "special_ability": 4,
+      "spirit": 5,
+      "stamina": 3,
+      "technique": 4
+    },
+    "statsBarsMax": 5,
+    "skins": [
+      {
+        "name": "Plongée sous la mer d'azur",
+        "bonus": "Tir à mi-distance +3",
+        "status": "NEW",
+        "image": "/skins/teppei-kiyoshi/plongee-sous-la-mer-d-azur.jpg"
+      },
+      {
+        "name": "T-shirt rose",
+        "bonus": "Tir à mi-distance +3",
+        "rarity": "Épique",
+        "status": "NEW",
+        "image": "/skins/teppei-kiyoshi/t-shirt-rose.jpg"
+      },
+      {
+        "name": "Maillot de Seirin",
+        "bonus": "Aucun attribut",
+        "status": "NEW",
+        "image": "/skins/teppei-kiyoshi/maillot-de-seirin.jpg"
+      }
+    ],
+    "awakening": {
+      "nodes": [
+        {
+          "index": "I",
+          "name": "Forgé au combat",
+          "effect": "Rebond+5",
+          "description": "Lorsque Teppei Kiyoshi délivre une passe décisive avec une compétence de passe réactive (Passe réactive, Passe de dunk) ou marque en pivot réactif, Réactif. Crochet en pivot, Réactif. Dunk en pivot, Réactif. Lay-up en crochet), il récupère 10 points d'énergie d'Ultime supplémentaires."
+        },
+        {
+          "index": "II",
+          "name": "Technique de crochet",
+          "effect": "Anti-contest+5",
+          "description": "Grâce à son contrôle du ballon à une main, Teppei Kiyoshi exécute plus rapidement ses tirs en crochet (Crochet de foulée, Crochet de foulée en pivot, Crochet de foulée sur pas de saut)."
+        },
+        {
+          "index": "III",
+          "name": "Toucher doux",
+          "effect": "Tir à mi-distance+5",
+          "description": "Lorsque Teppei Kiyoshi réussit un tir en crochet (Crochet de foulée, Crochet de foulée en pivot, Réactif. Crochet en pivot, Crochet de foulée sur pas de saut), sa précision au tir à mi-distance augmente définitivement de 1 % pour le reste du match, cumulable jusqu'à 5 fois."
+        },
+        {
+          "index": "IV",
+          "name": "Double enchaînement réactif",
+          "effect": "Contrôle du ballon+5",
+          "description": "Lorsque Teppei Kiyoshi utilise Réactif. Crochet en pivot ou Réactif. Lay-up en crochet, il peut à nouveau activer son Ultime pour transformer la compétence en passe."
+        },
+        {
+          "index": "V",
+          "name": "Puissance d'ailier",
+          "effect": "Force+5",
+          "description": "Au poste de pivot, Teppei Kiyoshi ne manque pas de force : lorsqu'il contre un dunk adverse, la probabilité d'être repoussé diminue de 10 %. De plus, chaque contre réussi augmente définitivement sa portée de contre de 0,35, jusqu'à 3 fois."
+        },
+        {
+          "index": "VI",
+          "name": "Une main couvre le ciel",
+          "effect": "Contre+5",
+          "description": "En état d'accélération, appuyez sur le bouton « Une main couvre le ciel » : Teppei Kiyoshi fait un pas en avant et s'élève. Le geste est plus lent, mais il peut contrer les tirs lointains des adversaires."
+        }
+      ]
+    },
+    "sources": [
+      "datamine"
+    ],
     "hasPortrait": true,
     "hasHero": true,
     "hasSkillIcons": true,
@@ -3335,6 +3685,24 @@
           "tetsuya-kuroko",
           "ryota-kise"
         ]
+      },
+      {
+        "name": "Reprendre du poil de la bête",
+        "members": [
+          "Tetsuya Kuroko",
+          "Taiga Kagami",
+          "Junpei Hyuga",
+          "Rinnosuke Mitobe",
+          "Shun Izuki"
+        ],
+        "description": "Lien à 5 joueurs (Tetsuya Kuroko, Taiga Kagami, Junpei Hyuga, Rinnosuke Mitobe, Shun Izuki). Talent — 0 % : Anti-contest+1 · 10 % : Tir à 3 pts+1 · 20 % : Anti-contest+1 · 30 % : Anti-contest+1 · 50 % : Tir à 3 pts+2 · 100 % : Anti-contest+2. Éveil — niv. 1 : Taux de résistance au contest+0,5% · niv. 2 : Précision de tir à 3 pts ouvert+0,75% · niv. 3 : Taux de résistance au contest+0,5% · niv. 4 : Précision de tir à 3 pts ouvert+0,75% · niv. 5 : Taux de résistance au contest+0,5% · niv. 6 : Précision de tir à 3 pts ouvert+0,75%.",
+        "memberSlugs": [
+          "tetsuya-kuroko",
+          "taiga-kagami",
+          "junpei-hyuga",
+          "rinnosuke-mitobe",
+          "shun-izuki"
+        ]
       }
     ],
     "school": "Lycée Seirin",
@@ -3402,36 +3770,37 @@
           "index": "I",
           "name": "Arme unique",
           "effect": "Contrôle du ballon+5",
-          "description": "L'arme unique de Tetsuya Kuroko, la passe décisive, bénéficie d'une vitesse de passe +3 et d'une distance de sécurité de passe +5 m lorsqu'il"
+          "description": "L'arme unique de Tetsuya Kuroko, la passe décisive, bénéficie d'une vitesse de passe +3 et d'une distance de sécurité de passe +5 m lorsqu'il passe à un coéquipier en état d'attaque après réception."
         },
         {
           "index": "II",
           "name": "Misdirection avancée",
           "effect": "Interception+5",
-          "description": "Lorsque Tetsuya Kuroko active Misdirection, selon son état actuel (course/station debout, défense, marquage ou écran), son"
+          "description": "Lorsque Tetsuya Kuroko active Misdirection, selon son état actuel (course/station debout, défense, marquage ou écran), son apparence aux yeux de l'adversaire correspondra à cet état. De plus, Misdirection peut être utilisé en état de marquage et d'écran."
         },
         {
           "index": "III",
           "name": "Goutte à goutte",
           "effect": "Anti-contest+5",
-          "description": "Tetsuya Kuroko observe secrètement chaque compétence de tir qui n'a pas déclenché Refus de tir. La prochaine fois que cette compétence"
+          "description": "Tetsuya Kuroko observe secrètement chaque compétence de tir qui n'a pas déclenché Refus de tir. La prochaine fois que cette compétence est utilisée, la probabilité de déclenchement augmente de 10 %, jusqu'à ce que le tir soit effectivement refusé par Refus de tir."
         },
         {
           "index": "IV",
           "name": "Marquage perce-brume",
           "effect": "Contest+5",
-          "description": "Lorsque Tetsuya Kuroko utilise la compétence de marquage pour sortir de l'état de Misdirection, ce marquage bénéficie d'un volume de"
+          "description": "Lorsque Tetsuya Kuroko utilise la compétence de marquage pour sortir de l'état de Misdirection, ce marquage bénéficie d'un volume de collision +1 et d'une probabilité d'arrêt subi + 10 %. De plus, s'il réussit à arrêter la percée adverse, sa probabilité d'interception augmente de 10 % supplémentaires."
         },
         {
           "index": "V",
           "name": "Ramassage fantôme",
-          "description": "En état de Misdirection, chaque ramassage réussi de Tetsuya Kuroko augmente sa portée de ramassage de 0,3. (Cumulable jusqu'à 5"
+          "effect": "Course+5",
+          "description": "En état de Misdirection, chaque ramassage réussi de Tetsuya Kuroko augmente sa portée de ramassage de 0,3. (Cumulable jusqu'à 5 fois.)"
         },
         {
           "index": "VI",
           "name": "Tir visé à longue distance",
           "effect": "Tir à mi-distance+5",
-          "description": "Bien que Tetsuya Kuroko n'ait pas de capacités de tir exceptionnelles, sa persévérance et son sang-froid lui permettent, avec suffisamment"
+          "description": "Bien que Tetsuya Kuroko n'ait pas de capacités de tir exceptionnelles, sa persévérance et son sang-froid lui permettent, avec suffisamment de temps de visée et sans contestation, de réaliser des tirs d'une grande précision."
         }
       ]
     },
@@ -3502,13 +3871,15 @@
       {
         "name": "L'élite bleue",
         "members": [
+          "Ryota Kise",
           "Yukio Kasamatsu",
           "Mitsuhiro Hayakawa",
           "Yoshitaka Moriyama",
           "Koji Kobori"
         ],
-        "description": "Lien à 5 joueurs (Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Tir à 3 pts+1 · 10 % : Tir à mi-distance+1 · 20 % : Tir à 3 pts+1 · 30 % : Tir à 3 pts+1 · 50 % : Tir à mi-distance+2 · 100 % : Tir à 3 pts+2. Éveil — niv. 1 : Précision de tir à 3 pts ouvert+0,75% · niv. 2 : Précision de tir mi-distance ouvert+0,75% · niv. 3 : Précision de tir à 3 pts ouvert+0,75% · niv. 4 : Précision de tir mi-distance ouvert+0,75% · niv. 5 : Précision de tir à 3 pts ouvert+0,75% · niv. 6 : Précision de tir mi-distance ouvert+0,75%.",
+        "description": "Lien à 5 joueurs (Ryota Kise, Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Tir à 3 pts+1 · 10 % : Tir à mi-distance+1 · 20 % : Tir à 3 pts+1 · 30 % : Tir à 3 pts+1 · 50 % : Tir à mi-distance+2 · 100 % : Tir à 3 pts+2. Éveil — niv. 1 : Précision de tir à 3 pts ouvert+0,75% · niv. 2 : Précision de tir mi-distance ouvert+0,75% · niv. 3 : Précision de tir à 3 pts ouvert+0,75% · niv. 4 : Précision de tir mi-distance ouvert+0,75% · niv. 5 : Précision de tir à 3 pts ouvert+0,75% · niv. 6 : Précision de tir mi-distance ouvert+0,75%.",
         "memberSlugs": [
+          "ryota-kise",
           "yukio-kasamatsu",
           "mitsuhiro-hayakawa",
           "yoshitaka-moriyama",
@@ -3551,19 +3922,19 @@
           "index": "I",
           "name": "Sans crainte",
           "effect": "Anti-contest+5",
-          "description": "Lorsque Yoshitaka Moriyama rate un Tir irrégulier et qu'un adversaire se trouve dans un rayon de 2 m en état de contre, la précision de ses"
+          "description": "Lorsque Yoshitaka Moriyama rate un Tir irrégulier et qu'un adversaire se trouve dans un rayon de 2 m en état de contre, la précision de ses Tirs irréguliers augmente de 3% à à pts et de de % à mi-distance. Cumulable jusqu'au prochain Tir irrégulier réussi."
         },
         {
           "index": "II",
           "name": "Retour en sprint et pivot",
           "effect": "Contrôle du ballon+5",
-          "description": "Pendant Retour en sprint, maintenez Tir sans effet pour que Yoshitaka Moriyama, tout en créant de la distance avec l'adversaire, utilise un Tir"
+          "description": "Pendant Retour en sprint, maintenez Tir sans effet pour que Yoshitaka Moriyama, tout en créant de la distance avec l'adversaire, utilise un Tir sans rotation instantanément à la réception."
         },
         {
           "index": "III",
           "name": "Aiguille filante",
           "effect": "Dribble+5",
-          "description": "Lorsqu'il utilise Retour en sprint feint, Yoshitaka Moriyama attrape le ballon d'une main et enchaîne directement en dribble dès la réception de"
+          "description": "Lorsqu'il utilise Retour en sprint feint, Yoshitaka Moriyama attrape le ballon d'une main et enchaîne directement en dribble dès la réception de la passe, dans un mouvement fluide."
         },
         {
           "index": "IV",
@@ -3575,12 +3946,13 @@
           "index": "V",
           "name": "Pivot adaptable",
           "effect": "Tir à 3 pts+5",
-          "description": "En dehors de la ligne des 3 pts, tous les Tirs irréguliers de Yoshitaka Moriyama adoptent une trajectoire sans rotation plus haute et plus"
+          "description": "En dehors de la ligne des 3 pts, tous les Tirs irréguliers de Yoshitaka Moriyama adoptent une trajectoire sans rotation plus haute et plus rapide, réduisant la fenêtre de contre."
         },
         {
           "index": "VI",
           "name": "Hirondelle et dragon",
-          "description": "Pendant l'utilisation de Lancer flottant après retour en sprint, Yoshitaka Moriyama saute légèrement pour attraper le ballon avant"
+          "effect": "Tir à mi-distance+5",
+          "description": "Pendant l'utilisation de Lancer flottant après retour en sprint, Yoshitaka Moriyama saute légèrement pour attraper le ballon avant d'effectuer le lancer flottant. Ce lancer plus posé lui permet d'interrompre son mouvement pour utiliser Feinte et percée latérale."
         }
       ]
     },
@@ -3639,13 +4011,15 @@
       {
         "name": "L'Élite bleue",
         "members": [
+          "Ryota Kise",
           "Yukio Kasamatsu",
           "Mitsuhiro Hayakawa",
           "Yoshitaka Moriyama",
           "Koji Kobori"
         ],
-        "description": "Lien à 5 joueurs (Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Contrôle du ballon+1 · 10 % : Interception+1 · 20 % : Contrôle du ballon+1 · 30 % : Contrôle du ballon+1 · 50 % : Interception+2 · 100 % : Contrôle du ballon+2. Éveil — niv. 1 : Réduire la probabilité de vol de passe subi+0,5% · niv. 2 : Probabilité de vol de passe+0,5% · niv. 3 : Réduire la probabilité de vol de passe subi+0,5% · niv. 4 : Probabilité de vol de passe+0,5% · niv. 5 : Réduire la probabilité de vol de passe subi+0,5% · niv. 6 : Probabilité de vol de passe+0,5%.",
+        "description": "Lien à 5 joueurs (Ryota Kise, Yukio Kasamatsu, Mitsuhiro Hayakawa, Yoshitaka Moriyama, Koji Kobori). Talent — 0 % : Contrôle du ballon+1 · 10 % : Interception+1 · 20 % : Contrôle du ballon+1 · 30 % : Contrôle du ballon+1 · 50 % : Interception+2 · 100 % : Contrôle du ballon+2. Éveil — niv. 1 : Réduire la probabilité de vol de passe subi+0,5% · niv. 2 : Probabilité de vol de passe+0,5% · niv. 3 : Réduire la probabilité de vol de passe subi+0,5% · niv. 4 : Probabilité de vol de passe+0,5% · niv. 5 : Réduire la probabilité de vol de passe subi+0,5% · niv. 6 : Probabilité de vol de passe+0,5%.",
         "memberSlugs": [
+          "ryota-kise",
           "yukio-kasamatsu",
           "mitsuhiro-hayakawa",
           "yoshitaka-moriyama",
@@ -3705,25 +4079,26 @@
         {
           "index": "I",
           "name": "Vitesse Fulgurante",
-          "description": "Lorsqu'un coéquipier de Yukio Kasamatsu arrête un adversaire par contact dans un rayon de 3 m, Yukio Kasamatsu peut déclencher"
+          "effect": "Interception+5",
+          "description": "Lorsqu'un coéquipier de Yukio Kasamatsu arrête un adversaire par contact dans un rayon de 3 m, Yukio Kasamatsu peut déclencher Interception éclair en un clin d'œil."
         },
         {
           "index": "II",
           "name": "Mission accomplie",
           "effect": "Course+5",
-          "description": "Lorsque Yukio Kasamatsu utilise une compétence de type Interception éclair et qu'il entre en interaction d'interception avec l'adversaire sans"
+          "description": "Lorsque Yukio Kasamatsu utilise une compétence de type Interception éclair et qu'il entre en interaction d'interception avec l'adversaire sans réussir l'interception, son temps de figé est réduit."
         },
         {
           "index": "III",
           "name": "Transition éclair",
           "effect": "Anti-contest+5",
-          "description": "Après une interception réussie, la précision offensive de Yukio Kasamatsu augmente pendant 2 secondes (précision au lay-up, à"
+          "description": "Après une interception réussie, la précision offensive de Yukio Kasamatsu augmente pendant 2 secondes (précision au lay-up, à mi-distance et à 3 pts +5 %)."
         },
         {
           "index": "IV",
           "name": "Pivot en poste profond",
           "effect": "Tir à 3 pts+5",
-          "description": "Tous les Tirs sautés en pivot de Yukio Kasamatsu bénéficient d'un pivot plus ample, créant un plus grand espace avec l'adversaire. Dans"
+          "description": "Tous les Tirs sautés en pivot de Yukio Kasamatsu bénéficient d'un pivot plus ample, créant un plus grand espace avec l'adversaire. Dans les deux coins, il lui est plus facile de pivoter hors de la ligne des 3 pts pour effectuer un tir sauté."
         },
         {
           "index": "V",
@@ -3735,7 +4110,7 @@
           "index": "VI",
           "name": "Lay-up en revers",
           "effect": "Lay-up+5",
-          "description": "Pendant une Percée après pas en retrait, appuyez sur Lay-up en revers pour que Yukio Kasamatsu effectue un pas croisé inverse, puis"
+          "description": "Pendant une Percée après pas en retrait, appuyez sur Lay-up en revers pour que Yukio Kasamatsu effectue un pas croisé inverse, puis enchaîne rapidement vers l'avant pour un lay-up."
         }
       ]
     },
@@ -3813,6 +4188,30 @@
         "memberSlugs": [
           "zone-daiki-aomine",
           "ryota-kise"
+        ]
+      },
+      {
+        "name": "Rouge vs Bleu",
+        "members": [
+          "ZONE Daiki Aomine",
+          "ZONE Taiga Kagami"
+        ],
+        "description": "Lien à 2 joueurs (ZONE Daiki Aomine, ZONE Taiga Kagami). Talent — 0 % : Tir à mi-distance+1 · 10 % : Contre+1 · 20 % : Tir à mi-distance+1 · 30 % : Tir à mi-distance+1 · 50 % : Contre+2 · 100 % : Tir à mi-distance+2. Éveil — niv. 1 : Précision de tir mi-distance ouvert+0,75% · niv. 2 : Portée de contre+0,05 · niv. 3 : Précision de tir mi-distance ouvert+0,75% · niv. 4 : Portée de contre+0,05 · niv. 5 : Précision de tir mi-distance ouvert+0,75% · niv. 6 : Portée de contre+0,05.",
+        "memberSlugs": [
+          "zone-daiki-aomine",
+          "zone-taiga-kagami"
+        ]
+      },
+      {
+        "name": "Ancien confident",
+        "members": [
+          "ZONE Daiki Aomine",
+          "Miracle Tetsuya Kuroko"
+        ],
+        "description": "Lien à 2 joueurs (ZONE Daiki Aomine, Miracle Tetsuya Kuroko). Talent — 0 % : Détente+1 · 10 % : Contrôle du ballon+1 · 20 % : Détente+1 · 30 % : Détente+1 · 50 % : Contrôle du ballon+2 · 100 % : Détente+2. Éveil — niv. 1 : Hauteur de contre+0,05 · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Hauteur de contre+0,05 · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Hauteur de contre+0,05 · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%.",
+        "memberSlugs": [
+          "zone-daiki-aomine",
+          "miracle-tetsuya-kuroko"
         ]
       }
     ],
@@ -3925,6 +4324,18 @@
         "memberSlugs": [
           "zone-taiga-kagami",
           "ryota-kise"
+        ]
+      },
+      {
+        "name": "Confrontation Ultime",
+        "members": [
+          "ZONE Taiga Kagami",
+          "Seijuro Akashi"
+        ],
+        "description": "Lien à 2 joueurs (ZONE Taiga Kagami, Seijuro Akashi). Talent — 0 % : Rebond+1 · 10 % : Détente+1 · 20 % : Rebond+1 · 30 % : Rebond+1 · 50 % : Détente+2 · 100 % : Rebond+2. Éveil — niv. 1 : Compétition au rebond+0,5 · niv. 2 : Hauteur de contre+0,05 · niv. 3 : Compétition au rebond+0,5 · niv. 4 : Hauteur de contre+0,05 · niv. 5 : Compétition au rebond+0,5 · niv. 6 : Hauteur de contre+0,05.",
+        "memberSlugs": [
+          "zone-taiga-kagami",
+          "seijuro-akashi"
         ]
       }
     ],
