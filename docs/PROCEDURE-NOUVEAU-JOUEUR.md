@@ -199,12 +199,21 @@ Mettre à jour aussi les **événements existants** qui changent (ex. liste des 
 - **Chemins** : les scripts de travail pointaient encore vers `kuroko-datamine` / `kuroba-builder` après le renommage (corrigé le 2026-11-29). `parse_fr.py` ne lance plus `main()` à l'import (importé par `reocr_*.py`).
 
 - **Un seul dossier** (2026-11-30) : `kuroko-game-captures` est devenu `datamine/` dans le dépôt, et `tools/game-capture/` est désormais la **seule** copie des scripts (plus de recopie). Les chemins passent tous par `tools/game-capture/paths.py` : ne plus jamais écrire `~/Desktop/...` en dur dans un script. Ne jamais versionner `datamine/apk`, `datamine/data` ni **aucune** capture, même de référence (dépôt public ; les captures montrent le pseudo et l'identifiant du compte ; droits de l'éditeur ; taille) : voir `.gitignore`.
+- **Textes d'éveil défilants** (2026-12-02) : la zone sous les nœuds défile ; une seule capture coupait 121 textes sur 144. Le jeu **conserve le défilement** d'un nœud à l'autre : remonter en haut avant chaque nœud (`scrape_fr.awakening`). Contrôle : chaque éveil a un effet et finit par une ponctuation.
+- **Liens : jusqu'à 4 par joueur** (2 colonnes × 2 rangées), pas 2. Et les fenêtres à 5 membres sont plus larges (l'ancien cadre de lecture perdait le premier membre). Remplace la mention « 2 liens » des §1, §3 et de la check-list.
+- **Recapture partielle** : `python3 scrape_extra.py bonds|awakening|all CLÉ...` puis `python3 apply_recapture.py [--dry]` (ne touche que liens et éveils), puis `reocr_bonds.py` (restaurer ensuite `extracted/_reocr/avant_liens` si ces sauvegardes ne doivent pas changer). Vérifier à la main les paliers restés « Précision del ».
+- **`reocr_skills.py CLÉ` réécrit `_reocr/skills.json` avec ces seules clés** : le sauvegarder avant et fusionner après.
+- **Miracle Kuroko dans « Tout »** : sa position change avec le roster (au 2/12 : (1430,610) après 2 défilements). La vérifier avant capture.
+- **Serveur de dev déjà lancé** sur :3000 : il peut ignorer un nouveau joueur (404). Vérifier sur une construction à part : `NEXT_DIST_DIR=.next-check npm run build && NEXT_DIST_DIR=.next-check npx next start -p 3123`.
+- **Parcours Saisonnier** : mensuel (1er → dernier jour), icône du menu principal (322,235), « ? » (708,88) ; ne jamais toucher « Réclamer » ni « Avancé ».
+
 ---
 
 ## 7. Journal des passes (additif)
 
 | Date | Joueur(s) / sujet | Fait | Reste / à surveiller |
 |---|---|---|---|
+| 2026-12-02 | Teppei Kiyoshi (C_1) + Parcours Saisonnier de décembre | Fiche, 5 compétences et vidéos, 6 éveils, 3 liens, 3 skins, images ; calendrier (pass, tirage de skin, Trésor Miracle, tâches de match) ; clés C_2 à C_5 décalées ; **recapture des éveils (texte défilé) et des liens (jusqu'à 4) de tous les joueurs** | Midorima #5 (talent) toujours à recapturer ; Winter Cup sans date ; « Pack en chaîne » (retrait le 7/12) et boutiques non saisis ; portrait 288 px |
 | 2026-11-30 | Réorganisation | Dossier de captures fusionné dans le dépôt (`datamine/`), scripts unifiés dans `tools/game-capture/` (`paths.py`, `build.sh`), données extraites versionnées (captures, y compris de référence, locales), doc d'ensemble `docs/RELEVE-DONNEES.md` | Les anciens chemins `~/Desktop/kuroko-game-captures` n'existent plus |
 | 2026-11-29 | Fautes d'OCR, 27 joueurs | Seconde lecture des 135 compétences (descriptions + talents) et des paliers de liens : lignes perdues retrouvées, crochets de titres, accents ; 64 → 1 mot inconnu du correcteur (« titule », coquille du jeu) ; 63 paliers de liens complétés ; 5 titres corrigés à la main | Midorima #5 : fin du talent jamais capturée (recapture) ; éveils et skins : aucun mot suspect au correcteur |
 | 2026-11-25 → 27 | Les 27 joueurs du lancement EU (+ ZONE Daiki Aomine du 25/11) | Détails, compétences (texte de talent complet), éveils, liens, skins, icônes, vignettes, vidéos (135), grands visuels et portraits détourés, Hall des événements et gacha en français, calendrier | Winter Cup sans date ; boutiques non relevées ; textes de talent avec quelques fautes d'OCR ; portraits en 288 px |
