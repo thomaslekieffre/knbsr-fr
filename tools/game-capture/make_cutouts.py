@@ -7,7 +7,7 @@ import build_players as B
 KEYS = {"PF_0":"Mitsuhiro Hayakawa","PF_1":"Taiga Kagami","PF_2":"Daiki Aomine","PF_3":"Satoshi Tsuchida","PF_4":"ZONE Taiga Kagami","PF_5":"ZONE Daiki Aomine",
  "PG_0":"Yukio Kasamatsu","PG_1":"Koki Furihata","PG_2":"Shun Izuki","PG_3":"Kazunari Takao","PG_4":"Shoichi Imayoshi","PG_5":"Seijuro Akashi",
  "SF_0":"Liu Wei","SF_1":"Shinji Koganei","SF_2":"Ryota Kise","SG_0":"Tatsuya Himuro","SG_1":"Shintaro Midorima","SG_2":"Junpei Hyuga","SG_3":"Yoshitaka Moriyama","SG_4":"Ryo Sakurai",
- "C_0":"Rinnosuke Mitobe","C_1":"Koji Kobori","C_2":"Taisuke Otsubo","C_3":"Kosuke Wakamatsu","C_4":"Atsushi Murasakibara","ALL_4":"Tetsuya Kuroko","ALL_11":"Miracle Tetsuya Kuroko"}
+ "C_0":"Rinnosuke Mitobe","C_1":"Teppei Kiyoshi","C_2":"Koji Kobori","C_3":"Taisuke Otsubo","C_4":"Kosuke Wakamatsu","C_5":"Atsushi Murasakibara","ALL_4":"Tetsuya Kuroko","ALL_11":"Miracle Tetsuya Kuroko"}
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = "/tmp/cut"; os.makedirs(OUT, exist_ok=True)
 only = set(os.environ.get("ONLY", "").split(",")) - {""}

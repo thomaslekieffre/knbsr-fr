@@ -7,7 +7,7 @@ FR = f"{B.ROOT}/captures/fr"
 KEYS = {"PF_0":"Mitsuhiro Hayakawa","PF_1":"Taiga Kagami","PF_2":"Daiki Aomine","PF_3":"Satoshi Tsuchida","PF_4":"ZONE Taiga Kagami","PF_5":"ZONE Daiki Aomine",
  "PG_0":"Yukio Kasamatsu","PG_1":"Koki Furihata","PG_2":"Shun Izuki","PG_3":"Kazunari Takao","PG_4":"Shoichi Imayoshi","PG_5":"Seijuro Akashi",
  "SF_0":"Liu Wei","SF_1":"Shinji Koganei","SF_2":"Ryota Kise","SG_0":"Tatsuya Himuro","SG_1":"Shintaro Midorima","SG_2":"Junpei Hyuga","SG_3":"Yoshitaka Moriyama","SG_4":"Ryo Sakurai",
- "C_0":"Rinnosuke Mitobe","C_1":"Koji Kobori","C_2":"Taisuke Otsubo","C_3":"Kosuke Wakamatsu","C_4":"Atsushi Murasakibara","ALL_4":"Tetsuya Kuroko","ALL_11":"Miracle Tetsuya Kuroko"}
+ "C_0":"Rinnosuke Mitobe","C_1":"Teppei Kiyoshi","C_2":"Koji Kobori","C_3":"Taisuke Otsubo","C_4":"Kosuke Wakamatsu","C_5":"Atsushi Murasakibara","ALL_4":"Tetsuya Kuroko","ALL_11":"Miracle Tetsuya Kuroko"}
 STATS = [("Capacité physique","physical_ability"),("Capacité spéciale","special_ability"),("Force mentale","spirit"),("Énergie","stamina"),("Technique","technique")]
 SCHOOL = re.compile(r"^(Lycée|Collège|Académie|Université|Institut|École|Ecole)\b", re.I)
 NUM = {"deux":2,"trois":3,"quatre":4,"cinq":5,"six":6}
@@ -111,9 +111,9 @@ def parse_bond_pop(tal,awk):
     name=T(h[0]) if h else None
     sz=None
     for i in tal:
-        m=re.search(r"(\w+?)\s*joueurs?\s+en\s+Lien",T(i),re.I)
+        m=re.search(r"(\w+?)\s*joueurs?\s+en\s+Lie",T(i),re.I)
         if m: sz=num(m.group(1))
-    mem=[canon(T(i)) for i in sorted(tal,key=lambda i:i["x"]) if 440<i["y"]<500 and 700<i["x"]<1750 and len(T(i))>3]
+    mem=[canon(T(i)) for i in sorted(tal,key=lambda i:i["x"]) if 440<i["y"]<500 and 450<i["x"]<1950 and len(T(i))>3]
     act=not any("non act" in T(i).lower() for i in tal if i["x"]<1990)
     def th(items):
         r=[]
@@ -128,15 +128,64 @@ def bond_desc(b):
     s=f"Lien à {b['group_size']} joueurs ({', '.join(b['members'])})." if b["group_size"] else f"Joueurs : {', '.join(b['members'])}."
     return f"{s} Talent — {t}. Éveil — {a}."
 
-def parse_node(items):
-    L=[i for i in B.lines_in(items,1600,2400,585,850) if not T(i).startswith(("Éveil","Débloquez"))]
-    L=[dict(i,text=re.sub(r"\s*Tutoriel vidéo\s*","",T(i))) for i in L]
-    L=[i for i in L if T(i)]
-    if not L: return None
-    name=T(L[0]); body=" ".join(T(i) for i in L[1:])
-    eff=re.search(r"Amélioration d'attributs?\s*[\]】]\s*(.*?)\s*[\[【]\s*Explication",body)
-    exp=re.search(r"Explication\s*[\]】]\s*(.*)$",body)
+def node_body(items, last):
+    """Lignes du texte défilant d'un nœud (sous le titre fixe) ; les lignes coupées par un bord du cadre sont ignorées."""
+    L=sorted((i for i in B.lines_in(items,1600,2400,643,850) if not T(i).startswith(("Débloquez",))),key=lambda i:(i["y"],i["x"]))
+    rows=[]
+    for i in L:
+        if rows and abs(rows[-1]["y"]-i["y"])<18: rows[-1]["text"]+=" "+T(i)
+        else: rows.append(dict(i))
+    if rows:
+        med=sorted(r["h"] for r in rows)[len(rows)//2]
+        rows=[r for r in rows if not ((r["y"]<655 or (r["y"]+r["h"]>835 and not last)) and r["h"]<0.85*med)]
+    return [(T(r),r["y"]) for r in rows]
+def stitch(steps):
+    """Recolle des captures défilées : décalage mesuré sur les lignes communes, une ligne par position."""
+    out,off,prev=[],0,None
+    for st in steps:
+        if prev is not None:
+            ds=[round((yp-yc)/6)*6 for tp,yp in prev for tc,yc in st if len(tp)>8 and sim(tp,tc)>0.9 and yp-yc>=0]
+            off+=max(set(ds),key=ds.count) if ds else 160
+        for t,y in st:
+            hit=next((o for o in out if abs(o[0]-(y+off))<16),None)
+            if hit is None: out.append([y+off,t,y])
+            elif abs(y-740)<abs(hit[2]-740): hit[1],hit[2]=t,y   # lecture la plus loin des bords
+        prev=st
+    return [t for _,t,_ in sorted(out)]
+def parse_node(steps):
+    """steps : OCR de awaken_<n>.png puis des captures défilées awaken_<n>_s<i>.png."""
+    head=[i for i in B.lines_in(steps[0],1600,2400,585,642)]
+    name=" ".join(T(i) for i in sorted(head,key=lambda i:i["x"]))
+    name=re.sub(r"\s*Tutoriel vidéo\s*","",name).strip()
+    if not name: return None
+    lines=stitch([node_body(it,n==len(steps)-1) for n,it in enumerate(steps)])
+    body=re.sub(r"\s{2,}"," "," ".join(lines)).strip()
+    eff=re.search(r"Amélioration d'attributs?\s*[\]】\)]\s*(.*?)\s*[\[【\(]\s*Explication",body)
+    exp=re.search(r"Explication\s*[\]】\)]\s*(.*)$",body)
     return {"name":name,"effect":eff.group(1).strip() if eff else None,"description":exp.group(1).strip() if exp else body}
+def node_steps(G,n):
+    steps=[G(f"awaken_{n}.png")]
+    for i in range(1,6):
+        it=G(f"awaken_{n}_s{i}.png")
+        if it is None: break
+        steps.append(it)
+    return steps
+
+def parse_bonds(G):
+    """Jusqu'à 4 cartes (2 colonnes × 2 rangées) ; le nom vient de l'étiquette de la carte sur bond.png."""
+    labels={}
+    for i in sorted(G("bond.png") or [],key=lambda i:i["y"]):
+        if i["x"]>1650 and (295<i["y"]<368 or 540<i["y"]<615) and not re.search(r"\d+\s*/\s*\d+|non activ",T(i),re.I):
+            k=(0 if i["y"]<450 else 2)+(0 if i["x"]+i["w"]//2<2010 else 1)
+            labels.setdefault(k,[]).append(T(i))
+    bonds=[]
+    for k in range(4):
+        a,b=G(f"c{k}_talent.png"),G(f"c{k}_awak.png")
+        if not (a and b): continue
+        bp=parse_bond_pop(a,b)
+        nm=" ".join(labels.get(k,[])) or bp["name"]
+        if nm: bonds.append({"name":nm,"members":bp["members"],"description":bond_desc(bp),**({} if bp["activated"] else {"activated":False})})
+    return bonds
 
 def main():
     only=set(sys.argv[1:])
@@ -165,22 +214,12 @@ def main():
         p["skills"]=sk
         skins=parse_skins(O,d)
         if skins: p["skins"]=skins
-        bonds=[]
-        for k in (0,1):
-            a,b=G(f"c{k}_talent.png"),G(f"c{k}_awak.png")
-            if a and b:
-                bp=parse_bond_pop(a,b)
-                bi=[i for i in (G("bond.png") or []) if 295<i["y"]<365 and i["x"]>1650 and not re.search(r"\d+\s*/\s*\d+",T(i))]
-                cards=[sorted([i for i in bi if (i["x"]+i["w"]//2<2010)==(c==0)],key=lambda i:i["y"]) for c in (0,1)]
-                cards=[c for c in cards if c]
-                nm=" ".join(T(i) for i in cards[k]) if len(cards)>k else bp["name"]
-                if nm: bonds.append({"name":nm,"members":bp["members"],"description":bond_desc(bp),**({} if bp["activated"] else {"activated":False})})
+        bonds=parse_bonds(G)
         if bonds: p["bonds"]=bonds
         nodes=[]
         for n in (range(1,7) if not ("ZONE" in name or name.startswith("Miracle")) else []):
-            it=G(f"awaken_{n}.png")
-            if it:
-                nd=parse_node(it)
+            if G(f"awaken_{n}.png"):
+                nd=parse_node(node_steps(G,n))
                 if nd: nd["index"]=["I","II","III","IV","V","VI"][n-1]; nodes.append(nd)
         if nodes: p["awakening"]={"nodes":nodes}
         json.dump(p,open(f"{B.OUTD}/{slug}.json.fr","w"),ensure_ascii=False,indent=1)

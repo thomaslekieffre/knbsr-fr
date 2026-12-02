@@ -3,7 +3,7 @@
 import json, os, re, subprocess, sys
 import paths as P
 sys.path.insert(0, os.path.dirname(__file__))
-import build_players as B, parse_fr as P
+import build_players as B, parse_fr as F
 PUB = P.PUBLIC
 def crop(src, out, x, y, w, h):
     os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -16,8 +16,9 @@ def slugify(n): return re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFD", n
 OWNED_ICONS = [(1653 + 158 * k, 780) for k in range(5)]
 OTHER_ICONS = [(1626 + 158 * k, 820) for k in range(5)]
 NODES = [(1775, 525), (1865, 447), (1963, 525), (2055, 447), (2150, 520), (2245, 445)]
-for key, name in P.KEYS.items():
-    d = f"{P.FR}/{key}"; slug = B.slugify(name)
+for key, name in F.KEYS.items():
+    if sys.argv[1:] and key not in sys.argv[1:]: continue
+    d = f"{F.FR}/{key}"; slug = B.slugify(name)
     if not os.path.isdir(d): continue
     fp = f"{B.OUTD}/{slug}.json"; pl = json.load(open(fp)); special = bool(pl.get("special"))   # fiches « spéciales » (ZONE, Miracle) : rangée d'icônes plus basse ; toutes les autres (possédées ou non) : même rangée
     for k, (cx, cy) in enumerate(OTHER_ICONS if special else OWNED_ICONS, 1):
@@ -30,9 +31,9 @@ for key, name in P.KEYS.items():
     for f in ("skin_0.png", "skin_1.png", "skin_2.png"):
         it = O.get(f"{d}/{f}")
         if not it: continue
-        for a in [i for i in it if 825 < i["y"] < 860 and i["x"] > 1380 and re.search(r"\+\d|attribut", P.T(i))]:
+        for a in [i for i in it if 825 < i["y"] < 860 and i["x"] > 1380 and re.search(r"\+\d|attribut", F.T(i))]:
             cx = a["x"] + a["w"] + 8 - 144   # le texte du bonus est aligné à droite de la carte
-            nm = " ".join(P.T(i) for i in sorted([i for i in it if 860 < i["y"] < 935 and abs(i["x"] + i["w"] // 2 - cx) < 150 and not re.search(r"Équip|Changer|Skin|Lien|Éveil|Détails", P.T(i))], key=lambda i: (i["y"] // 25, i["x"])))
+            nm = " ".join(F.T(i) for i in sorted([i for i in it if 860 < i["y"] < 935 and abs(i["x"] + i["w"] // 2 - cx) < 150 and not re.search(r"Équip|Changer|Skin|Lien|Éveil|Détails", F.T(i))], key=lambda i: (i["y"] // 25, i["x"])))
             nm = re.sub(r"(\s+[A-Z]{3,})+$", "", nm).strip()
             if len(nm) < 4: continue
             if cx - 145 < 1430 or cx + 145 > 2400: continue   # carte coupée par le bord

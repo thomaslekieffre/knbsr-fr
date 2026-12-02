@@ -37,7 +37,7 @@ def main():
     os.makedirs(WORK, exist_ok=True); os.makedirs(os.path.join(EXT, "_reocr", "avant_liens"), exist_ok=True)
     jobs = []
     for key, name in KEYS.items():
-        for k in (0, 1):
+        for k in range(4):
             for kind in ("talent", "awak"):
                 src = f"{FR}/{key}/c{k}_{kind}.png"
                 if os.path.exists(src):
