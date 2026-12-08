@@ -1,17 +1,43 @@
 ---
 title: Bien dépenser ses diamants
-summary: Comment fonctionnent les tirages, les garanties et les reports, pour ne rien gaspiller.
+summary: La règle pour ne pas gaspiller tes gemmes : tout sur un seul perso limité, le calcul à 48 000, tickets uniquement pour le reste, et ne touche pas à tes livres violets.
 category: progression
 status: validated
-source: relevé en jeu, version EU 101.109.21
-updated: 2026-11-27
+source: retour d'expérience de joueurs et relevé en jeu, version EU
+updated: 2026-12-08
 players: 
 ---
-Les tirages sont le principal poste de dépense : mieux vaut connaître les règles avant de tirer.
+Arrête de vouloir tous les persos event. La règle est simple : **claque toutes tes gemmes sur un seul perso limité**, et ne dépense rien d'autre.
 
-## À quoi servent les gemmes
+## La règle
 
-Seul le **gacha de vœu** (joueur) accepte les gemmes : **600 gemmes les 10 tirages**, soit 60 par tirage, avec un tirage gratuit par jour. Les bannières de joueur limité, le Trésor Miracle et les tirages de skin utilisent des **tickets** (1 ticket par tirage), obtenus dans les événements ou achetés dans la boutique.
+Il ne sert à rien d'avoir tous les persos event. L'idéal est d'en avoir **un seul, plusieurs fois**, pour monter son éveil : il faut le perso **4 fois** pour qu'il soit éveillé au maximum (éveil 6).
+
+## Le calcul
+
+La **pity est à 120 tirages**, et 10 tirages coûtent 1 000 gemmes (100 par tirage).
+
+| | Tirages | Gemmes |
+|---|---|---|
+| Avoir le perso 1 fois | 120 | 12 000 |
+| L'avoir 4 fois (éveil max) | 480 | 48 000 |
+
+Tu gagnes environ **3 600 gemmes par semaine** (ballons, classé, tâches, bénédictions de club, événements, récompenses quotidiennes), soit environ **14 400 gemmes par mois**.
+
+**48 000 ÷ 14 400 ≈ 3,3 mois** pour un perso event au maximum. Autrement dit, tu peux viser **un perso limité sur trois, ou sur quatre au pire**. Économise donc pour celui que tu veux vraiment.
+
+## Ne dépense tes gemmes nulle part ailleurs
+
+Les gemmes servent à beaucoup de choses : tickets de gacha (permanent et événement), cartes de persos pay to win (GM, Zone), livres violets. Pour les garder pour ton perso limité :
+
+- **Portail Génération Miracle (GM)** : uniquement avec des **tickets**, aucune gemme.
+- **Gacha de vœu** : uniquement avec des **tickets** aussi. Il accepte les gemmes (600 les 10 tirages), mais ce n'est pas là qu'il faut les mettre.
+- Les persos du gacha de vœu sont considérés **F2P** : leurs cartes d'amélioration s'achètent en boutique pour 20 pages de notes (10 par jour), et les manuels s'achètent avec les pièces (40 par jour, 100 pièces par livre).
+- Les persos **pay to win** (event et GM) coûtent **300 gemmes par carte**, plus des livres violets.
+
+## Garde tes livres violets
+
+Il faut environ **1 000 livres violets** pour monter un perso à 100 %. Ne les dépense pas à droite à gauche : choisis ton perso, et ne touche à rien d'autre.
 
 ## Choisir son joueur ou son skin avant de tirer
 
@@ -27,17 +53,13 @@ Seul le **gacha de vœu** (joueur) accepte les gemmes : **600 gemmes les 10 tira
 
 ## La pity se garde d'un événement à l'autre
 
-Les **points de chance** (la pity) et les **tickets** accumulés sur une bannière de joueur limité **passent à la suivante** : tirer un peu sur chaque bannière fait donc avancer la garantie du prochain joueur limité. Seules les récompenses de progression sont réinitialisées. Dans les gachas permanents (vœu et skin souhaité), les points restent aussi : ils ne sont pas remis à zéro si le joueur ou le skin obtenu n'est pas celui souhaité.
+Les **points de chance** (la pity) et les **tickets** accumulés sur une bannière de joueur limité **passent à la suivante** : arrêter avant la fin d'une bannière ne fait pas perdre ce qui a été accumulé. Seules les récompenses de progression sont réinitialisées. Dans les gachas permanents (vœu et skin souhaité), les points restent aussi : ils ne sont pas remis à zéro si le joueur ou le skin obtenu n'est pas celui souhaité.
 
-## Les bannières de joueur limité
-
-- Chaque tirage consomme un ticket de trésor de joueur (1 ou 10 tirages).
-- Les **tickets et les points de chance se reportent** sur le joueur limité suivant : arrêter avant la fin d'une bannière ne fait pas perdre ce qui a été accumulé. Les récompenses de progression, elles, ne se reportent pas.
-- Plafond de **9 999 tirages par jour**.
+Plafond de **9 999 tirages par jour**.
 
 ## Les skins
 
-Les skins de joueur ont leurs propres bannières (par exemple « Ombre du vent d'azur » ou « Feux d'artifice traditionnels »), avec une date de fin : consulte la page Événements pour savoir ce qui est en cours.
+Les skins de joueur ont leurs propres bannières, avec une date de fin : consulte la page Événements pour savoir ce qui est en cours.
 
 ## Gagner sans dépenser
 

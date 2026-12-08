@@ -1,17 +1,43 @@
 ---
 title: Spending your diamonds wisely
-summary: How pulls, guarantees and carry-overs work, so nothing is wasted.
+summary: The rule for not wasting your gems: everything on a single limited character, the 48,000 math, tickets only for the rest, and don't touch your purple books.
 category: progression
 status: validated
-source: collected in game, EU version 101.109.21
-updated: 2026-11-27
+source: players' experience and in-game data, EU version
+updated: 2026-12-08
 players: 
 ---
-Pulls are the main place to spend: know the rules before you pull.
+Stop wanting every event character. The rule is simple: **spend all your gems on a single limited character**, and nothing else.
 
-## What gems are for
+## The rule
 
-Only the **wish gacha** (player) accepts gems: **600 gems for 10 pulls**, i.e. 60 per pull, with one free pull per day. Limited-player banners, the Miracle treasure and skin draws use **tickets** (1 ticket per pull), earned in events or bought in the shop.
+There is no point in owning every event character. The ideal is to have **one, several times**, to raise its awakening: you need the character **4 times** for maximum awakening (awakening 6).
+
+## The math
+
+The **pity is 120 pulls**, and 10 pulls cost 1,000 gems (100 per pull).
+
+| | Pulls | Gems |
+|---|---|---|
+| Getting the character once | 120 | 12,000 |
+| Getting it 4 times (max awakening) | 480 | 48,000 |
+
+You earn about **3,600 gems per week** (balls, ranked, tasks, club blessings, events, daily rewards), roughly **14,400 gems per month**.
+
+**48,000 ÷ 14,400 ≈ 3.3 months** for one fully maxed event character. In other words, you can aim for **one limited character in three, or four at worst**. Save up for the one you really want.
+
+## Spend your gems nowhere else
+
+Gems are used for many things: gacha tickets (permanent and event), pay-to-win character cards (GM, Zone), purple books. To keep them for your limited character:
+
+- **Generation of Miracles (GM) portal**: **tickets** only, no gems.
+- **Wish gacha**: **tickets** only too. It accepts gems (600 for 10 pulls), but that is not where they should go.
+- Wish gacha characters count as **F2P**: their upgrade cards are bought in the shop for 20 note pages (10 per day), and manuals are bought with coins (40 per day, 100 coins per book).
+- **Pay-to-win** characters (event and GM) cost **300 gems per card**, plus purple books.
+
+## Keep your purple books
+
+You need about **1,000 purple books** to raise a character to 100%. Don't spend them here and there: pick your character, and touch nothing else.
 
 ## Pick your player or skin first
 
@@ -27,18 +53,14 @@ Only the **wish gacha** (player) accepts gems: **600 gems for 10 pulls**, i.e. 6
 
 ## Pity carries over from one event to the next
 
-**Luck points** (the pity) and **tickets** gathered on a limited-player banner **move to the next one**: pulling a little on each banner therefore advances the guarantee of the next limited player. Only progress rewards are reset. In the permanent gachas (wish and wished skin), points also stay: they are not reset if the player or skin obtained is not the wished one.
+**Luck points** (the pity) and **tickets** gathered on a limited-player banner **move to the next one**: stopping before the end of a banner doesn't lose what you've gathered. Only progress rewards are reset. In the permanent gachas (wish and wished skin), points also stay: they are not reset if the player or skin obtained is not the wished one.
 
-## Limited-player banners
-
-- Each pull uses a player treasure ticket (1 or 10 pulls).
-- **Tickets and luck points carry over** to the next limited player: stopping before a banner ends does not lose what you gathered. Progress rewards do not carry over.
-- Cap of **9,999 pulls per day**.
+Cap of **9,999 pulls per day**.
 
 ## Skins
 
-Player skins have their own banners (for example "Ombre du vent d'azur" or "Feux d'artifice traditionnels"), each with an end date: check the Events page for what is running.
+Player skins have their own banners, with an end date: check the Events page to see what is running.
 
 ## Earning without spending
 
-Logins, match tasks and events give tickets and rewards, and the beginner gacha ends after 100 pulls: see the guide "Getting started".
+Logins, match tasks and events give tickets and rewards, and the beginner gacha ends after 100 pulls: see the "Getting started" guide.
