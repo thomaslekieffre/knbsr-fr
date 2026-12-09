@@ -894,5 +894,37 @@
    "description": "Grâce à ses grandes mains, Teppei Kiyoshi contrôle le ballon et observe le mouvement adverse avant de s'engager.",
    "talent_text": "[Ancre d'équipe] La présence de Teppei Kiyoshi rassure ses coéquipiers : même menés au score, le moral reste fort et sa récupération d'énergie d'Ultime s'accélère. [Retour sur le terrain] De retour sur le terrain, Teppei Kiyoshi joue avec plus de concentration et réduit le plafond d'énergie nécessaire pour utiliser le Droit de report. [Prise à une main] La technique de Prise à une main de Teppei Kiyoshi lui permet de sécuriser les rebonds plus vite dans les airs, améliorant nettement sa compétition au rebond."
   }
+ ],
+ "zone-atsushi-murasakibara": [
+  {
+   "slot": 1,
+   "name": "Dunk puissant à une main",
+   "description": "Atsushi Murasakibara s'élève, attrape le ballon d'une main et le claque violemment dans le panier avec une force écrasante. Dans la zone de compétence, appuyez sur « Dunk puissant à une main »",
+   "talent_text": "[Passe en retour surprise] Pendant un dunk, Atsushi Murasakibara surprend l'adversaire par une passe aérienne soudaine vers un coéquipier, difficile à intercepter. [Dunk colossal] Atsushi Murasakibara réalise des dunks de toute sa puissance, avec un meilleur taux de réussite. [Dunk écrasant] Avec Zone. Dunk intrépide, Atsushi Murasakibara écrase son adversaire par la force et récupère de l'énergie d'Ultime en cas de panier réussi. [Passe puissante] Atsushi Murasakibara effectue des passes puissantes vers ses coéquipiers, avec une vitesse de passe accrue. [Contrôle aérien] Pendant un dunk, Atsushi Murasakibara profite de sa vision en hauteur pour repérer ses coéquipiers et leur délivrer une passe précise."
+  },
+  {
+   "slot": 2,
+   "name": "Dunk accroupi après réception",
+   "description": "Atsushi Murasakibara se tient prêt à demander le ballon. Dès qu'il le reçoit, il s'accroupit pour accumuler de la force, puis saute et termine par un dunk à une main. En attaque sans ballon, maintenez « Dunk accroupi après réception »",
+   "talent_text": "[Séisme étendu] Avec Zone. Chute du marteau, Atsushi Murasakibara touche une zone plus large et repousse des adversaires plus éloignés. [Maîtrise de la foulée de géant] Grâce à ses foulées immenses, Atsushi Murasakibara couvre de très longues distances et peut attaquer depuis plus loin. [Prise de la tour] Atsushi Murasakibara profite de sa taille et de son envergure pour rester stable à la réception et capter des passes plus lointaines. [Position accroupie] Atsushi Murasakibara s'accroupit avant de sauter pour libérer une puissance maximale à l'impulsion, ce qui donne à son dunk un meilleur taux de réussite. [Fenêtre de feinte d'appel] Atsushi Murasakibara exécute un accroupissement très trompeur ; si sa feinte fait sauter l'adversaire pour un contre, il en profite pour enchaîner un dunk à deux mains dos au panier, avec un meilleur taux de réussite."
+  },
+  {
+   "slot": 3,
+   "name": "Éclipse à deux bras",
+   "description": "Atsushi Murasakibara lève ses deux mains devant l'adversaire comme une éclipse qui masque le ciel, puis contre impitoyablement son attaque. Quand l'adversaire tire, appuyez sur « Éclipse à deux bras »",
+   "talent_text": "[Obstruction corporelle] Atsushi Murasakibara bloque l'adversaire avec son imposante stature, réduisant la précision de son tir. [Lecture perspicace] Quand Atsushi Murasakibara lit une passe adverse et la dévie avec succès, il gagne de l'énergie d'Ultime supplémentaire. [Éclipse totale] Grâce à sa taille, Atsushi Murasakibara lève les deux bras pour contrer comme s'il masquait le ciel, avec une plus grande portée de contre. [Domination aérienne] Atsushi Murasakibara domine les joueurs physiquement plus faibles grâce à sa défense aérienne lors des contres en poursuite."
+  },
+  {
+   "slot": 4,
+   "name": "Rebond à deux bras",
+   "description": "Atsushi Murasakibara saute en l'air, tend ses deux bras et s'empare du rebond. Sur un rebond, appuyez sur « Rebond a deux bras »",
+   "talent_text": "Avantage d'envergure] Atsushi Murasakibara utilise ses bras très longs et son avantage d'envergure pour capter des rebonds plus lointains. [Ascension du géant] En l'air, Atsushi Murasakibara déploie sa puissance maximale ; s'il écarte l'adversaire avec Zone. Maître des airs, il gagne de l'énergie d'Ultime supplémentaire. [Avantage à deux bras] Atsushi Murasakibara conteste le rebond à deux bras, reste stable dans les duels intenses et obtient une plus grande valeur de combat au rebond. [Élan à l'atterrissage] Atsushi Murasakibara enchaîne atterrissage, accroupissement et dunk sans interruption, ce qui rend difficile pour l'adversaire de le gêner."
+  },
+  {
+   "slot": 5,
+   "name": "Zone",
+   "description": "Toute la puissance d'Atsushi Murasakibara s'éveille : il transcende ses limites et entre en état Zone. Chaque rebond, contre et dunk est renforcé. Sous l'effet de l'état Zone, son accélération atteint une vitesse stupéfiante et ses compétences d'accélération sont remplacées par Zone. Sprint explosif. Lorsque l'énergie est suffisante, appuyez sur « Zone »",
+   "talent_text": "[Gainage stable] En état Zone, Atsushi Murasakibara garde son équilibre grâce à son puissant gainage et résiste efficacement aux Ankle Breakers adverses. [Contrôle de la fureur] En état Zone, Atsushi Murasakibara contrôle encore mieux sa fureur : chaque confrontation liée à Zone prolonge la durée de Zone. [Sprint féroce] En état Zone, Atsushi Murasakibara exécute des mouvements féroces et accélère. [Gouffre infranchissable] En état Zone, pendant son sprint, Atsushi Murasakibara peut instantanément adopter une posture défensive parfaite, difficile à franchir pour l'adversaire."
+  }
  ]
 }

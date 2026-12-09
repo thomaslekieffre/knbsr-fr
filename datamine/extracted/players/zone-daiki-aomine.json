@@ -109,6 +109,17 @@
     "Miracle Tetsuya Kuroko"
    ],
    "description": "Lien à 2 joueurs (ZONE Daiki Aomine, Miracle Tetsuya Kuroko). Talent — 0 % : Détente+1 · 10 % : Contrôle du ballon+1 · 20 % : Détente+1 · 30 % : Détente+1 · 50 % : Contrôle du ballon+2 · 100 % : Détente+2. Éveil — niv. 1 : Hauteur de contre+0,05 · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Hauteur de contre+0,05 · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Hauteur de contre+0,05 · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%."
+  },
+  {
+   "name": "Ancien coéquipier",
+   "members": [
+    "ZONE Daiki Aomine",
+    "Shintaro Midorima",
+    "Seijuro Akashi",
+    "Atsushi Murasakibara",
+    "Ryota Kise"
+   ],
+   "description": "Lien à 5 joueurs (ZONE Daiki Aomine, Shintaro Midorima, Seijuro Akashi, Atsushi Murasakibara, Ryota Kise). Talent — 0 % : Détente+1 · 10 % : Contre+1 · 20 % : Détente+1 · 30 % : Détente+1 · 50 % : Contre+2 · 100 % : Détente+2. Éveil — niv. 1 : Hauteur de contre+0,05 · niv. 2 : Portée de contre+0,05 · niv. 3 : Hauteur de contre+0,05 · niv. 4 : Portée de contre+0,05 · niv. 5 : Hauteur de contre+0,05 · niv. 6 : Portée de contre+0,05."
   }
  ]
 }

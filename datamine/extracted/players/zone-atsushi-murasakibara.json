@@ -1,0 +1,167 @@
+{
+ "_source": "captures écran émulateur (OCR local), jeu en français, version EU 101.109.24, compte test, 2026-12-09",
+ "slug": "zone-atsushi-murasakibara",
+ "name": "ZONE Atsushi Murasakibara",
+ "school": "Lycée Yôsen",
+ "cv": "Ken'ichi Suzumura",
+ "tags": [
+  "Rebond",
+  "Contre"
+ ],
+ "title": "Le pivot de la « Génération Miracle »",
+ "position": "C",
+ "talent_progress_pct": 0,
+ "stats_bars": {
+  "physical_ability": 5,
+  "special_ability": 5,
+  "spirit": 4,
+  "stamina": 5,
+  "technique": 5
+ },
+ "stats_bars_max": 5,
+ "special": true,
+ "owned": false,
+ "skills": [
+  {
+   "slot": 1,
+   "name": "Dunk puissant à une main",
+   "description": "Atsushi Murasakibara s'élève, attrape le ballon d'une main et le claque violemment dans le panier avec une force écrasante. Dans la zone de compétence, appuyez sur « Dunk puissant à une main »",
+   "is_ultimate": false,
+   "talent_text": "[Passe en retour surprise] Pendant un dunk, Atsushi Murasakibara surprend l'adversaire par une passe aérienne soudaine vers un coéquipier, difficile à intercepter. [Dunk colossal] Atsushi Murasakibara réalise des dunks de toute sa puissance, avec un meilleur taux de réussite. [Dunk écrasant] Avec Zone. Dunk intrépide, Atsushi Murasakibara écrase son adversaire par la force et récupère de l'énergie d'Ultime en cas de panier réussi. [Passe puissante] Atsushi Murasakibara effectue des passes puissantes vers ses coéquipiers, avec une vitesse de passe accrue. [Contrôle aérien] Pendant un dunk, Atsushi Murasakibara profite de sa vision en hauteur pour repérer ses coéquipiers et leur délivrer une passe précise."
+  },
+  {
+   "slot": 2,
+   "name": "Dunk accroupi après réception",
+   "description": "Atsushi Murasakibara se tient prêt à demander le ballon. Dès qu'il le reçoit, il s'accroupit pour accumuler de la force, puis saute et termine par un dunk à une main. En attaque sans ballon, maintenez « Dunk accroupi après réception »",
+   "is_ultimate": false,
+   "talent_text": "[Séisme étendu] Avec Zone. Chute du marteau, Atsushi Murasakibara touche une zone plus large et repousse des adversaires plus éloignés. [Maîtrise de la foulée de géant] Grâce à ses foulées immenses, Atsushi Murasakibara couvre de très longues distances et peut attaquer depuis plus loin. [Prise de la tour] Atsushi Murasakibara profite de sa taille et de son envergure pour rester stable à la réception et capter des passes plus lointaines. [Position accroupie] Atsushi Murasakibara s'accroupit avant de sauter pour libérer une puissance maximale à l'impulsion, ce qui donne à son dunk un meilleur taux de réussite. [Fenêtre de feinte d'appel] Atsushi Murasakibara exécute un accroupissement très trompeur ; si sa feinte fait sauter l'adversaire pour un contre, il en profite pour enchaîner un dunk à deux mains dos au panier, avec un meilleur taux de réussite."
+  },
+  {
+   "slot": 3,
+   "name": "Éclipse à deux bras",
+   "description": "Atsushi Murasakibara lève ses deux mains devant l'adversaire comme une éclipse qui masque le ciel, puis contre impitoyablement son attaque. Quand l'adversaire tire, appuyez sur « Éclipse à deux bras »",
+   "is_ultimate": false,
+   "talent_text": "[Obstruction corporelle] Atsushi Murasakibara bloque l'adversaire avec son imposante stature, réduisant la précision de son tir. [Lecture perspicace] Quand Atsushi Murasakibara lit une passe adverse et la dévie avec succès, il gagne de l'énergie d'Ultime supplémentaire. [Éclipse totale] Grâce à sa taille, Atsushi Murasakibara lève les deux bras pour contrer comme s'il masquait le ciel, avec une plus grande portée de contre. [Domination aérienne] Atsushi Murasakibara domine les joueurs physiquement plus faibles grâce à sa défense aérienne lors des contres en poursuite."
+  },
+  {
+   "slot": 4,
+   "name": "Rebond à deux bras",
+   "description": "Atsushi Murasakibara saute en l'air, tend ses deux bras et s'empare du rebond. Sur un rebond, appuyez sur « Rebond à deux bras »",
+   "is_ultimate": false,
+   "talent_text": "[Avantage d'envergure] Atsushi Murasakibara utilise ses bras très longs et son avantage d'envergure pour capter des rebonds plus lointains. [Ascension du géant] En l'air, Atsushi Murasakibara déploie sa puissance maximale ; s'il écarte l'adversaire avec Zone. Maître des airs, il gagne de l'énergie d'Ultime supplémentaire. [Avantage à deux bras] Atsushi Murasakibara conteste le rebond à deux bras, reste stable dans les duels intenses et obtient une plus grande valeur de combat au rebond. [Élan à l'atterrissage] Atsushi Murasakibara enchaîne atterrissage, accroupissement et dunk sans interruption, ce qui rend difficile pour l'adversaire de le gêner."
+  },
+  {
+   "slot": 5,
+   "name": "Zone",
+   "description": "Toute la puissance d'Atsushi Murasakibara s'éveille : il transcende ses limites et entre en état Zone. Chaque rebond, contre et dunk est renforcé. Sous l'effet de l'état Zone, son accélération atteint une vitesse stupéfiante et ses compétences d'accélération sont remplacées par Zone. Sprint explosif. Lorsque l'énergie est suffisante, appuyez sur « Zone »",
+   "is_ultimate": true,
+   "talent_text": "[Gainage stable] En état Zone, Atsushi Murasakibara garde son équilibre grâce à son puissant gainage et résiste efficacement aux Ankle Breakers adverses. [Contrôle de la fureur] En état Zone, Atsushi Murasakibara contrôle encore mieux sa fureur : chaque confrontation liée à Zone prolonge la durée de Zone. [Sprint féroce] En état Zone, Atsushi Murasakibara exécute des mouvements féroces et accélère. [Gouffre infranchissable] En état Zone, pendant son sprint, Atsushi Murasakibara peut instantanément adopter une posture défensive parfaite, difficile à franchir pour l'adversaire."
+  }
+ ],
+ "skins": [
+  {
+   "name": "ZONE Ultime",
+   "bonus": "Contre +3",
+   "status": "NEW",
+   "image": "/skins/zone-atsushi-murasakibara/zone-ultime.jpg"
+  },
+  {
+   "name": "Chant de l'aile pourpre",
+   "bonus": "Contre +3",
+   "status": "NEW",
+   "image": "/skins/zone-atsushi-murasakibara/chant-de-l-aile-pourpre.jpg"
+  },
+  {
+   "name": "Maillot de Yôsen",
+   "bonus": "Aucun attribut",
+   "status": "NEW",
+   "image": "/skins/zone-atsushi-murasakibara/maillot-de-yosen.jpg"
+  }
+ ],
+ "bonds": [
+  {
+   "name": "Compétition technique",
+   "members": [
+    "ZONE Atsushi Murasakibara",
+    "Ryota Kise"
+   ],
+   "description": "Lien à 2 joueurs (ZONE Atsushi Murasakibara, Ryota Kise). Talent — 0 % : Dunk+1 · 10 % : Contrôle du ballon+1 · 20 % : Dunk+1 · 30 % : Dunk+1 · 50 % : Contrôle du ballon+2 · 100 % : Dunk+2. Éveil — niv. 1 : Précision de dunk+0,75% · niv. 2 : Réduire la probabilité de vol de passe subi+0,5% · niv. 3 : Précision de dunk+0,75% · niv. 4 : Réduire la probabilité de vol de passe subi+0,5% · niv. 5 : Précision de dunk+0,75% · niv. 6 : Réduire la probabilité de vol de passe subi+0,5%."
+  },
+  {
+   "name": "As de Yôsen",
+   "members": [
+    "ZONE Atsushi Murasakibara",
+    "Tatsuya Himuro"
+   ],
+   "description": "Lien à 2 joueurs (ZONE Atsushi Murasakibara, Tatsuya Himuro). Talent — 0 % : Rebond+1 · 10 % : Détente+1 · 20 % : Rebond+1 · 30 % : Rebond+1 · 50 % : Détente+2 · 100 % : Rebond+2. Éveil — niv. 1 : Compétition au rebond+0,5 · niv. 2 : Hauteur de contre+0,05 · niv. 3 : Compétition au rebond+0,5 · niv. 4 : Hauteur de contre+0,05 · niv. 5 : Compétition au rebond+0,5 · niv. 6 : Hauteur de contre+0,05."
+  },
+  {
+   "name": "Résonance des puissants",
+   "members": [
+    "ZONE Atsushi Murasakibara",
+    "ZONE Daiki Aomine"
+   ],
+   "description": "Lien à 2 joueurs (ZONE Atsushi Murasakibara, ZONE Daiki Aomine). Talent — 0 % : Rebond+1 · 10 % : Détente+1 · 20 % : Rebond+1 · 30 % : Rebond+1 · 50 % : Détente+2 · 100 % : Rebond+2. Éveil — niv. 1 : Compétition au rebond+0,5 · niv. 2 : Hauteur de contre+0,05 · niv. 3 : Compétition au rebond+0,5 · niv. 4 : Hauteur de contre+0,05 · niv. 5 : Compétition au rebond+0,5 · niv. 6 : Hauteur de contre+0,05."
+  },
+  {
+   "name": "Blocus de feu",
+   "members": [
+    "ZONE Atsushi Murasakibara",
+    "ZONE Taiga Kagami",
+    "Miracle Tetsuya Kuroko"
+   ],
+   "description": "Lien à 3 joueurs (ZONE Atsushi Murasakibara, ZONE Taiga Kagami, Miracle Tetsuya Kuroko). Talent — 0 % : Contre+1 · 10 % : Force+1 · 20 % : Contre+1 · 30 % : Contre+1 · 50 % : Force+2 · 100 % : Contre+2. Éveil — niv. 1 : Portée de contre+0,05 · niv. 2 : Probabilité d'arrêt+1% · niv. 3 : Portée de contre+0,05 · niv. 4 : Probabilité d'arrêt+1% · niv. 5 : Portée de contre+0,05 · niv. 6 : Probabilité d'arrêt+1%."
+  },
+  {
+   "name": "Ancien coéquipier",
+   "members": [
+    "ZONE Atsushi Murasakibara",
+    "Shintaro Midorima",
+    "Seijuro Akashi",
+    "Daiki Aomine",
+    "Ryota Kise"
+   ],
+   "description": "Lien à 5 joueurs (ZONE Atsushi Murasakibara, Shintaro Midorima, Seijuro Akashi, Daiki Aomine, Ryota Kise). Talent — 0 % : Contre+1 · 10 % : Force+1 · 20 % : Contre+1 · 30 % : Contre+1 · 50 % : Force+2 · 100 % : Contre+2. Éveil — niv. 1 : Portée de contre+0,05 · niv. 2 : Probabilité d'arrêt+1% · niv. 3 : Portée de contre+0,05 · niv. 4 : Probabilité d'arrêt+1% · niv. 5 : Portée de contre+0,05 · niv. 6 : Probabilité d'arrêt+1%."
+  }
+ ],
+ "awakening": {
+  "nodes": [
+   {
+    "name": "Séisme du marteau",
+    "effect": "Dunk+5",
+    "description": "Quand Atsushi Murasakibara s'accroupit pour Zone. Chute du marteau, il repousse tous les adversaires autour de lui ; s'il en repousse au moins un, Zone. Dunk intrépide renforce automatiquement son dunk.",
+    "index": "I"
+   },
+   {
+    "name": "Alley-oop à une main",
+    "effect": "Rebond+5",
+    "description": "Atsushi Murasakibara peut réaliser un Alley-oop à une main : dès la réception du ballon, il termine le dunk d'une seule main.",
+    "index": "II"
+   },
+   {
+    "name": "Esprit d'équipe",
+    "effect": "Détente+5",
+    "description": "Atsushi Murasakibara effectue une passe aérienne vers un coéquipier : la réussite offensive de ce dernier augmente pendant un court instant, et Atsushi Murasakibara récupère de l'énergie supplémentaire.",
+    "index": "III"
+   },
+   {
+    "name": "Rupture d'écran explosive",
+    "effect": "Course+5",
+    "description": "En état Zone, Atsushi Murasakibara bénéficie d'un sprint renforcé et peut écarter les adversaires qui lui posent des écrans.",
+    "index": "IV"
+   },
+   {
+    "name": "Contrôle directionnel",
+    "effect": "Contre+5",
+    "description": "Quand Atsushi Murasakibara utilise Zone. Lecture et déviation, il dévie le ballon vers un coéquipier.",
+    "index": "V"
+   },
+   {
+    "name": "Dunk dominant",
+    "effect": "Force+5",
+    "description": "Atsushi Murasakibara exécute des dunks à une main plus rapides, avec plus de chances d'écarter l'adversaire en l'air.",
+    "index": "VI"
+   }
+  ]
+ }
+}
