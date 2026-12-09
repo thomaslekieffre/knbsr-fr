@@ -5,9 +5,9 @@ sys.path.insert(0, os.path.dirname(__file__))
 import build_players as B
 FR = f"{B.ROOT}/captures/fr"
 KEYS = {"PF_0":"Mitsuhiro Hayakawa","PF_1":"Taiga Kagami","PF_2":"Daiki Aomine","PF_3":"Satoshi Tsuchida","PF_4":"ZONE Taiga Kagami","PF_5":"ZONE Daiki Aomine",
- "PG_0":"Yukio Kasamatsu","PG_1":"Koki Furihata","PG_2":"Shun Izuki","PG_3":"Kazunari Takao","PG_4":"Shoichi Imayoshi","PG_5":"Seijuro Akashi",
- "SF_0":"Liu Wei","SF_1":"Shinji Koganei","SF_2":"Ryota Kise","SG_0":"Tatsuya Himuro","SG_1":"Shintaro Midorima","SG_2":"Junpei Hyuga","SG_3":"Yoshitaka Moriyama","SG_4":"Ryo Sakurai",
- "C_0":"Rinnosuke Mitobe","C_1":"Teppei Kiyoshi","C_2":"Koji Kobori","C_3":"Taisuke Otsubo","C_4":"Kosuke Wakamatsu","C_5":"Atsushi Murasakibara","ALL_4":"Tetsuya Kuroko","ALL_11":"Miracle Tetsuya Kuroko"}
+ "PG_0":"Yukio Kasamatsu","PG_1":"Kazunari Takao","PG_2":"Koki Furihata","PG_3":"Shun Izuki","PG_4":"Shoichi Imayoshi","PG_5":"Seijuro Akashi",
+ "SF_0":"Ryota Kise","SF_1":"Liu Wei","SF_2":"Shinji Koganei","SG_0":"Tatsuya Himuro","SG_1":"Shintaro Midorima","SG_2":"Junpei Hyuga","SG_3":"Yoshitaka Moriyama","SG_4":"Ryo Sakurai",
+ "C_0":"Rinnosuke Mitobe","C_1":"Koji Kobori","C_2":"Teppei Kiyoshi","C_3":"Taisuke Otsubo","C_4":"Kosuke Wakamatsu","C_5":"Atsushi Murasakibara","C_6":"ZONE Atsushi Murasakibara","ALL_6":"Tetsuya Kuroko","ALL_11":"Miracle Tetsuya Kuroko"}
 STATS = [("Capacité physique","physical_ability"),("Capacité spéciale","special_ability"),("Force mentale","spirit"),("Énergie","stamina"),("Technique","technique")]
 SCHOOL = re.compile(r"^(Lycée|Collège|Académie|Université|Institut|École|Ecole)\b", re.I)
 NUM = {"deux":2,"trois":3,"quatre":4,"cinq":5,"six":6}
@@ -103,6 +103,7 @@ def num(w): return NUM.get(w.lower())
 import unicodedata
 def fold(x): return re.sub(r"[^a-z ]","",unicodedata.normalize("NFD",x).encode("ascii","ignore").decode().lower())
 KNOWN=list(KEYS.values())
+NO_AWAKEN={"PF_4","PF_5","ALL_11"}   # ZONE Taiga Kagami, ZONE Daiki Aomine, Miracle Tetsuya Kuroko
 def canon(n):
     f=fold(n); best=max(KNOWN,key=lambda k:sim(fold(k),f))
     return best if sim(fold(best),f)>0.72 else n
@@ -113,7 +114,13 @@ def parse_bond_pop(tal,awk):
     for i in tal:
         m=re.search(r"(\w+?)\s*joueurs?\s+en\s+Lie",T(i),re.I)
         if m: sz=num(m.group(1))
-    mem=[canon(T(i)) for i in sorted(tal,key=lambda i:i["x"]) if 440<i["y"]<500 and 450<i["x"]<1950 and len(T(i))>3]
+    cand=[i for i in sorted(tal,key=lambda i:(i["y"],i["x"])) if 440<i["y"]<500 and 450<i["x"]<1950 and len(T(i))>3]
+    cols=[]   # nom écrit sur deux lignes (« Zone Atsushi » / « Murasakibara ») : recoller les morceaux empilés
+    for i in cand:
+        c=next((c for c in cols if abs(c[0]["x"]-i["x"])<60 and 0<i["y"]-c[-1]["y"]<40),None)
+        if c: c.append(i)
+        else: cols.append([i])
+    mem=[canon(" ".join(T(i) for i in c)) for c in sorted(cols,key=lambda c:c[0]["x"])]
     act=not any("non act" in T(i).lower() for i in tal if i["x"]<1990)
     def th(items):
         r=[]
@@ -130,7 +137,7 @@ def bond_desc(b):
 
 def node_body(items, last):
     """Lignes du texte défilant d'un nœud (sous le titre fixe) ; les lignes coupées par un bord du cadre sont ignorées."""
-    L=sorted((i for i in B.lines_in(items,1600,2400,643,850) if not T(i).startswith(("Débloquez",))),key=lambda i:(i["y"],i["x"]))
+    L=sorted((i for i in B.lines_in(items,1530,2400,643,850) if not T(i).startswith(("Débloquez",))),key=lambda i:(i["y"],i["x"]))
     rows=[]
     for i in L:
         if rows and abs(rows[-1]["y"]-i["y"])<18: rows[-1]["text"]+=" "+T(i)
@@ -154,7 +161,7 @@ def stitch(steps):
     return [t for _,t,_ in sorted(out)]
 def parse_node(steps):
     """steps : OCR de awaken_<n>.png puis des captures défilées awaken_<n>_s<i>.png."""
-    head=[i for i in B.lines_in(steps[0],1600,2400,585,642)]
+    head=[i for i in B.lines_in(steps[0],1530,2400,585,642)]
     name=" ".join(T(i) for i in sorted(head,key=lambda i:i["x"]))
     name=re.sub(r"\s*Tutoriel vidéo\s*","",name).strip()
     if not name: return None
@@ -172,14 +179,14 @@ def node_steps(G,n):
     return steps
 
 def parse_bonds(G):
-    """Jusqu'à 4 cartes (2 colonnes × 2 rangées) ; le nom vient de l'étiquette de la carte sur bond.png."""
+    """Jusqu'à 6 cartes (2 colonnes × 3 rangées) ; le nom vient de l'étiquette de la carte sur bond.png."""
     labels={}
     for i in sorted(G("bond.png") or [],key=lambda i:i["y"]):
-        if i["x"]>1650 and (295<i["y"]<368 or 540<i["y"]<615) and not re.search(r"\d+\s*/\s*\d+|non activ",T(i),re.I):
-            k=(0 if i["y"]<450 else 2)+(0 if i["x"]+i["w"]//2<2010 else 1)
+        if i["x"]>1650 and (295<i["y"]<368 or 540<i["y"]<615 or 785<i["y"]<860) and not re.search(r"\d+\s*/\s*\d+|non activ",T(i),re.I):
+            k=(0 if i["y"]<450 else 2 if i["y"]<700 else 4)+(0 if i["x"]+i["w"]//2<2010 else 1)
             labels.setdefault(k,[]).append(T(i))
     bonds=[]
-    for k in range(4):
+    for k in range(6):
         a,b=G(f"c{k}_talent.png"),G(f"c{k}_awak.png")
         if not (a and b): continue
         bp=parse_bond_pop(a,b)
@@ -217,7 +224,7 @@ def main():
         bonds=parse_bonds(G)
         if bonds: p["bonds"]=bonds
         nodes=[]
-        for n in (range(1,7) if not ("ZONE" in name or name.startswith("Miracle")) else []):
+        for n in (range(1,7) if key not in NO_AWAKEN else []):   # ZONE Atsushi Murasakibara (09/12) a un éveil, contrairement aux premiers ZONE
             if G(f"awaken_{n}.png"):
                 nd=parse_node(node_steps(G,n))
                 if nd: nd["index"]=["I","II","III","IV","V","VI"][n-1]; nodes.append(nd)

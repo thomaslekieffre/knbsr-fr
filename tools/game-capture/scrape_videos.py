@@ -7,9 +7,9 @@ import scrape_fr as F
 PUB = os.path.join(P.PUBLIC, "videos")
 RAW = os.path.join(P.DATAMINE, "captures/videos_raw")
 KEYS = {"PF_0":"mitsuhiro-hayakawa","PF_1":"taiga-kagami","PF_2":"daiki-aomine","PF_3":"satoshi-tsuchida","PF_4":"zone-taiga-kagami","PF_5":"zone-daiki-aomine",
- "PG_0":"yukio-kasamatsu","PG_1":"koki-furihata","PG_2":"shun-izuki","PG_3":"kazunari-takao","PG_4":"shoichi-imayoshi","PG_5":"seijuro-akashi",
- "SF_0":"liu-wei","SF_1":"shinji-koganei","SF_2":"ryota-kise","SG_0":"tatsuya-himuro","SG_1":"shintaro-midorima","SG_2":"junpei-hyuga","SG_3":"yoshitaka-moriyama","SG_4":"ryo-sakurai",
- "C_0":"rinnosuke-mitobe","C_1":"teppei-kiyoshi","C_2":"koji-kobori","C_3":"taisuke-otsubo","C_4":"kosuke-wakamatsu","C_5":"atsushi-murasakibara","ALL_4":"tetsuya-kuroko","ALL_11":"miracle-tetsuya-kuroko"}
+ "PG_0":"yukio-kasamatsu","PG_1":"kazunari-takao","PG_2":"koki-furihata","PG_3":"shun-izuki","PG_4":"shoichi-imayoshi","PG_5":"seijuro-akashi",
+ "SF_0":"ryota-kise","SF_1":"liu-wei","SF_2":"shinji-koganei","SG_0":"tatsuya-himuro","SG_1":"shintaro-midorima","SG_2":"junpei-hyuga","SG_3":"yoshitaka-moriyama","SG_4":"ryo-sakurai",
+ "C_0":"rinnosuke-mitobe","C_1":"koji-kobori","C_2":"teppei-kiyoshi","C_3":"taisuke-otsubo","C_4":"kosuke-wakamatsu","C_5":"atsushi-murasakibara","C_6":"zone-atsushi-murasakibara","ALL_6":"tetsuya-kuroko","ALL_11":"miracle-tetsuya-kuroko"}
 def record(slug, k):
     out = f"{PUB}/{slug}/{k}.mp4"
     if os.path.exists(out): return True

@@ -16,6 +16,7 @@ def slugify(n): return re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFD", n
 OWNED_ICONS = [(1653 + 158 * k, 780) for k in range(5)]
 OTHER_ICONS = [(1626 + 158 * k, 820) for k in range(5)]
 NODES = [(1775, 525), (1865, 447), (1963, 525), (2055, 447), (2150, 520), (2245, 445)]
+NODES_BY_KEY = {"C_6": [(1678, 525), (1768, 445), (1883, 525), (1983, 445), (2083, 525), (2183, 445)]}
 for key, name in F.KEYS.items():
     if sys.argv[1:] and key not in sys.argv[1:]: continue
     d = f"{F.FR}/{key}"; slug = B.slugify(name)
@@ -23,8 +24,8 @@ for key, name in F.KEYS.items():
     fp = f"{B.OUTD}/{slug}.json"; pl = json.load(open(fp)); special = bool(pl.get("special"))   # fiches « spéciales » (ZONE, Miracle) : rangée d'icônes plus basse ; toutes les autres (possédées ou non) : même rangée
     for k, (cx, cy) in enumerate(OTHER_ICONS if special else OWNED_ICONS, 1):
         crop(f"{d}/01_details.png", f"{PUB}/skills/{slug}/{k}.jpg", cx - 78, cy - 78, 156, 156)
-    if not name.startswith(("ZONE", "Miracle")):
-        for k, (cx, cy) in enumerate(NODES, 1):
+    if key not in F.NO_AWAKEN:   # ZONE Atsushi Murasakibara a un éveil, nœuds décalés à gauche
+        for k, (cx, cy) in enumerate(NODES_BY_KEY.get(key, NODES), 1):
             crop(f"{d}/awaken_0.png", f"{PUB}/awakening/{slug}/{k}.jpg", cx - 62, cy - 62, 124, 124)
     O = B.ocr([f"{d}/{f}" for f in ("skin_0.png", "skin_1.png", "skin_2.png") if os.path.exists(f"{d}/{f}")])
     done = {}

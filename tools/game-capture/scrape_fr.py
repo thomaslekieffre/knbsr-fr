@@ -5,9 +5,9 @@ import os, re, sys, json, time
 import paths as P
 import scrape_all as s
 OUT = os.path.join(P.DATAMINE, "captures/fr")
-PLAN = [("PF",i) for i in range(6)]+[("SG",i) for i in range(5)]+[("SF",i) for i in range(3)]+[("C",i) for i in range(6)]+[("PG",i) for i in range(6)]+[("ALL",4),("ALL",11)]
+PLAN = [("PF",i) for i in range(6)]+[("SG",i) for i in range(5)]+[("SF",i) for i in range(3)]+[("C",i) for i in range(7)]+[("PG",i) for i in range(6)]+[("ALL",6),("ALL",11)]
 SIGPTS = [(x,y) for x in range(1460,2120,60) for y in range(270,800,50)]
-CARDS = [(1835,240),(2190,240),(1835,480),(2190,480)]   # jusqu'à 4 liens (3 depuis Teppei Kiyoshi)
+CARDS = [(1835,240),(2190,240),(1835,480),(2190,480),(1835,720),(2190,720)]   # jusqu'à 6 liens (5 depuis ZONE Atsushi Murasakibara)
 def sig(path): return s.pixels(path,SIGPTS)
 def bonds(d):
     """Onglet Lien : une paire d'images par carte ; une position sans carte n'ouvre rien (trié ensuite à la lecture)."""
@@ -24,12 +24,15 @@ def bonds(d):
 def popup_bond(path):
     """Fenêtre de lien ouverte : grand fond blanc au centre."""
     return all(min(p)>225 for p in s.pixels(path,[(480,600),(480,900),(1920,600),(1920,900)]))
-def awakening(d):
+# nœuds d'éveil décalés à gauche sur la fiche de ZONE Atsushi Murasakibara (texte en x≈1545 au lieu de 1600)
+NODES_LEFT=[(1678,525),(1768,445),(1883,525),(1983,445),(2083,525),(2183,445)]
+NODES_BY_KEY={"C_6":NODES_LEFT}
+def awakening(d, nodes=None):
     """Onglet Éveil : chaque nœud, puis le texte défilé (awaken_<n>_s<i>.png) tant que l'image bouge."""
     s.tap(s.TAB_AWAKE,2.5); s.shot(f"{d}/awaken_0.png")
     for f in os.listdir(d):
         if re.match(r"awaken_\d_s\d\.png$",f): os.remove(f"{d}/{f}")
-    for n,p in enumerate(s.NODES,1):
+    for n,p in enumerate(nodes or NODES_BY_KEY.get(os.path.basename(d),s.NODES),1):
         s.tap(p,1.4)
         for _ in range(3): s.swipe(1950,665,1950,835,250,0.5)   # le défilement du nœud précédent est conservé : revenir en haut
         time.sleep(1.0); s.shot(f"{d}/awaken_{n}.png")
@@ -43,8 +46,8 @@ TEXTPTS=[(x,y) for x in range(1660,2350,9) for y in range(630,850,7)]
 def open_card(f,i):
     s.to_list(); s.tap(s.FILTERS[f],2.0)
     if f=="ALL" and i>=10:   # Miracle Kuroko : 3e rangée après 2 défilements
-        s.swipe(1100,800,1100,310,1500,2); s.swipe(1100,800,1100,310,1500,2)
-        s.tap((1430,610),3.0); return   # position au 2026-12-02 (après Teppei Kiyoshi)
+        for _ in range(3): s.swipe(1100,800,1100,310,1500,2)   # jusqu'en bas de la liste
+        s.tap((435,460),3.0); return   # position au 2026-12-09 (après ZONE Atsushi Murasakibara) : 1re carte entière en haut après défilement complet
     row,col=divmod(i,5); s.tap((s.COLS[col],s.ROW_Y[row]),3.0)
 def main():
     only=set(sys.argv[1:])
