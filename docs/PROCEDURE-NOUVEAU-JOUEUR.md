@@ -210,12 +210,21 @@ Mettre à jour aussi les **événements existants** qui changent (ex. liste des 
 - **Serveur de dev déjà lancé** sur :3000 : il peut ignorer un nouveau joueur (404). Vérifier sur une construction à part : `NEXT_DIST_DIR=.next-check npm run build && NEXT_DIST_DIR=.next-check npx next start -p 3123`.
 - **Parcours Saisonnier** : mensuel (1er → dernier jour), icône du menu principal (322,235), « ? » (708,88) ; ne jamais toucher « Réclamer » ni « Avancé ».
 
+- **L'ordre des listes suit la progression de talent DU COMPTE** (2026-12-09, « Classement par progression de talent ») : il change quand le compte progresse, et un badge NEW place le nouveau joueur en tête **jusqu'à la première ouverture de sa fiche** (ensuite il passe en fin de liste). Donc : ouvrir la fiche du nouveau joueur une fois, PUIS relever l'ordre de chaque poste et de « Tout », renommer les dossiers `captures/fr/<clé>` et les dictionnaires `KEYS` (parse_fr, make_cutouts, scrape_videos). `scrape_extra.py` vérifie maintenant le nom par OCR avant d'écrire (« MAUVAIS JOUEUR » sinon). Au 9/12 : SF = Kise, Liu Wei, Koganei ; PG = Kasamatsu, Takao, Furihata, Izuki, Imayoshi, Akashi ; C = Mitobe, Kobori, Kiyoshi, Ôtsubo, Wakamatsu, Murasakibara, ZONE Murasakibara ; Kuroko = ALL_6 ; Miracle Kuroko = 3 défilements jusqu'en bas puis (435,460).
+- **Jusqu'à 5 liens** (ZONE Atsushi Murasakibara) : `CARDS` a 6 positions (3e rangée y=720) ; `parse_fr`/`reocr_bonds` lisent c0 à c5 ; étiquettes de la 3e rangée à y≈785-860. ZONE Daiki Aomine avait aussi un 5e lien jamais lu (« Ancien coéquipier »).
+- **Nom sur deux lignes dans les fenêtres de lien** (« Zone Atsushi » / « Murasakibara ») : `parse_bond_pop` recolle les morceaux empilés avant `canon`.
+- **ZONE Atsushi Murasakibara a un éveil** (pas les premiers ZONE ni Miracle) : la liste des fiches sans éveil est `parse_fr.NO_AWAKEN` (PF_4, PF_5, ALL_11). Sur sa fiche, les nœuds sont ~95 px plus à gauche (`scrape_fr.NODES_BY_KEY`, `crop_assets.NODES_BY_KEY`) et le texte commence à x≈1545 (lecture élargie à x≥1530). Contrôle : 6 éveils aux noms différents.
+- **Menu principal changé** (mode « Défi de contre », bannière défilante) : `is_main()` ne le reconnaissait plus ; `captures/ref_main_fr.png` refaite le 9/12 (ancienne gardée en `_avant_2026-12-09`).
+- **zsh** : `$VAR` contenant plusieurs clés n'est pas découpé ; passer les clés via `xargs`.
+- **`apply_reocr.py`** retraite tous les joueurs du cache : pour un seul joueur, réduire temporairement `_reocr/skills.json` à ce joueur, appliquer, puis restaurer le cache fusionné.
+
 ---
 
 ## 7. Journal des passes (additif)
 
 | Date | Joueur(s) / sujet | Fait | Reste / à surveiller |
 |---|---|---|---|
+| 2026-12-09 | ZONE Atsushi Murasakibara (C_6) + mise à jour du 9/12 | Fiche, 5 compétences + vidéos, 6 éveils, 5 liens, 3 skins, images ; recapture des liens des 28 autres joueurs (seul changement : 5e lien de ZONE Aomine) ; calendrier : gacha + tirage de skin ZONE Ultime, Trésor Miracle de Pointe, skin de Himuro au Gacha de skin souhaité, Fête de Noël, tâches de match, recharges et tirages cumulés ; ordre du roster corrigé | Skins des autres joueurs non recapturés (« Midorima – Astrologie d'hiver » cité au Memory Chanceux, absent de sa fiche) ; mode « Défi de contre » non relevé ; tier list : classer le joueur ; portrait un peu marqué par le cadre de la carte spéciale |
 | 2026-12-02 | Midorima #5 | Texte de talent complet (3 passages ajoutés à la fin) | — |
 | 2026-12-02 | Teppei Kiyoshi (C_1) + Parcours Saisonnier de décembre | Fiche, 5 compétences et vidéos, 6 éveils, 3 liens, 3 skins, images ; calendrier (pass, tirage de skin, Trésor Miracle, tâches de match) ; clés C_2 à C_5 décalées ; **recapture des éveils (texte défilé) et des liens (jusqu'à 4) de tous les joueurs** | Midorima #5 (talent) toujours à recapturer ; Winter Cup sans date ; « Pack en chaîne » (retrait le 7/12) et boutiques non saisis ; portrait 288 px |
 | 2026-11-30 | Réorganisation | Dossier de captures fusionné dans le dépôt (`datamine/`), scripts unifiés dans `tools/game-capture/` (`paths.py`, `build.sh`), données extraites versionnées (captures, y compris de référence, locales), doc d'ensemble `docs/RELEVE-DONNEES.md` | Les anciens chemins `~/Desktop/kuroko-game-captures` n'existent plus |
