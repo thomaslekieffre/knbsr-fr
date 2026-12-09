@@ -550,5 +550,134 @@
       "Jeu en français, version EU 101.109.21 (Hall des événements), relevé le 2026-12-02 ; heures en UTC"
     ],
     "note": "Du 2/12 00:00 au 8/12 23:59. Tâches quotidiennes, dont : 1 match classé, 20 points marqués en match classé, 2 MVP."
+  },
+  {
+    "id": "prevision-banniere-02-atsushi-murasakibara-zone",
+    "name": "Gacha de joueur limité : ZONE Atsushi Murasakibara",
+    "type": "gacha",
+    "start": "2026-12-09",
+    "end": "2026-12-30",
+    "players": [
+      "zone-atsushi-murasakibara"
+    ],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "Jeu en français, version EU 101.109.24 (écran Gacha, règles), relevé le 2026-12-09 ; heures en UTC",
+      "Jeu en français, version EU 101.109.24 (Actualités « Annonce de mise à jour », Hall des événements), relevé le 2026-12-09 ; heures en UTC"
+    ],
+    "note": "Du 9/12 après la maintenance au 30/12 05:59 UTC. Chaque tirage consomme un ticket de trésor de joueur (1 ou 10 tirages). 1 point de chance par tirage : à 120 points la carte ZONE Atsushi Murasakibara est garantie. Probabilité initiale 0,3 %, qui augmente avec les tirages ; probabilité totale 1,11 % (garantie incluse). Tous les 20 tirages, une carte de joueur aléatoire est garantie parmi une liste (ZONE Atsushi Murasakibara 0,3 % ; Hayakawa, Kobori, Moriyama, Kagami, Kuroko, Izuki, Mitobe à 5,5 % chacun ; Furihata 21,2 % ; Tsuchida et Koganei 20 %). Une carte en double donne 2 cartes d'éveil. Limite de 9 999 tirages par jour. Les tickets et les points de chance se reportent sur le joueur limité suivant, pas les récompenses de progression. Le joueur rejoindra le Trésor Miracle de Pointe deux semaines après la fin de ce pool."
+  },
+  {
+    "id": "2026-12-09-eu-gacha-zone-ultime",
+    "name": "ZONE Ultime (tirage de skin ZONE Atsushi Murasakibara)",
+    "type": "gacha",
+    "start": "2026-12-09",
+    "end": "2026-12-30",
+    "players": [
+      "zone-atsushi-murasakibara"
+    ],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "Jeu en français, version EU 101.109.24 (écran Gacha, règles), relevé le 2026-12-09 ; heures en UTC"
+    ],
+    "note": "Skin limité « ZONE Atsushi Murasakibara – ZONE Ultime ». Chaque tirage consomme un jeton de gacha ZONE Ultime ; tirage sans remise (130 objets, le pool s'épuise). Grand prix 1 : « Cadre d'avatar ZONE Atsushi Murasakibara » garanti au plus tard au 30e tirage ; grand prix 2 : le skin, garanti au plus tard au 100e tirage. Probabilités du premier tirage : skin 0,01 %, cadre 0,3 %, carte d'entraînement ZONE Atsushi Murasakibara 2 %, fragments de carte d'entraînement 10,6 %, manuel d'entraînement avancé 14 %, manuel d'entraînement 15 %, carte de promotion 12 %, 600 pièces d'or 18 %, fragments de potentiel 14 %, fragments de trait 14,09 %. Fin déduite du compte à rebours (20 j 7 h le 9/12), identique à celle du gacha du joueur."
+  },
+  {
+    "id": "2026-12-09-eu-gacha-tresor-miracle-de-pointe",
+    "name": "Trésor Miracle de Pointe (nouveau gacha permanent)",
+    "type": "gacha",
+    "start": "2026-12-09",
+    "end": null,
+    "players": [
+      "zone-taiga-kagami",
+      "miracle-tetsuya-kuroko"
+    ],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "Jeu en français, version EU 101.109.24 (écran Gacha, règles), relevé le 2026-12-09 ; heures en UTC",
+      "Jeu en français, version EU 101.109.24 (Actualités « Annonce de mise à jour », Hall des événements), relevé le 2026-12-09 ; heures en UTC"
+    ],
+    "note": "Permanent, à partir du 9/12 après la maintenance. Il faut choisir un joueur souhaité avant de tirer (cette édition : ZONE Taiga Kagami ou Miracle Tetsuya Kuroko) ; chaque joueur tiré est remplacé par le joueur souhaité. Tickets de trésor de joueur ; 1 point de chance par tirage, joueur souhaité garanti à 120 points ; probabilité initiale 0,30 %, totale 1,11 % (garantie incluse) ; une carte de joueur garantie tous les 20 tirages. Les points de chance et la Boutique remise limitée sont partagés avec le Gacha de joueur limité ; les récompenses de tirages cumulés sont comptées à part. Les prochains joueurs limités y entreront deux semaines après la fin de leur pool."
+  },
+  {
+    "id": "2026-12-09-eu-gacha-extension-skin-souhaite",
+    "name": "« Lame Sakura au Cœur de Glace » rejoint le Gacha de skin souhaité",
+    "type": "gacha",
+    "start": "2026-12-09",
+    "end": null,
+    "players": [
+      "tatsuya-himuro"
+    ],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "Jeu en français, version EU 101.109.24 (Actualités « Annonce de mise à jour », Hall des événements), relevé le 2026-12-09 ; heures en UTC"
+    ],
+    "note": "À partir du 9/12 après la maintenance, de façon permanente : le skin « Tatsuya Himuro – Lame Sakura au Cœur de Glace » entre dans le Gacha de skin souhaité."
+  },
+  {
+    "id": "2026-12-09-eu-event-fete-de-noel",
+    "name": "Fête de Noël",
+    "type": "event",
+    "start": "2026-12-09",
+    "end": "2026-12-30",
+    "players": [
+      "zone-atsushi-murasakibara",
+      "shintaro-midorima"
+    ],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "Jeu en français, version EU 101.109.24 (Actualités « Annonce de mise à jour », Hall des événements), relevé le 2026-12-09 ; heures en UTC",
+      "Jeu en français, version EU 101.109.24 (Hall des événements), relevé le 2026-12-09 ; heures en UTC"
+    ],
+    "note": "Du 9/12 après la maintenance au 30/12 05:59 UTC. Avantages de connexion (tickets Memory Chanceux, tickets de trésor de joueur ; cadre d'avatar Noël 2026 en version payante), dépenses totales (dont le coffre de basket de collection ZONE Atsushi Murasakibara), boutique d'échange (cloches de Noël), collection de carillons éoliens (coffre de basket Veille de Noël, avatar Noël 2026) et Memory Chanceux (cartes à retourner, Super cagnotte avec les skins « ZONE Atsushi Murasakibara – Chant de l'aile pourpre », disponible à partir du 5e tour, et « Shintarô Midorima – Astrologie d'hiver »). Tâches d'activité (9/12 06:00 → 30/12 05:59) : jours de connexion cumulés (1, 3, 5, 7, 10, 14) et victoires en Match Classé ou Match de Pointe (3, 5, 8, 15)."
+  },
+  {
+    "id": "2026-12-09-eu-event-match-tasks",
+    "name": "Tâches de match",
+    "type": "event",
+    "start": "2026-12-09",
+    "end": "2026-12-15",
+    "players": [],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "Jeu en français, version EU 101.109.24 (Hall des événements), relevé le 2026-12-09 ; heures en UTC"
+    ],
+    "note": "Du 9/12 00:00 au 15/12 23:59. Tâches quotidiennes (1 match classé, 20 points marqués en match classé, 2 MVP) et cumulées (3 matchs classés en équipe ; 10, 20 et 30 matchs classés)."
+  },
+  {
+    "id": "2026-12-09-eu-event-zone-murasakibara-draw-rewards",
+    "name": "Récompenses de tirages cumulés – Coffre de basket de collection ZONE Atsushi Murasakibara",
+    "type": "event",
+    "start": "2026-12-09",
+    "end": "2026-12-30",
+    "players": [
+      "zone-atsushi-murasakibara"
+    ],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "Jeu en français, version EU 101.109.24 (Hall des événements), relevé le 2026-12-09 ; heures en UTC"
+    ],
+    "note": "Du 9/12 06:00 au 30/12 05:59. Ouvrir des coffres de basket de collection ZONE Atsushi Murasakibara donne des paliers (5, 10, 20, 35, 50, 70, 100, 150 coffres)."
+  },
+  {
+    "id": "2026-12-09-eu-event-total-purchase",
+    "name": "Recharges cumulées",
+    "type": "event",
+    "start": "2026-12-09",
+    "end": "2026-12-30",
+    "players": [],
+    "region": "EU",
+    "status": "confirmed",
+    "sources": [
+      "Jeu en français, version EU 101.109.24 (Hall des événements), relevé le 2026-12-09 ; heures en UTC"
+    ],
+    "note": "Du 9/12 06:00 au 30/12 05:59. Paliers de points de recharge cumulés : 70, 350, 1 400, 3 500, 7 000, 14 000, 28 000, 49 000, 70 000, 98 000."
   }
 ]
