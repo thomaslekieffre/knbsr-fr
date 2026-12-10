@@ -13,7 +13,7 @@ Ne fais pas n'importe quoi au début : un joueur peut se faire dépasser vite, e
 
 - **Fais l'histoire et l'épreuve personnelle** : c'est une mine d'or en ressources.
 - **Rejoins un club** : il y a plein de récompenses à aller chercher.
-- **Ne joue que deux joueurs, au même poste** : ils partagent leur potentiel, qui est une ressource rare.
+- **N'utilise que deux joueurs, au même poste** : ils partagent leur potentiel, qui est une ressource rare.
 - Un **pivot** est une bonne idée : il y en a peu en jeu, on en a besoin pour la suite de l'histoire, et en match aléatoire, ceux qui en jouent un sont avantagés.
 
 ## 2. Bien choisir ses joueurs
