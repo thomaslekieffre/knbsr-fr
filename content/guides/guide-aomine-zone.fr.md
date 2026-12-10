@@ -42,7 +42,7 @@ Le build conseillé est **full énergie**. Tu peux remplacer **Dunk puissant** p
 
 ## Les branches de potentiel
 
-Il y a des priorités dans les branches : certains endroits où s'arrêter avant le 100 % pour faire avancer le perso au mieux.
+Il y a des priorités dans les branches : certains endroits où s'arrêter avant le 100 % pour faire avancer le joueur au mieux.
 
 **Ordre des branches : 5, 1, 3, 4, 2.**
 

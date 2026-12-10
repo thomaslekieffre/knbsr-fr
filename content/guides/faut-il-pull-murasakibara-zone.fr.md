@@ -9,7 +9,7 @@ players: zone-atsushi-murasakibara, atsushi-murasakibara, kosuke-wakamatsu, tais
 ---
 **Oui, il faut pull Mura Zone si tu joues pivot (C)**, ou si tu voudrais en jouer un.
 
-## Le perso en bref
+## Le joueur en bref
 
 ZONE Atsushi Murasakibara est un **C** de la Génération Miracle (lycée Yôsen), avec les tags **Rebond** et **Contre**. Sa bannière de joueur limité est en cours à la date du 9 décembre 2026 (environ 20 jours restants). Elle suit la règle habituelle : un joueur garanti tous les 20 tirages, et le joueur vedette garanti à 120 points de chance.
 
@@ -35,8 +35,8 @@ On peut dire **égalité** : même poste, même job, même niveau, et les deux d
 
 ## Si tu es free to play
 
-Teppei est plus facile à monter. Sinon, pars plutôt sur un **pivot gratuit** comme **Wakamatsu** ou **Otsubo** : ce sont aussi des persos très forts.
+Teppei est plus facile à monter. Sinon, pars plutôt sur un **pivot gratuit** comme **Wakamatsu** ou **Otsubo** : ce sont aussi des joueurs très forts.
 
 ## Avant de tirer
 
-Garde tes gemmes pour **un seul perso limité à la fois** et utilise les tickets quand tu peux : voir le guide « Bien dépenser ses diamants ».
+Garde tes gemmes pour **un seul joueur limité à la fois** et utilise les tickets quand tu peux : voir le guide « Bien dépenser ses diamants ».

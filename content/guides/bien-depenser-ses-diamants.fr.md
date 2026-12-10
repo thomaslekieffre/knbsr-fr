@@ -1,17 +1,17 @@
 ---
 title: Bien dépenser ses diamants
-summary: La règle pour ne pas gaspiller tes gemmes : tout sur un seul perso limité, le calcul à 48 000, tickets uniquement pour le reste, et ne touche pas à tes livres violets.
+summary: La règle pour ne pas gaspiller tes gemmes : tout sur un seul joueur limité, le calcul à 48 000, tickets uniquement pour le reste, et ne touche pas à tes livres violets.
 category: progression
 status: validated
 source: retour d'expérience de joueurs et relevé en jeu, version EU
 updated: 2026-12-08
 players: 
 ---
-Arrête de vouloir tous les persos event. La règle est simple : **claque toutes tes gemmes sur un seul perso limité**, et ne dépense rien d'autre.
+Arrête de vouloir tous les joueurs event. La règle est simple : **claque toutes tes gemmes sur un seul joueur limité**, et ne dépense rien d'autre.
 
 ## La règle
 
-Il ne sert à rien d'avoir tous les persos event. L'idéal est d'en avoir **un seul, plusieurs fois**, pour monter son éveil : il faut le perso **4 fois** pour qu'il soit éveillé au maximum (éveil 6).
+Il ne sert à rien d'avoir tous les joueurs event. L'idéal est d'en avoir **un seul, plusieurs fois**, pour monter son éveil : il faut le joueur **4 fois** pour qu'il soit éveillé au maximum (éveil 6).
 
 ## Le calcul
 
@@ -19,25 +19,25 @@ La **pity est à 120 tirages**, et 10 tirages coûtent 1 000 gemmes (100 par tir
 
 | | Tirages | Gemmes |
 |---|---|---|
-| Avoir le perso 1 fois | 120 | 12 000 |
+| Avoir le joueur 1 fois | 120 | 12 000 |
 | L'avoir 4 fois (éveil max) | 480 | 48 000 |
 
 Tu gagnes environ **3 600 gemmes par semaine** (ballons, classé, tâches, bénédictions de club, événements, récompenses quotidiennes), soit environ **14 400 gemmes par mois**.
 
-**48 000 ÷ 14 400 ≈ 3,3 mois** pour un perso event au maximum. Autrement dit, tu peux viser **un perso limité sur trois, ou sur quatre au pire**. Économise donc pour celui que tu veux vraiment.
+**48 000 ÷ 14 400 ≈ 3,3 mois** pour un joueur event au maximum. Autrement dit, tu peux viser **un joueur limité sur trois, ou sur quatre au pire**. Économise donc pour celui que tu veux vraiment.
 
 ## Ne dépense tes gemmes nulle part ailleurs
 
-Les gemmes servent à beaucoup de choses : tickets de gacha (permanent et événement), cartes de persos pay to win (GM, Zone), livres violets. Pour les garder pour ton perso limité :
+Les gemmes servent à beaucoup de choses : tickets de gacha (permanent et événement), cartes de joueurs pay to win (GM, Zone), livres violets. Pour les garder pour ton joueur limité :
 
 - **Portail Génération Miracle (GM)** : uniquement avec des **tickets**, aucune gemme.
 - **Gacha de vœu** : uniquement avec des **tickets** aussi. Il accepte les gemmes (600 les 10 tirages), mais ce n'est pas là qu'il faut les mettre.
-- Les persos du gacha de vœu sont considérés **F2P** : leurs cartes d'amélioration s'achètent en boutique pour 20 pages de notes (10 par jour), et les manuels s'achètent avec les pièces (40 par jour, 100 pièces par livre).
-- Les persos **pay to win** (event et GM) coûtent **300 gemmes par carte**, plus des livres violets.
+- Les joueurs du gacha de vœu sont considérés **F2P** : leurs cartes d'amélioration s'achètent en boutique pour 20 pages de notes (10 par jour), et les manuels s'achètent avec les pièces (40 par jour, 100 pièces par livre).
+- Les joueurs **pay to win** (event et GM) coûtent **300 gemmes par carte**, plus des livres violets.
 
 ## Garde tes livres violets
 
-Il faut environ **1 000 livres violets** pour monter un perso à 100 %. Ne les dépense pas à droite à gauche : choisis ton perso, et ne touche à rien d'autre.
+Il faut environ **1 000 livres violets** pour monter un joueur à 100 %. Ne les dépense pas à droite à gauche : choisis ton joueur, et ne touche à rien d'autre.
 
 ## Choisir son joueur ou son skin avant de tirer
 
