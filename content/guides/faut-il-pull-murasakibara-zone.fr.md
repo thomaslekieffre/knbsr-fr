@@ -5,7 +5,7 @@ category: progression
 status: validated
 source: retour d'expérience de joueurs et relevé en jeu, version EU 101.109.24
 updated: 2026-12-09
-players: atsushi-murasakibara, kosuke-wakamatsu, taisuke-otsubo
+players: zone-atsushi-murasakibara, atsushi-murasakibara, kosuke-wakamatsu, taisuke-otsubo
 ---
 **Oui, il faut pull Mura Zone si tu joues pivot (C)**, ou si tu voudrais en jouer un.
 

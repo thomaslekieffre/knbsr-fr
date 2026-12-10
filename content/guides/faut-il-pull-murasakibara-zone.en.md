@@ -5,7 +5,7 @@ category: progression
 status: validated
 source: players' experience and in-game data, EU version 101.109.24
 updated: 2026-12-09
-players: atsushi-murasakibara, kosuke-wakamatsu, taisuke-otsubo
+players: zone-atsushi-murasakibara, atsushi-murasakibara, kosuke-wakamatsu, taisuke-otsubo
 ---
 **Yes, pull Mura Zone if you play center (C)**, or want to play one.
 
